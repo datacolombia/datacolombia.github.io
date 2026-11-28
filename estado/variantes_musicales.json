@@ -79,5 +79,14 @@
   "textura": "arpegio_lento",
   "timbre": "vidrio",
   "nombre": "Do mayor · I-V-vi-IV · 68 BPM · arpegio lento · vidrio"
+ },
+ "DC-012": {
+  "tonica": 0,
+  "modo": "mayor",
+  "prog": "I-II-vi-V",
+  "bpm": 73,
+  "textura": "arpegio_lento",
+  "timbre": "seno",
+  "nombre": "Do mayor · I-II-vi-V · 73 BPM · arpegio lento · seno"
  }
 }

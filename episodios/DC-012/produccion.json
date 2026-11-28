@@ -1,0 +1,58 @@
+{
+ "codigo": "DC-012",
+ "duracion": 24.63,
+ "T": [
+  0.0,
+  6.72,
+  12.65,
+  17.28,
+  21.38
+ ],
+ "caps": [
+  [
+   0.25,
+   2.94,
+   "Entre enero y agosto se denunciaron casi"
+  ],
+  [
+   2.94,
+   6.55,
+   "181.000 hurtos a personas en Colombia."
+  ],
+  [
+   6.97,
+   10.65,
+   "Son 7,2 % menos que en el mismo periodo de"
+  ],
+  [
+   10.65,
+   12.48,
+   "2025."
+  ],
+  [
+   12.9,
+   17.11,
+   "Y 31,2 % menos que en 2023."
+  ],
+  [
+   17.53,
+   19.32,
+   "Son casos denunciados:"
+  ],
+  [
+   19.32,
+   21.23,
+   "no todo robo se denuncia."
+  ]
+ ],
+ "variante_musical": "Do mayor · I-II-vi-V · 73 BPM · arpegio lento · seno",
+ "caracteres_voz": 295,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 24.63,
+  "lufs": -16.0,
+  "pico_dbfs": -3.9
+ }
+}
