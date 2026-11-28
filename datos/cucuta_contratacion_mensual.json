@@ -1,0 +1,199 @@
+{
+ "consulta": {
+  "nombre": "cucuta_contratacion_mensual",
+  "dataset": "esjx-krut",
+  "params": {
+   "$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, count(*) as procesos, sum(precio_base) as valor",
+   "$where": "fecha_de_publicacion_del >= '2024-01-01T00:00:00'",
+   "$group": "mes",
+   "$order": "mes",
+   "$limit": 200
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/esjx-krut.json?%24select=date_trunc_ym%28fecha_de_publicacion_del%29+as+mes%2C+count%28%2A%29+as+procesos%2C+sum%28precio_base%29+as+valor&%24where=fecha_de_publicacion_del+%3E%3D+%272024-01-01T00%3A00%3A00%27&%24group=mes&%24order=mes&%24limit=200",
+ "extraido": "2026-11-28T04:17:21.223383+00:00",
+ "meta": {
+  "id": "esjx-krut",
+  "nombre": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-11-27T22:40:28+00:00",
+  "url": "https://www.datos.gov.co/d/esjx-krut"
+ },
+ "filas": [
+  {
+   "mes": "2024-01-01T00:00:00.000",
+   "procesos": "113",
+   "valor": "23696116001"
+  },
+  {
+   "mes": "2024-02-01T00:00:00.000",
+   "procesos": "408",
+   "valor": "19153801016"
+  },
+  {
+   "mes": "2024-03-01T00:00:00.000",
+   "procesos": "411",
+   "valor": "14501071081"
+  },
+  {
+   "mes": "2024-04-01T00:00:00.000",
+   "procesos": "270",
+   "valor": "28503477420"
+  },
+  {
+   "mes": "2024-05-01T00:00:00.000",
+   "procesos": "238",
+   "valor": "16840651279"
+  },
+  {
+   "mes": "2024-06-01T00:00:00.000",
+   "procesos": "520",
+   "valor": "57324267152"
+  },
+  {
+   "mes": "2024-07-01T00:00:00.000",
+   "procesos": "125",
+   "valor": "193501532193"
+  },
+  {
+   "mes": "2024-08-01T00:00:00.000",
+   "procesos": "203",
+   "valor": "27422341101"
+  },
+  {
+   "mes": "2024-09-01T00:00:00.000",
+   "procesos": "522",
+   "valor": "38149638258"
+  },
+  {
+   "mes": "2024-10-01T00:00:00.000",
+   "procesos": "613",
+   "valor": "16942822829"
+  },
+  {
+   "mes": "2024-11-01T00:00:00.000",
+   "procesos": "585",
+   "valor": "128597307729"
+  },
+  {
+   "mes": "2024-12-01T00:00:00.000",
+   "procesos": "161",
+   "valor": "311785633202"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "procesos": "290",
+   "valor": "124632114200"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "procesos": "843",
+   "valor": "111840857124"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "procesos": "690",
+   "valor": "225957915613"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "procesos": "356",
+   "valor": "47085838177"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "procesos": "531",
+   "valor": "35260540304"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "procesos": "289",
+   "valor": "91385912074"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "procesos": "453",
+   "valor": "33315988631"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "procesos": "424",
+   "valor": "25551232900"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "procesos": "439",
+   "valor": "26177289638"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "procesos": "732",
+   "valor": "99071236278"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "procesos": "751",
+   "valor": "165306904658"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "procesos": "99",
+   "valor": "113093913018"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "procesos": "4320",
+   "valor": "1533193256334"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "procesos": "67",
+   "valor": "34812745186"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "procesos": "38",
+   "valor": "23945719735"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "procesos": "43",
+   "valor": "15569165405"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "procesos": "41",
+   "valor": "18336120039"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "procesos": "30",
+   "valor": "11098889154"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "procesos": "482",
+   "valor": "23787760479"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "procesos": "903",
+   "valor": "23812921558"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "procesos": "568",
+   "valor": "18373222320"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "procesos": "849",
+   "valor": "184925237542"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "procesos": "269",
+   "valor": "207963697020"
+  }
+ ]
+}

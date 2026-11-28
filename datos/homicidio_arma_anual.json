@@ -1,0 +1,114 @@
+{
+ "consulta": {
+  "nombre": "homicidio_arma_anual",
+  "dataset": "m8fd-ahd9",
+  "params": {
+   "$select": "arma_medio, date_extract_y(fecha_hecho) as anio, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2023-01-01T00:00:00' and date_extract_m(fecha_hecho) <= 9",
+   "$group": "arma_medio, anio",
+   "$order": "anio, casos desc",
+   "$limit": 500
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/m8fd-ahd9.json?%24select=arma_medio%2C+date_extract_y%28fecha_hecho%29+as+anio%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272023-01-01T00%3A00%3A00%27+and+date_extract_m%28fecha_hecho%29+%3C%3D+9&%24group=arma_medio%2C+anio&%24order=anio%2C+casos+desc&%24limit=500",
+ "extraido": "2026-11-28T04:17:11.907576+00:00",
+ "meta": {
+  "id": "m8fd-ahd9",
+  "nombre": "HOMICIDIO",
+  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "actualizado": "2026-11-17T21:34:14+00:00",
+  "url": "https://www.datos.gov.co/d/m8fd-ahd9"
+ },
+ "filas": [
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "anio": "2023",
+   "casos": "7725"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "anio": "2023",
+   "casos": "1801"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "anio": "2023",
+   "casos": "496"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "anio": "2023",
+   "casos": "39"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "anio": "2024",
+   "casos": "7681"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "anio": "2024",
+   "casos": "1640"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "anio": "2024",
+   "casos": "528"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "anio": "2024",
+   "casos": "51"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "anio": "2025",
+   "casos": "8277"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "anio": "2025",
+   "casos": "1575"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "anio": "2025",
+   "casos": "483"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "anio": "2025",
+   "casos": "115"
+  },
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "anio": "2025",
+   "casos": "19"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "anio": "2026",
+   "casos": "8235"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "anio": "2026",
+   "casos": "1709"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "anio": "2026",
+   "casos": "428"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "anio": "2026",
+   "casos": "85"
+  },
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "anio": "2026",
+   "casos": "27"
+  }
+ ]
+}

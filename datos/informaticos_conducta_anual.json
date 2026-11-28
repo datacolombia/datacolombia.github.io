@@ -1,0 +1,164 @@
+{
+ "consulta": {
+  "nombre": "informaticos_conducta_anual",
+  "dataset": "4v6r-wu98",
+  "params": {
+   "$select": "descripcion_conducta, date_extract_y(fecha_hecho) as anio, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2024-01-01T00:00:00' and date_extract_m(fecha_hecho) <= 10",
+   "$group": "descripcion_conducta, anio",
+   "$order": "anio, casos desc",
+   "$limit": 500
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/4v6r-wu98.json?%24select=descripcion_conducta%2C+date_extract_y%28fecha_hecho%29+as+anio%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+date_extract_m%28fecha_hecho%29+%3C%3D+10&%24group=descripcion_conducta%2C+anio&%24order=anio%2C+casos+desc&%24limit=500",
+ "extraido": "2026-11-28T04:17:14.371124+00:00",
+ "meta": {
+  "id": "4v6r-wu98",
+  "nombre": "DELITOS INFORMÁTICOS",
+  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "actualizado": "2026-11-17T21:08:28+00:00",
+  "url": "https://www.datos.gov.co/d/4v6r-wu98"
+ },
+ "filas": [
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "anio": "2024",
+   "casos": "32321"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "anio": "2024",
+   "casos": "13141"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "anio": "2024",
+   "casos": "9315"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "anio": "2024",
+   "casos": "4797"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "anio": "2024",
+   "casos": "2987"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "anio": "2024",
+   "casos": "697"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "anio": "2024",
+   "casos": "319"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "anio": "2024",
+   "casos": "243"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "anio": "2024",
+   "casos": "166"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "anio": "2025",
+   "casos": "33667"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "anio": "2025",
+   "casos": "12065"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "anio": "2025",
+   "casos": "7546"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "anio": "2025",
+   "casos": "3399"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "anio": "2025",
+   "casos": "2534"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "anio": "2025",
+   "casos": "484"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "anio": "2025",
+   "casos": "291"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "anio": "2025",
+   "casos": "192"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "anio": "2025",
+   "casos": "140"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "anio": "2026",
+   "casos": "46766"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "anio": "2026",
+   "casos": "15308"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "anio": "2026",
+   "casos": "9218"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "anio": "2026",
+   "casos": "5377"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "anio": "2026",
+   "casos": "3083"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "anio": "2026",
+   "casos": "790"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "anio": "2026",
+   "casos": "329"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "anio": "2026",
+   "casos": "253"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "anio": "2026",
+   "casos": "211"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269H. CIRCUNSTANCIAS DE AGRAVACION PUNITIVA",
+   "anio": "2026",
+   "casos": "1"
+  }
+ ]
+}

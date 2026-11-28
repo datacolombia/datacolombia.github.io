@@ -1,0 +1,228 @@
+{
+ "consulta": {
+  "nombre": "cucuta_contratacion_modalidad",
+  "dataset": "esjx-krut",
+  "params": {
+   "$select": "modalidad_de_contratacion, date_extract_y(fecha_de_publicacion_del) as anio, count(*) as procesos, sum(precio_base) as valor",
+   "$where": "fecha_de_publicacion_del >= '2024-01-01T00:00:00'",
+   "$group": "modalidad_de_contratacion, anio",
+   "$order": "anio, procesos desc",
+   "$limit": 200
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/esjx-krut.json?%24select=modalidad_de_contratacion%2C+date_extract_y%28fecha_de_publicacion_del%29+as+anio%2C+count%28%2A%29+as+procesos%2C+sum%28precio_base%29+as+valor&%24where=fecha_de_publicacion_del+%3E%3D+%272024-01-01T00%3A00%3A00%27&%24group=modalidad_de_contratacion%2C+anio&%24order=anio%2C+procesos+desc&%24limit=200",
+ "extraido": "2026-11-28T04:17:19.568730+00:00",
+ "meta": {
+  "id": "esjx-krut",
+  "nombre": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-11-27T22:40:28+00:00",
+  "url": "https://www.datos.gov.co/d/esjx-krut"
+ },
+ "filas": [
+  {
+   "modalidad_de_contratacion": "Contratación directa",
+   "anio": "2024",
+   "procesos": "3761",
+   "valor": "278692220128"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "anio": "2024",
+   "procesos": "137",
+   "valor": "11558897661"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "anio": "2024",
+   "procesos": "94",
+   "valor": "54422023793"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "anio": "2024",
+   "procesos": "78",
+   "valor": "255731208597"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "anio": "2024",
+   "procesos": "30",
+   "valor": "89252634090"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "anio": "2024",
+   "procesos": "19",
+   "valor": "10229086880"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "anio": "2024",
+   "procesos": "18",
+   "valor": "26773039155"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "anio": "2024",
+   "procesos": "18",
+   "valor": "15542197789"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "anio": "2024",
+   "procesos": "10",
+   "valor": "126255351168"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "anio": "2024",
+   "procesos": "4",
+   "valor": "7962000000"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación directa",
+   "anio": "2025",
+   "procesos": "5269",
+   "valor": "209461552726"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "anio": "2025",
+   "procesos": "161",
+   "valor": "13865990731"
+  },
+  {
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "anio": "2025",
+   "procesos": "154",
+   "valor": "0"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "anio": "2025",
+   "procesos": "94",
+   "valor": "354163349774"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "anio": "2025",
+   "procesos": "91",
+   "valor": "55205337860"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "anio": "2025",
+   "procesos": "47",
+   "valor": "18497317976"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "anio": "2025",
+   "procesos": "24",
+   "valor": "24096601176"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "anio": "2025",
+   "procesos": "21",
+   "valor": "12239037400"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "anio": "2025",
+   "procesos": "18",
+   "valor": "185864549393"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "anio": "2025",
+   "procesos": "14",
+   "valor": "221552612499"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "anio": "2025",
+   "procesos": "2",
+   "valor": "3588000000"
+  },
+  {
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "anio": "2025",
+   "procesos": "2",
+   "valor": "145393080"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación directa",
+   "anio": "2026",
+   "procesos": "7142",
+   "valor": "1494878064985"
+  },
+  {
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "anio": "2026",
+   "procesos": "155",
+   "valor": "0"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "anio": "2026",
+   "procesos": "97",
+   "valor": "11883641362"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "anio": "2026",
+   "procesos": "97",
+   "valor": "76246078793"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "anio": "2026",
+   "procesos": "31",
+   "valor": "52763379564"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "anio": "2026",
+   "procesos": "24",
+   "valor": "49235915970"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "anio": "2026",
+   "procesos": "23",
+   "valor": "15630267072"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "anio": "2026",
+   "procesos": "16",
+   "valor": "15089330596"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "anio": "2026",
+   "procesos": "15",
+   "valor": "17259235918"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "anio": "2026",
+   "procesos": "7",
+   "valor": "358979255381"
+  },
+  {
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "anio": "2026",
+   "procesos": "2",
+   "valor": "12778610"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "anio": "2026",
+   "procesos": "1",
+   "valor": "3840786521"
+  }
+ ]
+}
