@@ -73,5 +73,13 @@
   }
  ],
  "cierre": 2.0,
- "texto_publicacion": "El precio promedio del dólar en Colombia bajó 15,3 % entre enero y agosto de 2026, de 3.693 a 3.127 pesos, según la tasa representativa del mercado (TRM). En noviembre volvió a subir: promedió 3.366 pesos, 5,2 % más que en octubre, y el 26 de noviembre la tasa llegó a 3.630,89 pesos, el valor más alto desde finales de mayo. Las cifras son promedios mensuales de las tasas diarias publicadas; noviembre incluye la tasa vigente hasta el día 30.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 28 nov. 2026.\n#DataColombia #Dólar #DatosAbiertos"
+ "texto_publicacion": "El precio promedio del dólar en Colombia bajó 15,3 % entre enero y agosto de 2026, de 3.693 a 3.127 pesos, según la tasa representativa del mercado (TRM). En noviembre volvió a subir: promedió 3.366 pesos, 5,2 % más que en octubre, y el 26 de noviembre la tasa llegó a 3.630,89 pesos, el valor más alto desde finales de mayo. Las cifras son promedios mensuales de las tasas diarias publicadas; noviembre incluye la tasa vigente hasta el día 30.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 28 nov. 2026.\n#DataColombia #Dólar #DatosAbiertos",
+ "expediente": {
+  "pregunta": "¿Cómo se movió el precio del dólar en Colombia durante 2026?",
+  "metodo": "Promedio mensual de las tasas representativas del mercado (TRM) diarias publicadas por la Superintendencia Financiera; noviembre incluye las tasas vigentes hasta el día 30.",
+  "limitaciones": [
+   "Es un promedio mensual: suaviza los días de mayor y menor precio.",
+   "La TRM es la tasa de referencia oficial, no el precio de compra o venta en casas de cambio."
+  ]
+ }
 }

@@ -121,17 +121,17 @@
   {
    "codigo": "DC-009",
    "fecha": "2026-11-02",
-   "tema": "Hurto a personas en Cúcuta (verificación)",
+   "tema": "Hurto a personas por día (cinco ciudades)",
    "datasets": [
     "4rxi-8m8d"
    ],
    "enfoque": "territorio_serie",
    "territorio": "Cúcuta",
    "periodo": "2019–sep. 2026",
-   "hallazgo": "salto de junio 2026 no verificado (posible subregistro previo)",
+   "hallazgo": "domingos y festivos 27 % menos casos que un día hábil (agosto 2026)",
    "tecnica": "—",
-   "publicado": null,
-   "nota": "código supuesto; ver hallazgos/hurto-cucuta-2026-verificacion.md"
+   "publicado": true,
+   "nota": "Publicado en TikTok e Instagram el 2 nov. 2026 con el código DC-009 en la portada. La verificación de Cúcuta quedó como documento de hallazgos."
   },
   {
    "codigo": "DC-010",

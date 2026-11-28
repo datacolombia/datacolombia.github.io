@@ -1,0 +1,34 @@
+{
+ "titulo": "Hurto a personas por día",
+ "tema": "Hurto a personas por día de la semana en las cinco ciudades con más casos",
+ "territorio": "Bogotá, Medellín, Cali, Barranquilla y Cartagena",
+ "fecha": "2026-11-02",
+ "seccion": "sociedad",
+ "pregunta": "¿Qué días se registran más hurtos a personas en las ciudades con más casos?",
+ "hallazgos": [
+  "En agosto de 2026, las cinco ciudades con más hurtos a personas registraron 14.084 casos: Bogotá 9.012, Medellín 2.076, Cali 1.276, Barranquilla 921 y Cartagena 799.",
+  "Los domingos y festivos tuvieron 27 % menos casos que un día hábil: 345 frente a 475 por día.",
+  "Bogotá concentró el 39 % de los casos del país."
+ ],
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4rxi-8m8d",
+   "nombre": "Hurto a personas"
+  }
+ ],
+ "metodo": "Casos registrados de hurto a personas por fecha del hecho en agosto de 2026, último mes completo al momento de la consulta; promedio por día hábil frente a domingos y festivos.",
+ "limitaciones": [
+  "Son casos denunciados: no todos los robos se denuncian.",
+  "Los meses recientes pueden aumentar cuando se incorporan denuncias tardías."
+ ],
+ "codigo": "DC-009",
+ "tipo": "video",
+ "texto_publicacion": "En agosto de 2026, las cinco ciudades con más hurtos a personas registraron 14.084 casos: Bogotá 9.012, Medellín 2.076, Cali 1.276, Barranquilla 921 y Cartagena 799. En conjunto, los domingos y festivos tuvieron 27 % menos casos que un día hábil (345 frente a 475 por día). Bogotá concentró el 39 % de los casos del país. \nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 2 nov. 2026.\n#Colombia #DataColombia #Seguridad",
+ "enlaces": {
+  "tiktok": "https://www.tiktok.com/@datacol/video/7703670057120877845",
+  "instagram": "https://www.instagram.com/reel/DfQJSkxPUL-/"
+ },
+ "legado": true,
+ "nota_consulta": "Pieza anterior al flujo automático: la consulta original no se archivó. El enlace abre el conjunto completo en datos.gov.co."
+}

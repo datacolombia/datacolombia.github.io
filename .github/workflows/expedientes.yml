@@ -14,9 +14,9 @@ jobs:
           git config user.name "datacolombia-bot"; git config user.email "actions@users.noreply.github.com"
           git fetch -q origin gh-pages && git worktree add -q /tmp/pages origin/gh-pages && cd /tmp/pages && git checkout -q -B gh-pages
           rm -rf expedientes && mkdir -p expedientes
-          for d in $GITHUB_WORKSPACE/episodios/DC-* $GITHUB_WORKSPACE/episodios/P-* $GITHUB_WORKSPACE/carruseles/CR-*; do
-            [ -d "$d" ] || continue; c=$(basename "$d")
-            [ -f "$d/guion.json" ] || [ -f "$d/carrusel.json" ] || continue
+          for d in $GITHUB_WORKSPACE/archivo/legado/*.json $GITHUB_WORKSPACE/episodios/DC-* $GITHUB_WORKSPACE/episodios/P-* $GITHUB_WORKSPACE/carruseles/CR-*; do
+            [ -e "$d" ] || continue; c=$(basename "$d" .json)
+            [ -f "$d" ] || [ -f "$d/guion.json" ] || [ -f "$d/carrusel.json" ] || continue
             python3 $GITHUB_WORKSPACE/pipeline/expediente.py "$c" "$PWD/expedientes" || echo "sin expediente: $c"
           done
           git add -A && git commit -q -m "Expedientes" && git push -q origin gh-pages || echo "sin cambios"

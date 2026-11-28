@@ -1,0 +1,34 @@
+{
+ "titulo": "Grupos de investigación por ciudad",
+ "tema": "Grupos de investigación reconocidos, por ciudad y universidad",
+ "territorio": "Colombia",
+ "fecha": "2026-11-04",
+ "seccion": "investiga",
+ "pregunta": "¿Dónde están los grupos de investigación de Colombia y cómo ha cambiado su distribución?",
+ "hallazgos": [
+  "En la medición de 2021, el 32,6 % de los grupos reconocidos con ciudad registrada tenía sede en Bogotá; en 2013 era el 37,8 %.",
+  "Fuera de Bogotá, Medellín y Cali están el 48,3 % de los grupos (40,7 % en 2013).",
+  "La Universidad Nacional avala 626 grupos; la Universidad de Antioquia, 270."
+ ],
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Ciencia, Tecnología e Innovación",
+   "dataset": "hrhc-c4wu",
+   "nombre": "Grupos de investigación reconocidos"
+  }
+ ],
+ "metodo": "Grupos reconocidos por convocatoria de medición (2013 a 2021), por ciudad de la sede y por institución que los avala.",
+ "limitaciones": [
+  "Un grupo con aval compartido cuenta para cada institución.",
+  "La medición de 2024 no está incluida en la base."
+ ],
+ "codigo": "DC-012",
+ "tipo": "video",
+ "texto_publicacion": "En la medición de 2021, el 32,6 % de los grupos de investigación reconocidos con ciudad registrada tenía sede en Bogotá; en 2013 era el 37,8 %. Fuera de Bogotá, Medellín y Cali están el 48,3 % (40,7 % en 2013). La Universidad Nacional avala 626 grupos; la Universidad de Antioquia, 270. Un grupo con aval compartido cuenta para cada institución. \nFuente: Ministerio de Ciencia, Tecnología e Innovación, datos abiertos en www.datos.gov.co. Consulta: 4 nov. 2026.\n#datosabiertos #colombian #database #investigación #ciencia #rankinguniversidades",
+ "enlaces": {
+  "tiktok": "https://www.tiktok.com/@datacol/video/7704283885407997204",
+  "instagram": "https://www.instagram.com/reel/DfUheiOhbZu/"
+ },
+ "legado": true,
+ "nota_consulta": "Pieza anterior al flujo automático: la consulta original no se archivó. El enlace abre el conjunto completo en datos.gov.co."
+}

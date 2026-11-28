@@ -1,44 +1,56 @@
-"""Expediente de datos de un episodio o carrusel: pregunta, fuentes, consultas, cálculo, hallazgos, limitaciones y piezas.
+"""Expedientes de datos (sitio en GitHub Pages: /expedientes/).
 
-Uso: python pipeline/expediente.py DC-013 [salida_dir]
-Escribe <salida_dir>/DC-013.html (por defecto build/expedientes/) y actualiza <salida_dir>/index.html.
-Se publica en GitHub Pages: https://diegopenia.github.io/datacolombia-pipeline/expedientes/DC-013.html
-Lee del guion (o carrusel.json) el bloque opcional "expediente": {"pregunta", "metodo", "hallazgos": [...], "limitaciones": [...], "correcciones": [...]}.
+Uso: python pipeline/expediente.py CÓDIGO [salida_dir]
+Contenido, en este orden: episodios/<código>/guion.json (videos del flujo) · carruseles/<código>/carrusel.json ·
+archivo/legado/<código>.json (piezas anteriores al flujo).
+Imagen destacada: archivo/destacadas/<código>.jpg o, si no existe, la vista previa de la escena con la gráfica más vistosa.
+Video: archivo/medios/<código>.mp4 (se copia al sitio) o el video publicado en GitHub Pages.
+Escribe <salida>/<código>.html, <salida>/fichas/<código>.json, img/, medios/, assets/ y regenera <salida>/index.html
+(portada con la publicación más reciente y su gráfica, expedientes recientes, videos y carruseles).
 """
-import html, json, os, sys
+import html, json, os, shutil, sys
 from datetime import datetime
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = html.escape
+PRIORIDAD = ["mapa3d", "histograma3d", "linea3d", "barras3d", "pictograma", "comparar", "barras", "frecuencia"]
+RED = {"tiktok": "TikTok", "instagram": "Instagram", "threads": "Threads", "youtube": "YouTube", "facebook": "Facebook"}
 
 CSS = """:root{--prusia:#0C1E3F;--tiza:#F4F6F9;--zafiro:#1B52BA;--bermellon:#DC4A38;--denim:#CBD5E1;--pizarra:#55657a}
 *{box-sizing:border-box}body{font-family:Inter,Roboto,system-ui,sans-serif;background:var(--tiza);color:var(--prusia);margin:0;line-height:1.5}
 a{color:var(--zafiro)}header.sitio{background:#fff;border-bottom:1px solid var(--denim);position:sticky;top:0;z-index:5}
-.barra{max-width:1040px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--prusia)}.marca img{height:46px}
+.barra{max-width:1080px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;text-decoration:none}.marca img{height:46px}
 .lema{font-size:14px;color:var(--pizarra);border-left:2px solid var(--denim);padding-left:12px}
 nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--prusia);font-size:15px;padding:6px 10px;border-radius:4px}
 nav a:hover,nav a.activo{background:var(--tiza);color:var(--zafiro)}
-main{max-width:860px;margin:0 auto;padding:36px 24px 70px}h1{font-size:34px;line-height:1.15;margin:.2em 0}
-h2{font-size:21px;margin-top:2em;border-top:3px solid var(--zafiro);padding-top:.6em}
-.cod{color:var(--pizarra);letter-spacing:.06em;font-size:13px;text-transform:uppercase}
-.preg{font-size:22px;background:var(--prusia);color:var(--tiza);padding:18px 22px;border-radius:6px}
+main{max-width:1080px;margin:0 auto;padding:36px 24px 70px}main.lectura{max-width:860px}
+h1{font-size:34px;line-height:1.15;margin:.2em 0}h2{font-size:21px;margin-top:2em;border-top:3px solid var(--zafiro);padding-top:.6em}
+.cod{color:var(--pizarra);letter-spacing:.06em;font-size:13px;text-transform:uppercase}.id{text-transform:none}
+.preg{font-size:21px;background:var(--prusia);color:var(--tiza);padding:18px 22px;border-radius:6px}
 table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--denim);padding:6px 8px;text-align:left;vertical-align:top}
 code{background:#e6eaf0;padding:2px 5px;border-radius:3px;font-size:13px;word-break:break-all}li{margin:.35em 0}
-video{width:100%;max-width:360px;border-radius:8px;background:#000}
-.heroe{background:#fff;border-bottom:1px solid var(--denim)}.heroe .in{max-width:1040px;margin:0 auto;padding:48px 24px;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
-.heroe img.logo{width:280px;max-width:80%}.heroe .grande{font-size:30px;font-weight:700;margin:.5em 0 .3em}.heroe p{font-size:17px;color:#2c3b57}
-.heroe img.patron{width:100%;max-width:360px;justify-self:end;border-radius:6px}
-.tarjetas{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding:0;list-style:none}
-.tarjeta{background:#fff;border:1px solid var(--denim);border-radius:8px;padding:16px;margin:0}.tarjeta a{text-decoration:none;color:var(--prusia)}
-.tarjeta .t{font-weight:700;font-size:17px;margin:.3em 0}.etiqueta{display:inline-block;font-size:12px;padding:2px 8px;border-radius:10px;background:var(--tiza);color:var(--zafiro)}
-.etiqueta.car{color:var(--bermellon)}.vacio{color:var(--pizarra)}
-footer.sitio{background:var(--prusia);color:var(--tiza);margin-top:40px}footer.sitio .in{max-width:1040px;margin:0 auto;padding:28px 24px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-footer.sitio img{height:54px}footer.sitio p{margin:0;font-size:14px;color:var(--denim)}footer.sitio .lm{font-size:18px;color:#fff;font-weight:700}
-@media(max-width:720px){.heroe .in{grid-template-columns:1fr}.heroe img.patron{justify-self:start;max-width:220px}nav{margin-left:0}}"""
+video,.vertical{width:100%;max-width:340px;border-radius:10px;background:#000;display:block}
+.boton{display:inline-block;padding:9px 16px;border-radius:6px;text-decoration:none;font-weight:600;font-size:15px;margin:6px 8px 0 0;border:1px solid var(--zafiro)}
+.boton.lleno{background:var(--zafiro);color:#fff}.boton.borde{color:var(--zafiro);background:#fff}
+.heroe{background:#fff;border-bottom:1px solid var(--denim)}.heroe .in{max-width:1080px;margin:0 auto;padding:44px 24px;display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center}
+.heroe .sobre{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--bermellon);font-weight:700}
+.heroe h1{font-size:40px;margin:.25em 0 .3em}.heroe .pregunta{font-size:20px;color:#2c3b57;margin:.2em 0 .8em}
+.heroe .hallazgo{font-size:17px;border-left:4px solid var(--zafiro);padding-left:14px;margin:0 0 1em}
+.heroe .marco{justify-self:end;width:100%;max-width:380px;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(12,30,63,.18);border:1px solid var(--denim)}
+.heroe .marco img{width:100%;display:block}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;padding:0;list-style:none}
+.tarjeta{background:#fff;border:1px solid var(--denim);border-radius:10px;overflow:hidden;margin:0}.tarjeta a{text-decoration:none;color:var(--prusia);display:block}
+.tarjeta .img{height:230px;background:var(--tiza) center top/cover no-repeat;border-bottom:1px solid var(--denim)}.tarjeta .tx{padding:12px 14px 16px}
+.tarjeta .t{font-weight:700;font-size:17px;margin:.3em 0;line-height:1.25}
+.etiqueta{display:inline-block;font-size:12px;padding:2px 8px;border-radius:10px;background:var(--tiza);color:var(--zafiro)}.etiqueta.car{color:var(--bermellon)}
+.vacio{color:var(--pizarra)}
+footer.sitio{background:var(--prusia);color:var(--tiza)}footer.sitio .in{max-width:1080px;margin:0 auto;padding:28px 24px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+footer.sitio img.lg{height:54px}footer.sitio img.pt{height:54px;border-radius:4px}footer.sitio p{margin:0;font-size:14px;color:var(--denim)}
+footer.sitio .lm{font-size:18px;color:#fff;font-weight:700}
+@media(max-width:760px){.heroe .in{grid-template-columns:1fr}.heroe .marco{justify-self:start;max-width:300px}nav{margin-left:0}.heroe h1{font-size:30px}}"""
 
-MENU = [("index.html#inicio", "Inicio"), ("index.html#expedientes", "Expedientes"), ("index.html#videos", "Videos"),
-        ("index.html#carruseles", "Carruseles"), ("index.html#metodo", "Cómo trabajamos")]
+MENU = [("index.html#inicio", "Inicio"), ("index.html#expedientes", "Expedientes"), ("index.html#videos", "Videos"), ("index.html#carruseles", "Carruseles")]
 
 
 def cabecera(titulo, activo=""):
@@ -49,18 +61,21 @@ def cabecera(titulo, activo=""):
             f"<span class='lema'>Datos que cuentan</span><nav>{nav}</nav></div></header>")
 
 
-PIE = ("<footer class='sitio'><div class='in'><img src='assets/logo-blanco.png' alt='Data Colombia'><div><div class='lm'>Datos que cuentan.</div>"
-       "<p>Data Colombia explica Colombia a través de sus datos abiertos. Fuentes oficiales en www.datos.gov.co; consultas reproducibles y limitaciones en cada expediente.</p>"
-       "</div></div></footer></body></html>")
-
+PIE = ("<footer class='sitio'><div class='in'><img class='lg' src='assets/logo-blanco.png' alt='Data Colombia'><img class='pt' src='assets/patron.png' alt=''>"
+       "<div><div class='lm'>Datos que cuentan.</div><p>Data Colombia explica Colombia a través de sus datos abiertos. "
+       "Cada pieza tiene un expediente con sus fuentes oficiales, el método y sus limitaciones.</p></div></div></footer></body></html>")
 
 
 def cargar(codigo):
     for base, nombre, tipo in (("episodios", "guion.json", "video"), ("carruseles", "carrusel.json", "carrusel")):
         p = os.path.join(RAIZ, base, codigo, nombre)
         if os.path.exists(p):
-            return json.load(open(p)), os.path.join(RAIZ, base, codigo), tipo
-    raise SystemExit(f"No existe el episodio o carrusel {codigo}")
+            return json.load(open(p)), os.path.dirname(p), tipo
+    p = os.path.join(RAIZ, "archivo", "legado", f"{codigo}.json")
+    if os.path.exists(p):
+        g = json.load(open(p))
+        return g, None, g.get("tipo", "video")
+    raise SystemExit(f"No existe el episodio, carrusel o registro de {codigo}")
 
 
 def consulta_info(ruta):
@@ -68,129 +83,186 @@ def consulta_info(ruta):
     if not p or not os.path.exists(p):
         return None
     d = json.load(open(p))
-    return {"nombre": d.get("consulta", {}).get("nombre"), "params": d.get("consulta", {}).get("params"), "url": d.get("url"),
-            "extraido": d.get("extraido", "")[:16].replace("T", " "), "filas": len(d.get("filas", [])), "meta": d.get("meta", {})}
+    return {"params": d.get("consulta", {}).get("params"), "url": d.get("url"), "extraido": d.get("extraido", "")[:16].replace("T", " "),
+            "filas": len(d.get("filas", [])), "meta": d.get("meta", {})}
 
 
-def fecha_pub(codigo, g):
-    """Fecha real de publicación (historial) o, si no se ha publicado, la programada."""
+def historial(codigo):
     try:
-        for v in json.load(open(os.path.join(RAIZ, "estado", "historial.json")))["videos"]:
-            if v.get("codigo") == codigo and v.get("fecha"):
-                return str(v["fecha"])[:10]
+        return next((v for v in json.load(open(os.path.join(RAIZ, "estado", "historial.json")))["videos"] if v.get("codigo") == codigo), {})
     except Exception:  # noqa: BLE001
-        pass
-    return (g.get("publicar_en") or "")[:10]
+        return {}
+
+
+def fecha_publicacion(codigo):
+    """Fecha en que salió en redes (Buffer), en hora de Bogotá; vacía si no se ha publicado."""
+    pub_p = os.path.join(RAIZ, "archivo", "medios", "publicaciones.json")
+    env = (json.load(open(pub_p)).get(codigo, {}) if os.path.exists(pub_p) else {}).get("enviado") or {}
+    fechas = sorted(v for v in env.values() if v)
+    if not fechas:
+        return ""
+    from datetime import timedelta, timezone
+    return datetime.fromisoformat(fechas[0].replace("Z", "+00:00")).astimezone(timezone(timedelta(hours=-5))).strftime("%Y-%m-%d")
+
+
+def enlaces_de(codigo, g, carpeta):
+    est_p = os.path.join(carpeta, "estado.json") if carpeta else ""
+    est = json.load(open(est_p)) if est_p and os.path.exists(est_p) else {}
+    pub_p = os.path.join(RAIZ, "archivo", "medios", "publicaciones.json")
+    L = dict((json.load(open(pub_p)).get(codigo, {}) if os.path.exists(pub_p) else {}).get("enlaces") or {})
+    L.update({k: v for k, v in (g.get("enlaces") or est.get("enlaces_publicados") or est.get("enlaces") or {}).items() if v})
+    return {k: L[k] for k in RED if L.get(k)}
+
+
+def imagen(codigo, g, carpeta, tipo, salida, cfg):
+    """La imagen destacada: elegida a mano (archivo/destacadas) o la vista previa de la escena con la gráfica más vistosa."""
+    os.makedirs(os.path.join(salida, "img"), exist_ok=True)
+    dst = os.path.join(salida, "img", f"{codigo}.jpg")
+    man = os.path.join(RAIZ, "archivo", "destacadas", f"{codigo}.jpg")
+    if os.path.exists(man):
+        shutil.copy(man, dst)
+        return f"img/{codigo}.jpg"
+    if tipo == "carrusel":
+        d = g.get("diapositivas", [])
+        i = next((k for k, x in enumerate(d) if x.get("barras")), 0)
+        return f"{cfg['pages_carruseles']}{codigo}/slide_{i + 1:02d}.jpg"
+    prev = os.path.join(carpeta, "preview") if carpeta else ""
+    if prev and os.path.isdir(prev):
+        fotos = sorted(f for f in os.listdir(prev) if f.endswith(".jpg"))
+        dj = os.path.join(carpeta, "cuerpo", "datos.json")
+        tarjetas = json.load(open(dj)).get("tarjetas", []) if os.path.exists(dj) else []
+        mejor, rango = 0, len(PRIORIDAD)
+        for k, t in enumerate(tarjetas):
+            r = next((PRIORIDAD.index(p) for p in PRIORIDAD if t.get(p)), len(PRIORIDAD))
+            if r < rango:
+                mejor, rango = k, r
+        if fotos:
+            shutil.copy(os.path.join(prev, fotos[min(mejor + 1, len(fotos) - 1)]), dst)  # la foto 00 es la portada
+            return f"img/{codigo}.jpg"
+    return ""
+
+
+def hallazgos_de(g, carpeta, ex):
+    hall = ex.get("hallazgos") or g.get("hallazgos")
+    if hall:
+        return hall
+    dj = os.path.join(carpeta, "cuerpo", "datos.json") if carpeta else ""
+    tarjetas = json.load(open(dj)).get("tarjetas", []) if dj and os.path.exists(dj) else g.get("diapositivas", [])
+    out = []
+    for t in tarjetas:
+        if t.get("big") is not None:
+            v = f"{t.get('pre', '')}{t['big']:,.{t.get('dec', 0)}f}{t.get('suf', '')}".replace(",", "X").replace(".", ",").replace("X", ".")
+            out.append(f"{t.get('ov', '')}: {v} {t.get('desc', '')}".strip())
+        elif t.get("frase") or t.get("texto"):
+            out.append((t.get("frase") or t.get("texto")).replace("[", "").replace("]", ""))
+    return out
 
 
 def construir(codigo, salida):
     g, carpeta, tipo = cargar(codigo)
-    ex = g.get("expediente", {})
     cfg = json.load(open(os.path.join(RAIZ, "config", "config.json")))
-    prod_p = os.path.join(carpeta, "produccion.json")
-    prod = json.load(open(prod_p)) if os.path.exists(prod_p) else {}
-    titulo = " ".join(g.get("portada", {}).get("titulo", [])) or (g.get("diapositivas") or [{}])[0].get("titulo", "") or g.get("tema", codigo)
+    ex = g.get("expediente", {})
+    prod_p = os.path.join(carpeta, "produccion.json") if carpeta else ""
+    prod = json.load(open(prod_p)) if prod_p and os.path.exists(prod_p) else {}
+    h = historial(codigo)
+    titulo = (g.get("titulo") or " ".join(g.get("portada", {}).get("titulo", [])) or (g.get("diapositivas") or [{}])[0].get("titulo", "")
+              or g.get("tema", codigo))
     cod_ed = prod.get("codigo_editorial", codigo)
-    L = [cabecera(f"Expediente {codigo}", "Expedientes"), "<main>",
-         f"<div class='cod'>Expediente {E(cod_ed)} · {'Video' if tipo == 'video' else 'Carrusel'}</div><h1>{E(titulo)}</h1>",
-         f"<p>{E(g.get('tema', ''))} · {E(g.get('territorio', '') or 'Colombia')} · {'Video' if tipo == 'video' else 'Carrusel'}</p>"]
-    preg = ex.get("pregunta") or g.get("pregunta")
+    fecha = fecha_publicacion(codigo) or str(g.get("fecha") or h.get("fecha") or g.get("publicar_en") or "")[:10]
+    preg = ex.get("pregunta") or g.get("pregunta") or ""
+    os.makedirs(os.path.join(salida, "fichas"), exist_ok=True)
+    img = imagen(codigo, g, carpeta, tipo, salida, cfg)
+    enl = enlaces_de(codigo, g, carpeta)
+    hall = hallazgos_de(g, carpeta, ex)
+
+    L = [cabecera(f"Expediente {codigo}", "Expedientes"), "<main class='lectura'>",
+         f"<div class='cod'>Expediente {E(cod_ed)} · {'Video' if tipo == 'video' else 'Carrusel'} · {E(fecha)}</div><h1>{E(titulo)}</h1>",
+         f"<p>{E(g.get('tema', ''))} · {E(g.get('territorio', '') or 'Colombia')}</p>"]
     if preg:
         L.append(f"<p class='preg'>{E(preg)}</p>")
-    # Hallazgos: los del expediente o las cifras de pantalla
-    L.append("<h2>Hallazgos</h2><ul>")
-    hall = ex.get("hallazgos")
-    if not hall:
-        dj = os.path.join(carpeta, "cuerpo", "datos.json")
-        tarjetas = json.load(open(dj)).get("tarjetas", []) if os.path.exists(dj) else g.get("diapositivas", [])
-        hall = []
-        for t in tarjetas:
-            if t.get("big") is not None:
-                v = f"{t.get('pre', '')}{t['big']:,.{t.get('dec', 0)}f}{t.get('suf', '')}".replace(",", "X").replace(".", ",").replace("X", ".")
-                hall.append(f"{t.get('ov', '')}: {v} {t.get('desc', '')}".strip())
-            elif t.get("frase") or t.get("texto"):
-                hall.append((t.get("frase") or t.get("texto")).replace("[", "").replace("]", ""))
-    L += [f"<li>{E(h)}</li>" for h in hall] + ["</ul>"]
-    # Fuentes y consultas
-    L.append("<h2>Fuentes y consultas</h2><table><tr><th>Entidad emisora</th><th>Conjunto de datos</th><th>Consulta (SoQL)</th></tr>")
+    L += ["<h2>Hallazgos</h2><ul>"] + [f"<li>{E(x)}</li>" for x in hall] + ["</ul>"]
+    L.append("<h2>Fuentes y consultas</h2><table><tr><th>Entidad emisora</th><th>Conjunto de datos</th><th>Consulta</th></tr>")
     for f in g.get("fuentes", []):
         ds = f.get("dataset", "")
         ci = consulta_info(f.get("consulta"))
-        nombre_ds = (ci or {}).get("meta", {}).get("nombre", ds)
+        nombre = (ci or {}).get("meta", {}).get("nombre") or f.get("nombre") or ds or "Conjunto de datos"
+        url = f.get("url") or (f"https://www.datos.gov.co/d/{ds}" if ds else "")
         act = (ci or {}).get("meta", {}).get("actualizado", "")[:10]
-        consulta = (f"<code>{E(json.dumps(ci['params'], ensure_ascii=False))}</code><br>{ci['filas']} filas · extraído {E(ci['extraido'])} · "
-                    f"<a href='{E(ci['url'])}'>repetir la consulta</a>") if ci and ci.get("url") else "—"
-        L.append(f"<tr><td>{E(f.get('entidad', ''))}</td><td><a href='https://www.datos.gov.co/d/{E(ds)}'>{E(nombre_ds)}</a><br><span class='cod' style='text-transform:none'>{E(ds)}"
-                 f"{' · actualizado ' + E(act) if act else ''}</span></td><td>{consulta}</td></tr>")
+        if ci and ci.get("url"):
+            consulta = (f"<code>{E(json.dumps(ci['params'], ensure_ascii=False))}</code><br>{ci['filas']} filas · extraído {E(ci['extraido'])} · "
+                        f"<a href='{E(ci['url'])}'>repetir la consulta</a>")
+        else:
+            consulta = E(g.get("nota_consulta") or "Consulta no archivada; el enlace abre el conjunto completo.")
+        conj = f"<a href='{E(url)}'>{E(nombre)}</a>" if url else E(nombre)
+        L.append(f"<tr><td>{E(f.get('entidad', ''))}</td><td>{conj}<br><span class='cod id'>{E(ds)}{' · actualizado ' + E(act) if act else ''}</span></td>"
+                 f"<td>{consulta}</td></tr>")
     L.append("</table>")
-    # Método y limitaciones
-    metodo = ex.get("metodo") or g.get("portada", {}).get("lectura", "").replace("<br/>", " ")
+    metodo = ex.get("metodo") or g.get("metodo") or g.get("portada", {}).get("lectura", "").replace("<br/>", " ")
     if metodo:
         L += ["<h2>Método</h2>", f"<p>{E(metodo)}</p>"]
-    lim = ex.get("limitaciones") or []
+    lim = ex.get("limitaciones") or g.get("limitaciones") or []
     L.append("<h2>Limitaciones</h2><ul>" + "".join(f"<li>{E(x)}</li>" for x in lim) +
              ("" if lim else "<li>Las cifras corresponden a los registros publicados en la fecha de consulta y pueden actualizarse.</li>") + "</ul>")
-    # Piezas publicadas
-    L.append("<h2>Piezas</h2>")
-    if tipo == "video":
-        url = cfg["pages_base"] + codigo + ".mp4"
-        L.append(f"<video controls preload='none' poster='{E(cfg['pages_base'] + codigo + '.png')}' src='{E(url)}'></video>")
-        if g.get("escenas"):
-            L.append("<p><b>Narración:</b> " + E(" ".join(e.get("narracion") or e.get("texto", "") for e in g["escenas"])) + "</p>")
-    else:
-        L.append(f"<p><a href='{E(cfg['pages_carruseles'] + codigo + '/slide_01.jpg')}'>Diapositivas del carrusel</a></p>")
+    L.append("<h2>La pieza</h2>")
+    poster = f" poster='{E(img)}'" if img else ""
+    med = os.path.join(RAIZ, "archivo", "medios", f"{codigo}.mp4")
+    if tipo == "video" and os.path.exists(med):
+        os.makedirs(os.path.join(salida, "medios"), exist_ok=True)
+        shutil.copy(med, os.path.join(salida, "medios", f"{codigo}.mp4"))
+        L.append(f"<video controls preload='none'{poster} src='medios/{E(codigo)}.mp4'></video>")
+    elif tipo == "video" and carpeta:
+        L.append(f"<video controls preload='none'{poster} src='{E(cfg['pages_base'] + codigo + '.mp4')}'></video>")
+    elif img:
+        L.append(f"<img class='vertical' src='{E(img)}' alt='{E(titulo)}'>")
+    if enl:
+        L.append("<p>" + "".join(f"<a class='boton borde' href='{E(v)}'>Ver en {RED[k]}</a>" for k, v in enl.items()) + "</p>")
+    if g.get("escenas"):
+        L.append("<p><b>Narración:</b> " + E(" ".join(e.get("narracion") or e.get("texto", "") for e in g["escenas"])) + "</p>")
     if g.get("texto_publicacion"):
         L.append("<p><b>Texto de publicación:</b><br>" + E(g["texto_publicacion"]).replace("\n", "<br>") + "</p>")
-    est_p = os.path.join(carpeta, "estado.json")
-    est = json.load(open(est_p)) if os.path.exists(est_p) else {}
-    links = {k: v for k, v in (est.get("enlaces_publicados") or est.get("enlaces") or {}).items() if v}
-    if links:
-        L.append("<ul>" + "".join(f"<li><a href='{E(v)}'>{E(k)}</a></li>" for k, v in links.items()) + "</ul>")
     corr = ex.get("correcciones") or []
     if corr:
         L.append("<h2>Correcciones y actualizaciones</h2><ul>" + "".join(f"<li>{E(x)}</li>" for x in corr) + "</ul>")
-    L.append(f"<p class='cod' style='margin-top:3em'>Expediente generado el {datetime.now().strftime('%Y-%m-%d')}. Data Colombia no modifica los registros originales: "
-             "las cifras se recalculan con código a partir de las consultas de esta página.</p></main>" + PIE)
-    os.makedirs(os.path.join(salida, "fichas"), exist_ok=True)
+    L.append(f"<p class='cod' style='margin-top:3em'>Expediente actualizado el {datetime.now().strftime('%Y-%m-%d')}. "
+             "Data Colombia no modifica los registros originales.</p></main>" + PIE)
     open(os.path.join(salida, f"{codigo}.html"), "w").write("\n".join(L))
-    json.dump({"codigo": codigo, "codigo_editorial": cod_ed, "tipo": tipo, "titulo": titulo, "tema": g.get("tema", ""),
-               "pregunta": preg or "", "fecha": fecha_pub(codigo, g)}, open(os.path.join(salida, "fichas", f"{codigo}.json"), "w"), ensure_ascii=False)
+    json.dump({"codigo": codigo, "codigo_editorial": cod_ed, "tipo": tipo, "titulo": titulo, "tema": g.get("tema", ""), "pregunta": preg,
+               "hallazgo": (ex.get("hallazgos") or g.get("hallazgos") or [None])[0] or h.get("hallazgo") or (hall[0] if hall else ""), "fecha": fecha, "imagen": img, "enlaces": enl},
+              open(os.path.join(salida, "fichas", f"{codigo}.json"), "w"), ensure_ascii=False)
     indice(salida)
     print(os.path.join(salida, f"{codigo}.html"))
 
 
 def indice(salida):
-    import shutil
     shutil.copytree(os.path.join(RAIZ, "kit", "expediente"), os.path.join(salida, "assets"), dirs_exist_ok=True)
-    fichas = []
-    for f in os.listdir(os.path.join(salida, "fichas")):
-        if os.path.exists(os.path.join(salida, f[:-5] + ".html")):
-            fichas.append(json.load(open(os.path.join(salida, "fichas", f))))
+    fichas = [json.load(open(os.path.join(salida, "fichas", f))) for f in os.listdir(os.path.join(salida, "fichas"))
+              if os.path.exists(os.path.join(salida, f[:-5] + ".html"))]
     fichas.sort(key=lambda x: (x.get("fecha") or "", x["codigo"]), reverse=True)
 
     def tarjetas(lst):
         if not lst:
             return "<p class='vacio'>Todavía no hay piezas publicadas en esta sección.</p>"
-        return "<ul class='tarjetas'>" + "".join(
-            f"<li class='tarjeta'><a href='{E(x['codigo'])}.html'><span class='etiqueta{' car' if x['tipo'] == 'carrusel' else ''}'>"
-            f"{'Video' if x['tipo'] == 'video' else 'Carrusel'} · {E(x.get('codigo_editorial') or x['codigo'])}</span>"
-            f"<div class='t'>{E(x['titulo'])}</div><div class='cod'>{E(x.get('fecha') or '')}</div>"
-            f"<p style='margin:.4em 0 0;font-size:14px'>{E(x.get('pregunta') or x.get('tema') or '')}</p></a></li>" for x in lst) + "</ul>"
-    H = [cabecera("Expedientes de datos", "Inicio"),
-         "<section class='heroe' id='inicio'><div class='in'><div><img class='logo' src='assets/logo-navy.png' alt='Data Colombia'>",
-         "<div class='grande'>Datos que cuentan.</div><p>Cada video y carrusel de Data Colombia tiene un expediente público: la pregunta que lo originó, "
-         "las fuentes oficiales, las consultas exactas para repetir el cálculo, el método y sus limitaciones.</p></div>",
-         "<img class='patron' src='assets/patron.png' alt='Patrón institucional de Data Colombia'></div></section><main style='max-width:1040px'>",
-         "<h2 id='expedientes'>Expedientes recientes</h2>", tarjetas(fichas[:6]),
-         "<h2 id='videos'>Videos</h2>", tarjetas([x for x in fichas if x["tipo"] == "video"]),
-         "<h2 id='carruseles'>Carruseles</h2>", tarjetas([x for x in fichas if x["tipo"] == "carrusel"]),
-         "<h2 id='metodo'>Cómo trabajamos</h2><ul>",
-         "<li><b>Fuentes oficiales.</b> Usamos datos abiertos publicados por entidades públicas en www.datos.gov.co y citamos a la entidad que los emite.</li>",
-         "<li><b>Cálculos reproducibles.</b> Cada cifra se recalcula con código; el expediente muestra la consulta exacta y un enlace para repetirla.</li>",
-         "<li><b>Del dato a la interpretación.</b> Separamos lo que dice la base de lo que podría explicarlo, y señalamos meses preliminares, cambios de registro y subregistro.</li>",
-         "<li><b>Correcciones.</b> Si una cifra cambia o encontramos un error, lo corregimos y lo anotamos en el expediente.</li>",
-         "<li><b>Producción asistida.</b> Los videos se producen con apoyo de herramientas de inteligencia artificial, incluida la voz de narración; los datos y su verificación vienen siempre de las fuentes oficiales.</li></ul>",
-         "</main>", PIE]
+        out = []
+        for x in lst:
+            car = x["tipo"] == "carrusel"
+            out.append(f"<li class='tarjeta'><a href='{E(x['codigo'])}.html'><div class='img' style=\"background-image:url('{E(x.get('imagen') or 'assets/patron.png')}')\"></div>"
+                       f"<div class='tx'><span class='etiqueta{' car' if car else ''}'>{'Carrusel' if car else 'Video'} · {E(x.get('codigo_editorial') or x['codigo'])}</span>"
+                       f"<div class='t'>{E(x['titulo'])}</div><div class='cod'>{E(x.get('fecha') or '')}</div></div></a></li>")
+        return "<ul class='tarjetas'>" + "".join(out) + "</ul>"
+
+    H = [cabecera("Expedientes de datos", "Inicio")]
+    if fichas:
+        r = fichas[0]
+        botones = f"<a class='boton lleno' href='{E(r['codigo'])}.html'>Ver el expediente</a>" + "".join(
+            f"<a class='boton borde' href='{E(v)}'>Ver en {RED[k]}</a>" for k, v in (r.get("enlaces") or {}).items() if k in ("tiktok", "instagram"))
+        preg = f"<p class='pregunta'>{E(r['pregunta'])}</p>" if r.get("pregunta") else ""
+        hall = f"<p class='hallazgo'>{E(r['hallazgo'])}</p>" if r.get("hallazgo") else ""
+        H.append(f"<section class='heroe' id='inicio'><div class='in'><div><div class='sobre'>Publicación más reciente · {E(r.get('fecha') or '')}</div>"
+                 f"<h1>{E(r['titulo'])}</h1>{preg}{hall}{botones}</div>"
+                 f"<a class='marco' href='{E(r['codigo'])}.html'><img src='{E(r.get('imagen') or 'assets/patron.png')}' alt='{E(r['titulo'])}'></a></div></section>")
+    H += ["<main>", "<h2 id='expedientes'>Expedientes recientes</h2>", tarjetas(fichas[1:7] if len(fichas) > 1 else fichas),
+          "<h2 id='videos'>Videos</h2>", tarjetas([x for x in fichas if x["tipo"] == "video"]),
+          "<h2 id='carruseles'>Carruseles</h2>", tarjetas([x for x in fichas if x["tipo"] == "carrusel"]), "</main>", PIE]
     open(os.path.join(salida, "index.html"), "w").write("".join(H))
 
 

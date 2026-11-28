@@ -1,0 +1,34 @@
+{
+ "titulo": "Colombianos detenidos en el exterior",
+ "tema": "Colombianos privados de la libertad en el exterior",
+ "territorio": "Exterior",
+ "fecha": "2026-11-03",
+ "seccion": "sociedad",
+ "pregunta": "¿Cuántos colombianos están detenidos en el exterior y en qué países cambian más los casos?",
+ "hallazgos": [
+  "Al corte del 9 de octubre de 2026 había 28.733 colombianos detenidos en el exterior, la cifra más alta desde 2018, cuando comienza el registro.",
+  "Frente a octubre de 2025, los casos aumentaron en Chile (+18 %), México (+27 %) y Brasil (+65 %), y disminuyeron en Ecuador (−35 %).",
+  "España es el país con más connacionales detenidos: 5.586."
+ ],
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Relaciones Exteriores",
+   "dataset": "e97j-vuf7",
+   "nombre": "Colombianos detenidos en el exterior"
+  }
+ ],
+ "metodo": "Registro de connacionales privados de la libertad por consulado, con corte mensual desde 2018.",
+ "limitaciones": [
+  "El país corresponde al consulado que atiende cada caso.",
+  "Las cifras de Venezuela no están incluidas en la base."
+ ],
+ "codigo": "DC-006",
+ "tipo": "video",
+ "texto_publicacion": "Al corte del 9 de octubre de 2026 había 28.733 colombianos detenidos en el exterior, la cifra más alta desde 2018, cuando comienza el registro. Frente a octubre de 2025, los casos aumentaron en Chile (+18 %), México (+27 %) y Brasil (+65 %), y disminuyeron en Ecuador (−35 %). España sigue siendo el país con más connacionales detenidos: 5.586. El país corresponde al consulado que atiende cada caso, y las cifras de Venezuela no se han incluído.\nFuente: Ministerio de Relaciones Exteriores, www.datos.gov.co. Consulta: 1 de noviembre de 2026.",
+ "enlaces": {
+  "tiktok": "https://www.tiktok.com/@datacol/video/7703991048623770900",
+  "instagram": "https://www.instagram.com/reel/DfSXuE2uPo5/"
+ },
+ "legado": true,
+ "nota_consulta": "Pieza anterior al flujo automático: la consulta original no se archivó. El enlace abre el conjunto completo en datos.gov.co."
+}

@@ -1,0 +1,41 @@
+{
+ "titulo": "Lluvia de octubre",
+ "tema": "Lluvia y temperatura de octubre por departamento",
+ "territorio": "Colombia (departamentos)",
+ "fecha": "2026-11-02",
+ "seccion": "ambiente",
+ "pregunta": "¿Cuánto llovió en octubre de 2026 frente a octubre de 2025, departamento por departamento?",
+ "hallazgos": [
+  "Entre el 1 y el 30 de octubre de 2026 cayó 20 % menos lluvia en Colombia que en el mismo periodo de 2025, según 341 puestos de control automáticos con datos comparables.",
+  "Seis de cada 10 puestos registraron menos precipitación.",
+  "Tolima (−42 %), Valle del Cauca (−37 %) y Cundinamarca (−30 %) tuvieron las mayores reducciones; Córdoba recibió 21 % más.",
+  "229 de 234 puestos marcaron una temperatura media más alta que hace un año."
+ ],
+ "fuentes": [
+  {
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales (IDEAM)",
+   "dataset": "s54a-sgyg",
+   "nombre": "Precipitación"
+  },
+  {
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales (IDEAM)",
+   "dataset": "sbwg-7ju4",
+   "nombre": "Temperatura ambiente del aire"
+  }
+ ],
+ "metodo": "Lluvia acumulada y temperatura media por puesto de control automático, solo puestos con datos comparables en ambos años, agregada por departamento.",
+ "limitaciones": [
+  "Los sensores automáticos pueden registrar valores atípicos; se excluyeron puestos sin datos comparables.",
+  "Donde no hay puestos cerca, el mapa queda plano."
+ ],
+ "codigo": "DC-008",
+ "tipo": "video",
+ "texto_publicacion": "Entre el 1 y el 30 de octubre de 2026 cayó 20 % menos lluvia en Colombia que en el mismo periodo de 2025, según 341 puestos de control automáticos con datos comparables. Seis de cada 10 registraron menos precipitación. Tolima (−42 %), Valle del Cauca (−37 %) y Cundinamarca (−30 %) tuvieron las mayores reducciones; Córdoba, en cambio, recibió 21 % más. Además, 229 de 234 puestos marcaron una temperatura media más alta que hace un año. Fuente: Instituto de Hidrología, Meteorología y Estudios Ambientales (IDEAM), datos abiertos en www.datos.gov.co. Consulta: 1 de noviembre de 2026. #Colombia #DataColombia #Clima #Lluvia",
+ "enlaces": {
+  "threads": "https://www.threads.com/@coidata/post/DfQdyw4kSGr",
+  "tiktok": "https://www.tiktok.com/@datacol/video/7703649295110524181",
+  "instagram": "https://www.instagram.com/reel/DfQAbwauPFi/"
+ },
+ "legado": true,
+ "nota_consulta": "Pieza anterior al flujo automático: la consulta original no se archivó. El enlace abre el conjunto completo en datos.gov.co."
+}

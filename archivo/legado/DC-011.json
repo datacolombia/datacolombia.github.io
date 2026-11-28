@@ -1,0 +1,35 @@
+{
+ "titulo": "Sismo en Chaparral, Tolima",
+ "tema": "Sismo del 3 de noviembre y actividad en la zona",
+ "territorio": "Chaparral, Tolima",
+ "fecha": "2026-11-03",
+ "seccion": "ambiente",
+ "pregunta": "¿Dónde ocurrió el sismo del 3 de noviembre y qué actividad venía registrando la zona?",
+ "hallazgos": [
+  "Un sismo de magnitud 5,6 se registró a las 4:13 a. m. del 3 de noviembre de 2026 en Chaparral, Tolima, a 19 km de profundidad.",
+  "Hasta las 5:30 a. m. hubo 5 réplicas; la mayor, de magnitud 3,5.",
+  "Desde el 20 de septiembre la zona registró 26 sismos de magnitud 4 o más, ninguno por encima de 4,5."
+ ],
+ "fuentes": [
+  {
+   "entidad": "Servicio Geológico Colombiano",
+   "dataset": "",
+   "url": "https://www.sgc.gov.co/sismos",
+   "nombre": "Boletines y catálogo de sismos"
+  }
+ ],
+ "metodo": "Boletín actualizado del Servicio Geológico Colombiano y catálogo de sismos de la zona desde el 20 de septiembre.",
+ "limitaciones": [
+  "Cifras del boletín actualizado, sujetas a revisión."
+ ],
+ "codigo": "DC-011",
+ "tipo": "video",
+ "texto_publicacion": "Un sismo de magnitud 5,6 se registró a las 4:13 a. m. de este 3 de noviembre en Chaparral, Tolima, a 19 km de profundidad. El epicentro quedó a 17 km de Roncesvalles y de San Antonio, y a 22 km de Chaparral. Hasta las 5:30 a. m. hubo 5 réplicas; la mayor, de magnitud 3,5. La zona registra actividad desde septiembre: 26 sismos de magnitud 4 o más desde el día 20, ninguno por encima de 4,5. Cifras del boletín actualizado, sujetas a revisión.\nFuente: Servicio Geológico Colombiano en www.sgc.gov.co/sismos. Consulta: 3 nov. 2026, 5:51 a. m.\n#Colombia #DataColombia #Sismo #Tolima",
+ "enlaces": {
+  "threads": "https://www.threads.com/@coidata/post/DfRwOXoEfQC",
+  "tiktok": "https://www.tiktok.com/@datacol/video/7703900766167256340",
+  "instagram": "https://www.instagram.com/reel/DfRv7_6OUY1/"
+ },
+ "legado": true,
+ "nota_consulta": "Pieza anterior al flujo automático: la consulta original no se archivó. El enlace abre el conjunto completo en datos.gov.co."
+}
