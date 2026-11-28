@@ -75,10 +75,11 @@ def _llamar(clave, cfg, texto, prev, sig, velocidad):
     vs = dict(cfg["voice_settings"])
     vs["speed"] = velocidad
     body = {"text": texto, "model_id": cfg["model_id"], "voice_settings": vs}
-    if prev:
-        body["previous_text"] = prev
-    if sig:
-        body["next_text"] = sig
+    if cfg["model_id"] != "eleven_v3":
+        if prev:
+            body["previous_text"] = prev
+        if sig:
+            body["next_text"] = sig
     req = urllib.request.Request(
         API.format(voice=cfg["voice_id"], fmt=cfg["output_format"]),
         data=json.dumps(body).encode(), method="POST",
@@ -163,3 +164,51 @@ def subtitulos(palabras, offset, maxc=36):
         if caps[i + 1][0] - caps[i][1] < 0.2:
             caps[i][1] = caps[i + 1][0]
     return caps
+
+
+def narrar_continuo(escenas, carpeta, cfg, velocidad=None, clave=None):
+    """Una sola toma para toda la narración (prosodia natural) y luego se corta por escenas
+    en el silencio entre la última letra de una escena y la primera de la siguiente."""
+    clave = clave or os.environ.get("ELEVENLABS_API_KEY")
+    velocidad = velocidad or cfg["voice_settings"].get("speed", 1.0)
+    os.makedirs(carpeta, exist_ok=True)
+    prep = [preparar(t) for t in escenas]
+    hablado = " ".join(p[1] for p in prep)
+    firma = json.dumps([hablado, cfg["voice_id"], cfg["model_id"], cfg["voice_settings"], velocidad, "continuo"], sort_keys=True)
+    h = hashlib.sha1(firma.encode()).hexdigest()[:10]
+    mp3 = os.path.join(carpeta, f"toma_{h}.mp3"); js = mp3[:-4] + ".json"
+    if not (os.path.exists(mp3) and os.path.exists(js)):
+        if not clave:
+            raise SystemExit("Falta ELEVENLABS_API_KEY y no hay toma guardada")
+        r = _llamar(clave, cfg, hablado, "", "", velocidad)
+        open(mp3, "wb").write(base64.b64decode(r["audio_base64"]))
+        json.dump({"texto": hablado, "alignment": r.get("alignment") or r.get("normalized_alignment")}, open(js, "w"), ensure_ascii=False)
+        print(f"  voz (toma continua): {len(hablado)} caracteres (créditos)")
+    al = json.load(open(js))["alignment"]
+    ini, fin = al["character_start_times_seconds"], al["character_end_times_seconds"]
+    total = duracion(mp3)
+    # posición de cada escena dentro del texto completo
+    base, limites = 0, []
+    for toks, hab, rangos in prep:
+        limites.append((base, base + len(hab), [(t, base + a, base + b) for t, (a, b) in zip(toks, rangos)]))
+        base += len(hab) + 1
+    cortes = [0.0]
+    for i in range(len(limites) - 1):
+        fin_i = float(fin[min(limites[i][1] - 1, len(fin) - 1)])
+        ini_s = float(ini[min(limites[i + 1][0], len(ini) - 1)])
+        cortes.append((fin_i + ini_s) / 2)
+    cortes.append(total)
+    res = []
+    for i, (a0, a1, pal) in enumerate(limites):
+        t0, t1 = cortes[i], cortes[i + 1]
+        seg = os.path.join(carpeta, f"toma_{h}_escena_{i + 1:02d}.wav")
+        if not os.path.exists(seg):
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ss", f"{t0:.3f}", "-to", f"{t1:.3f}", "-ac", "1", "-ar", "48000", seg], check=True)
+        palabras = []
+        for t, a, b in pal:
+            a = min(a, len(ini) - 1); b = min(max(b - 1, a), len(fin) - 1)
+            palabras.append((t, float(ini[a]) - t0, float(fin[b]) - t0))
+        # el segmento termina donde acaba la voz de la escena (sin el silencio previo a la siguiente)
+        voz_fin = palabras[-1][2] if palabras else (t1 - t0)
+        res.append({"mp3": seg, "dur": min(t1 - t0, voz_fin + 0.05), "palabras": palabras, "caracteres": len(hablado) if i == 0 else 0, "toma": os.path.basename(mp3)})
+    return res

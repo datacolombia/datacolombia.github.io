@@ -68,7 +68,8 @@ def main():
                              "Acórtala o redondea las cifras en la voz («casi 181.000») y deja la cifra exacta en pantalla.")
         if g.get("voz"):  # ajustes de voz propios del episodio (p. ej. otra voz para pruebas)
             cfg["voz"] = {**cfg["voz"], **g["voz"]}
-        narr = V.narrar(textos, os.path.join(ep, "voz"), cfg["voz"])
+        narrador = V.narrar_continuo if cfg["voz"].get("modo") == "continuo" else V.narrar
+        narr = narrador(textos, os.path.join(ep, "voz"), cfg["voz"])
 
     def tiempos(narr):
         T, t = [], 0.0
@@ -82,7 +83,7 @@ def main():
     if inicio + dur > cv["duracion_maxima"] and not sin_voz:
         vmax = cfg["voz"]["velocidad_maxima"]
         print(f"Duración {inicio + dur:.1f} s > {cv['duracion_maxima']} s: se repite la voz a velocidad {vmax}")
-        narr = V.narrar(textos, os.path.join(ep, "voz"), cfg["voz"], velocidad=vmax)
+        narr = narrador(textos, os.path.join(ep, "voz"), cfg["voz"], velocidad=vmax)
         T, dur = tiempos(narr)
     if inicio + dur > cv["duracion_maxima"] + 0.01:
         raise SystemExit(f"El video dura {inicio + dur:.1f} s: acorta la narración (máximo {cv['duracion_maxima']} s).")
@@ -173,12 +174,13 @@ def main():
     marcas = [0.7] + [round(inicio + T[i + 1] - 0.6, 2) for i in range(len(T) - 1)] + [round(total - 0.6, 2)]
     for j, s in enumerate(marcas):
         sh(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(s), "-i", final, "-frames:v", "1", "-vf", "scale=540:-1", "-q:v", "4", os.path.join(prev, f"{j:02d}_{s:05.2f}s.jpg")])
-    usados = {os.path.basename(x["mp3"]) for x in narr if x.get("mp3")}  # borra tomas de voz que ya no se usan
+    # borra tomas de voz que ya no se usan (deja las de la última producción)
+    usados = {os.path.basename(x["mp3"]).split("_escena_")[0].rsplit(".", 1)[0] for x in narr if x.get("mp3")} | {x.get("toma", "").rsplit(".", 1)[0] for x in narr}
     vd = os.path.join(ep, "voz")
-    if usados and os.path.isdir(vd):
+    if any(usados) and os.path.isdir(vd):
         for f in os.listdir(vd):
-            if f.endswith(".mp3") and f not in usados:
-                os.remove(os.path.join(vd, f)); os.remove(os.path.join(vd, f[:-4] + ".json")) if os.path.exists(os.path.join(vd, f[:-4] + ".json")) else None
+            if not any(u and f.startswith(u) for u in usados):
+                os.remove(os.path.join(vd, f))
     rep = qa.revisar(final, g, caps, cfg, sin_voz=sin_voz)
     prod = {"codigo": codigo, "duracion": round(total, 2), "T": T, "caps": caps, "variante_musical": variante["nombre"],
             "caracteres_voz": sum(x["caracteres"] for x in narr), "qa": rep}
