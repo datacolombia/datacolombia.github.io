@@ -86,8 +86,7 @@ jobs:
             cp "$GITHUB_WORKSPACE/build/$c/$c.mp4" videos/; cp "$GITHUB_WORKSPACE/build/$c/portada.png" "videos/$c.png"
           done
           ls -1 videos/*.mp4 2>/dev/null | sort | head -n -14 | while read f; do rm -f "$f" "${f%.mp4}.png"; done
-          mkdir -p expedientes; for c in ${{ steps.eps.outputs.lista }}; do case "$c" in _*) continue;; esac; python3 $GITHUB_WORKSPACE/pipeline/expediente.py $c "$PWD/expedientes" || echo "expediente de $c no generado"; done
-          printf '<!doctype html><meta charset="utf-8"><title>Data Colombia · videos</title><body style="font-family:sans-serif">%s</body>' "$(ls -1 videos/*.mp4 | sort -r | sed 's#.*#<p><a href="&">&</a></p>#')" > index.html
+          for c in ${{ steps.eps.outputs.lista }}; do case "$c" in _*) continue;; esac; python3 $GITHUB_WORKSPACE/pipeline/expediente.py $c "$PWD" || echo "expediente de $c no generado"; done
           git add -A && git commit -q -m "Videos" && git push -q origin gh-pages || echo "sin cambios"
       - name: Programar en Buffer
         if: steps.eps.outputs.lista != ''

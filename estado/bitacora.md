@@ -12,3 +12,4 @@
 | 2026-11-28 | — | Ajuste: 6 videos (lunes a sábado) + carrusel el domingo; redes @datosquecuentan; cierre del carrusel con logo y «Datos que cuentan.»; tarea diaria todos los días | — | — | modo prueba | 0 |
 | 2026-11-28 | — | Plan: carrusel del 29 nov. = delitos informáticos (pedido del usuario); miércoles 2 dic. pasa a pagos con tarjeta para no repetir; tarea diaria a las 02:53 y datos a la 01:17 | — | — | modo prueba | 0 |
 | 2026-11-28 | — | Estudio de mercado: método DQC (pregunta → evidencia → descubrimiento → significado), fuente y periodo en pantalla, expediente de datos por pieza en Pages, métricas de retención/guardados/compartidos y × mediana; se mantiene la voz diseñada | — | — | modo prueba | 0 |
+| 2026-11-28 | — | Repositorio trasladado a datacolombia/datacolombia.github.io; sitio en https://datacolombia.github.io (expedientes en la raíz) | — | — | modo prueba | 0 |

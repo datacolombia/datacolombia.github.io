@@ -55,7 +55,7 @@
       "threads"
     ]
   },
-  "pages_base": "https://diegopenia.github.io/datacolombia-pipeline/videos/",
+  "pages_base": "https://datacolombia.github.io/videos/",
   "palabras_vetadas_titulo": [
     "pero mira",
     "y no para",
@@ -65,5 +65,5 @@
     "impactante",
     "brutal"
   ],
-  "pages_carruseles": "https://diegopenia.github.io/datacolombia-pipeline/carruseles/"
+  "pages_carruseles": "https://datacolombia.github.io/carruseles/"
 }

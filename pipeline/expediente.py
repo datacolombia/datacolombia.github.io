@@ -1,4 +1,4 @@
-"""Expedientes de datos (sitio en GitHub Pages: /expedientes/).
+"""Expedientes de datos: sitio https://datacolombia.github.io/ (raíz de la rama gh-pages).
 
 Uso: python pipeline/expediente.py CÓDIGO [salida_dir]
 Contenido, en este orden: episodios/<código>/guion.json (videos del flujo) · carruseles/<código>/carrusel.json ·
