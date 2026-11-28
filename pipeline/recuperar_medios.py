@@ -35,7 +35,11 @@ for p in posts:
             u = a.get(campo); dst = os.path.join(OUT, f"{cod}{'' if campo == 'source' else '_miniatura'}.{ext}")
             if u and not os.path.exists(dst):
                 try:
-                    urllib.request.urlretrieve(u, dst); print("ok", dst, os.path.getsize(dst))
+                    import subprocess
+                    subprocess.run(["curl", "-sSL", "--retry", "3", "-o", dst, u], check=True)
+                    if ext == "mp4" and subprocess.run(["ffprobe", "-v", "error", dst]).returncode:
+                        os.remove(dst); print("video incompleto:", cod, u[:80]); continue
+                    print("ok", dst, os.path.getsize(dst))
                 except Exception as ex:  # noqa: BLE001
                     print("no se pudo", cod, campo, ex)
 json.dump(pub, open(os.path.join(OUT, "publicaciones.json"), "w"), ensure_ascii=False, indent=1)
