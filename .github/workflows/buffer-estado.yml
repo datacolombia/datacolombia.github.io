@@ -1,0 +1,22 @@
+name: Estado en Buffer
+# Consulta si cada canal de una pieza quedó enviado, programado o con error, y guarda los enlaces publicados.
+on:
+  workflow_dispatch:
+    inputs:
+      codigo:
+        description: "Código (DC-NNN, P-NNN o CR-NNN)"
+        required: true
+permissions: { contents: write }
+jobs:
+  estado:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - env: { BUFFER_API_KEY: "${{ secrets.BUFFER_API_KEY }}" }
+        run: python pipeline/buffer.py estado "${{ github.event.inputs.codigo }}"
+      - run: |
+          git config user.name "datacolombia-bot"; git config user.email "actions@users.noreply.github.com"
+          git add episodios carruseles; git commit -q -m "Estado en Buffer de ${{ github.event.inputs.codigo }}" || exit 0
+          git pull -q --rebase origin main && git push -q origin HEAD:main

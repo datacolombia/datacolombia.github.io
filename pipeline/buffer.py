@@ -189,6 +189,27 @@ def url_imagen(url):
         return False
 
 
+def estado_publicaciones(codigo):
+    """Estado real en Buffer de cada canal de una pieza (programado, enviado o con error) y enlace publicado."""
+    d = os.path.join(RAIZ, "carruseles" if codigo.startswith("CR-") else "episodios", codigo)
+    est_p = os.path.join(d, "estado.json")
+    est = json.load(open(est_p))
+    q = "query($input: PostInput!) { post(input: $input) { id status sentAt externalLink error { message rawError } } }"
+    for red, x in (est.get("buffer") or {}).items():
+        try:
+            p = gql(q, {"input": {"id": x["id"]}})["post"]
+        except Exception as e:  # noqa: BLE001
+            print(f"{codigo} {red}: no se pudo consultar ({e})"); continue
+        err = p.get("error") or {}
+        print(f"{codigo} {red}: {p.get('status')} {p.get('sentAt') or ''} {p.get('externalLink') or ''} {err.get('message') or ''} {err.get('rawError') or ''}".strip())
+        x["status"] = p.get("status")
+        if p.get("externalLink"):
+            est.setdefault("enlaces_publicados", {})[red] = p["externalLink"]
+        if err:
+            x["error"] = err.get("message")
+    json.dump(est, open(est_p, "w"), ensure_ascii=False, indent=1)
+
+
 def cancelar(codigo):
     ep = os.path.join(RAIZ, "carruseles" if codigo.startswith("CR-") else "episodios", codigo)
     estado_p = os.path.join(ep, "estado.json")
@@ -233,5 +254,7 @@ if __name__ == "__main__":
         programar_carrusel(sys.argv[2])
     elif accion == "carrusel_borrador":
         programar_carrusel(sys.argv[2], borrador=True)
+    elif accion == "estado":
+        estado_publicaciones(sys.argv[2])
     elif accion == "cancelar":
         cancelar(sys.argv[2])
