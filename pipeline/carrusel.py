@@ -23,6 +23,27 @@ import qa  # noqa: E402
 HF = ["npx", "--yes", "hyperframes@0.8.225"]
 
 
+def capturar(c, out, n, alto, off, pref, destino=None):
+    shutil.copytree(os.path.join(RAIZ, "kit", "carrusel"), out)
+    html = (open(os.path.join(out, "index.tpl.html")).read().replace("__DATA__", json.dumps(c, ensure_ascii=False))
+            .replace("__DUR__", str(n)).replace("__ALTO__", str(alto)).replace("__OFF__", str(off)))
+    open(os.path.join(out, "index.html"), "w").write(html)
+    snap = os.path.join(out, "snap")
+    r = subprocess.run(HF + ["snapshot", "-o", snap, "--no-end", "--at", ",".join(f"{i + 0.5}" for i in range(n))], cwd=out, capture_output=True, text=True)
+    if r.returncode:
+        print(r.stdout[-2000:], r.stderr[-2000:]); raise SystemExit("falló la captura de las diapositivas")
+    pngs = sorted((f for f in os.listdir(snap) if f.endswith(".png")), key=lambda f: float(f.split("at-")[-1].rstrip("s.png")) if "at-" in f else f)
+    if len(pngs) < n:
+        raise SystemExit(f"se esperaban {n} diapositivas y hay {len(pngs)}")
+    destino = destino or out
+    res = []
+    for i, f in enumerate(pngs[:n]):
+        dst = os.path.join(destino, f"{pref}_{i + 1:02d}.jpg")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(snap, f), "-vf", f"scale=1080:{alto}", "-q:v", "2", dst], check=True)
+        res.append(dst)
+    return res
+
+
 def main():
     codigo = sys.argv[1]
     car = os.path.join(RAIZ, "carruseles", codigo)
@@ -46,26 +67,16 @@ def main():
         raise SystemExit("Carrusel con errores: " + "; ".join(err))
     out = os.path.join(RAIZ, "build", codigo)
     shutil.rmtree(out, ignore_errors=True)
-    shutil.copytree(os.path.join(RAIZ, "kit", "carrusel"), out)
     n = len(d)
-    html = open(os.path.join(out, "index.tpl.html")).read().replace("__DATA__", json.dumps(c, ensure_ascii=False)).replace("__DUR__", str(n))
-    open(os.path.join(out, "index.html"), "w").write(html)
-    snap = os.path.join(out, "snap")
-    tiempos = ",".join(f"{i + 0.5}" for i in range(n))
-    r = subprocess.run(HF + ["snapshot", "-o", snap, "--no-end", "--at", tiempos], cwd=out, capture_output=True, text=True)
-    if r.returncode:
-        print(r.stdout[-2000:], r.stderr[-2000:]); raise SystemExit("falló la captura de las diapositivas")
-    pngs = sorted((f for f in os.listdir(snap) if f.endswith(".png")), key=lambda f: float(f.split("at-")[-1].rstrip("s.png")) if "at-" in f else f)
-    if len(pngs) < n:
-        raise SystemExit(f"se esperaban {n} diapositivas y hay {len(pngs)}")
-    slides = []
-    for i, f in enumerate(pngs[:n]):
-        dst = os.path.join(out, f"slide_{i + 1:02d}.jpg")
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(snap, f), "-vf", "scale=1080:1350", "-q:v", "2", dst], check=True)
-        slides.append(dst)
+    slides = capturar(c, out, n, alto=1350, off=0, pref="slide")
+    # Versión vertical 9:16 para TikTok (fotos a pantalla completa): mismo contenido, más arriba para no quedar bajo la descripción
+    capturar(c, out + "_v", n, alto=1920, off=170, pref="slide_v", destino=out)
     prev = os.path.join(car, "preview.jpg")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error"] + sum([["-i", x] for x in slides], []) +
                    ["-filter_complex", f"hstack={n},scale={min(2400, 360 * n)}:-1", prev], check=True)
+    vs = sorted(f for f in os.listdir(out) if f.startswith("slide_v_"))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error"] + sum([["-i", os.path.join(out, x)] for x in vs], []) +
+                   ["-filter_complex", f"hstack={n},scale={min(2400, 260 * n)}:-1", os.path.join(car, "preview_tiktok.jpg")], check=True)
     json.dump({"codigo": codigo, "codigo_editorial": c["codigo_editorial"], "diapositivas": n, "avisos": a2},
               open(os.path.join(car, "produccion.json"), "w"), ensure_ascii=False, indent=1)
     print(f"{n} diapositivas listas; avisos: {a2}")

@@ -1,0 +1,19 @@
+name: Estadísticas de Buffer
+on:
+  schedule:
+    - cron: "17 19 * * 0"   # domingos 14:17 hora de Bogotá, antes de planificar la semana
+  workflow_dispatch: {}
+permissions: { contents: write }
+jobs:
+  estadisticas:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - env: { BUFFER_API_KEY: "${{ secrets.BUFFER_API_KEY }}" }
+        run: python pipeline/estadisticas.py
+      - run: |
+          git config user.name "datacolombia-bot"; git config user.email "actions@users.noreply.github.com"
+          git add estado/estadisticas.json estado/estadisticas.md; git commit -q -m "Estadísticas de Buffer" || exit 0
+          git pull -q --rebase origin main && git push -q origin HEAD:main

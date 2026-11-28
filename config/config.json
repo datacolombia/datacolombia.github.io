@@ -50,7 +50,9 @@
     },
     "sensibles_requieren_aprobacion": true,
     "canales_carrusel": [
-      "instagram"
+      "instagram",
+      "tiktok",
+      "threads"
     ]
   },
   "pages_base": "https://diegopenia.github.io/datacolombia-pipeline/videos/",

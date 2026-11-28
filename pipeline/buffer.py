@@ -141,6 +141,7 @@ def programar_carrusel(codigo, borrador=False, ahora=False):
     c = json.load(open(os.path.join(car, "carrusel.json")))
     n = json.load(open(os.path.join(car, "produccion.json")))["diapositivas"]
     urls = [f"{cfg['pages_carruseles']}{codigo}/slide_{i + 1:02d}.jpg" for i in range(n)]
+    urls_v = [f"{cfg['pages_carruseles']}{codigo}/slide_v_{i + 1:02d}.jpg" for i in range(n)]  # 9:16 para TikTok
     for u in urls[:1] + urls[-1:]:
         if not url_lista(u, intentos=30) and not url_imagen(u):
             raise SystemExit(f"La imagen no está disponible en {u}")
@@ -155,10 +156,13 @@ def programar_carrusel(codigo, borrador=False, ahora=False):
         sv = ch["service"]
         if sv not in cfg["buffer"].get("canales_carrusel", ["instagram"]):
             continue
-        inp = {"text": texto_red(c, sv, cfg), "channelId": ch["id"], "schedulingType": "automatic", "mode": "customScheduled", "dueAt": due,
-               "aiAssisted": True, "assets": [{"image": {"url": u}} for u in urls]}
+        texto = texto_corto(c) if sv == "threads" else texto_red(c, sv, cfg)
+        inp = {"text": texto, "channelId": ch["id"], "schedulingType": "automatic", "mode": "customScheduled", "dueAt": due,
+               "aiAssisted": True, "assets": [{"image": {"url": u}} for u in (urls_v if sv == "tiktok" else urls)]}
         if sv == "instagram":
             inp["metadata"] = {"instagram": {"type": "carousel", "shouldShareToFeed": True}}
+        elif sv == "tiktok":  # publicación de fotos (hasta 10 por Buffer); título de máximo 90 caracteres
+            inp["metadata"] = {"tiktok": {"title": c["diapositivas"][0].get("titulo", c.get("tema", ""))[:90], "isAiGenerated": cfg["buffer"].get("contenido_ia", True)}}
         if ahora:
             inp["mode"] = "shareNow"; inp.pop("dueAt")
         if borrador:

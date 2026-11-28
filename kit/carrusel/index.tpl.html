@@ -2,14 +2,15 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=1080, height=1350" />
+    <meta name="viewport" content="width=1080, height=__ALTO__" />
     <script src="gsap.min.js"></script>
     <style>
       @font-face { font-family: "Inter"; font-weight: 300; src: local("Inter Light"), local("Inter-Light"); }
       @font-face { font-family: "Inter"; font-weight: 400; src: local("Inter Regular"), local("Inter-Regular"); }
       @font-face { font-family: "Inter"; font-weight: 700; src: local("Inter Bold"), local("Inter-Bold"); }
       * { margin: 0; padding: 0; box-sizing: border-box; }
-      html, body { width: 1080px; height: 1350px; overflow: hidden; }
+      html, body { width: 1080px; height: __ALTO__px; overflow: hidden; }
+      .in { position: absolute; left: 0; right: 0; top: __OFF__px; height: 1350px; }
       #root { position: relative; width: 100%; height: 100%; font-family: "Inter", sans-serif; overflow: hidden; font-variant-numeric: tabular-nums; }
       .clip { position: absolute; inset: 0; }
       .sl { position: absolute; inset: 0; opacity: 0; padding: 0; }
@@ -36,7 +37,7 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="__DUR__" data-width="1080" data-height="1350" data-fps="30">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="__DUR__" data-width="1080" data-height="__ALTO__" data-fps="30">
       <div id="todo" class="clip" data-start="0" data-duration="__DUR__" data-track-index="0"></div>
     </div>
     <script>
@@ -56,7 +57,7 @@
         else if (d.tipo === "cierre") h += `<img class="logo" src="logo-blanco.png"/><div class="desc" style="top:800px;text-align:center;width:920px;left:80px;font-size:48px">Datos que cuentan.</div>`;
         if (d.tipo === "cierre") h = h.replace(/<div class="top">.*?<\/div><\/div>|<div class="top">[\s\S]*?<\/span><\/div>/, "");
         else h += `<div class="pie"><span>${C.tema || ""}</span><span>${i + 1} / ${N}</span></div>`;
-        s.innerHTML = h; todo.appendChild(s);
+        s.innerHTML = `<div class="in">${h}</div>`; todo.appendChild(s);
         const big = s.querySelector(".big"); if (big) { let fs = parseInt(getComputedStyle(big).fontSize); while (big.scrollWidth > 940 && fs > 110) { fs -= 8; big.style.fontSize = fs + "px"; } }
         const tit = s.querySelector(".tit"); if (tit) { let fs = 92; while (tit.scrollHeight > 420 && fs > 60) { fs -= 6; tit.style.fontSize = fs + "px"; }
           // Portada: la cifra y el subtítulo van debajo del título, según su altura real
