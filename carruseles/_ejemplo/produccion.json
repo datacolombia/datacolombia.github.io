@@ -2,5 +2,8 @@
  "codigo": "_ejemplo",
  "codigo_editorial": "DC-ECO-C000",
  "diapositivas": 7,
- "avisos": []
+ "avisos": [
+  "falta el bloque «expediente» con la pregunta, el método y las limitaciones",
+  "alguna fuente no indica «consulta» (datos/<nombre>.json): el expediente no podrá mostrar la consulta"
+ ]
 }
