@@ -48,7 +48,8 @@ video,.vertical{width:100%;max-width:340px;border-radius:10px;background:#000;di
 footer.sitio{background:var(--prusia);color:var(--tiza)}footer.sitio .in{max-width:1080px;margin:0 auto;padding:28px 24px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
 footer.sitio img.lg{height:54px}footer.sitio img.pt{height:54px;border-radius:4px}footer.sitio p{margin:0;font-size:14px;color:var(--denim)}
 footer.sitio .lm{font-size:18px;color:#fff;font-weight:700}
-@media(max-width:760px){.heroe .in{grid-template-columns:1fr}.heroe .marco{justify-self:start;max-width:300px}nav{margin-left:0}.heroe h1{font-size:30px}}"""
+.ficha{display:grid;grid-template-columns:1fr 300px;gap:32px;align-items:start}.ficha .portada{width:100%;border-radius:6px;box-shadow:0 12px 30px rgba(12,30,63,.16);border:1px solid var(--denim)}
+@media(max-width:760px){.ficha{grid-template-columns:1fr}.ficha .portada{max-width:260px}.heroe .in{grid-template-columns:1fr}.heroe .marco{justify-self:start;max-width:300px}nav{margin-left:0}.heroe h1{font-size:30px}}"""
 
 MENU = [("index.html#inicio", "Inicio"), ("index.html#expedientes", "Expedientes"), ("index.html#videos", "Videos"), ("index.html#carruseles", "Carruseles")]
 
@@ -61,7 +62,7 @@ def cabecera(titulo, activo=""):
             f"<span class='lema'>Datos que cuentan</span><nav>{nav}</nav></div></header>")
 
 
-PIE = ("<footer class='sitio'><div class='in'><img class='lg' src='assets/logo-blanco.png' alt='Data Colombia'><img class='pt' src='assets/patron.png' alt=''>"
+PIE = ("<footer class='sitio'><div class='in'><img class='lg' src='assets/logo-blanco.png' alt='Data Colombia'>"
        "<div><div class='lm'>Datos que cuentan.</div><p>Data Colombia explica Colombia a través de sus datos abiertos. "
        "Cada pieza tiene un expediente con sus fuentes oficiales, el método y sus limitaciones.</p></div></div></footer></body></html>")
 
@@ -142,6 +143,29 @@ def imagen(codigo, g, carpeta, tipo, salida, cfg):
     return ""
 
 
+def portada(codigo, carpeta, salida, img):
+    """Portada tipo etiqueta (la que aparece en los perfiles de TikTok e Instagram) para el detalle de la pieza."""
+    os.makedirs(os.path.join(salida, "img"), exist_ok=True)
+    dst = os.path.join(salida, "img", f"{codigo}_portada.jpg")
+    fuentes = [os.path.join(RAIZ, "archivo", "portadas", f"{codigo}.jpg")]
+    if carpeta:
+        fuentes.append(os.path.join(carpeta, "portada.jpg"))
+        png = os.path.join(RAIZ, "build", codigo, "portada.png")
+        if os.path.exists(png) and not os.path.exists(fuentes[-1]):  # recorta la etiqueta de la portada de 1080×1920 (se guarda con el episodio)
+            import subprocess
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", png, "-vf", "crop=1003:1433:38:118,scale=720:-1", "-q:v", "2", fuentes[-1]])
+        prev = os.path.join(carpeta, "preview")
+        if os.path.isdir(prev):
+            fotos = sorted(f for f in os.listdir(prev) if f.startswith("00_") and f.endswith(".jpg"))
+            if fotos:
+                fuentes.append(os.path.join(prev, fotos[0]))
+    for f in fuentes:
+        if os.path.exists(f):
+            shutil.copy(f, dst)
+            return f"img/{codigo}_portada.jpg"
+    return img
+
+
 def hallazgos_de(g, carpeta, ex):
     hall = ex.get("hallazgos") or g.get("hallazgos")
     if hall:
@@ -172,14 +196,18 @@ def construir(codigo, salida):
     preg = ex.get("pregunta") or g.get("pregunta") or ""
     os.makedirs(os.path.join(salida, "fichas"), exist_ok=True)
     img = imagen(codigo, g, carpeta, tipo, salida, cfg)
+    por = portada(codigo, carpeta, salida, img) if tipo == "video" else img
     enl = enlaces_de(codigo, g, carpeta)
     hall = hallazgos_de(g, carpeta, ex)
 
-    L = [cabecera(f"Expediente {codigo}", "Expedientes"), "<main class='lectura'>",
+    L = [cabecera(f"Expediente {codigo}", "Expedientes"), "<main class='lectura'><div class='ficha'><div>",
          f"<div class='cod'>Expediente {E(cod_ed)} · {'Video' if tipo == 'video' else 'Carrusel'} · {E(fecha)}</div><h1>{E(titulo)}</h1>",
          f"<p>{E(g.get('tema', ''))} · {E(g.get('territorio', '') or 'Colombia')}</p>"]
     if preg:
         L.append(f"<p class='preg'>{E(preg)}</p>")
+    if enl:
+        L.append("<p>" + "".join(f"<a class='boton borde' href='{E(v)}'>Ver en {RED[k]}</a>" for k, v in enl.items()) + "</p>")
+    L.append("</div>" + (f"<img class='portada' src='{E(por)}' alt='Portada de {E(titulo)}'>" if por else "") + "</div>")
     L += ["<h2>Hallazgos</h2><ul>"] + [f"<li>{E(x)}</li>" for x in hall] + ["</ul>"]
     L.append("<h2>Fuentes y consultas</h2><table><tr><th>Entidad emisora</th><th>Conjunto de datos</th><th>Consulta</th></tr>")
     for f in g.get("fuentes", []):
@@ -204,7 +232,7 @@ def construir(codigo, salida):
     L.append("<h2>Limitaciones</h2><ul>" + "".join(f"<li>{E(x)}</li>" for x in lim) +
              ("" if lim else "<li>Las cifras corresponden a los registros publicados en la fecha de consulta y pueden actualizarse.</li>") + "</ul>")
     L.append("<h2>La pieza</h2>")
-    poster = f" poster='{E(img)}'" if img else ""
+    poster = f" poster='{E(por)}'" if por else ""
     med = os.path.join(RAIZ, "archivo", "medios", f"{codigo}.mp4")
     if tipo == "video" and os.path.exists(med):
         os.makedirs(os.path.join(salida, "medios"), exist_ok=True)
@@ -212,10 +240,8 @@ def construir(codigo, salida):
         L.append(f"<video controls preload='none'{poster} src='medios/{E(codigo)}.mp4'></video>")
     elif tipo == "video" and carpeta:
         L.append(f"<video controls preload='none'{poster} src='{E(cfg['pages_base'] + codigo + '.mp4')}'></video>")
-    elif img:
+    elif img and tipo == "carrusel":
         L.append(f"<img class='vertical' src='{E(img)}' alt='{E(titulo)}'>")
-    if enl:
-        L.append("<p>" + "".join(f"<a class='boton borde' href='{E(v)}'>Ver en {RED[k]}</a>" for k, v in enl.items()) + "</p>")
     if g.get("escenas"):
         L.append("<p><b>Narración:</b> " + E(" ".join(e.get("narracion") or e.get("texto", "") for e in g["escenas"])) + "</p>")
     if g.get("texto_publicacion"):
