@@ -67,43 +67,43 @@
    "dia": "domingo",
    "hora": "11:30",
    "formato": "carrusel",
-   "tema": "Carrusel: el dólar en 2026",
-   "enfoque": "serie_historica",
+   "tema": "Carrusel: delitos informáticos en 2026",
+   "enfoque": "modalidad",
    "territorio": "Colombia",
    "fuentes": [
     {
-     "entidad": "Superintendencia Financiera de Colombia",
-     "dataset": "32sa-8pi3"
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "4v6r-wu98"
     }
    ],
-   "pregunta": "¿Cómo se movió el dólar mes a mes en 2026 y cómo leer la TRM?",
-   "hallazgo_preliminar": "Promedio mensual de la TRM: 3.693 pesos en enero, 3.127 en agosto (−15,3 %) y 3.366 en noviembre (+5,2 % frente a octubre). Se suman 2–3 cifras nuevas (máximo y mínimo diario del año).",
-   "estado_datos": "verificado (serie diaria hasta el 30 nov.)",
+   "pregunta": "¿Qué delitos informáticos se denuncian más en 2026 y cuáles crecen más frente a 2025?",
+   "hallazgo_preliminar": "Ene.–oct. (consulta del 28 nov.): hurto por medios informáticos 46.766 casos (+39 % frente a 2025); transferencias no consentidas 5.377 (2.534 en 2025, más del doble). Se confirma con ene.–sep. porque octubre puede ser preliminar; se suman el acceso abusivo, la violación de datos personales y la suplantación de sitios web.",
+   "estado_datos": "por verificar (octubre 2026 cae frente a oct. 2025: usar ene.–sep.)",
    "graficas": [
     {
      "escena": 1,
      "tipo": "portada",
-     "contenido": "Portada con −15,3 %"
+     "contenido": "Portada con la variación del hurto por medios informáticos"
     },
     {
      "escena": 2,
      "tipo": "barras",
-     "contenido": "Promedio mensual enero–agosto"
+     "contenido": "Conductas con más casos, ene.–sep. 2026"
     },
     {
      "escena": 3,
-     "tipo": "barras",
-     "contenido": "Repunte agosto–noviembre"
+     "tipo": "cifra",
+     "contenido": "Transferencias no consentidas: 2025 frente a 2026"
     },
     {
      "escena": 4,
-     "tipo": "cifra",
-     "contenido": "Máximo y mínimo diario del año"
+     "tipo": "barras",
+     "contenido": "Casos por mes de 2026"
     },
     {
      "escena": 5,
      "tipo": "frase",
-     "contenido": "Cómo leer la TRM"
+     "contenido": "Cómo leer este dato: denuncias por fecha del hecho; meses recientes pueden crecer"
     },
     {
      "escena": 6,
@@ -114,14 +114,15 @@
    "sensible": false,
    "hashtags": [
     "#DataColombia",
-    "#Dólar",
+    "#DelitosInformáticos",
     "#DatosAbiertos"
    ],
-   "riesgos": "Repite el tema del video del sábado 28 a propósito: el carrusel amplía, no repite cifras sin contexto.",
-   "alternativa": "Carrusel de la semana de clima (IDEAM).",
+   "riesgos": "Cifras de denuncias, no de víctimas totales (subregistro).",
+   "alternativa": "Carrusel del dólar (DC-013), ya probado.",
    "pieza": "carrusel",
-   "seccion": "cifras",
-   "basado_en": "DC-013"
+   "seccion": "sociedad",
+   "basado_en": "pieza propia (pedido del usuario el 28 nov.)",
+   "codigo_seccion": "SEG"
   },
   {
    "fecha": "2026-11-30",
@@ -234,51 +235,51 @@
    "dia": "miércoles",
    "hora": "12:30",
    "formato": "G",
-   "tema": "Fraude digital por tipo de delito",
-   "enfoque": "modalidad",
+   "tema": "Pagos con tarjeta de crédito y débito en 2026",
+   "enfoque": "interanual",
    "territorio": "Colombia",
    "fuentes": [
     {
-     "entidad": "Ministerio de Defensa Nacional",
-     "dataset": "4v6r-wu98"
+     "entidad": "Superintendencia Financiera de Colombia",
+     "dataset": "h2jg-r3zg"
     }
    ],
-   "pregunta": "¿Qué delitos informáticos crecen más en 2026, en plena temporada de compras?",
-   "hallazgo_preliminar": "Ene.–oct.: transferencias no consentidas 5.377 (2.534 en 2025, más del doble); hurto por medios informáticos 46.766 (+39 %). Por verificar con ene.–sep. porque octubre puede ser preliminar.",
-   "estado_datos": "por verificar (octubre 2026 cae frente a oct. 2025: usar ene.–sep.)",
+   "pregunta": "¿Cuánto se usan las tarjetas de crédito y débito en 2026 frente a 2025, en plena temporada de compras?",
+   "hallazgo_preliminar": "Por consultar: número y valor de transacciones con tarjeta de crédito y débito por mes (2024–2026). La base mezcla rubros contables (tarifas, comisiones, número de tarjetas): hay que filtrar la descripción correcta.",
+   "estado_datos": "por verificar (base de la Superintendencia Financiera con corte mensual; revisar qué cuenta cada «descripcion»)",
    "graficas": [
     {
      "escena": 1,
      "tipo": "item",
-     "contenido": "Dato 1: modalidad con más denuncias en 2026"
+     "contenido": "Dato 1: tarjetas de crédito vigentes y su variación"
     },
     {
      "escena": 2,
      "tipo": "item",
-     "contenido": "Dato 2: la que más creció frente a 2025"
+     "contenido": "Dato 2: tarjetas débito frente a crédito"
     },
     {
      "escena": 3,
      "tipo": "item",
-     "contenido": "Dato 3: mes con más denuncias"
+     "contenido": "Dato 3: mes con más uso o mayor crecimiento"
     }
    ],
    "sensible": false,
    "hashtags": [
     "#DataColombia",
-    "#FraudeDigital",
+    "#Economía",
     "#DatosAbiertos"
    ],
-   "riesgos": "DC-001 y DC-004 usaron este conjunto con enfoques de cruce y serie; este es por modalidad (permitido).",
-   "alternativa": "Delitos informáticos por departamento (por cada 100.000 habitantes) si no se confirma.",
+   "riesgos": "Si la base no permite una cifra clara de uso, se cambia a la alternativa.",
+   "alternativa": "Tasas de interés activas por tipo de crédito (Superintendencia Financiera, qzsc-9esp).",
    "pieza": "video",
-   "seccion": "sociedad",
-   "codigo_seccion": "SEG",
+   "seccion": "cifras",
    "apertura": "portada",
    "sonido": "pulso",
    "duracion": "corta",
    "fondo": "navy",
-   "transicion": "corte"
+   "transicion": "corte",
+   "cambio": "28 nov.: el tema de delitos informáticos pasó al carrusel del domingo 29 por pedido del usuario; para no repetirlo tres días después, el miércoles pasa a economía."
   },
   {
    "fecha": "2026-12-03",

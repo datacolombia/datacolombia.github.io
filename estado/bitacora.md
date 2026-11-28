@@ -10,3 +10,4 @@
 | 2026-11-28 | DC-013 | Tasa de cambio del dólar | Superintendencia Financiera de Colombia (32sa-8pi3) | 06:57 (publicado ya, a pedido del usuario) | Enviado por Buffer (publicación inmediata) a TikTok, Instagram (reel) y Threads | 0 |
 | 2026-11-28 | — | Integración: formatos fase 1, huella, secciones, carrusel (prueba _ejemplo en Actions: ok), calendario 5+1, plan W49 rehecho | — | — | modo prueba | 0 |
 | 2026-11-28 | — | Ajuste: 6 videos (lunes a sábado) + carrusel el domingo; redes @datosquecuentan; cierre del carrusel con logo y «Datos que cuentan.»; tarea diaria todos los días | — | — | modo prueba | 0 |
+| 2026-11-28 | — | Plan: carrusel del 29 nov. = delitos informáticos (pedido del usuario); miércoles 2 dic. pasa a pagos con tarjeta para no repetir; tarea diaria a las 02:53 y datos a la 01:17 | — | — | modo prueba | 0 |
