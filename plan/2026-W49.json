@@ -1,9 +1,9 @@
 {
  "semana": "2026-W49",
  "desde": "2026-11-28",
- "hasta": "2026-12-05",
+ "hasta": "2026-12-06",
  "generado": "2026-11-27T23:40:00-05:00",
- "nota": "Plan con datos consultados el 27 nov. 2026, actualizado el 28 nov. con los formatos de la fase 1, las secciones editoriales y el nuevo calendario (5 videos de lunes a viernes y un carrusel el sábado). Las cifras «por verificar» se confirman el día de producción.",
+ "nota": "Plan con datos consultados el 27 nov. 2026, actualizado el 28 nov. con los formatos de la fase 1, las secciones editoriales y el nuevo calendario (6 videos de lunes a sábado y un carrusel el domingo). Las cifras «por verificar» se confirman el día de producción.",
  "dias": [
   {
    "fecha": "2026-11-28",
@@ -61,6 +61,67 @@
    "duracion": "media",
    "fondo": "marfil",
    "transicion": "fundido"
+  },
+  {
+   "fecha": "2026-11-29",
+   "dia": "domingo",
+   "hora": "11:30",
+   "formato": "carrusel",
+   "tema": "Carrusel: el dólar en 2026",
+   "enfoque": "serie_historica",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Superintendencia Financiera de Colombia",
+     "dataset": "32sa-8pi3"
+    }
+   ],
+   "pregunta": "¿Cómo se movió el dólar mes a mes en 2026 y cómo leer la TRM?",
+   "hallazgo_preliminar": "Promedio mensual de la TRM: 3.693 pesos en enero, 3.127 en agosto (−15,3 %) y 3.366 en noviembre (+5,2 % frente a octubre). Se suman 2–3 cifras nuevas (máximo y mínimo diario del año).",
+   "estado_datos": "verificado (serie diaria hasta el 30 nov.)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Portada con −15,3 %"
+    },
+    {
+     "escena": 2,
+     "tipo": "barras",
+     "contenido": "Promedio mensual enero–agosto"
+    },
+    {
+     "escena": 3,
+     "tipo": "barras",
+     "contenido": "Repunte agosto–noviembre"
+    },
+    {
+     "escena": 4,
+     "tipo": "cifra",
+     "contenido": "Máximo y mínimo diario del año"
+    },
+    {
+     "escena": 5,
+     "tipo": "frase",
+     "contenido": "Cómo leer la TRM"
+    },
+    {
+     "escena": 6,
+     "tipo": "frase",
+     "contenido": "Fuente"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Dólar",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "Repite el tema del video del sábado 28 a propósito: el carrusel amplía, no repite cifras sin contexto.",
+   "alternativa": "Carrusel de la semana de clima (IDEAM).",
+   "pieza": "carrusel",
+   "seccion": "cifras",
+   "basado_en": "DC-013"
   },
   {
    "fecha": "2026-11-30",
@@ -327,6 +388,56 @@
   {
    "fecha": "2026-12-05",
    "dia": "sábado",
+   "hora": "11:30",
+   "formato": "E",
+   "tema": "Registros sanitarios de dispositivos médicos",
+   "enfoque": "interanual",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA)",
+     "dataset": "y4qt-w6tk"
+    }
+   ],
+   "pregunta": "¿Cuántos dispositivos médicos se autorizan y por qué subieron en 2026?",
+   "hallazgo_preliminar": "El descubrimiento marca +170 % en los últimos tres meses cerrados frente a 2025. Por verificar qué cuenta cada fila (registros nuevos, renovaciones o modificaciones).",
+   "estado_datos": "por verificar",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "linea3d",
+     "contenido": "Línea de tiempo 3D: registros mensuales 2024–2026"
+    },
+    {
+     "escena": 2,
+     "tipo": "comparar",
+     "contenido": "Antes y ahora: últimos tres meses cerrados de 2026 frente a los mismos de 2025"
+    },
+    {
+     "escena": 3,
+     "tipo": "frase",
+     "contenido": "Qué cuenta un registro sanitario (nuevo, renovación o modificación)"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#INVIMA",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "Si el salto es un cambio de registro, se reemplaza por el tema mejor puntuado del descubrimiento del domingo 29.",
+   "alternativa": "Primer candidato del descubrimiento del 29 de noviembre.",
+   "pieza": "video",
+   "seccion": "sociedad",
+   "apertura": "cifra",
+   "sonido": "pulso",
+   "duracion": "corta",
+   "fondo": "marfil",
+   "transicion": "fundido"
+  },
+  {
+   "fecha": "2026-12-06",
+   "dia": "domingo",
    "hora": "11:30",
    "formato": "carrusel",
    "tema": "Carrusel: contratación de la Alcaldía de Cúcuta en 2026",

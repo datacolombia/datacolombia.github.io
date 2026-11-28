@@ -9,3 +9,4 @@
 | 2026-11-28 | DC-013 | Tasa de cambio del dólar, ene. 2025 – nov. 2026 (serie_historica, linea3d) | Superintendencia Financiera de Colombia (32sa-8pi3) | 11:30 (modo prueba: no programado) | Producido, QA ok, 23,3 s. Escena 4: pico del 26 nov. (3.630,89, más alto desde mayo) en vez de la definición de TRM. Corregido kit linea3d (cinta cerrada) | 295 |
 | 2026-11-28 | DC-013 | Tasa de cambio del dólar | Superintendencia Financiera de Colombia (32sa-8pi3) | 06:57 (publicado ya, a pedido del usuario) | Enviado por Buffer (publicación inmediata) a TikTok, Instagram (reel) y Threads | 0 |
 | 2026-11-28 | — | Integración: formatos fase 1, huella, secciones, carrusel (prueba _ejemplo en Actions: ok), calendario 5+1, plan W49 rehecho | — | — | modo prueba | 0 |
+| 2026-11-28 | — | Ajuste: 6 videos (lunes a sábado) + carrusel el domingo; redes @datosquecuentan; cierre del carrusel con logo y «Datos que cuentan.»; tarea diaria todos los días | — | — | modo prueba | 0 |
