@@ -80,6 +80,10 @@ def revisar(video, guion, caps, cfg, sin_voz=False):
     for w in ("impactante", "alarmante", "increíble", "brutal", "escalofriante", "aterrador", "pero mira", "no vas a creer"):
         if w in texto.lower():
             err.append(f"lenguaje sensacionalista en el texto: «{w}»")
+    import sys as _s; _s.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from buffer import texto_corto
+    if len(texto_corto(guion)) > 500:
+        err.append("la versión para Threads supera 500 caracteres: acorta el lead o agrega «texto_threads»")
     if guion.get("sensible") and not re.search(r"\b(155|141|122|123|106|192)\b", texto):
         err.append("tema sensible sin líneas de atención en el texto")
     if guion.get("sensible") and re.search(r"[\U0001F300-\U0001FAFF]", texto):

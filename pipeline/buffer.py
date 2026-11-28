@@ -42,6 +42,27 @@ def url_lista(url, intentos=30):
     return False
 
 
+def texto_corto(g, limite=500):
+    """Versión para Threads (máximo 500 caracteres): lead + línea de fuente + hashtags, o g["texto_threads"] si existe."""
+    if g.get("texto_threads"):
+        return g["texto_threads"]
+    t = g["texto_publicacion"]
+    if len(t) <= limite:
+        return t
+    import re
+    cuerpo, _, resto = t.partition("Fuente:")
+    fuente = ("Fuente:" + resto.split("\n")[0]).strip()
+    tags = " ".join(re.findall(r"#[\wÁÉÍÓÚÑáéíóúñü]+", t))
+    frases = re.split(r"(?<=[.!?])\s+", cuerpo.strip())
+    out = frases[0]
+    for f in frases[1:]:
+        if len(out + " " + f + "\n" + fuente + "\n" + tags) <= limite:
+            out += " " + f
+        else:
+            break
+    return f"{out}\n{fuente}\n{tags}"
+
+
 CREAR = """mutation($input: CreatePostInput!) { createPost(input: $input) {
   ... on PostActionSuccess { post { id dueAt } }
   ... on MutationError { message } } }"""
@@ -74,7 +95,7 @@ def programar(codigo, borrador=False, ahora=False):
         video = {"url": url}
         if s in ("instagram", "tiktok"):
             video["metadata"] = {"thumbnailOffset": cfg["buffer"]["miniatura_ms"]}
-        inp = {"text": g["texto_publicacion"], "channelId": c["id"], "schedulingType": "automatic", "mode": "customScheduled",
+        inp = {"text": texto_corto(g) if s == "threads" else g["texto_publicacion"], "channelId": c["id"], "schedulingType": "automatic", "mode": "customScheduled",
                "dueAt": due, "aiAssisted": True, "assets": [{"video": video}]}
         if ahora:  # publicación inmediata pedida por el usuario
             inp["mode"] = "shareNow"; inp.pop("dueAt")
