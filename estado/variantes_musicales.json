@@ -88,5 +88,14 @@
   "textura": "arpegio_lento",
   "timbre": "seno",
   "nombre": "Do mayor · I-II-vi-V · 73 BPM · arpegio lento · seno"
+ },
+ "_ejemplo3d": {
+  "tonica": 0,
+  "modo": "mayor",
+  "prog": "I-iii-IV-I",
+  "bpm": 78,
+  "textura": "arpegio_lento",
+  "timbre": "cristal",
+  "nombre": "Do mayor · I-iii-IV-I · 78 BPM · arpegio lento · cristal"
  }
 }
