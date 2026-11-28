@@ -1,0 +1,26 @@
+{
+ "estado": "programado",
+ "buffer": {
+  "threads": {
+   "id": "6b0b41245d4376bde3da6152",
+   "dueAt": "2026-11-28T23:40:00.000Z"
+  },
+  "tiktok": {
+   "id": "6b0b41255e276ead9fd331a9",
+   "dueAt": "2026-11-28T23:40:00.000Z"
+  },
+  "instagram": {
+   "error": "Invalid post: Instagram does not support the 'carousel' post type. Valid types are post, story, or reel."
+  }
+ },
+ "imagenes": [
+  "https://datacolombia.github.io/carruseles/CR-001/slide_01.jpg",
+  "https://datacolombia.github.io/carruseles/CR-001/slide_02.jpg",
+  "https://datacolombia.github.io/carruseles/CR-001/slide_03.jpg",
+  "https://datacolombia.github.io/carruseles/CR-001/slide_04.jpg",
+  "https://datacolombia.github.io/carruseles/CR-001/slide_05.jpg",
+  "https://datacolombia.github.io/carruseles/CR-001/slide_06.jpg",
+  "https://datacolombia.github.io/carruseles/CR-001/slide_07.jpg",
+  "https://datacolombia.github.io/carruseles/CR-001/slide_08.jpg"
+ ]
+}
