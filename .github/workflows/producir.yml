@@ -47,6 +47,7 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           HF_WORKERS: "2"
         run: |
+          set -o pipefail
           for c in ${{ steps.eps.outputs.lista }}; do
             python pipeline/producir.py $c 2>&1 | tee build-$c.log
             python - "$c" <<'PY'

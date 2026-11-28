@@ -6,7 +6,7 @@
 - Cada toma se guarda en episodios/<codigo>/voz/ con un hash del texto y los ajustes: si se repite la producción,
   no se gastan créditos otra vez.
 """
-import base64, hashlib, json, os, re, subprocess, urllib.request
+import base64, hashlib, json, os, re, subprocess, urllib.error, urllib.request
 
 from num2words import num2words
 
@@ -83,8 +83,11 @@ def _llamar(clave, cfg, texto, prev, sig, velocidad):
         API.format(voice=cfg["voice_id"], fmt=cfg["output_format"]),
         data=json.dumps(body).encode(), method="POST",
         headers={"xi-api-key": clave, "Content-Type": "application/json", "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=180) as r:
-        return json.loads(r.read().decode())
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"ElevenLabs respondió {e.code}: {e.read().decode(errors='replace')[:600]}")
 
 
 def duracion(path):
