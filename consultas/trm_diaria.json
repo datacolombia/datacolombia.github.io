@@ -1,0 +1,2 @@
+{"nombre": "trm_diaria", "dataset": "32sa-8pi3",
+ "params": {"$select": "vigenciadesde, vigenciahasta, valor", "$where": "vigenciadesde >= '2025-11-01T00:00:00'", "$order": "vigenciadesde", "$limit": 500}}
