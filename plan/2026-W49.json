@@ -25,13 +25,13 @@
    "graficas": [
     {
      "escena": 1,
-     "tipo": "barras3d",
-     "contenido": "TRM promedio en ene., mar., may., jul., sep. y nov. 2026"
+     "tipo": "linea3d",
+     "contenido": "Línea de tiempo 3D: TRM promedio mensual, ene. 2025 – nov. 2026"
     },
     {
      "escena": 2,
      "tipo": "cifra",
-     "contenido": "−15 % de enero a agosto"
+     "contenido": "−15 % de enero a agosto de 2026"
     },
     {
      "escena": 3,
@@ -46,13 +46,9 @@
    ],
    "sensible": false,
    "hashtags": [
-    "#DatosAbiertos",
     "#DataColombia",
-    "#Colombia",
     "#Dólar",
-    "#TRM",
-    "#Economía",
-    "#NoticiasColombia"
+    "#DatosAbiertos"
    ],
    "riesgos": "Noviembre incompleto: decirlo en pantalla («hasta el 27 de noviembre»).",
    "alternativa": "Serie 2023–2026 por años si se prefiere menos coyuntura."
@@ -77,8 +73,8 @@
    "graficas": [
     {
      "escena": 1,
-     "tipo": "barras",
-     "contenido": "5 departamentos con más lluvia promedio por puesto de control"
+     "tipo": "mapa3d",
+     "contenido": "Mapa 3D de Colombia: lluvia promedio por puesto de control en cada departamento (altura = milímetros)"
     },
     {
      "escena": 2,
@@ -98,13 +94,9 @@
    ],
    "sensible": false,
    "hashtags": [
-    "#DatosAbiertos",
     "#DataColombia",
-    "#Colombia",
-    "#Clima",
     "#Lluvias",
-    "#IDEAM",
-    "#NoticiasColombia"
+    "#DatosAbiertos"
    ],
    "riesgos": "DC-008 y DC-010 usaron el clima hace ~28 días con enfoque mensual; este es por territorio y semanal (permitido).",
    "alternativa": "Temperatura máxima de la semana por departamento (sbwg-7ju4)."
@@ -129,18 +121,18 @@
    "graficas": [
     {
      "escena": 1,
-     "tipo": "cifra",
-     "contenido": "8 de cada 10 homicidios, con arma de fuego (78,5 %)"
+     "tipo": "histograma3d",
+     "contenido": "Histograma 3D: homicidios por tipo de arma (filas) y año 2023–2026 (columnas)"
     },
     {
      "escena": 2,
-     "tipo": "barras",
-     "contenido": "Arma de fuego, arma blanca, contundentes, explosivos (2026)"
+     "tipo": "cifra",
+     "contenido": "8 de cada 10, con arma de fuego (78,5 %)"
     },
     {
      "escena": 3,
-     "tipo": "barras",
-     "contenido": "Homicidios con dron o explosivos: 2023–2026"
+     "tipo": "cifra",
+     "contenido": "27 homicidios con dron en 2026 (19 en 2025)"
     },
     {
      "escena": 4,
@@ -150,13 +142,9 @@
    ],
    "sensible": false,
    "hashtags": [
-    "#DatosAbiertos",
     "#DataColombia",
-    "#Colombia",
-    "#Seguridad",
     "#Homicidios",
-    "#PeriodismoDeDatos",
-    "#NoticiasColombia"
+    "#DatosAbiertos"
    ],
    "riesgos": "La categoría «dron» existe solo desde 2025: no comparar con años anteriores sin decirlo.",
    "alternativa": "Homicidios por zona urbana/rural."
@@ -181,34 +169,30 @@
    "graficas": [
     {
      "escena": 1,
-     "tipo": "barras",
-     "contenido": "Transferencias no consentidas 2023–2026 (ene.–sep.)"
+     "tipo": "cifra",
+     "contenido": "Transferencias no consentidas: más del doble"
     },
     {
      "escena": 2,
-     "tipo": "cifra",
-     "contenido": "Hurto por medios informáticos, variación"
-    },
-    {
-     "escena": 3,
      "tipo": "barras",
      "contenido": "Los 4 artículos del Código Penal con más casos"
     },
     {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "Hurto por medios informáticos, variación"
+    },
+    {
      "escena": 4,
      "tipo": "frase",
-     "contenido": "Consejo oficial de prevención (solo si viene de fuente .gov.co)"
+     "contenido": "Prevención (solo si viene de fuente oficial .gov.co)"
     }
    ],
    "sensible": false,
    "hashtags": [
-    "#DatosAbiertos",
     "#DataColombia",
-    "#Colombia",
-    "#Ciberseguridad",
     "#FraudeDigital",
-    "#PeriodismoDeDatos",
-    "#NoticiasColombia"
+    "#DatosAbiertos"
    ],
    "riesgos": "DC-001 y DC-004 usaron este conjunto con enfoques de cruce y serie; este es por modalidad (permitido).",
    "alternativa": "Delitos informáticos por departamento (por cada 100.000 habitantes) si no se confirma."
@@ -234,17 +218,17 @@
     {
      "escena": 1,
      "tipo": "barras3d",
-     "contenido": "Muertes ene.–sep., 2022–2026"
+     "contenido": "Barras 3D: muertes ene.–sep., 2022–2026"
     },
     {
      "escena": 2,
      "tipo": "cifra",
-     "contenido": "+24 % frente a 2025"
+     "contenido": "Variación frente a 2025 (si se confirma)"
     },
     {
      "escena": 3,
-     "tipo": "barras",
-     "contenido": "Muertes por día de la semana (domingo, el más alto)"
+     "tipo": "mapa3d",
+     "contenido": "Mapa 3D: muertes por departamento, últimos 12 meses"
     },
     {
      "escena": 4,
@@ -254,13 +238,9 @@
    ],
    "sensible": false,
    "hashtags": [
-    "#DatosAbiertos",
     "#DataColombia",
-    "#Colombia",
     "#SeguridadVial",
-    "#AccidentesDeTránsito",
-    "#Movilidad",
-    "#NoticiasColombia"
+    "#DatosAbiertos"
    ],
    "riesgos": "Si el salto no se confirma con una fuente oficial, el video se hace solo con el día de la semana (enfoque dia_semana).",
    "alternativa": "Muertes en vías por día de la semana, 2025–2026."
@@ -285,8 +265,8 @@
    "graficas": [
     {
      "escena": 1,
-     "tipo": "barras",
-     "contenido": "Procesos publicados por mes, ene.–oct. 2026"
+     "tipo": "histograma3d",
+     "contenido": "Histograma 3D: procesos publicados por mes (columnas) y año 2024–2026 (filas); se ve el pico de enero"
     },
     {
      "escena": 2,
@@ -306,13 +286,9 @@
    ],
    "sensible": false,
    "hashtags": [
-    "#DatosAbiertos",
     "#DataColombia",
-    "#Colombia",
-    "#Cúcuta",
-    "#NorteDeSantander",
     "#ContrataciónPública",
-    "#SECOP"
+    "#Cúcuta"
    ],
    "riesgos": "Tema con lectura política: lenguaje descriptivo, sin juicios; la Ley de Garantías se cita desde fuente oficial (Función Pública / Senado).",
    "alternativa": "Procesos por modalidad 2024–2026 sin el componente electoral."
@@ -337,8 +313,8 @@
    "graficas": [
     {
      "escena": 1,
-     "tipo": "barras",
-     "contenido": "Registros por año 2023–2026"
+     "tipo": "linea3d",
+     "contenido": "Línea de tiempo 3D: registros mensuales 2024–2026"
     },
     {
      "escena": 2,
@@ -358,13 +334,9 @@
    ],
    "sensible": false,
    "hashtags": [
-    "#DatosAbiertos",
     "#DataColombia",
-    "#Colombia",
-    "#Salud",
     "#INVIMA",
-    "#SaludPública",
-    "#PeriodismoDeDatos"
+    "#DatosAbiertos"
    ],
    "riesgos": "Si el salto es un cambio de registro, se reemplaza por el tema mejor puntuado del descubrimiento del domingo 29.",
    "alternativa": "Primer candidato del descubrimiento del 29 de noviembre."

@@ -47,7 +47,7 @@ CREAR = """mutation($input: CreatePostInput!) { createPost(input: $input) {
   ... on MutationError { message } } }"""
 
 
-def programar(codigo):
+def programar(codigo, borrador=False):
     cfg = json.load(open(os.path.join(RAIZ, "config", "config.json")))
     ep = os.path.join(RAIZ, "episodios", codigo)
     g = json.load(open(os.path.join(ep, "guion.json")))
@@ -56,7 +56,7 @@ def programar(codigo):
         raise SystemExit(f"El video no está disponible en {url}")
     estado_p = os.path.join(ep, "estado.json")
     estado = json.load(open(estado_p)) if os.path.exists(estado_p) else {}
-    if estado.get("buffer"):
+    if estado.get("buffer") and not borrador:
         print("Ya programado:", estado["buffer"]); return
     from datetime import datetime, timezone
     due = datetime.fromisoformat(g["publicar_en"]).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
@@ -76,6 +76,8 @@ def programar(codigo):
             video["metadata"] = {"thumbnailOffset": cfg["buffer"]["miniatura_ms"]}
         inp = {"text": g["texto_publicacion"], "channelId": c["id"], "schedulingType": "automatic", "mode": "customScheduled",
                "dueAt": due, "aiAssisted": True, "assets": [{"video": video}]}
+        if borrador:  # borrador en Buffer: no se publica hasta que alguien lo apruebe en la app
+            inp.update({"mode": "addToQueue", "saveToDraft": True}); inp.pop("dueAt")
         if meta:
             inp["metadata"] = meta
         r = gql(CREAR, {"input": inp})["createPost"]
@@ -85,7 +87,8 @@ def programar(codigo):
         else:
             posts[s] = {"id": r["post"]["id"], "dueAt": r["post"]["dueAt"], "canal": c["name"]}
             print(f"{s}: programado {r['post']['id']} para {r['post']['dueAt']}")
-    estado.update({"estado": "programado" if any("id" in p for p in posts.values()) else "error", "buffer": posts, "video_url": url})
+    ok = any("id" in p for p in posts.values())
+    estado.update({"estado": ("borrador" if borrador else "programado") if ok else "error", ("borradores" if borrador else "buffer"): posts, "video_url": url})
     json.dump(estado, open(estado_p, "w"), ensure_ascii=False, indent=1)
     if any("error" in p for p in posts.values()):
         sys.exit(1)
@@ -109,5 +112,7 @@ if __name__ == "__main__":
         print(json.dumps(canales(), ensure_ascii=False, indent=1))
     elif accion == "programar":
         programar(sys.argv[2])
+    elif accion == "borrador":
+        programar(sys.argv[2], borrador=True)
     elif accion == "cancelar":
         cancelar(sys.argv[2])

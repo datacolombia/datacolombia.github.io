@@ -57,16 +57,14 @@ def revisar(video, guion, caps, cfg, sin_voz=False):
     import os
     ht = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "hashtags.json")))
     tags = re.findall(r"#[\wÁÉÍÓÚÑáéíóúñü]+", texto)
-    if not (6 <= len(tags) <= 9):
-        err.append(f"{len(tags)} hashtags (deben ser 6–9: 3 fijos, 2–3 temáticos, 1–2 geográficos, 1 de descubrimiento)")
+    if not (2 <= len(tags) <= ht.get("maximo", 3)):
+        err.append(f"{len(tags)} hashtags (máximo {ht.get('maximo', 3)}: #DataColombia + 1 temático + 1 geográfico o #DatosAbiertos)")
     for f in ht["fijos"]:
         if f not in tags:
             err.append(f"falta el hashtag fijo {f}")
     for v in ht["vetados"]:
         if v.lower() in [t.lower() for t in tags]:
             err.append(f"hashtag vetado {v}")
-    if not any(t in tags for t in ht["descubrimiento"]):
-        avis.append("sin hashtag de descubrimiento (#NoticiasColombia, #PeriodismoDeDatos o #DatosQueCuentan)")
     cuerpo_txt = texto.split("Fuente:")[0]
     lead = re.split(r"(?<=[.!?])\s", cuerpo_txt.strip())[0] if cuerpo_txt.strip() else ""
     if not re.search(r"\d", lead) or len(lead.split()) > 40:

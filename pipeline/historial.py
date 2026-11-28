@@ -102,6 +102,20 @@ def main():
     elif acc == "plan":
         plan = json.load(open(sys.argv[2]))
         e, a, previos = [], [], list(h["videos"])
+        principal = [d["graficas"][0]["tipo"] for d in plan["dias"]]
+        todas = [g["tipo"] for d in plan["dias"] for g in d["graficas"]]
+        for t in set(principal):
+            if principal.count(t) > 2:
+                e.append(f"la gráfica principal «{t}» se usa {principal.count(t)} días (máximo 2 por semana)")
+        barras = sum(1 for t in principal if t in ("barras", "barras3d"))
+        if barras > 2:
+            e.append(f"{barras} días con barras como gráfica principal (máximo 2)")
+        tres_d = {t for t in todas if t in ("mapa3d", "linea3d", "histograma3d")}
+        if len(tres_d) < 2:
+            e.append("la semana debe incluir al menos dos de: mapa3d, linea3d, histograma3d")
+        for d in plan["dias"]:
+            if len(d.get("hashtags", [])) > 3:
+                e.append(f"{d['fecha']}: {len(d['hashtags'])} hashtags (máximo 3)")
         for d in plan["dias"]:
             ee, aa = revisar(d, previos)
             e += [f"{d['fecha']}: {x}" for x in ee]; a += [f"{d['fecha']}: {x}" for x in aa]

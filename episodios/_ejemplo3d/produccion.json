@@ -1,0 +1,74 @@
+{
+ "codigo": "_ejemplo3d",
+ "duracion": 20.25,
+ "T": [
+  0.0,
+  5.5,
+  10.23,
+  13.42,
+  17.0
+ ],
+ "caps": [
+  [
+   0.25,
+   1.79,
+   "Entre enero y agosto"
+  ],
+  [
+   1.79,
+   3.33,
+   "se denunciaron casi 181.000"
+  ],
+  [
+   3.33,
+   5.37,
+   "hurtos a personas en Colombia."
+  ],
+  [
+   5.75,
+   8.06,
+   "Son 7,2 % menos que en"
+  ],
+  [
+   8.06,
+   10.1,
+   "el mismo periodo de 2025."
+  ],
+  [
+   10.48,
+   13.29,
+   "Y 31,2 % menos que en 2023."
+  ],
+  [
+   13.67,
+   14.82,
+   "Son casos denunciados:"
+  ],
+  [
+   14.82,
+   16.87,
+   "no todo robo se denuncia."
+  ]
+ ],
+ "variante_musical": "Do mayor · I-iii-IV-I · 78 BPM · arpegio lento · cristal",
+ "texto_hablado": [
+  "Entre enero y agosto se denunciaron casi ciento ochenta y un mil hurtos a personas en Colombia.",
+  "Son siete coma dos por ciento menos que en el mismo periodo de dos mil veinticinco.",
+  "Y treinta y uno coma dos por ciento menos que en dos mil veintitrés.",
+  "Son casos denunciados: no todo robo se denuncia."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "caracteres_voz": 202,
+ "qa": {
+  "ok": false,
+  "errores": [
+   "4 hashtags (deben ser 6–9: 3 fijos, 2–3 temáticos, 1–2 geográficos, 1 de descubrimiento)"
+  ],
+  "avisos": [
+   "sin hashtag de descubrimiento (#NoticiasColombia, #PeriodismoDeDatos o #DatosQueCuentan)"
+  ],
+  "duracion": 20.25,
+  "lufs": -16.0,
+  "pico_dbfs": -4.9
+ }
+}

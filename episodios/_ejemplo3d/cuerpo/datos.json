@@ -1,53 +1,198 @@
 {
- "tema": "Hurto a personas · enero a agosto",
+ "tema": "Prueba de técnicas 3D",
  "tarjetas": [
   {
-   "ov": "Hurtos denunciados · ene.–ago. 2026",
-   "big": 180923,
-   "dec": 0,
-   "desc": "casos en todo el país",
+   "ov": "Muertes en vías · últimos 12 meses",
+   "big": 4782,
+   "desc": "8 departamentos con más casos",
    "fondo": "marfil",
-   "barras3d": [
+   "mapa3d": {
+    "ANTIOQUIA": 1213,
+    "VALLE DEL CAUCA": 763,
+    "BOGOTA D.C.": 672,
+    "CUNDINAMARCA": 638,
+    "SANTANDER": 413,
+    "NORTE DE SANTANDER": 392,
+    "HUILA": 367,
+    "META": 324
+   }
+  },
+  {
+   "ov": "Tasa de cambio · promedio mensual",
+   "big": 3366,
+   "pre": "$",
+   "desc": "pesos por dólar en noviembre",
+   "fondo": "navy",
+   "linea3d": [
     [
-     "2023",
-     262895
+     "25/01",
+     4292
     ],
     [
-     "2024",
-     212804
+     "25/02",
+     4134
     ],
     [
-     "2025",
-     194903
+     "25/03",
+     4133
     ],
     [
-     "2026",
-     180923
+     "25/04",
+     4274
+    ],
+    [
+     "25/05",
+     4202
+    ],
+    [
+     "25/06",
+     4114
+    ],
+    [
+     "25/07",
+     4050
+    ],
+    [
+     "25/08",
+     4050
+    ],
+    [
+     "25/09",
+     3915
+    ],
+    [
+     "25/10",
+     3881
+    ],
+    [
+     "25/11",
+     3780
+    ],
+    [
+     "25/12",
+     3797
+    ],
+    [
+     "26/01",
+     3693
+    ],
+    [
+     "26/02",
+     3679
+    ],
+    [
+     "26/03",
+     3715
+    ],
+    [
+     "26/04",
+     3614
+    ],
+    [
+     "26/05",
+     3719
+    ],
+    [
+     "26/06",
+     3497
+    ],
+    [
+     "26/07",
+     3272
+    ],
+    [
+     "26/08",
+     3127
+    ],
+    [
+     "26/09",
+     3184
+    ],
+    [
+     "26/10",
+     3199
+    ],
+    [
+     "26/11",
+     3366
     ]
    ]
   },
   {
-   "ov": "Frente a ene.–ago. 2025",
-   "big": 7.2,
-   "pre": "−",
-   "suf": " %",
-   "dec": 1,
-   "desc": "194.903 denuncias en 2025",
-   "fondo": "navy"
+   "ov": "Procesos de contratación · Cúcuta",
+   "big": 4320,
+   "desc": "procesos publicados en enero de 2026",
+   "fondo": "marfil",
+   "histograma3d": {
+    "filas": [
+     "2024",
+     "2025",
+     "2026"
+    ],
+    "columnas": [
+     "E",
+     "F",
+     "M",
+     "A",
+     "M",
+     "J",
+     "J",
+     "A",
+     "S",
+     "O",
+     "N",
+     "D"
+    ],
+    "valores": [
+     [
+      113,
+      408,
+      411,
+      270,
+      238,
+      520,
+      125,
+      203,
+      522,
+      613,
+      585,
+      161
+     ],
+     [
+      290,
+      843,
+      690,
+      356,
+      531,
+      289,
+      453,
+      424,
+      439,
+      732,
+      751,
+      99
+     ],
+     [
+      4320,
+      67,
+      38,
+      43,
+      41,
+      30,
+      482,
+      903,
+      568,
+      849,
+      269,
+      0
+     ]
+    ]
+   }
   },
   {
-   "ov": "Frente a ene.–ago. 2023",
-   "big": 31.2,
-   "pre": "−",
-   "suf": " %",
-   "dec": 1,
-   "desc": "262.895 denuncias en 2023",
-   "fondo": "marfil"
-  },
-  {
-   "ov": "Para leer el dato",
+   "ov": "Prueba",
    "big": null,
-   "frase": "Son casos denunciados: [no todo robo se denuncia].",
+   "frase": "Cuatro técnicas en 3D: [barras, mapa, línea e histograma].",
    "fondo": "navy"
   }
  ]

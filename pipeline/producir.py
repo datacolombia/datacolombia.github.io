@@ -117,8 +117,9 @@ def main():
         if not os.path.exists(os.path.join(cuerpo, f)):
             shutil.copy(os.path.join(RAIZ, "kit", "tecnicas", "07-violencia-sexual", f), cuerpo)
     shutil.copy(os.path.join(RAIZ, "kit", "assets", "logo-blanco.png"), cuerpo)
-    if not os.path.exists(os.path.join(cuerpo, "three.min.js")):
-        shutil.copy(os.path.join(RAIZ, "kit", "tecnicas25", "tarjetas", "three.min.js"), cuerpo)
+    for f in ("three.min.js", "deptos.js"):
+        if not os.path.exists(os.path.join(cuerpo, f)):
+            shutil.copy(os.path.join(RAIZ, "kit", "tecnicas25", "tarjetas", f), cuerpo)
     D = json.load(open(os.path.join(cuerpo, "datos.json"))) if os.path.exists(os.path.join(cuerpo, "datos.json")) else {}
     D.update({"T": T, "caps": caps, "DUR": dur})
     html = open(os.path.join(cuerpo, "index.html")).read()
