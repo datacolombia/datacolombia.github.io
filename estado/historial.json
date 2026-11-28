@@ -190,7 +190,12 @@
    "tecnica": "tarjetas + barras3d",
    "publicado": true,
    "estado": "publicado",
-   "nota": "Publicado el 27 nov. 2026 a las 23:46 en TikTok, Instagram (reel) y Threads, con la grabación del usuario."
+   "nota": "Publicado el 27 nov. 2026 a las 23:46 en TikTok, Instagram (reel) y Threads, con la grabación del usuario.",
+   "enlaces": {
+    "tiktok": "https://tiktok.com/@datacol/video/7713079222130052404",
+    "instagram": "https://www.instagram.com/reel/DgRbnaeKW_D/",
+    "threads": "https://www.threads.com/@coidata/post/DgRbwJpMZ2g"
+   }
   }
  ]
 }
