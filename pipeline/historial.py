@@ -161,6 +161,32 @@ def revisar(item, videos, excluir=None):
     return err, avis
 
 
+def revisar_carruseles(dias):
+    """Carrusel diario (desde el 30 nov. 2026): mismo día que un reel, pero otro tema, otro conjunto y la franja opuesta."""
+    e = []
+    car = [d for d in dias if d.get("pieza") == "carrusel"]
+    for c in car:
+        if c.get("enfoque") not in ENFOQUES:
+            e.append(f"{c['fecha']}: enfoque «{c.get('enfoque')}» no válido")
+        if c.get("sensible"):
+            e.append(f"{c['fecha']}: el carrusel no puede ser de un tema sensible")
+        for v in [d for d in dias if d.get("pieza", "video") == "video" and d["fecha"] == c["fecha"]]:
+            comunes = set(datasets_de(c)) & set(datasets_de(v))
+            if comunes:
+                e.append(f"{c['fecha']}: el carrusel y el reel del mismo día usan el mismo conjunto ({', '.join(comunes)})")
+            if _norm(c.get("tema")).replace("carrusel: ", "") == _norm(v.get("tema")) or (c.get("amplia") and c.get("amplia") == v.get("codigo")):
+                e.append(f"{c['fecha']}: el carrusel y el reel del mismo día tratan el mismo tema")
+            hv, hc = v.get("hora", "12:00"), c.get("hora", "12:00")
+            if (hv < "14:00") == (hc < "14:00"):
+                e.append(f"{c['fecha']}: el carrusel ({hc}) debe ir en la franja opuesta al reel ({hv}): mañana o mediodía frente a noche")
+    for i, a in enumerate(car):
+        for b in car[i + 1:]:
+            comunes = set(datasets_de(a)) & set(datasets_de(b))
+            if comunes and abs((_fecha(a["fecha"]) - _fecha(b["fecha"])).days) < VENTANAS["dataset"]:
+                e.append(f"{b['fecha']}: otro carrusel usó {', '.join(comunes)} el {a['fecha']} (mínimo {VENTANAS['dataset']} días entre carruseles del mismo conjunto)")
+    return e
+
+
 def entrada(g, estado):
     p = g.get("portada", {})
     return {"codigo": g["codigo"], "fecha": g["publicar_en"][:10], "tema": g.get("tema") or p.get("tema"), "datasets": datasets_de(g),
@@ -236,6 +262,7 @@ def main():
             ee += revisar_huella(d, publicados_antes(d["fecha"], previos))
             e += [f"{d['fecha']}: {x}" for x in ee]; a += [f"{d['fecha']}: {x}" for x in aa]
             previos.append({**d, "codigo": d.get("codigo", "plan-" + d["fecha"]), "datasets": datasets_de(d), "publicado": True, "huella": huella_de(d)})
+        e += revisar_carruseles(plan["dias"])
     elif acc == "registrar":
         registrar(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "producido"); return
     for x in e:

@@ -1,0 +1,184 @@
+{
+ "codigo": "CR-001",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-11-28T18:40:00-05:00",
+ "seccion": "sociedad",
+ "codigo_seccion": "SEG",
+ "tema": "Delitos informáticos en 2026",
+ "enfoque": "modalidad",
+ "territorio": "Colombia",
+ "basado_en": "pieza propia (adelantada del domingo 29 nov. al sábado 28 nov., prueba de carrusel y de republicación en Facebook)",
+ "sensible": false,
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4v6r-wu98",
+   "nombre": "Delitos informáticos",
+   "consulta": "datos/informaticos_conducta_ene_sep.json"
+  }
+ ],
+ "texto_publicacion": "Entre enero y septiembre de 2026 se registraron 75.679 denuncias por delitos informáticos en Colombia, 41 % más que en el mismo periodo de 2025 (53.619). El hurto por medios informáticos reúne el 58 % de los casos y las transferencias no consentidas de activos pasaron de 2.273 a 4.982, más del doble. Bogotá concentra uno de cada tres casos. Las cifras son denuncias registradas según la fecha del hecho, no el total de víctimas; octubre se excluye porque aún puede crecer.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 28 nov. 2026.\n#DataColombia #DelitosInformáticos #DatosAbiertos",
+ "expediente": {
+  "pregunta": "¿Qué delitos informáticos se denuncian más en 2026 y cuáles crecen más frente a 2025?",
+  "metodo": "Suma de la columna «cantidad» del conjunto Delitos informáticos (Ministerio de Defensa Nacional) por conducta, año y departamento, con la fecha del hecho entre enero y septiembre de 2024, 2025 y 2026. Se excluye octubre de 2026 porque cae frente a octubre de 2025 y puede seguir creciendo con registros tardíos. Las variaciones comparan el mismo periodo de cada año.",
+  "hallazgos": [
+   "75.679 denuncias entre enero y septiembre de 2026, 41,1 % más que en 2025 (53.619).",
+   "Hurto por medios informáticos: 43.750 casos (57,8 % del total), 45,8 % más que en 2025.",
+   "Transferencia no consentida de activos: de 2.273 a 4.982 casos (+119 %).",
+   "Bogotá: 25.482 casos (33,7 % del total), 60,6 % más que en 2025.",
+   "Mayo de 2026 fue el mes con más denuncias: 9.901."
+  ],
+  "limitaciones": [
+   "Son denuncias registradas, no el total de víctimas: muchos casos no se denuncian.",
+   "El salto desde marzo de 2026 podría reflejar cambios en cómo y cuánto se denuncia, y no solo más delitos.",
+   "Los meses recientes pueden crecer con registros tardíos."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "Denuncias por delitos informáticos en 2026",
+   "subtitulo": "75.679 casos entre enero y septiembre, frente a 53.619 en el mismo periodo de 2025",
+   "cifra": "+41 %",
+   "foto": "fotos/banco/cifras/datafono_01.jpg",
+   "credito": "Foto: Diego Peña / Data Colombia"
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Hurto por medios informáticos",
+   "big": 43750,
+   "desc": "casos: [58 % del total] y 46 % más que en 2025",
+   "barras": [
+    [
+     "Hurto",
+     43750
+    ],
+    [
+     "Acceso abusivo",
+     13914
+    ],
+    [
+     "Datos personales",
+     8663
+    ],
+    [
+     "Transfe­rencias",
+     4982
+    ],
+    [
+     "Sitios falsos",
+     2901
+    ]
+   ],
+   "resaltar": 0
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Transferencias no consentidas de activos",
+   "big": 4982,
+   "desc": "casos en 2026: [más del doble] que en 2025",
+   "barras": [
+    [
+     "2024",
+     2722
+    ],
+    [
+     "2025",
+     2273
+    ],
+    [
+     "2026",
+     4982
+    ]
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Dónde se denuncian",
+   "big": 25482,
+   "desc": "casos en [Bogotá]: uno de cada tres del país y 61 % más que en 2025",
+   "barras": [
+    [
+     "Bogotá",
+     25482
+    ],
+    [
+     "Antioquia",
+     9398
+    ],
+    [
+     "Valle",
+     5252
+    ],
+    [
+     "Cundina­marca",
+     5237
+    ],
+    [
+     "Santander",
+     3591
+    ]
+   ],
+   "resaltar": 0
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Casos por mes en 2026",
+   "big": 9901,
+   "desc": "denuncias en [mayo], el mes con más casos del año",
+   "barras": [
+    [
+     "Ene.",
+     6436
+    ],
+    [
+     "Feb.",
+     7187
+    ],
+    [
+     "Mar.",
+     9383
+    ],
+    [
+     "Abr.",
+     9464
+    ],
+    [
+     "May.",
+     9901
+    ],
+    [
+     "Jun.",
+     8651
+    ],
+    [
+     "Jul.",
+     8654
+    ],
+    [
+     "Ago.",
+     8989
+    ],
+    [
+     "Sep.",
+     7014
+    ]
+   ],
+   "resaltar": 4
+  },
+  {
+   "tipo": "metodo",
+   "texto": "Cada caso es una [denuncia registrada] según la fecha del hecho, no el total de víctimas. Comparamos [enero a septiembre] porque octubre aún puede crecer. El salto desde marzo de 2026 podría reflejar cambios en cómo se denuncia, y no solo más delitos."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Ministerio de Defensa Nacional",
+   "conjunto": "Delitos informáticos",
+   "consulta": "28 nov. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

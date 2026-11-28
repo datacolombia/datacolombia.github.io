@@ -59,16 +59,29 @@
         if (d.tipo === "cierre") h = h.replace(/<div class="top">.*?<\/div><\/div>|<div class="top">[\s\S]*?<\/span><\/div>/, "");
         else h += `<div class="pie"><span>${C.tema || ""}</span><span>${i + 1} / ${N}</span></div>`;
         s.innerHTML = `<div class="in">${h}</div>`; todo.appendChild(s);
+        // Portada con foto propia: la foto llena la diapositiva y el bloque de título queda abajo sobre un degradado
+        if (d.tipo === "portada" && d.foto) {
+          s.style.background = "#0c1e3f"; s.querySelector(".in").style.background = `linear-gradient(180deg,rgba(12,30,63,.92) 0%,rgba(12,30,63,.8) 30%,rgba(12,30,63,0) 44%,rgba(12,30,63,0) 60%,rgba(12,30,63,.9) 76%,rgba(12,30,63,.97) 100%), url('${d.foto}') center/cover no-repeat`;
+          s.querySelector(".in").insertAdjacentHTML("beforeend", `<div style="position:absolute;left:82px;right:80px;bottom:112px;font-size:20px;color:#cbd5e1;opacity:.9">${d.credito || "Foto: Data Colombia"}${d.lugar ? " · " + d.lugar : ""} · Imagen de referencia</div>`);
+          s.querySelector(".flecha").style.bottom = "150px"; }
         if (d.tipo === "foto" && d.foto) { s.style.background = `linear-gradient(180deg,rgba(12,30,63,.5) 0%,rgba(12,30,63,0) 25%,rgba(12,30,63,0) 45%,rgba(12,30,63,.92) 82%), url('${d.foto}') center/cover no-repeat`; s.style.color = "#f4f6f9"; }
         const big = s.querySelector(".big"); if (big) { let fs = parseInt(getComputedStyle(big).fontSize); while (big.scrollWidth > 940 && fs > 110) { fs -= 8; big.style.fontSize = fs + "px"; } }
         const tit = s.querySelector(".tit"); if (tit) { let fs = 92; while (tit.scrollHeight > 420 && fs > 60) { fs -= 6; tit.style.fontSize = fs + "px"; }
           // Portada: la cifra y el subtítulo van debajo del título, según su altura real
-          if (d.tipo === "portada") { let y = 320 + tit.scrollHeight + 50; const cf = s.querySelector(".big"), ds = s.querySelector(".desc");
+          if (d.tipo === "portada" && !d.foto) { let y = 320 + tit.scrollHeight + 50; const cf = s.querySelector(".big"), ds = s.querySelector(".desc");
             if (cf) { cf.style.top = y + "px"; cf.style.fontSize = Math.min(200, 1150 - y - 120) + "px"; y += cf.offsetHeight + 40; }
-            if (ds) ds.style.top = Math.min(y, 1100) + "px"; } }
+            if (ds) ds.style.top = Math.min(y, 1100) + "px"; }
+          if (d.tipo === "portada" && d.foto) { // título arriba, cifra y subtítulo abajo: el centro de la foto queda libre
+            const cf = s.querySelector(".big"), ds = s.querySelector(".desc");
+            let fs2 = 70; tit.style.fontSize = fs2 + "px"; while (tit.scrollHeight > 230 && fs2 > 52) { fs2 -= 4; tit.style.fontSize = fs2 + "px"; }
+            if (cf) cf.style.fontSize = "140px";
+            if (ds) ds.style.fontSize = "34px";
+            let y = 1175;
+            if (ds) { y -= ds.offsetHeight; ds.style.top = y + "px"; y -= 20; }
+            if (cf) { y -= cf.offsetHeight; cf.style.top = y + "px"; } } }
         if (d.barras && d.barras.length) {
           const bx = s.querySelector(".bars"), n = d.barras.length, W = 920, gap = 24, bw = Math.min(170, (W - gap * (n - 1)) / n), mx = Math.max(...d.barras.map((b) => b[1])), H = 340;
-          d.barras.forEach(([lab, v], j) => { const x = j * (bw + gap), hh = v / mx * H, last = j === n - 1;
+          d.barras.forEach(([lab, v], j) => { const x = j * (bw + gap), hh = v / mx * H, last = j === (d.resaltar ?? n - 1);
             bx.insertAdjacentHTML("beforeend", `<div class="bar" style="left:${x}px;width:${bw}px;height:${hh}px;background:${last ? "#1f6fe0" : (oscuro ? "#3a4d70" : "#c3cad4")}"></div><div class="bl" style="left:${x}px;width:${bw}px;top:${-hh - 46}px;color:${last ? (oscuro ? "#8fb8ff" : "#1f6fe0") : "inherit"}">${fmt(v, d.dec_barras || 0)}</div><div class="bx" style="left:${x}px;width:${bw}px">${lab}</div>`); });
         }
         tl.set(s, { opacity: 1 }, i); tl.set(s, { opacity: 0 }, i + 1);

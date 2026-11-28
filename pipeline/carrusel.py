@@ -69,15 +69,17 @@ def main():
     if err:
         raise SystemExit("Carrusel con errores: " + "; ".join(err))
     out = os.path.join(RAIZ, "build", codigo)
-    shutil.rmtree(out, ignore_errors=True)
+    shutil.rmtree(out, ignore_errors=True); shutil.rmtree(out + "_v", ignore_errors=True)
     # Fotos propias (opcionales): se copian sin metadatos; si faltan, la diapositiva pasa a ser de texto
     from fotos import preparar
     tmp_f = os.path.join(RAIZ, "build", codigo + "_fotos"); shutil.rmtree(tmp_f, ignore_errors=True)
     for x in d:
-        if x.get("tipo") == "foto":
+        if x.get("tipo") == "foto" or (x.get("tipo") == "portada" and x.get("foto")):
             rel = preparar(x.get("foto", ""), tmp_f)
             if rel:
                 x["foto"] = rel
+            elif x["tipo"] == "portada":
+                x.pop("foto", None); print("aviso: foto de portada no disponible; portada sin foto")
             else:
                 x["tipo"] = "texto"; print("aviso: foto no disponible; diapositiva de texto")
     n = len(d)

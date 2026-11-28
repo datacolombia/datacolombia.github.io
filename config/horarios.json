@@ -2,9 +2,18 @@
  "nota": "Prueba de franjas horarias (aprobada el 28 nov. 2026, desde la semana 50). Cada semana, los 6 videos y el carrusel se reparten entre las tres franjas para medir vistas a las 48 h por canal (pipeline/estadisticas.py). Se recomienda una franja cuando tenga al menos 5 publicaciones de 48 h por canal; el usuario aprueba el cambio definitivo.",
  "desde_semana": "2026-W50",
  "franjas": {
-  "mañana":   ["07:40", "08:20"],
-  "mediodía": ["11:40", "12:40"],
-  "noche":    ["18:40", "19:40"]
+  "mañana": [
+   "07:40",
+   "08:20"
+  ],
+  "mediodía": [
+   "11:40",
+   "12:40"
+  ],
+  "noche": [
+   "18:40",
+   "19:40"
+  ]
  },
  "reglas": [
   "Cada semana: 2 o 3 piezas por franja (7 piezas en total), sin repetir franja más de 2 días seguidos.",
@@ -12,5 +21,10 @@
   "Temas sensibles: solo franja de mediodía (12:40), de lunes a viernes.",
   "Las horas evitan :00 y :30 (minutos de más congestión en los programadores).",
   "La tarea diaria termina antes de las 06:00, así que la franja de la mañana deja al menos 1 h 40 min para revisar y cancelar."
- ]
+ ],
+ "carrusel_diario": {
+  "desde": "2026-11-28",
+  "regla": "Un carrusel cada día en la franja opuesta al reel: si el reel sale antes de las 14:00 (mañana o mediodía), el carrusel va en la noche (18:40 o 19:40); si el reel sale en la noche, el carrusel va en la mañana (07:40 o 08:20). El domingo, sin reel, el carrusel va a las 11:40.",
+  "mismo_dia": "El carrusel y el reel del mismo día no comparten tema ni conjunto de datos (pipeline/historial.py lo revisa)."
+ }
 }

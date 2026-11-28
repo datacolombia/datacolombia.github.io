@@ -3,7 +3,7 @@
  "desde": "2026-11-28",
  "hasta": "2026-12-06",
  "generado": "2026-11-27T23:40:00-05:00",
- "nota": "Plan con datos consultados el 27 nov. 2026, actualizado el 28 nov. con los formatos de la fase 1, las secciones editoriales y el nuevo calendario (6 videos de lunes a sábado y un carrusel el domingo). Las cifras «por verificar» se confirman el día de producción.",
+ "nota": "Plan con datos consultados el 27 nov. 2026, actualizado el 28 nov. con los formatos de la fase 1, las secciones editoriales y el nuevo calendario (6 videos de lunes a sábado y, desde el 28 nov., un carrusel diario en la franja opuesta al reel). Las cifras «por verificar» se confirman el día de producción.",
  "dias": [
   {
    "fecha": "2026-11-28",
@@ -63,9 +63,9 @@
    "transicion": "fundido"
   },
   {
-   "fecha": "2026-11-29",
-   "dia": "domingo",
-   "hora": "11:30",
+   "fecha": "2026-11-28",
+   "dia": "sábado",
+   "hora": "18:40",
    "formato": "carrusel",
    "tema": "Carrusel: delitos informáticos en 2026",
    "enfoque": "modalidad",
@@ -77,8 +77,8 @@
     }
    ],
    "pregunta": "¿Qué delitos informáticos se denuncian más en 2026 y cuáles crecen más frente a 2025?",
-   "hallazgo_preliminar": "Ene.–oct. (consulta del 28 nov.): hurto por medios informáticos 46.766 casos (+39 % frente a 2025); transferencias no consentidas 5.377 (2.534 en 2025, más del doble). Se confirma con ene.–sep. porque octubre puede ser preliminar; se suman el acceso abusivo, la violación de datos personales y la suplantación de sitios web.",
-   "estado_datos": "por verificar (octubre 2026 cae frente a oct. 2025: usar ene.–sep.)",
+   "hallazgo_preliminar": "Ene.–sep. 2026: 75.679 denuncias (+41,1 % frente a 53.619 en 2025); hurto por medios informáticos 43.750 (58 %); transferencias no consentidas de 2.273 a 4.982; Bogotá 25.482 (uno de cada tres).",
+   "estado_datos": "verificado (consulta del 28 nov., ene.–sep.)",
    "graficas": [
     {
      "escena": 1,
@@ -125,9 +125,83 @@
    "codigo_seccion": "SEG",
    "foto": {
     "opcional": true,
-    "sugerencia": "Sin tiempo para esta pieza.",
+    "sugerencia": "Portada: datáfono (foto de Diego Peña, recibida el 28 nov.).",
     "plazo": null
-   }
+   },
+   "hecho": "CR-001",
+   "cambio": "Adelantado del domingo 29 al sábado 28 a las 18:40 por pedido del usuario: primer carrusel publicado y prueba de republicación en Facebook."
+  },
+  {
+   "fecha": "2026-11-29",
+   "dia": "domingo",
+   "hora": "11:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "cifras",
+   "codigo_seccion": "ECO",
+   "tema": "Carrusel: el dólar en 2026",
+   "enfoque": "ultimo_mes",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Superintendencia Financiera de Colombia",
+     "dataset": "32sa-8pi3"
+    }
+   ],
+   "pregunta": "¿Cómo se movió el dólar en 2026 mes a mes?",
+   "hallazgo_preliminar": "Promedio mensual de la TRM: 3.693 en enero, 3.127 en agosto (−15,3 %), 3.366 en noviembre (+5,2 % frente a octubre). Carrusel de ejemplo ya verificado (carruseles/_ejemplo).",
+   "estado_datos": "verificado (consulta del 28 nov.)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Variación ene.–ago."
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "Enero y barras mensuales"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "Agosto frente a enero"
+    },
+    {
+     "escena": 4,
+     "tipo": "cifra",
+     "contenido": "Repunte de noviembre"
+    },
+    {
+     "escena": 5,
+     "tipo": "metodo",
+     "contenido": "Qué es la TRM y el promedio mensual"
+    },
+    {
+     "escena": 6,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 7,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Dólar",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "Amplía el reel DC-013 del día anterior: debe sumar cifras nuevas (mínimo y máximo del año, días por encima de 3.600).",
+   "alternativa": "Carrusel de hurto a personas (ver lunes).",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Casa de cambio o vitrina con la tasa del día (sin rostros).",
+    "plazo": "2026-11-28 22:00"
+   },
+   "amplia": "DC-013"
   },
   {
    "fecha": "2026-11-30",
@@ -182,6 +256,77 @@
     "opcional": true,
     "sugerencia": "Lluvia en la ciudad: cielo cargado o aguacero sobre una calle, paraguas de espaldas, una quebrada o caño con su caudal. Un plano general y un detalle (gotas, charco, alcantarilla).",
     "plazo": "2026-11-29 22:00"
+   }
+  },
+  {
+   "fecha": "2026-11-30",
+   "dia": "lunes",
+   "hora": "18:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "sociedad",
+   "codigo_seccion": "SEG",
+   "tema": "Carrusel: hurto a personas en 2026",
+   "enfoque": "interanual",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "4rxi-8m8d"
+    }
+   ],
+   "pregunta": "¿Bajó el hurto a personas en 2026?",
+   "hallazgo_preliminar": "Ene.–sep. 2026: 201.943 casos frente a 220.035 en 2025 (−8,2 %). Falta ver modalidad y departamentos.",
+   "estado_datos": "por verificar (consulta por modalidad y departamento)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Variación ene.–sep."
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "Casos por mes"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "Modalidad con más casos"
+    },
+    {
+     "escena": 4,
+     "tipo": "cifra",
+     "contenido": "Departamentos"
+    },
+    {
+     "escena": 5,
+     "tipo": "metodo",
+     "contenido": "Denuncias por fecha del hecho"
+    },
+    {
+     "escena": 6,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 7,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Hurto",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "Rezago de registro en los meses recientes; octubre se excluye.",
+   "alternativa": "Carrusel de lesiones en accidentes de tránsito (ntej-qq7v).",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Portada con foto si llega una que corresponda al tema; si no, portada gráfica.",
+    "plazo": null
    }
   },
   {
@@ -246,6 +391,77 @@
    }
   },
   {
+   "fecha": "2026-12-01",
+   "dia": "martes",
+   "hora": "07:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "cifras",
+   "codigo_seccion": "ECO",
+   "tema": "Carrusel: tasas de interés por tipo de crédito",
+   "enfoque": "modalidad",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Superintendencia Financiera de Colombia",
+     "dataset": "qzsc-9esp"
+    }
+   ],
+   "pregunta": "¿Cuánto cuesta hoy un crédito de consumo, de vivienda o una tarjeta?",
+   "hallazgo_preliminar": "Por consultar (candidato del descubrimiento).",
+   "estado_datos": "por verificar (leer esquema y descripción)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Tasa más alta y más baja"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "Tasas por tipo de crédito"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "Cambio frente al año anterior"
+    },
+    {
+     "escena": 4,
+     "tipo": "texto",
+     "contenido": "Qué significa para un crédito de ejemplo"
+    },
+    {
+     "escena": 5,
+     "tipo": "metodo",
+     "contenido": "Tasa efectiva anual promedio ponderada"
+    },
+    {
+     "escena": 6,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 7,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Crédito",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "La base solo trae los últimos meses; confirmar el periodo de comparación.",
+   "alternativa": "Carrusel de precios máximos de medicamentos (nauz-qkjw).",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Portada con foto si llega una que corresponda al tema; si no, portada gráfica.",
+    "plazo": null
+   }
+  },
+  {
    "fecha": "2026-12-02",
    "dia": "miércoles",
    "hora": "12:30",
@@ -299,6 +515,77 @@
     "opcional": true,
     "sugerencia": "Pagos con tarjeta: datáfono en un comercio de barrio (con permiso del comerciante), mano pagando con tarjeta o celular sin números visibles, calle comercial con compras de diciembre (sin rostros en primer plano).",
     "plazo": "2026-12-01 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-02",
+   "dia": "miércoles",
+   "hora": "19:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "ambiente",
+   "codigo_seccion": "AMB",
+   "tema": "Carrusel: incendios de la cobertura vegetal en Boyacá",
+   "enfoque": "territorio_ranking",
+   "territorio": "Boyacá",
+   "fuentes": [
+    {
+     "entidad": "Corporación Autónoma Regional de Boyacá",
+     "dataset": "ryr5-rs2a"
+    }
+   ],
+   "pregunta": "¿Cuántas hectáreas se quemaron en Boyacá y en qué municipios?",
+   "hallazgo_preliminar": "Por consultar (candidato del descubrimiento).",
+   "estado_datos": "por verificar (confirmar que la serie esté al día)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Hectáreas afectadas"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "Incendios por mes"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "Municipios con más área afectada"
+    },
+    {
+     "escena": 4,
+     "tipo": "texto",
+     "contenido": "Temporada seca"
+    },
+    {
+     "escena": 5,
+     "tipo": "metodo",
+     "contenido": "Reporte de la corporación"
+    },
+    {
+     "escena": 6,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 7,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Incendios",
+    "#Boyacá"
+   ],
+   "riesgos": "Si la base no tiene datos de 2026, usar la alternativa.",
+   "alternativa": "Carrusel de calidad del aire en Magdalena (dgnf-6h7v).",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Portada con foto si llega una que corresponda al tema; si no, portada gráfica.",
+    "plazo": null
    }
   },
   {
@@ -362,6 +649,78 @@
    }
   },
   {
+   "fecha": "2026-12-03",
+   "dia": "jueves",
+   "hora": "08:20",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "ambiente",
+   "codigo_seccion": "AMB",
+   "tema": "Carrusel: la lluvia de noviembre",
+   "enfoque": "clima_mensual",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales (IDEAM)",
+     "dataset": "s54a-sgyg"
+    }
+   ],
+   "pregunta": "¿Llovió más o menos que lo normal en noviembre?",
+   "hallazgo_preliminar": "Por consultar con el mes cerrado (amplía el reel del lunes 30).",
+   "estado_datos": "por verificar (control de calidad de estaciones)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Lluvia del mes"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "Departamentos con más lluvia"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "Comparación con noviembre de 2025"
+    },
+    {
+     "escena": 4,
+     "tipo": "texto",
+     "contenido": "Día más lluvioso"
+    },
+    {
+     "escena": 5,
+     "tipo": "metodo",
+     "contenido": "Estaciones con datos completos"
+    },
+    {
+     "escena": 6,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 7,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Lluvia",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "Estaciones con huecos; usar solo las de serie completa.",
+   "alternativa": "Carrusel de temperatura (sbwg-7ju4).",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Portada: aguacero o cielo cargado (ver tarea del lunes 30).",
+    "plazo": "2026-12-02 22:00"
+   },
+   "amplia": "reel del 30 nov."
+  },
+  {
    "fecha": "2026-12-04",
    "dia": "viernes",
    "hora": "12:30",
@@ -415,6 +774,78 @@
     "sugerencia": "Solo si estás en Cúcuta: fachada de la Alcaldía, una obra pública en curso o una valla de obra con su número de contrato. Si no, sin foto.",
     "plazo": "2026-12-03 22:00"
    }
+  },
+  {
+   "fecha": "2026-12-04",
+   "dia": "viernes",
+   "hora": "18:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "cifras",
+   "codigo_seccion": "ECO",
+   "tema": "Carrusel: pagos con tarjeta en 2026",
+   "enfoque": "modalidad",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Superintendencia Financiera de Colombia",
+     "dataset": "h2jg-r3zg"
+    }
+   ],
+   "pregunta": "¿Cómo pagamos con tarjeta: crédito o débito, y cuánto?",
+   "hallazgo_preliminar": "Por consultar (amplía el reel del miércoles 2 con cifras nuevas).",
+   "estado_datos": "por verificar",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Número de transacciones"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "Crédito frente a débito"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "Valor promedio por compra"
+    },
+    {
+     "escena": 4,
+     "tipo": "cifra",
+     "contenido": "Mes con más pagos"
+    },
+    {
+     "escena": 5,
+     "tipo": "metodo",
+     "contenido": "Rubro contable usado"
+    },
+    {
+     "escena": 6,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 7,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#PagosDigitales",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "La base mezcla rubros contables: filtrar la descripción correcta.",
+   "alternativa": "Carrusel de tasas de interés si no se usó el martes.",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Portada: datáfono (ya recibido; fotos/banco/cifras/datafono_01.jpg). Otra toma distinta si es posible.",
+    "plazo": "2026-12-03 22:00"
+   },
+   "amplia": "reel del 2 dic."
   },
   {
    "fecha": "2026-12-05",
@@ -472,9 +903,81 @@
    }
   },
   {
+   "fecha": "2026-12-05",
+   "dia": "sábado",
+   "hora": "19:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "por_dentro",
+   "codigo_seccion": "TER",
+   "tema": "Carrusel: muertes en las vías por día y hora",
+   "enfoque": "dia_semana",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "uav5-b85g"
+    }
+   ],
+   "pregunta": "¿Qué días y a qué horas mueren más personas en las vías?",
+   "hallazgo_preliminar": "Ene.–sep. 2026: 6.855 muertes (+24 % frente a 5.526). El domingo concentra 1,9 veces lo del miércoles (amplía el reel del jueves 3).",
+   "estado_datos": "por verificar (consulta por hora)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Domingo frente a miércoles"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "Muertes por día de la semana"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "Franja horaria"
+    },
+    {
+     "escena": 4,
+     "tipo": "cifra",
+     "contenido": "Departamentos"
+    },
+    {
+     "escena": 5,
+     "tipo": "metodo",
+     "contenido": "Fecha del hecho, rezago de registro"
+    },
+    {
+     "escena": 6,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 7,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#SeguridadVial",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "Tema duro: sin imágenes de accidentes ni víctimas; lenguaje sobrio.",
+   "alternativa": "Carrusel de lesiones en accidentes de tránsito (ntej-qq7v).",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Portada: tráfico nocturno (ya recibida; fotos/entrantes/2026-12-03/vias_01.jpg).",
+    "plazo": "2026-12-04 22:00"
+   },
+   "amplia": "reel del 3 dic."
+  },
+  {
    "fecha": "2026-12-06",
    "dia": "domingo",
-   "hora": "11:30",
+   "hora": "11:40",
    "formato": "carrusel",
    "tema": "Carrusel: contratación de la Alcaldía de Cúcuta en 2026",
    "enfoque": "contratacion",
