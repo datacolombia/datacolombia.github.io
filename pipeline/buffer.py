@@ -68,7 +68,7 @@ CREAR = """mutation($input: CreatePostInput!) { createPost(input: $input) {
   ... on MutationError { message } } }"""
 
 
-def programar(codigo, borrador=False, ahora=False):
+def programar(codigo, borrador=False, ahora=False, solo=None):
     cfg = json.load(open(os.path.join(RAIZ, "config", "config.json")))
     ep = os.path.join(RAIZ, "episodios", codigo)
     g = json.load(open(os.path.join(ep, "guion.json")))
@@ -85,7 +85,7 @@ def programar(codigo, borrador=False, ahora=False):
     posts = {}
     for c in canales():
         s = c["service"]
-        if s not in cfg["buffer"]["canales"]:
+        if s not in cfg["buffer"]["canales"] or (solo and s not in solo):
             continue
         meta = {}
         if s == "instagram":
@@ -135,8 +135,10 @@ if __name__ == "__main__":
         print(json.dumps(canales(), ensure_ascii=False, indent=1))
     elif accion == "programar":
         programar(sys.argv[2])
-    elif accion == "publicar_ahora":
-        programar(sys.argv[2], ahora=True)
+    elif accion == "publicar_ahora":  # «P-001» o «P-001:threads,tiktok» para limitar los canales
+        cod, _, canales_ = sys.argv[2].partition(":")
+        sys.argv[2] = cod
+        programar(cod, ahora=True, solo=canales_.split(",") if canales_ else None)
         ep = os.path.join(RAIZ, "episodios", sys.argv[2]); e = json.load(open(os.path.join(ep, "estado.json")))
         for s_, p_ in (e.get("borradores") or {}).items():  # quita los borradores ya publicados
             if p_.get("id"):
