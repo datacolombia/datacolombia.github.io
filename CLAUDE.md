@@ -14,19 +14,20 @@ Lee primero `README.md` (contrato de episodio) y `config/config.json`. Si existe
 | Lunes | Clima de la semana anterior (IDEAM: lluvia o temperatura, con control de calidad) | 12:30 |
 | Martes | Seguridad: hurto u homicidio, último mes cerrado | 18:30 |
 | Miércoles | Delitos informáticos o fraude digital | 12:30 |
-| Jueves | Cruce entre dos fuentes o migración (detenidos en el exterior) | 18:30 |
-| Viernes | Territorio: departamento o municipio destacado, o día de la semana | 12:30 |
-| Sábado | Histórico o serie larga (no sensible) | 11:30 |
+| Jueves | **Tema nuevo del descubrimiento** (`datos/_candidatos.json`) o cruce entre dos fuentes | 18:30 |
+| Viernes | Territorio: departamento o municipio destacado (incluida la contratación de Cúcuta, `esjx-krut`) o día de la semana | 12:30 |
+| Sábado | Histórico o serie larga (no sensible), o un segundo tema del descubrimiento | 11:30 |
 
 Temas sensibles (víctimas, desaparecidos, violencia sexual) solo de lunes a viernes a las 12:30, con `"sensible": true`. No repitas el mismo conjunto de datos dos días seguidos. Fechas conmemorativas mandan (25 de noviembre: violencia contra las mujeres). Si el formato del día no tiene un hallazgo que pase los controles, usa otro formato y dilo en la bitácora.
 
 ## 3 · Datos y verificación
+- **Descubrimiento automático** (`descubrir.yml`, domingos 05:23): recorre el catálogo completo de datos.gov.co (≈8.500 conjuntos), descarta lo administrativo, lo desactualizado y lo que no tiene fecha, puntúa por tema (`config/temas.json`), frescura y popularidad, y perfila los mejores 30 con serie mensual, variación interanual, mes atípico y principal categoría. Resultado: `datos/_candidatos.json` (con `notas` de método) y `datos/descubrimiento/<id>.json`. Al menos 1–2 videos por semana deben salir de aquí. Antes de usar un candidato: lee su esquema y descripción en datos.gov.co (`/api/views/<id>.json` vía una consulta), confirma qué cuenta cada fila, verifica la serie con tus propias consultas y desconfía de saltos que coincidan con cambios de registro. Si un conjunto descubierto funciona bien, agrégalo a `config/catalogo.json` con sus notas de uso.
 - Los datos llegan con el flujo `datos.yml` (04:17). Para una consulta nueva: crea `consultas/<nombre>.json` (solo agregados, SoQL; ver `pipeline/consultar.py`), haz push y espera a que termine *Consultar datos abiertos* (gh api …/actions/runs); luego `git pull` y lee `datos/<nombre>.json`. Columnas de cada conjunto en `datos/_esquemas/<id>.json`.
 - Controles obligatorios: último mes preliminar (compara con el mismo mes del año anterior; si cae mucho, usa el periodo cerrado anterior), rezago de registro en bases por fecha del hecho, años incompletos, misma muestra en ambos periodos, cifras recalculadas desde los datos con código. Cada titular se valida contra la serie completa.
 - Entidad emisora: nombre oficial sin siglas ni ciudad («Ministerio de Defensa Nacional»).
 
 ## 4 · Escribir el episodio (`episodios/DC-NNN/`)
-- `cuerpo/index.html`: copia `kit/tecnicas25/tarjetas/index.html` (3–4 tarjetas: cifra con barras opcionales, cifra sola, o frase con `[resaltado]`). Puedes adaptar otra técnica de `kit/tecnicas/` siempre que respete `D.T`, `D.caps`, `__DATA__` y `__DUR__`.
+- `cuerpo/index.html`: copia `kit/tecnicas25/tarjetas/index.html` (3–4 tarjetas: cifra con barras 2D (`barras`) o **barras en 3D con luz, sombras y cámara en movimiento (`barras3d`, three.js; una tarjeta por video, 3–6 periodos)**, cifra sola, o frase con `[resaltado]`). Usa `barras3d` en la tarjeta principal cuando haya una serie corta que comparar; alterna con 2D para no repetir. Puedes adaptar otra técnica de `kit/tecnicas/` siempre que respete `D.T`, `D.caps`, `__DATA__` y `__DUR__`.
 - `cuerpo/datos.json`: tema y tarjetas (una por escena), cifras exactas.
 - `guion.json` según el contrato. Narración: 3–4 escenas, **máximo 300 caracteres hablados** en total (las cifras se leen en palabras: redondea en la voz, «casi 181.000», y deja la cifra exacta en pantalla). Lenguaje periodístico y sobrio, sin «pero mira», «récord», preguntas llamativas. Sin fuentes en el video.
 - Portada: título de 2 líneas sobrio y descriptivo; `hallazgo_num` corto; `fecha` = fecha de consulta.

@@ -6,6 +6,7 @@ Flujo automático de **Data Colombia · Datos que cuentan**: datos abiertos de d
 
 | Paso | Quién | Dónde |
 |---|---|---|
+| 0. Descubrimiento semanal en todo el catálogo (≈8.500 conjuntos): ranking de temas con señales | GitHub Actions `descubrir.yml` (domingos 05:23) | `datos/_candidatos.json` |
 | 1. Consulta diaria de los conjuntos del catálogo (esquemas, fecha de actualización) y de cada archivo de `consultas/` | GitHub Actions `datos.yml` (04:17, hora de Bogotá; también al subir una consulta nueva) | `datos/` |
 | 2. Elegir el hallazgo del día, verificarlo, escribir guion, narración, composición y texto de publicación | Tarea programada de Claude (lunes a sábado, ~06:40) | `episodios/DC-NNN/` |
 | 3. Voz, subtítulos sincronizados, render, portada, música, mezcla, ensamblaje y controles de calidad | GitHub Actions `producir.yml` (se dispara al subir el guion) | `build/`, vistas previas en `episodios/DC-NNN/preview/` |
@@ -39,7 +40,7 @@ Flujo automático de **Data Colombia · Datos que cuentan**: datos abiertos de d
 - `const D = __DATA__;` — el flujo inyecta `cuerpo/datos.json` + `T` (segundo de inicio de cada escena y, al final, del cierre), `caps` (`[inicio, fin, texto]` de los subtítulos sincronizados con la voz) y `DUR`.
 - `__DUR__` en los `data-duration` y `tl.to({}, {duration: 0.01}, D.DUR - 0.01)`.
 - La escena `i` ocupa de `D.T[i]` a `D.T[i+1]`; el cierre con logo empieza en `D.T[D.T.length-1]`.
-- Plantilla base de 25 s: `kit/tecnicas25/tarjetas/` (tarjeta con cifra, barras opcionales o frase con `[resaltado]`). Las técnicas largas de `kit/tecnicas/` sirven de referencia y deben adaptarse a `D.T`.
+- Plantilla base de 25 s: `kit/tecnicas25/tarjetas/` (tarjeta con cifra, barras 2D `barras` o 3D `barras3d` con three.js, o frase con `[resaltado]`). Las técnicas largas de `kit/tecnicas/` sirven de referencia y deben adaptarse a `D.T`.
 
 Duración: portada 1,5 s + cuerpo + cierre ≤ 30 s. La voz entra 0,25 s después de cada inicio de escena; si no cabe, se repite a velocidad 1,12 y, si aun así no cabe, la producción falla y hay que acortar la narración (unas 50 palabras en total).
 
