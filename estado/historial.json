@@ -175,6 +175,22 @@
    "hallazgo": "fuera de Bogotá, Medellín y Cali: 40,7 % → 48,3 %",
    "tecnica": "carrera de barras",
    "publicado": true
+  },
+  {
+   "codigo": "P-001",
+   "fecha": "2026-11-27",
+   "tema": "Hurto a personas",
+   "datasets": [
+    "4rxi-8m8d"
+   ],
+   "enfoque": "interanual",
+   "territorio": "Colombia",
+   "periodo": "ene.–ago. 2023–2026",
+   "hallazgo": "180.923 hurtos; −7,2 % frente a 2025; −31,2 % frente a 2023",
+   "tecnica": "tarjetas + barras3d",
+   "publicado": true,
+   "estado": "publicado",
+   "nota": "Publicado el 27 nov. 2026 a las 23:46 en TikTok, Instagram (reel) y Threads, con la grabación del usuario."
   }
  ]
 }
