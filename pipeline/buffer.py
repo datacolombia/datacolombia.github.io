@@ -47,7 +47,7 @@ CREAR = """mutation($input: CreatePostInput!) { createPost(input: $input) {
   ... on MutationError { message } } }"""
 
 
-def programar(codigo, borrador=False):
+def programar(codigo, borrador=False, ahora=False):
     cfg = json.load(open(os.path.join(RAIZ, "config", "config.json")))
     ep = os.path.join(RAIZ, "episodios", codigo)
     g = json.load(open(os.path.join(ep, "guion.json")))
@@ -56,7 +56,7 @@ def programar(codigo, borrador=False):
         raise SystemExit(f"El video no está disponible en {url}")
     estado_p = os.path.join(ep, "estado.json")
     estado = json.load(open(estado_p)) if os.path.exists(estado_p) else {}
-    if estado.get("buffer") and not borrador:
+    if estado.get("buffer") and not borrador and not ahora:
         print("Ya programado:", estado["buffer"]); return
     from datetime import datetime, timezone
     due = datetime.fromisoformat(g["publicar_en"]).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
@@ -76,6 +76,8 @@ def programar(codigo, borrador=False):
             video["metadata"] = {"thumbnailOffset": cfg["buffer"]["miniatura_ms"]}
         inp = {"text": g["texto_publicacion"], "channelId": c["id"], "schedulingType": "automatic", "mode": "customScheduled",
                "dueAt": due, "aiAssisted": True, "assets": [{"video": video}]}
+        if ahora:  # publicación inmediata pedida por el usuario
+            inp["mode"] = "shareNow"; inp.pop("dueAt")
         if borrador:  # borrador en Buffer: no se publica hasta que alguien lo apruebe en la app
             inp.update({"mode": "addToQueue", "saveToDraft": True}); inp.pop("dueAt")
         if meta:
@@ -112,6 +114,13 @@ if __name__ == "__main__":
         print(json.dumps(canales(), ensure_ascii=False, indent=1))
     elif accion == "programar":
         programar(sys.argv[2])
+    elif accion == "publicar_ahora":
+        programar(sys.argv[2], ahora=True)
+        ep = os.path.join(RAIZ, "episodios", sys.argv[2]); e = json.load(open(os.path.join(ep, "estado.json")))
+        for s_, p_ in (e.get("borradores") or {}).items():  # quita los borradores ya publicados
+            if p_.get("id"):
+                gql("mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename } }", {"i": {"id": p_["id"]}}); print(f"{s_}: borrador eliminado")
+        e["borradores"] = {}; e["estado"] = "publicado"; json.dump(e, open(os.path.join(ep, "estado.json"), "w"), ensure_ascii=False, indent=1)
     elif accion == "borrador":
         programar(sys.argv[2], borrador=True)
     elif accion == "cancelar":
