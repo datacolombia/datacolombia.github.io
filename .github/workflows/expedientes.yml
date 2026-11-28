@@ -1,0 +1,22 @@
+name: Publicar expedientes
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+concurrency: { group: producir, cancel-in-progress: false }
+jobs:
+  expedientes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Regenerar todos los expedientes en GitHub Pages
+        run: |
+          git config user.name "datacolombia-bot"; git config user.email "actions@users.noreply.github.com"
+          git fetch -q origin gh-pages && git worktree add -q /tmp/pages origin/gh-pages && cd /tmp/pages && git checkout -q -B gh-pages
+          rm -rf expedientes && mkdir -p expedientes
+          for d in $GITHUB_WORKSPACE/episodios/DC-* $GITHUB_WORKSPACE/episodios/P-* $GITHUB_WORKSPACE/carruseles/CR-*; do
+            [ -d "$d" ] || continue; c=$(basename "$d")
+            [ -f "$d/guion.json" ] || [ -f "$d/carrusel.json" ] || continue
+            python3 $GITHUB_WORKSPACE/pipeline/expediente.py "$c" "$PWD/expedientes" || echo "sin expediente: $c"
+          done
+          git add -A && git commit -q -m "Expedientes" && git push -q origin gh-pages || echo "sin cambios"

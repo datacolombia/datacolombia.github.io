@@ -51,7 +51,7 @@ jobs:
           git fetch -q origin gh-pages && git worktree add -q /tmp/pages origin/gh-pages && cd /tmp/pages && git checkout -q -B gh-pages
           for c in ${{ steps.eps.outputs.lista }}; do mkdir -p carruseles/$c && cp $GITHUB_WORKSPACE/build/$c/slide_*.jpg carruseles/$c/; done
           ls -1d carruseles/*/ 2>/dev/null | sort | head -n -8 | xargs -r rm -rf
-          mkdir -p expedientes; for c in ${{ steps.eps.outputs.lista }}; do python3 $GITHUB_WORKSPACE/pipeline/expediente.py $c "$PWD/expedientes" || echo "expediente de $c no generado"; done
+          mkdir -p expedientes; for c in ${{ steps.eps.outputs.lista }}; do case "$c" in _*) continue;; esac; python3 $GITHUB_WORKSPACE/pipeline/expediente.py $c "$PWD/expedientes" || echo "expediente de $c no generado"; done
           git add -A && git commit -q -m "Carruseles" && git push -q origin gh-pages || echo "sin cambios"
       - name: Programar en Buffer
         if: steps.eps.outputs.lista != ''
