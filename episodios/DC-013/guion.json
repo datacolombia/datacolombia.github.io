@@ -1,0 +1,77 @@
+{
+ "codigo": "DC-013",
+ "estado": "listo",
+ "publicar_en": "2026-11-28T11:30:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Tasa de cambio del dólar",
+ "enfoque": "serie_historica",
+ "territorio": "Colombia",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "linea3d",
+   "contenido": "Línea de tiempo 3D: TRM promedio mensual, ene. 2025 – nov. 2026"
+  },
+  {
+   "escena": 2,
+   "tipo": "cifra",
+   "contenido": "−15,3 % de enero a agosto de 2026"
+  },
+  {
+   "escena": 3,
+   "tipo": "cifra",
+   "contenido": "3.366 pesos en noviembre: sube 5,2 % frente a octubre"
+  },
+  {
+   "escena": 4,
+   "tipo": "frase",
+   "contenido": "26 de noviembre: TRM de 3.630,89, la más alta desde mayo"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "32sa-8pi3",
+   "consulta": "datos/trm_mensual.json"
+  },
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "32sa-8pi3",
+   "consulta": "datos/trm_diaria.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "Tasa de cambio",
+   "del dólar en 2026"
+  ],
+  "tema": "Dólar: promedio mensual de la TRM",
+  "hallazgo_num": "−15,3 %",
+  "hallazgo_txt": "de enero a agosto; en noviembre sube 5,2 %",
+  "periodo": "Ene. 2025 a nov. 2026",
+  "fecha": "28 nov. 2026",
+  "lectura": "Promedio de las tasas diarias publicadas.<br/>Noviembre: tasas vigentes hasta el 30.",
+  "entidades": "Superintendencia Financiera de Colombia"
+ },
+ "escenas": [
+  {
+   "narracion": "En 2026, el dólar se abarató frente al peso.",
+   "min": 5.0
+  },
+  {
+   "narracion": "Su promedio mensual bajó 15 % entre enero y agosto.",
+   "min": 3.5
+  },
+  {
+   "narracion": "En noviembre volvió a subir, 5 % más que en octubre.",
+   "min": 3.5
+  },
+  {
+   "narracion": "El 26 de noviembre llegó a 3.631 pesos, el valor más alto desde mayo.",
+   "min": 4.0
+  }
+ ],
+ "cierre": 2.0,
+ "texto_publicacion": "El precio promedio del dólar en Colombia bajó 15,3 % entre enero y agosto de 2026, de 3.693 a 3.127 pesos, según la tasa representativa del mercado (TRM). En noviembre volvió a subir: promedió 3.366 pesos, 5,2 % más que en octubre, y el 26 de noviembre la tasa llegó a 3.630,89 pesos, el valor más alto desde finales de mayo. Las cifras son promedios mensuales de las tasas diarias publicadas; noviembre incluye la tasa vigente hasta el día 30.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 28 nov. 2026.\n#DataColombia #Dólar #DatosAbiertos"
+}

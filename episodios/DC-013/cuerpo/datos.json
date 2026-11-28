@@ -1,0 +1,134 @@
+{
+ "tema": "Tasa de cambio del dólar",
+ "tarjetas": [
+  {
+   "ov": "Dólar · promedio mensual de la TRM",
+   "big": 3693,
+   "pre": "$",
+   "desc": "pesos por dólar en enero de 2026",
+   "fondo": "marfil",
+   "linea3d": [
+    [
+     "ene. 2025",
+     4292
+    ],
+    [
+     "feb. 2025",
+     4134
+    ],
+    [
+     "mar. 2025",
+     4133
+    ],
+    [
+     "abr. 2025",
+     4274
+    ],
+    [
+     "may. 2025",
+     4202
+    ],
+    [
+     "jun. 2025",
+     4114
+    ],
+    [
+     "jul. 2025",
+     4050
+    ],
+    [
+     "ago. 2025",
+     4050
+    ],
+    [
+     "sep. 2025",
+     3915
+    ],
+    [
+     "oct. 2025",
+     3881
+    ],
+    [
+     "nov. 2025",
+     3780
+    ],
+    [
+     "dic. 2025",
+     3797
+    ],
+    [
+     "ene. 2026",
+     3693
+    ],
+    [
+     "feb. 2026",
+     3679
+    ],
+    [
+     "mar. 2026",
+     3715
+    ],
+    [
+     "abr. 2026",
+     3614
+    ],
+    [
+     "may. 2026",
+     3719
+    ],
+    [
+     "jun. 2026",
+     3497
+    ],
+    [
+     "jul. 2026",
+     3272
+    ],
+    [
+     "ago. 2026",
+     3127
+    ],
+    [
+     "sep. 2026",
+     3184
+    ],
+    [
+     "oct. 2026",
+     3199
+    ],
+    [
+     "nov. 2026",
+     3366
+    ]
+   ],
+   "linea3d_marcas": [
+    0,
+    12,
+    19,
+    22
+   ]
+  },
+  {
+   "ov": "Enero a agosto de 2026",
+   "big": 15.3,
+   "pre": "−",
+   "suf": " %",
+   "dec": 1,
+   "desc": "bajó el promedio mensual: $3.127 en agosto",
+   "fondo": "navy"
+  },
+  {
+   "ov": "Noviembre de 2026",
+   "big": 3366,
+   "pre": "$",
+   "desc": "promedio del mes: 5,2 % más que en octubre",
+   "fondo": "marfil"
+  },
+  {
+   "ov": "26 de noviembre",
+   "big": null,
+   "frase": "La TRM llegó a [$3.630,89], el valor más alto desde mayo.",
+   "fondo": "navy"
+  }
+ ]
+}
