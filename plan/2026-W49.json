@@ -21,7 +21,7 @@
    ],
    "pregunta": "¿Cómo se movió el dólar en 2026 y dónde está hoy frente a enero?",
    "hallazgo_preliminar": "Promedio mensual de la TRM: 3.693 pesos en enero, 3.127 en agosto (−15 %) y 3.366 en noviembre (parcial, sube de nuevo).",
-   "estado_datos": "verificado (serie diaria completa)",
+   "estado_datos": "verificado (serie diaria hasta el 30 nov.)",
    "graficas": [
     {
      "escena": 1,
@@ -51,7 +51,8 @@
     "#DatosAbiertos"
    ],
    "riesgos": "Noviembre incompleto: decirlo en pantalla («hasta el 27 de noviembre»).",
-   "alternativa": "Serie 2023–2026 por años si se prefiere menos coyuntura."
+   "alternativa": "Serie 2023–2026 por años si se prefiere menos coyuntura.",
+   "cambio": "Producido como DC-013. Cifras verificadas con la serie diaria (consultas/trm_diaria.json): ene. 3.693, ago. 3.127 (−15,3 %), nov. 3.366 (+5,2 %). La escena 4 (frase) cuenta el pico del 26 nov. (3.630,89, el más alto desde mayo) en lugar de la definición de la TRM."
   },
   {
    "fecha": "2026-11-30",

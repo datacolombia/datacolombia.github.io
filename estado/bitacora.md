@@ -6,3 +6,4 @@
 | 2026-11-27 | DC-012 | Hurto a personas (v. final de prueba) | Ministerio de Defensa Nacional (4rxi-8m8d) | — | Prueba: voz = grabación del usuario, barras 3D, 23,8 s | 0 |
 | 2026-11-27 | P-001 | Hurto a personas (prueba) | Ministerio de Defensa Nacional (4rxi-8m8d) | — | Borrador en Buffer (TikTok, Instagram reel, Threads), sin publicar | 0 |
 | 2026-11-27 | P-001 | Hurto a personas, ene.–ago. | Ministerio de Defensa Nacional (4rxi-8m8d) | 23:46 (publicado ya) | Publicado en TikTok, Instagram (reel) y Threads (texto corto) a pedido del usuario | 0 |
+| 2026-11-28 | DC-013 | Tasa de cambio del dólar, ene. 2025 – nov. 2026 (serie_historica, linea3d) | Superintendencia Financiera de Colombia (32sa-8pi3) | 11:30 (modo prueba: no programado) | Producido, QA ok, 23,3 s. Escena 4: pico del 26 nov. (3.630,89, más alto desde mayo) en vez de la definición de TRM. Corregido kit linea3d (cinta cerrada) | 295 |
