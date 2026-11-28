@@ -1,0 +1,111 @@
+{
+ "id": "43an-8djn",
+ "nombre": "PROCESOS SECOP I",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 8.469,
+ "en_catalogo": false,
+ "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+ "url": "https://www.datos.gov.co/d/43an-8djn",
+ "descripcion": "Información integrada de los procesos de compra pública que se han registrado en las plataformas SECOP I y II, que han finalizado con un contrato.",
+ "dias_desde_actualizacion": 1,
+ "vistas_mes": 264,
+ "categoria": "Gastos Gubernamentales",
+ "fechas": [
+  "fecha_de_firma_del_contrato"
+ ],
+ "columnas": {
+  "nit_de_la_entidad": "Text",
+  "nombre_de_la_entidad": "Text",
+  "fecha_de_firma_del_contrato": "Calendar date",
+  "nivel_entidad": "Text",
+  "municipio_entidad": "Text",
+  "objeto_a_contratar": "Text",
+  "origen": "Text",
+  "numero_de_proceso": "Text",
+  "estado_del_proceso": "Text",
+  "tipo_de_contrato": "Text",
+  "numero_del_contrato": "Text",
+  "valor_contrato": "Number",
+  "modalidad_de_contrataci_n": "Text",
+  "url_contrato": "Text",
+  "nom_raz_social_contratista": "Text",
+  "departamento_entidad": "Text",
+  "objeto_del_proceso": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_firma_del_contrato",
+  "serie_mensual": {
+   "2024-10": 188448,
+   "2024-11": 134187,
+   "2024-12": 126171,
+   "2025-01": 367302,
+   "2025-02": 379186,
+   "2025-03": 191668,
+   "2025-04": 125318,
+   "2025-05": 114115,
+   "2025-06": 103909,
+   "2025-07": 139846,
+   "2025-08": 138660,
+   "2025-09": 177396,
+   "2025-10": 188395,
+   "2025-11": 148054,
+   "2025-12": 98562,
+   "2026-01": 882883,
+   "2026-02": 56349,
+   "2026-03": 33107,
+   "2026-04": 31458,
+   "2026-05": 27893,
+   "2026-06": 36860,
+   "2026-07": 162087,
+   "2026-08": 108454,
+   "2026-09": 109513,
+   "2026-10": 98853,
+   "2026-11": 59483
+  },
+  "variacion_interanual_3m": -37.2,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2026-01",
+   "z": 4.24
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -59.8,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "departamento_entidad",
+  "top_12_meses": [
+   [
+    "Distrito Capital de Bogotá",
+    405829
+   ],
+   [
+    "Valle del Cauca",
+    166249
+   ],
+   [
+    "Antioquia",
+    162929
+   ],
+   [
+    "Cundinamarca",
+    94464
+   ],
+   [
+    "Santander",
+    89531
+   ],
+   [
+    "Boyacá",
+    61080
+   ],
+   [
+    "Tolima",
+    55171
+   ],
+   [
+    "Atlántico",
+    54802
+   ]
+  ],
+  "filas_total": 23112152
+ },
+ "extraido": "2026-11-28T03:26:23.256479+00:00"
+}

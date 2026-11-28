@@ -1,0 +1,92 @@
+{
+ "id": "mfmm-jqmq",
+ "nombre": "SECOP II - Ejecución Contratos",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 8.451,
+ "en_catalogo": false,
+ "busqueda": "SECOP II Contratos Electrónicos",
+ "url": "https://www.datos.gov.co/d/mfmm-jqmq",
+ "descripcion": "Informacion relacionada con la ejecucion de los contratos firmados en el SECOP II, en términos de avance estimado y real",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 801,
+ "categoria": "Estadísticas Nacionales",
+ "fechas": [
+  "fechacreacion",
+  "fechadeentregaesperada",
+  "fechadeentregareal"
+ ],
+ "columnas": {
+  "identificadorcontrato": "Text",
+  "estado_del_contrato": "Text",
+  "cantidad_planeada": "Number",
+  "cantidadporrecibir": "Number",
+  "porcentajedeavanceesperado": "Number",
+  "referencia_de_articulos": "Text",
+  "nombreplan": "Text",
+  "unidad": "Text",
+  "tipoejecucion": "Text",
+  "fechacreacion": "Calendar date",
+  "cantidad_adjudicada": "Number",
+  "cantidadrecibida": "Text",
+  "fechadeentregaesperada": "Calendar date",
+  "descripci_n": "Text",
+  "porcentaje_de_avance_real": "Number",
+  "fechadeentregareal": "Calendar date"
+ },
+ "perfil": {
+  "columna_fecha": "fechacreacion",
+  "serie_mensual": {
+   "2024-10": 51997,
+   "2024-11": 54023,
+   "2024-12": 91139,
+   "2025-01": 46422,
+   "2025-02": 80526,
+   "2025-03": 112061,
+   "2025-04": 66340,
+   "2025-05": 71595,
+   "2025-06": 48047,
+   "2025-07": 53039,
+   "2025-08": 58655,
+   "2025-09": 71722,
+   "2025-10": 58600,
+   "2025-11": 47977,
+   "2025-12": 75078,
+   "2026-01": 57807,
+   "2026-02": 126725,
+   "2026-03": 73536,
+   "2026-04": 54420,
+   "2026-05": 77727,
+   "2026-06": 53268,
+   "2026-07": 59885,
+   "2026-08": 58256,
+   "2026-09": 64403,
+   "2026-10": 48542,
+   "2026-11": 29396
+  },
+  "variacion_interanual_3m": -9.4,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2026-02",
+   "z": 3.11
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -38.7,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "tipoejecucion",
+  "top_12_meses": [
+   [
+    "Porcentaje",
+    581500
+   ],
+   [
+    "Recepción de artículos",
+    201138
+   ],
+   [
+    "No Definido",
+    224
+   ]
+  ],
+  "filas_total": 7735306
+ },
+ "extraido": "2026-11-28T03:26:23.256479+00:00"
+}

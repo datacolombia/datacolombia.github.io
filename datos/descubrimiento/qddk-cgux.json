@@ -1,0 +1,149 @@
+{
+ "id": "qddk-cgux",
+ "nombre": "SECOP I - Procesos de Compra Pública Historico",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 8.8575,
+ "en_catalogo": false,
+ "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+ "url": "https://www.datos.gov.co/d/qddk-cgux",
+ "descripcion": "Procesos de Compra pública registrados en el SECOP I hasta el 31de diciembre de 2017, contiene la información del proceso, fase de selección y la adjudicación",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 1542,
+ "categoria": "Estadísticas Nacionales",
+ "fechas": [
+  "fecha_ini_ejec_contrato",
+  "fecha_fin_ejec_contrato",
+  "fecha_de_cargue_en_el_secop",
+  "ultima_actualizacion",
+  "fecha_de_firma_del_contrato",
+  "fecha_liquidacion"
+ ],
+ "columnas": {
+  "nom_razon_social_contratista": "Text",
+  "orden_entidad": "Text",
+  "calificacion_definitiva": "Text",
+  "sector_pliegos_tipo": "Text",
+  "proponentes_seleccionados": "Text",
+  "numero_de_contrato": "Text",
+  "nombre_del_represen_legal": "Text",
+  "identific_representante_legal": "Text",
+  "c_digo_de_la_entidad": "Number",
+  "compromiso_presupuestal": "Text",
+  "id_clase": "Text",
+  "id_modalidad": "Number",
+  "posicion_rubro": "Text",
+  "fecha_ini_ejec_contrato": "Calendar date",
+  "es_postconflicto": "Number",
+  "fecha_fin_ejec_contrato": "Calendar date",
+  "rango_de_ejec_del_contrato": "Text",
+  "es_mipyme": "Text",
+  "moneda": "Text",
+  "numero_de_constancia": "Text",
+  "sexo_replegal": "Text",
+  "marcacion_adiciones": "Number",
+  "valor_contrato_con_adiciones": "Number",
+  "id_familia": "Text",
+  "fecha_de_cargue_en_el_secop": "Calendar date",
+  "codigo_bpin": "Text",
+  "valor_total_de_adiciones": "Number",
+  "nit_de_la_entidad": "Text",
+  "id_sub_unidad_ejecutora": "Text",
+  "tipo_identifi_del_contratista": "Text",
+  "uid": "Text",
+  "incluyebienesdecreto248": "Text",
+  "id_regimen_de_contratacion": "Number",
+  "tama_o_mipyme": "Text",
+  "numero_de_proceso": "Text",
+  "tipo_doc_representante_legal": "Text",
+  "cuantia_proceso": "Number",
+  "departamento_entidad": "Text",
+  "cuantia_contrato": "Number",
+  "id_objeto_a_contratar": "Number",
+  "municipio_entidad": "Text",
+  "nombre_familia": "Text",
+  "detalle_del_objeto_a_contratar": "Text",
+  "pliegos_tipo": "Text",
+  "nivel_entidad": "Text",
+  "cumpledecreto248": "Text",
+  "tiempo_adiciones_en_meses": "Number",
+  "cumple_sentencia_t302": "Text",
+  "tipo_de_contrato": "Text",
+  "ultima_actualizacion": "Calendar date",
+  "tiempo_adiciones_en_dias": "Number",
+  "fecha_de_firma_del_contrato": "Calendar date",
+  "municipios_ejecucion": "Text",
+  "objeto_del_contrato_a_la": "Text",
+  "nombre_sub_unidad_ejecutora": "Text",
+  "causal_de_otras_formas_de": "Text",
+  "fecha_liquidacion": "Calendar date",
+  "nombre_rubro": "Text",
+  "nombre_clase": "Text",
+  "valor_rubro": "Number",
+  "identificacion_del_contratista": "Text",
+  "nombre_grupo": "Text",
+  "anno_firma_contrato": "Text",
+  "id_grupo": "Text",
+  "dpto_y_muni_contratista": "Text",
+  "plazo_de_ejec_del_contrato": "Number",
+  "anno_cargue_secop": "Number",
+  "modalidad_de_contratacion": "Text",
+  "ruta_proceso_en_secop_i": "URL",
+  "nombre_regimen_de_contratacion": "Text",
+  "objeto_a_contratar": "Text",
+  "municipio_de_obtencion": "Text",
+  "municipio_de_entrega": "Text",
+  "nombre_entidad": "Text",
+  "estado_del_proceso": "Text",
+  "pilar_acuerdo_paz": "Text",
+  "id_adjudicacion": "Text",
+  "punto_acuerdo_paz": "Text",
+  "destino_gasto": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_firma_del_contrato",
+  "serie_mensual": {
+   "2024-12": 1,
+   "2025-03": 1,
+   "2025-04": 1,
+   "2025-11": 1,
+   "2026-10": 1
+  },
+  "categoria": "departamento_entidad",
+  "top_12_meses": [
+   [
+    "Bogotá D.C.",
+    43
+   ],
+   [
+    "Antioquia",
+    9
+   ],
+   [
+    "Sucre",
+    6
+   ],
+   [
+    "Valle del Cauca",
+    4
+   ],
+   [
+    "Tolima",
+    3
+   ],
+   [
+    "Nariño",
+    2
+   ],
+   [
+    "Córdoba",
+    2
+   ],
+   [
+    "La Guajira",
+    2
+   ]
+  ],
+  "filas_total": 6122550
+ },
+ "extraido": "2026-11-28T03:26:23.256479+00:00"
+}

@@ -1,0 +1,163 @@
+{
+ "id": "tpgh-j4di",
+ "nombre": "SENA Consulta Contratos",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 9.2985,
+ "en_catalogo": false,
+ "busqueda": "SECOP II Contratos Electrónicos",
+ "url": "https://www.datos.gov.co/d/tpgh-j4di",
+ "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 900,
+ "categoria": "Gastos Gubernamentales",
+ "fechas": [
+  "fecha_fin_liquidacion",
+  "fecha_inicio_liquidacion",
+  "fecha_de_inicio_del_contrato",
+  "fecha_de_fin_del_contrato",
+  "ultima_actualizacion",
+  "fecha_de_firma"
+ ],
+ "columnas": {
+  "obligaci_n_ambiental": "Text",
+  "reversion": "Text",
+  "entidad_centralizada": "Text",
+  "valor_pendiente_de_pago": "Number",
+  "recursos_propios_alcald_as_gobernaciones_y_resguardos_ind_genas_": "Number",
+  "sistema_general_de_participaciones": "Number",
+  "fecha_fin_liquidacion": "Calendar date",
+  "es_grupo": "Text",
+  "pilares_del_acuerdo": "Text",
+  "puntos_del_acuerdo": "Text",
+  "recursos_propios": "Number",
+  "ciudad": "Text",
+  "justificacion_modalidad_de": "Text",
+  "descripcion_del_proceso": "Text",
+  "urlproceso": "URL",
+  "tipo_de_contrato": "Text",
+  "obligaciones_postconsumo": "Text",
+  "modalidad_de_contratacion": "Text",
+  "condiciones_de_entrega": "Text",
+  "tipodocproveedor": "Text",
+  "liquidaci_n": "Text",
+  "saldo_cdp": "Number",
+  "habilita_pago_adelantado": "Text",
+  "fecha_inicio_liquidacion": "Calendar date",
+  "es_pyme": "Text",
+  "saldo_vigencia": "Number",
+  "valor_pagado": "Number",
+  "rama": "Text",
+  "sector": "Text",
+  "orden": "Text",
+  "valor_amortizado": "Number",
+  "nombre_entidad": "Text",
+  "valor_pendiente_de": "Number",
+  "nacionalidad_representante_legal": "Text",
+  "identificaci_n_representante_legal": "Text",
+  "tipo_de_identificaci_n_representante_legal": "Text",
+  "espostconflicto": "Text",
+  "valor_de_pago_adelantado": "Number",
+  "fecha_de_inicio_del_contrato": "Calendar date",
+  "proceso_de_compra": "Text",
+  "localizaci_n": "Text",
+  "departamento": "Text",
+  "codigo_entidad": "Number",
+  "recursos_de_credito": "Number",
+  "valor_pendiente_de_ejecucion": "Number",
+  "presupuesto_general_de_la_nacion_pgn": "Number",
+  "valor_del_contrato": "Number",
+  "sistema_general_de_regal_as": "Number",
+  "g_nero_representante_legal": "Text",
+  "destino_gasto": "Text",
+  "nombre_representante_legal": "Text",
+  "dias_adicionados": "Number",
+  "origen_de_los_recursos": "Text",
+  "proveedor_adjudicado": "Text",
+  "documento_proveedor": "Text",
+  "fecha_de_fin_del_contrato": "Calendar date",
+  "nit_entidad": "Number",
+  "valor_facturado": "Number",
+  "ultima_actualizacion": "Calendar date",
+  "fecha_de_firma": "Calendar date",
+  "codigo_de_categoria_principal": "Text",
+  "estado_contrato": "Text",
+  "referencia_del_contrato": "Text",
+  "id_contrato": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_firma",
+  "serie_mensual": {
+   "2024-10": 1870,
+   "2024-11": 1496,
+   "2024-12": 903,
+   "2025-01": 9699,
+   "2025-02": 18938,
+   "2025-03": 3178,
+   "2025-04": 1802,
+   "2025-05": 1844,
+   "2025-06": 1568,
+   "2025-07": 2017,
+   "2025-08": 1738,
+   "2025-09": 1684,
+   "2025-10": 2245,
+   "2025-11": 1899,
+   "2025-12": 1194,
+   "2026-01": 35695,
+   "2026-02": 45,
+   "2026-03": 222,
+   "2026-04": 514,
+   "2026-05": 697,
+   "2026-06": 737,
+   "2026-07": 1534,
+   "2026-08": 1384,
+   "2026-09": 1778,
+   "2026-10": 1500,
+   "2026-11": 1091
+  },
+  "variacion_interanual_3m": -17.7,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2026-01",
+   "z": 4.24
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -42.5,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "departamento",
+  "top_12_meses": [
+   [
+    "Distrito Capital de Bogotá",
+    8109
+   ],
+   [
+    "Antioquia",
+    5462
+   ],
+   [
+    "Valle del Cauca",
+    3545
+   ],
+   [
+    "Atlántico",
+    3067
+   ],
+   [
+    "Santander",
+    2593
+   ],
+   [
+    "Huila",
+    1671
+   ],
+   [
+    "Boyacá",
+    1576
+   ],
+   [
+    "Cauca",
+    1540
+   ]
+  ],
+  "filas_total": 299715
+ },
+ "extraido": "2026-11-28T03:26:23.256479+00:00"
+}

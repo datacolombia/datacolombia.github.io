@@ -1,0 +1,108 @@
+{
+ "id": "wi7w-2nvm",
+ "nombre": "SECOPII - Ofertas Por Proceso 2025_2026",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 8.7375,
+ "en_catalogo": false,
+ "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+ "url": "https://www.datos.gov.co/d/wi7w-2nvm",
+ "descripcion": "Registro de las Ofertas cargadas en el sistema, por cada proceso de compra publica, desde el 01 de enero 2025 al 31 de diciembre de 2026",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 1270,
+ "categoria": "Estadísticas Nacionales",
+ "fechas": [
+  "fecha_de_registro"
+ ],
+ "columnas": {
+  "nit_del_proveedor": "Text",
+  "entidad_compradora": "Text",
+  "modalidad": "Text",
+  "id_del_proceso_de_compra": "Text",
+  "c_digo_entidad": "Text",
+  "descripcion_del_procedimiento": "Text",
+  "c_digo_proveedor": "Text",
+  "referencia_de_la_oferta": "Text",
+  "moneda": "Text",
+  "invitacion_directa": "Text",
+  "referencia_del_proceso": "Text",
+  "nit_entidad_compradora": "Number",
+  "identificador_de_la_oferta": "Text",
+  "valor_de_la_oferta": "Number",
+  "nombre_proveedor": "Text",
+  "fecha_de_registro": "Calendar date"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_registro",
+  "serie_mensual": {
+   "2024-12": 71995,
+   "2025-01": 85052,
+   "2025-02": 508206,
+   "2025-03": 1233804,
+   "2025-04": 946992,
+   "2025-05": 1769593,
+   "2025-06": 1707928,
+   "2025-07": 1922607,
+   "2025-08": 1881386,
+   "2025-09": 2833510,
+   "2025-10": 2729548,
+   "2025-11": 2866764,
+   "2025-12": 1169210,
+   "2026-01": 141509,
+   "2026-02": 325379,
+   "2026-03": 1431360,
+   "2026-04": 2766677,
+   "2026-05": 1587741,
+   "2026-06": 1888822,
+   "2026-07": 1438702,
+   "2026-08": 1280908,
+   "2026-09": 2790505,
+   "2026-10": 1111249,
+   "2026-11": 159365
+  },
+  "variacion_interanual_3m": -30.4,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2025-11",
+   "z": 1.55
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -94.4,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "modalidad",
+  "top_12_meses": [
+   [
+    "Mínima cuantía",
+    4646466
+   ],
+   [
+    "Selección abreviada subasta inversa",
+    3430300
+   ],
+   [
+    "Concurso de méritos abierto",
+    3172135
+   ],
+   [
+    "Licitación pública Obra Publica",
+    2202687
+   ],
+   [
+    "Selección Abreviada de Menor Cuantía",
+    1517873
+   ],
+   [
+    "Contratación régimen especial (con ofertas)",
+    1134279
+   ],
+   [
+    "Licitación pública",
+    545477
+   ],
+   [
+    "Contratación Directa (con ofertas)",
+    126332
+   ]
+  ],
+  "filas_total": 34648812
+ },
+ "extraido": "2026-11-28T03:26:23.256479+00:00"
+}

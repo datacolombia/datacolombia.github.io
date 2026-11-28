@@ -1,0 +1,90 @@
+{
+ "id": "dt47-pxvn",
+ "nombre": "Vista SECOP Integrado - Municipio de Aguazul",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 8.866499999999998,
+ "en_catalogo": false,
+ "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+ "url": "https://www.datos.gov.co/d/dt47-pxvn",
+ "descripcion": "Información de los contratos electrónicos del SECOP I  y II del municipio de Aguazul Casanare",
+ "dias_desde_actualizacion": 1,
+ "vistas_mes": 144,
+ "categoria": "Gastos Gubernamentales",
+ "fechas": [
+  "fecha_de_firma_del_contrato",
+  "fecha_inicio_ejecuci_n",
+  "fecha_fin_ejecuci_n"
+ ],
+ "columnas": {
+  "nivel_entidad": "Text",
+  "nit_de_la_entidad": "Text",
+  "fecha_de_firma_del_contrato": "Calendar date",
+  "nom_raz_social_contratista": "Text",
+  "tipo_documento_proveedor": "Text",
+  "modalidad_de_contrataci_n": "Text",
+  "origen": "Text",
+  "numero_de_proceso": "Text",
+  "departamento_entidad": "Text",
+  "fecha_inicio_ejecuci_n": "Calendar date",
+  "codigo_entidad_en_secop": "Text",
+  "numero_del_contrato": "Text",
+  "nombre_de_la_entidad": "Text",
+  "url_contrato": "Text",
+  "estado_del_proceso": "Text",
+  "documento_proveedor": "Text",
+  "tipo_de_contrato": "Text",
+  "objeto_a_contratar": "Text",
+  "objeto_del_proceso": "Text",
+  "valor_contrato": "Number",
+  "fecha_fin_ejecuci_n": "Calendar date",
+  "municipio_entidad": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_firma_del_contrato",
+  "serie_mensual": {
+   "2024-10": 295,
+   "2024-11": 116,
+   "2024-12": 117,
+   "2025-01": 338,
+   "2025-02": 349,
+   "2025-03": 67,
+   "2025-04": 48,
+   "2025-05": 139,
+   "2025-06": 239,
+   "2025-07": 271,
+   "2025-08": 118,
+   "2025-09": 244,
+   "2025-10": 166,
+   "2025-11": 118,
+   "2025-12": 59,
+   "2026-01": 736,
+   "2026-02": 6,
+   "2026-03": 13,
+   "2026-04": 11,
+   "2026-05": 13,
+   "2026-06": 16,
+   "2026-07": 174,
+   "2026-08": 79,
+   "2026-09": 95,
+   "2026-10": 56,
+   "2026-11": 40
+  },
+  "variacion_interanual_3m": -56.4,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2026-01",
+   "z": 3.71
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -66.1,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "departamento_entidad",
+  "top_12_meses": [
+   [
+    "Casanare",
+    1318
+   ]
+  ],
+  "filas_total": 5210
+ },
+ "extraido": "2026-11-28T03:26:23.256479+00:00"
+}

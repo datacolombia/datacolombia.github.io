@@ -1,0 +1,50 @@
+{
+ "id": "sfvw-e3km",
+ "nombre": "secop integrado",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 8.631,
+ "en_catalogo": false,
+ "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+ "url": "https://www.datos.gov.co/d/sfvw-e3km",
+ "descripcion": "Información integrada de los procesos de compra pública que se han registrado en las plataformas SECOP I y II, que han finalizado con un contrato.",
+ "dias_desde_actualizacion": 1,
+ "vistas_mes": 336,
+ "categoria": "Gastos Gubernamentales",
+ "fechas": [
+  "fecha_de_firma_del_contrato"
+ ],
+ "columnas": {
+  "fecha_de_firma_del_contrato": "Calendar date",
+  "nivel_entidad": "Text",
+  "departamento_entidad": "Text",
+  "origen": "Text",
+  "modalidad_de_contrataci_n": "Text",
+  "objeto_a_contratar": "Text",
+  "numero_de_proceso": "Text",
+  "valor_contrato": "Number",
+  "numero_del_contrato": "Text",
+  "estado_del_proceso": "Text",
+  "objeto_del_proceso": "Text",
+  "municipio_entidad": "Text",
+  "nom_raz_social_contratista": "Text",
+  "url_contrato": "Text",
+  "tipo_de_contrato": "Text",
+  "nit_de_la_entidad": "Text",
+  "nombre_de_la_entidad": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_firma_del_contrato",
+  "serie_mensual": {
+   "2026-01": 1
+  },
+  "categoria": "departamento_entidad",
+  "top_12_meses": [
+   [
+    "Huila",
+    1
+   ]
+  ],
+  "filas_total": 5
+ },
+ "extraido": "2026-11-28T03:26:23.256479+00:00"
+}

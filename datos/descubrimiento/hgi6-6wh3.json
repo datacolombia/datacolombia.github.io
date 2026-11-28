@@ -1,0 +1,103 @@
+{
+ "id": "hgi6-6wh3",
+ "nombre": "Proponentes por Proceso SECOP II",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 8.7015,
+ "en_catalogo": false,
+ "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+ "url": "https://www.datos.gov.co/d/hgi6-6wh3",
+ "descripcion": "Contiene información sobre los proveedores que presentan propuestas en los procesos de contratación pública gestionados a través de la plataforma SECOP II.",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 1199,
+ "categoria": "Estadísticas Nacionales",
+ "fechas": [
+  "fecha_publicaci_n"
+ ],
+ "columnas": {
+  "codigo_proveedor": "Number",
+  "id_procedimiento": "Text",
+  "entidad_compradora": "Text",
+  "nit_entidad": "Number",
+  "codigo_entidad": "Number",
+  "nombre_procedimiento": "Text",
+  "proveedor": "Text",
+  "nit_proveedor": "Text",
+  "fecha_publicaci_n": "Calendar date"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_publicaci_n",
+  "serie_mensual": {
+   "2024-10": 32127,
+   "2024-11": 32889,
+   "2024-12": 21931,
+   "2025-01": 10606,
+   "2025-02": 24452,
+   "2025-03": 34420,
+   "2025-04": 33015,
+   "2025-05": 38820,
+   "2025-06": 32063,
+   "2025-07": 39600,
+   "2025-08": 32749,
+   "2025-09": 33637,
+   "2025-10": 39312,
+   "2025-11": 33418,
+   "2025-12": 21852,
+   "2026-01": 12985,
+   "2026-02": 29641,
+   "2026-03": 39521,
+   "2026-04": 37671,
+   "2026-05": 35260,
+   "2026-06": 34654,
+   "2026-07": 34528,
+   "2026-08": 27235,
+   "2026-09": 32167,
+   "2026-10": 32769,
+   "2026-11": 21456
+  },
+  "variacion_interanual_3m": -12.8,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2025-07",
+   "z": 1.15
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -35.8,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "entidad_compradora",
+  "top_12_meses": [
+   [
+    "INVIAS",
+    6832
+   ],
+   [
+    "AEROCIVIL",
+    5933
+   ],
+   [
+    "MUNICIPIO DE MANIZALES",
+    4100
+   ],
+   [
+    "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+    3928
+   ],
+   [
+    "INSTITUTO DE CAMINOS Y CONSTRUCCIONES DE CUNDINAMARCA - ICCU",
+    3274
+   ],
+   [
+    "AGENCIA LOGISTICA DE LAS FUERZAS MILITARES",
+    2487
+   ],
+   [
+    "INSTITUTO NACIONAL DE MEDICINA LEGAL Y CIENCIAS FORENSES",
+    2388
+   ],
+   [
+    "FONDO ROTATORIO DE LA REGISTRADURIA",
+    2234
+   ]
+  ],
+  "filas_total": 2390248
+ },
+ "extraido": "2026-11-28T03:26:23.256479+00:00"
+}

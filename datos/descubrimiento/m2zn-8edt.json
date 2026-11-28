@@ -1,0 +1,84 @@
+{
+ "id": "m2zn-8edt",
+ "nombre": "Contratos del Instituto para el Desarrollo de Antioquia IDEA registrados en SECOP",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 8.634,
+ "en_catalogo": false,
+ "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+ "url": "https://www.datos.gov.co/d/m2zn-8edt",
+ "descripcion": "Este filtro de datos contiene los contratos del Instituto para el Desarrollo de Antioquia IDEA  que han sido registrados en SECOPI y SECOPII. Los datos están agrupados en SECOP II y SECOP I y  ordenados ascendentemente por la fecha de firma del contrato dentro de cada uno de esos grupos",
+ "dias_desde_actualizacion": 1,
+ "vistas_mes": 337,
+ "categoria": "Gastos Gubernamentales",
+ "fechas": [
+  "fecha_de_firma_del_contrato"
+ ],
+ "columnas": {
+  "objeto_a_contratar": "Text",
+  "nombre_de_la_entidad": "Text",
+  "tipo_de_contrato": "Text",
+  "origen": "Text",
+  "nom_raz_social_contratista": "Text",
+  "numero_de_proceso": "Text",
+  "url_contrato": "Text",
+  "objeto_del_proceso": "Text",
+  "departamento_entidad": "Text",
+  "nit_de_la_entidad": "Text",
+  "municipio_entidad": "Text",
+  "modalidad_de_contrataci_n": "Text",
+  "documento_proveedor": "Text",
+  "valor_contrato": "Number",
+  "estado_del_proceso": "Text",
+  "nivel_entidad": "Text",
+  "numero_del_contrato": "Text",
+  "fecha_de_firma_del_contrato": "Calendar date"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_firma_del_contrato",
+  "serie_mensual": {
+   "2024-10": 115,
+   "2024-11": 64,
+   "2024-12": 81,
+   "2025-01": 118,
+   "2025-02": 37,
+   "2025-03": 50,
+   "2025-04": 33,
+   "2025-05": 46,
+   "2025-06": 74,
+   "2025-07": 26,
+   "2025-08": 62,
+   "2025-09": 25,
+   "2025-10": 114,
+   "2025-11": 150,
+   "2025-12": 15,
+   "2026-01": 173,
+   "2026-02": 3,
+   "2026-03": 2,
+   "2026-04": 6,
+   "2026-05": 2,
+   "2026-06": 12,
+   "2026-07": 73,
+   "2026-08": 29,
+   "2026-09": 28,
+   "2026-10": 36,
+   "2026-11": 21
+  },
+  "variacion_interanual_3m": -53.7,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2026-01",
+   "z": 2.54
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -86.0,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "departamento_entidad",
+  "top_12_meses": [
+   [
+    "Antioquia",
+    401
+   ]
+  ],
+  "filas_total": 10953
+ },
+ "extraido": "2026-11-28T03:26:23.256479+00:00"
+}

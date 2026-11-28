@@ -1,0 +1,86 @@
+{
+ "id": "4n4q-k399",
+ "nombre": "Multas y Sanciones SECOP I",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 12.7755,
+ "en_catalogo": false,
+ "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+ "url": "https://www.datos.gov.co/d/4n4q-k399",
+ "descripcion": "Registro de las Multas y Sanciones generadas en la plataforma SECOP I",
+ "dias_desde_actualizacion": 2,
+ "vistas_mes": 1575,
+ "categoria": "Estadísticas Nacionales",
+ "fechas": [
+  "fecha_de_cargue",
+  "fecha_de_publicacion",
+  "fecha_de_firmeza"
+ ],
+ "columnas": {
+  "nombre_entidad": "Text",
+  "documento_contratista": "Text",
+  "nit_entidad": "Text",
+  "ruta_de_proceso": "Text",
+  "orden": "Text",
+  "fecha_de_cargue": "Calendar date",
+  "fecha_de_publicacion": "Calendar date",
+  "municipio": "Text",
+  "numero_de_resolucion": "Text",
+  "nivel": "Text",
+  "nombre_contratista": "Text",
+  "numero_de_contrato": "Text",
+  "fecha_de_firmeza": "Calendar date",
+  "valor_sancion": "Number"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_publicacion",
+  "serie_mensual": {
+   "2024-10": 3,
+   "2024-11": 2,
+   "2024-12": 3,
+   "2025-01": 15,
+   "2025-03": 3,
+   "2025-04": 1,
+   "2025-05": 2,
+   "2025-06": 3,
+   "2025-08": 3,
+   "2025-09": 1,
+   "2025-10": 2,
+   "2025-11": 2,
+   "2025-12": 2,
+   "2026-02": 1,
+   "2026-07": 3,
+   "2026-08": 6,
+   "2026-09": 3,
+   "2026-11": 1
+  },
+  "variacion_interanual_3m": 200.0,
+  "periodo_variacion": "2026-07…2026-09 vs 2025-07…2025-09",
+  "mes_atipico": {
+   "mes": "2025-01",
+   "z": 3.73
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -50.0,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "municipio",
+  "top_12_meses": [
+   [
+    "Bogotá D.C.",
+    12
+   ],
+   [
+    "Rondón",
+    2
+   ],
+   [
+    "Natagaima",
+    1
+   ],
+   [
+    "Aguadas",
+    1
+   ]
+  ],
+  "filas_total": 1718
+ },
+ "extraido": "2026-11-28T03:26:23.256479+00:00"
+}

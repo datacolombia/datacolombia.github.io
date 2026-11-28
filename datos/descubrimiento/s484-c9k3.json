@@ -1,0 +1,124 @@
+{
+ "id": "s484-c9k3",
+ "nombre": "SECOP - Convenios Interadministrativos",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 8.9895,
+ "en_catalogo": false,
+ "busqueda": "SECOP II Contratos Electrónicos",
+ "url": "https://www.datos.gov.co/d/s484-c9k3",
+ "descripcion": "Publicación de los contratos, que corresponden a Convenios Interadministrativos en las dos plataformas SECOPI y SECOPII desde el 01 de enero de 2019",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 1904,
+ "categoria": "Estadísticas Nacionales",
+ "fechas": [
+  "fecha_cargue",
+  "fecha_firma",
+  "fecha_inicio_del_contrato",
+  "fecha_fin_del_contrato"
+ ],
+ "columnas": {
+  "origen_de_los_recursos": "Text",
+  "id_contrato": "Text",
+  "anno_cargue": "Number",
+  "tipo_contratista": "Text",
+  "valor_con_adiciones": "Number",
+  "fuente": "Text",
+  "id_entidad": "Number",
+  "nombre_entidad": "Text",
+  "tipo_de_contrato": "Text",
+  "fecha_cargue": "Calendar date",
+  "identificacion_contratista": "Text",
+  "numero_de_contrato": "Text",
+  "id_proceso": "Text",
+  "anno_firma": "Number",
+  "link": "URL",
+  "modalidad_contratacion": "Text",
+  "objeto_contractual": "Text",
+  "fecha_firma": "Calendar date",
+  "justificacion_modalidad": "Text",
+  "municipio": "Text",
+  "estado_contrato": "Text",
+  "orden": "Text",
+  "unspsc_id_clase": "Text",
+  "departamento": "Text",
+  "fecha_inicio_del_contrato": "Calendar date",
+  "contratista": "Text",
+  "fecha_fin_del_contrato": "Calendar date"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_firma",
+  "serie_mensual": {
+   "2024-10": 3278,
+   "2024-11": 3536,
+   "2024-12": 4253,
+   "2025-01": 2057,
+   "2025-02": 2082,
+   "2025-03": 2503,
+   "2025-04": 2437,
+   "2025-05": 2176,
+   "2025-06": 2316,
+   "2025-07": 2879,
+   "2025-08": 2194,
+   "2025-09": 2615,
+   "2025-10": 4188,
+   "2025-11": 6335,
+   "2025-12": 988,
+   "2026-01": 4045,
+   "2026-02": 426,
+   "2026-03": 434,
+   "2026-04": 535,
+   "2026-05": 319,
+   "2026-06": 884,
+   "2026-07": 2064,
+   "2026-08": 2186,
+   "2026-09": 2084,
+   "2026-10": 1952,
+   "2026-11": 1579
+  },
+  "variacion_interanual_3m": -30.8,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2025-11",
+   "z": 2.88
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -75.1,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "departamento",
+  "top_12_meses": [
+   [
+    "Antioquia",
+    4884
+   ],
+   [
+    "Distrito Capital de Bogotá",
+    1851
+   ],
+   [
+    "Huila",
+    1419
+   ],
+   [
+    "Guaviare",
+    1287
+   ],
+   [
+    "Valle del Cauca",
+    1182
+   ],
+   [
+    "Nariño",
+    1020
+   ],
+   [
+    "Caldas",
+    659
+   ],
+   [
+    "Santander",
+    647
+   ]
+  ],
+  "filas_total": 90975
+ },
+ "extraido": "2026-11-28T03:26:23.256479+00:00"
+}
