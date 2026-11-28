@@ -1,5 +1,5 @@
 {
- "estado": "borrador",
+ "estado": "programado",
  "borradores": {
   "threads": {
    "id": "6b0a5b1723fb5b77001c6fe4",
@@ -17,5 +17,20 @@
    "canal": "coidata"
   }
  },
- "video_url": "https://diegopenia.github.io/datacolombia-pipeline/videos/P-001.mp4"
+ "video_url": "https://diegopenia.github.io/datacolombia-pipeline/videos/P-001.mp4",
+ "buffer": {
+  "threads": {
+   "error": "Invalid post: Threads posts cannot exceed 500 characters."
+  },
+  "tiktok": {
+   "id": "6b0a5caf41454797eaeee7d1",
+   "dueAt": "2026-11-28T04:46:39.424Z",
+   "canal": "datacol"
+  },
+  "instagram": {
+   "id": "6b0a5cb9eada83daa6c66746",
+   "dueAt": "2026-11-28T04:46:49.817Z",
+   "canal": "coidata"
+  }
+ }
 }
