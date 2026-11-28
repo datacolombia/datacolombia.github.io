@@ -1,6 +1,26 @@
 {
- "descargado": "2026-11-28T10:59-05:00",
+ "descargado": "2026-11-28T18:56-05:00",
  "publicaciones": [
+  {
+   "id": "6b0b42f464285fb337394b5b",
+   "channelService": "tiktok",
+   "sentAt": "2026-11-28T23:41:44.189Z",
+   "dueAt": "2026-11-28T23:40:00.000Z",
+   "text": "Entre enero y septiembre de 2026 se registraron 75.679 denuncias por delitos informáticos en Colombia, 41 % más que en el mismo periodo de 2025 (53.619). El hurto por medios informáticos reúne el 58 % de los casos y las transferencias no consentidas de activos pasaron de 2.273 a 4.982, más del doble. Bogotá concentra uno de cada tres casos. Las cifras son denuncias registradas según la fecha del hecho, no el total de víctimas; octubre se excluye porque aún puede crecer.\nSíguenos para entender Colombia con datos.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 28 nov. 2026.\n#DataColombia #DelitosInformáticos #DatosAbiertos",
+   "externalLink": "https://tiktok.com/@datacol/video/7713370654568942854",
+   "metricsUpdatedAt": "2026-11-28T21:09:08.585Z",
+   "m": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "codigo": null
+  },
   {
    "id": "6b0ac1939665bd30feab2ce2",
    "channelService": "instagram",
