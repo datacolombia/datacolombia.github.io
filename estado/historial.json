@@ -17,20 +17,6 @@
    "publicado": true
   },
   {
-   "codigo": "DC-002",
-   "fecha": "2026-11-02",
-   "tema": "Hurto a personas por día de la semana",
-   "datasets": [
-    "4rxi-8m8d"
-   ],
-   "enfoque": "dia_semana",
-   "territorio": "Colombia",
-   "periodo": "2010–sep. 2026",
-   "hallazgo": "desde 2023 el sábado supera al viernes",
-   "tecnica": "carrera horizontal",
-   "publicado": true
-  },
-  {
    "codigo": "DC-003",
    "fecha": "2026-10-31",
    "tema": "Homicidios por departamento",
@@ -119,6 +105,20 @@
    "publicado": true
   },
   {
+   "codigo": "DC-002",
+   "fecha": "2026-11-02",
+   "tema": "Hurto a personas por día de la semana",
+   "datasets": [
+    "4rxi-8m8d"
+   ],
+   "enfoque": "dia_semana",
+   "territorio": "Colombia",
+   "periodo": "2010–sep. 2026",
+   "hallazgo": "desde 2023 el sábado supera al viernes",
+   "tecnica": "carrera horizontal",
+   "publicado": true
+  },
+  {
    "codigo": "DC-009",
    "fecha": "2026-11-02",
    "tema": "Hurto a personas en Cúcuta (verificación)",
@@ -196,6 +196,44 @@
     "instagram": "https://www.instagram.com/reel/DgRbnaeKW_D/",
     "threads": "https://www.threads.com/@coidata/post/DgRbwJpMZ2g"
    }
+  },
+  {
+   "codigo": "DC-013",
+   "fecha": "2026-11-28",
+   "tema": "Tasa de cambio del dólar",
+   "datasets": [
+    "32sa-8pi3"
+   ],
+   "enfoque": "serie_historica",
+   "territorio": "Colombia",
+   "periodo": "Ene. 2025 a nov. 2026",
+   "hallazgo": "−15,3 % de enero a agosto; en noviembre sube 5,2 %",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "linea3d",
+     "contenido": "Línea de tiempo 3D: TRM promedio mensual, ene. 2025 – nov. 2026"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "−15,3 % de enero a agosto de 2026"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "3.366 pesos en noviembre: sube 5,2 % frente a octubre"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "26 de noviembre: TRM de 3.630,89, la más alta desde mayo"
+    }
+   ],
+   "publicado": null,
+   "estado": "producido",
+   "sensible": false
   }
  ]
 }

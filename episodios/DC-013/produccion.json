@@ -1,0 +1,70 @@
+{
+ "codigo": "DC-013",
+ "duracion": 23.31,
+ "T": [
+  0.0,
+  5.0,
+  9.19,
+  13.48,
+  20.06
+ ],
+ "caps": [
+  [
+   0.25,
+   2.35,
+   "En 2026, el dólar se"
+  ],
+  [
+   2.35,
+   3.92,
+   "abarató frente al peso."
+  ],
+  [
+   5.3,
+   6.77,
+   "Su promedio mensual bajó"
+  ],
+  [
+   6.77,
+   9.04,
+   "15 % entre enero y agosto."
+  ],
+  [
+   9.46,
+   11.15,
+   "En noviembre volvió a subir,"
+  ],
+  [
+   11.15,
+   13.33,
+   "5 % más que en octubre."
+  ],
+  [
+   13.75,
+   17.23,
+   "El 26 de noviembre llegó a 3.631"
+  ],
+  [
+   17.23,
+   19.9,
+   "pesos, el valor más alto desde mayo."
+  ]
+ ],
+ "variante_musical": "Do mayor · I-IV-vi-V · 58 BPM · arpegio lento · seno",
+ "texto_hablado": [
+  "En dos mil veintiséis, el dólar se abarató frente al peso.",
+  "Su promedio mensual bajó quince por ciento entre enero y agosto.",
+  "En noviembre volvió a subir, cinco por ciento más que en octubre.",
+  "El veintiséis de noviembre llegó a tres mil seiscientos treinta y un pesos, el valor más alto desde mayo."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "caracteres_voz": 295,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 23.31,
+  "lufs": -16.0,
+  "pico_dbfs": -3.6
+ }
+}
