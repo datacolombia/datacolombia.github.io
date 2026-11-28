@@ -194,7 +194,7 @@
         const corte = new THREE.Plane(new THREE.Vector3(-1, 0, 0), -Wd / 2); E.R.localClippingEnabled = true;
         const area = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: lin(new THREE.Color(E.oscuro ? "#3a6fc7" : "#9db8e6")), roughness: 0.55, clippingPlanes: [corte] }));
         area.castShadow = true; E.S.add(area);
-        const borde = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((p, j) => new THREE.Vector3(X(j), Y(p[1]), 0.26)), "centripetal"), 200, 0.06, 8, false),
+        const borde = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((p, j) => new THREE.Vector3(X(j), Y(p[1]), 0.26)), false, "centripetal"), 200, 0.06, 8, false),
           new THREE.MeshStandardMaterial({ color: lin(new THREE.Color("#1f6fe0")), roughness: 0.4, clippingPlanes: [corte] })); E.S.add(borde);
         const marcas = (c.linea3d_marcas || [0, n - 1, pts.findIndex((p) => p[1] === mx)]).filter((v, j, a) => a.indexOf(v) === j);
         const ET = marcas.map((j) => ({ j, e: E.etiqueta(fmt(pts[j][1], c.dec_linea || 0), "l3", j === n - 1 ? (E.oscuro ? "#8fb8ff" : "#1f6fe0") : E.col), x: E.etiqueta(pts[j][0], "x3", E.sub) }));
