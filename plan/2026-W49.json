@@ -77,7 +77,7 @@
    "graficas": [
     {
      "escena": 1,
-     "tipo": "barras3d",
+     "tipo": "barras",
      "contenido": "5 departamentos con más lluvia promedio por puesto de control"
     },
     {
@@ -139,7 +139,7 @@
     },
     {
      "escena": 3,
-     "tipo": "barras3d",
+     "tipo": "barras",
      "contenido": "Homicidios con dron o explosivos: 2023–2026"
     },
     {
@@ -181,7 +181,7 @@
    "graficas": [
     {
      "escena": 1,
-     "tipo": "barras3d",
+     "tipo": "barras",
      "contenido": "Transferencias no consentidas 2023–2026 (ene.–sep.)"
     },
     {
@@ -285,7 +285,7 @@
    "graficas": [
     {
      "escena": 1,
-     "tipo": "barras3d",
+     "tipo": "barras",
      "contenido": "Procesos publicados por mes, ene.–oct. 2026"
     },
     {
@@ -337,7 +337,7 @@
    "graficas": [
     {
      "escena": 1,
-     "tipo": "barras3d",
+     "tipo": "barras",
      "contenido": "Registros por año 2023–2026"
     },
     {
