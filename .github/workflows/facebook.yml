@@ -1,0 +1,40 @@
+name: Publicar en Facebook
+# Los reels no se pueden programar por la API de Meta: cada 20 minutos se publica lo que ya llegó a su hora.
+on:
+  schedule:
+    - cron: "7,27,47 * * * *"
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "pendientes, comprobar o publicar"
+        required: true
+        default: "pendientes"
+      codigo:
+        description: "Código (solo para publicar: DC-NNN o CR-NNN)"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: facebook
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Publicar
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          if [ -z "$FB_PAGE_TOKEN" ]; then echo "Aún no está el secreto FB_PAGE_TOKEN: no se publica nada."; exit 0; fi
+          ACC="${{ github.event.inputs.accion || 'pendientes' }}"
+          python pipeline/facebook.py $ACC ${{ github.event.inputs.codigo }}
+      - name: Guardar estado
+        if: always()
+        run: |
+          git config user.name "datacolombia-bot"; git config user.email "actions@users.noreply.github.com"
+          git add episodios carruseles || true
+          git commit -q -m "Facebook: estado de publicación" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

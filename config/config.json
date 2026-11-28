@@ -70,6 +70,9 @@
   "pagina": "Data Colombia",
   "page_id": "61597238601382",
   "url": "https://www.facebook.com/profile.php?id=61597238601382",
-  "publicacion": "manual desde Meta Business Suite (prueba del 28 nov. 2026); la republicación automática desde Instagram está bloqueada: Meta no dejó unir @datosquecuentan a la cuenta de Meta con Facebook"
+  "publicacion": "manual desde Meta Business Suite (prueba del 28 nov. 2026); la republicación automática desde Instagram está bloqueada: Meta no dejó unir @datosquecuentan a la cuenta de Meta con Facebook",
+  "activo": false,
+  "cta": "",
+  "nota_activo": "Se activa cuando el secreto FB_PAGE_TOKEN esté en GitHub y «python pipeline/facebook.py comprobar» responda con la página Data Colombia."
  }
 }

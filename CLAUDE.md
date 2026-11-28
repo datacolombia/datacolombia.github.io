@@ -69,6 +69,10 @@ Temas sensibles (víctimas, desaparecidos, violencia sexual) solo de lunes a vie
 - Amplía, no repite: usa el video base para el gancho y suma 2–3 cifras nuevas verificadas con consultas. Mismas reglas de texto de publicación (lead, fuente, consulta, máximo 3 hashtags).
 - `"estado": "listo"`, `publicar_en` con la hora del plan (franja opuesta al reel), push. El flujo *Producir carrusel* (`carrusel.yml`) captura las diapositivas, las sube a GitHub Pages y, si `config.publicar` es true, programa el carrusel en Instagram (4:5), TikTok (publicación de fotos, versión vertical 9:16 `slide_v_NN.jpg`, máximo 10 diapositivas) y Threads (texto corto). Revisa también `carruseles/CR-NNN/preview_tiktok.jpg`. Mira `carruseles/CR-NNN/preview.jpg` después de `git pull`.
 
+## 4c · Facebook (página Data Colombia, sin Buffer)
+- `facebook.yml` corre cada 20 minutos y publica en la página, con la API de Meta (`pipeline/facebook.py`), cada reel o carrusel que ya llegó a su `publicar_en` (ventana de 24 h), con el mismo texto y el enlace al expediente. Respeta el modo prueba, la aprobación de temas sensibles y las cancelaciones; cada pieza se publica una sola vez (`estado.json` → `facebook`).
+- Requiere el secreto `FB_PAGE_TOKEN` (lo crea y lo guarda el usuario) y `config.facebook.activo: true`. No escribas ni leas la clave. Incluye el enlace de Facebook en el aviso cuando exista.
+
 ## 5 · Producir y revisar
 - Commit y push (`git pull --rebase` antes). El flujo *Producir episodio* arranca solo. Espera a que termine (≈4 min).
 - Si falla, lee el log (`gh api repos/datacolombia/datacolombia.github.io/actions/runs/<id>/logs`), corrige y vuelve a subir (máximo 2 reintentos). Errores típicos: narración larga, subtítulo largo, texto sin fuente.
