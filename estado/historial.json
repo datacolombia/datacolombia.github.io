@@ -243,19 +243,19 @@
     }
    ],
    "publicado": null,
-   "estado": "publicado",
+   "estado": "producido",
    "sensible": false,
+   "seccion": null,
    "huella": {
-    "formato": "A",
+    "formato": null,
     "grafica": "linea3d",
     "apertura": "portada",
     "duracion": "media",
     "escenas": "cortes",
-    "fondo": "marfil",
+    "fondo": "navy",
     "camara": "cortes",
     "sonido": "pad"
-   },
-   "seccion": "cifras"
+   }
   }
  ]
 }

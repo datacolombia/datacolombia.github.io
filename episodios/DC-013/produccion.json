@@ -58,6 +58,18 @@
   "El veintiséis de noviembre llegó a tres mil seiscientos treinta y un pesos, el valor más alto desde mayo."
  ],
  "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-013",
+ "huella": {
+  "formato": null,
+  "grafica": "linea3d",
+  "apertura": "portada",
+  "duracion": "media",
+  "escenas": "cortes",
+  "fondo": "navy",
+  "camara": "cortes",
+  "sonido": "pad"
+ },
+ "miniatura_ms": 700,
  "caracteres_voz": 295,
  "qa": {
   "ok": true,
