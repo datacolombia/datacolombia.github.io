@@ -1,3 +1,22 @@
 {
- "estado": "producido"
+ "estado": "publicado",
+ "buffer": {
+  "threads": {
+   "id": "6b0ac17e0bd5887b8954814a",
+   "dueAt": "2026-11-28T11:56:46.672Z",
+   "canal": "coidata"
+  },
+  "tiktok": {
+   "id": "6b0ac1890bd5887b89548433",
+   "dueAt": "2026-11-28T11:56:57.171Z",
+   "canal": "datacol"
+  },
+  "instagram": {
+   "id": "6b0ac1939665bd30feab2ce2",
+   "dueAt": "2026-11-28T11:57:07.658Z",
+   "canal": "coidata"
+  }
+ },
+ "video_url": "https://diegopenia.github.io/datacolombia-pipeline/videos/DC-013.mp4",
+ "borradores": {}
 }
