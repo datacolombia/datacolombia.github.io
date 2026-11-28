@@ -1,0 +1,22 @@
+{
+  "nota": "Hashtags estratégicos: 3 fijos de marca + 2–3 temáticos + 1–2 geográficos + 1 de descubrimiento. Entre 6 y 9 en total. Sin hashtags genéricos de viralidad (#fyp, #viral, #parati) ni de terceros sin relación.",
+  "fijos": ["#DatosAbiertos", "#DataColombia", "#Colombia"],
+  "descubrimiento": ["#NoticiasColombia", "#PeriodismoDeDatos", "#DatosQueCuentan"],
+  "tematicos": {
+    "seguridad": ["#Seguridad", "#SeguridadCiudadana", "#Hurto", "#Homicidios", "#Convivencia"],
+    "delitos_informaticos": ["#Ciberseguridad", "#FraudeDigital", "#DelitosInformáticos", "#Ciberdelito"],
+    "clima": ["#Clima", "#IDEAM", "#Lluvias", "#Temperatura", "#CambioClimático"],
+    "migracion": ["#Migración", "#ColombianosEnElExterior", "#Cancillería"],
+    "contratacion": ["#ContrataciónPública", "#SECOP", "#Transparencia", "#RecursosPúblicos"],
+    "salud": ["#Salud", "#SaludPública", "#Dengue", "#Vacunación"],
+    "educacion": ["#Educación", "#Saber11", "#Universidades"],
+    "movilidad": ["#SeguridadVial", "#Movilidad", "#AccidentesDeTránsito"],
+    "victimas": ["#Víctimas", "#DerechosHumanos", "#Memoria"],
+    "violencia_genero": ["#NiUnaMás", "#ViolenciaDeGénero", "#Línea155"],
+    "economia": ["#Economía", "#Finanzas", "#Precios", "#Empleo"],
+    "ambiente": ["#Ambiente", "#Deforestación", "#CalidadDelAire", "#IncendiosForestales"],
+    "ciencia": ["#Ciencia", "#Investigación", "#CTeI"]
+  },
+  "geograficos_ejemplos": ["#Cúcuta", "#NorteDeSantander", "#Bogotá", "#Medellín", "#Cali", "#Barranquilla", "#Cartagena", "#Antioquia", "#Tolima", "#LaGuajira"],
+  "vetados": ["#fyp", "#foryou", "#parati", "#viral", "#trending", "#xyzbca"]
+}

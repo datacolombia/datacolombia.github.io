@@ -1,0 +1,22 @@
+[
+ {"nombre": "trm_mensual", "dataset": "32sa-8pi3",
+  "params": {"$select": "date_trunc_ym(vigenciadesde) as mes, avg(valor) as promedio, min(valor) as minimo, max(valor) as maximo, count(*) as dias", "$where": "vigenciadesde >= '2023-01-01T00:00:00'", "$group": "mes", "$order": "mes", "$limit": 200}},
+ {"nombre": "homicidio_arma_anual", "dataset": "m8fd-ahd9",
+  "params": {"$select": "arma_medio, date_extract_y(fecha_hecho) as anio, sum(cantidad) as casos", "$where": "fecha_hecho >= '2023-01-01T00:00:00' and date_extract_m(fecha_hecho) <= 9", "$group": "arma_medio, anio", "$order": "anio, casos desc", "$limit": 500}},
+ {"nombre": "homicidio_mensual", "dataset": "m8fd-ahd9",
+  "params": {"$select": "date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos", "$where": "fecha_hecho >= '2023-01-01T00:00:00'", "$group": "mes", "$order": "mes", "$limit": 200}},
+ {"nombre": "informaticos_conducta_anual", "dataset": "4v6r-wu98",
+  "params": {"$select": "descripcion_conducta, date_extract_y(fecha_hecho) as anio, sum(cantidad) as casos", "$where": "fecha_hecho >= '2024-01-01T00:00:00' and date_extract_m(fecha_hecho) <= 10", "$group": "descripcion_conducta, anio", "$order": "anio, casos desc", "$limit": 500}},
+ {"nombre": "informaticos_mensual", "dataset": "4v6r-wu98",
+  "params": {"$select": "date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos", "$where": "fecha_hecho >= '2024-01-01T00:00:00'", "$group": "mes", "$order": "mes", "$limit": 200}},
+ {"nombre": "transito_homicidio_mensual", "dataset": "uav5-b85g",
+  "params": {"$select": "date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos", "$where": "fecha_hecho >= '2022-01-01T00:00:00'", "$group": "mes", "$order": "mes", "$limit": 200}},
+ {"nombre": "transito_homicidio_dia", "dataset": "uav5-b85g",
+  "params": {"$select": "date_extract_dow(fecha_hecho) as dia, sum(cantidad) as casos", "$where": "fecha_hecho >= '2025-01-01T00:00:00' and fecha_hecho < '2026-10-01T00:00:00'", "$group": "dia", "$order": "dia", "$limit": 10}},
+ {"nombre": "cucuta_contratacion_modalidad", "dataset": "esjx-krut",
+  "params": {"$select": "modalidad_de_contratacion, date_extract_y(fecha_de_publicacion_del) as anio, count(*) as procesos, sum(precio_base) as valor", "$where": "fecha_de_publicacion_del >= '2024-01-01T00:00:00'", "$group": "modalidad_de_contratacion, anio", "$order": "anio, procesos desc", "$limit": 200}},
+ {"nombre": "cucuta_contratacion_mensual", "dataset": "esjx-krut",
+  "params": {"$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, count(*) as procesos, sum(precio_base) as valor", "$where": "fecha_de_publicacion_del >= '2024-01-01T00:00:00'", "$group": "mes", "$order": "mes", "$limit": 200}},
+ {"nombre": "tarjetas_corte", "dataset": "h2jg-r3zg",
+  "params": {"$select": "fechacorte, descripcion, sum(total_tarjetas) as tarjetas", "$where": "fechacorte >= '2024-01-01T00:00:00'", "$group": "fechacorte, descripcion", "$order": "fechacorte", "$limit": 2000}}
+]

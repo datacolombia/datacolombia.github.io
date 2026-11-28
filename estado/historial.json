@@ -1,0 +1,180 @@
+{
+ "nota": "Registro de videos para evitar repeticiones. Lo actualiza el flujo al producir y programar. 'fecha' = publicación (o consulta si no se conoce).",
+ "videos": [
+  {
+   "codigo": "DC-001",
+   "fecha": "2026-10-31",
+   "tema": "Hurto a personas y delitos informáticos",
+   "datasets": [
+    "4rxi-8m8d",
+    "4v6r-wu98"
+   ],
+   "enfoque": "cruce",
+   "territorio": "Colombia",
+   "periodo": "ene.–sep. 2026 vs 2025",
+   "hallazgo": "+40,2 % delitos informáticos; hurto en la calle −6,2 %",
+   "tecnica": "antes y ahora",
+   "publicado": true
+  },
+  {
+   "codigo": "DC-002",
+   "fecha": "2026-11-02",
+   "tema": "Hurto a personas por día de la semana",
+   "datasets": [
+    "4rxi-8m8d"
+   ],
+   "enfoque": "dia_semana",
+   "territorio": "Colombia",
+   "periodo": "2010–sep. 2026",
+   "hallazgo": "desde 2023 el sábado supera al viernes",
+   "tecnica": "carrera horizontal",
+   "publicado": true
+  },
+  {
+   "codigo": "DC-003",
+   "fecha": "2026-10-31",
+   "tema": "Homicidios por departamento",
+   "datasets": [
+    "m8fd-ahd9"
+   ],
+   "enfoque": "territorio_ranking",
+   "territorio": "Colombia",
+   "periodo": "2003–2026",
+   "hallazgo": "9,4 % de los homicidios del país en 2026 (3,5 % en 2003)",
+   "tecnica": "carrera de barras",
+   "publicado": true
+  },
+  {
+   "codigo": "DC-004",
+   "fecha": "2026-10-31",
+   "tema": "Delitos informáticos, serie histórica",
+   "datasets": [
+    "4v6r-wu98"
+   ],
+   "enfoque": "serie_historica",
+   "territorio": "Colombia",
+   "periodo": "2009–2026",
+   "hallazgo": "+14 % jul.–sep. 2026 frente a 2025",
+   "tecnica": "carrera de líneas",
+   "publicado": true
+  },
+  {
+   "codigo": "DC-005",
+   "fecha": "2026-10-31",
+   "tema": "Delitos informáticos por cada 10 hurtos",
+   "datasets": [
+    "4v6r-wu98",
+    "4rxi-8m8d"
+   ],
+   "enfoque": "cruce",
+   "territorio": "Colombia (departamentos)",
+   "periodo": "jul.–sep. 2026",
+   "hallazgo": "11,0 en Córdoba por cada 10 hurtos; país 3,5",
+   "tecnica": "mapa con pictograma",
+   "publicado": true
+  },
+  {
+   "codigo": "DC-006",
+   "fecha": "2026-11-01",
+   "tema": "Colombianos detenidos en el exterior",
+   "datasets": [
+    "e97j-vuf7"
+   ],
+   "enfoque": "serie_historica",
+   "territorio": "Exterior",
+   "periodo": "sep. 2018–oct. 2026",
+   "hallazgo": "28.733, la cifra más alta desde 2018",
+   "tecnica": "mapa del mundo",
+   "publicado": true
+  },
+  {
+   "codigo": "DC-007",
+   "fecha": "2026-11-01",
+   "tema": "Víctimas de delitos sexuales y homicidio por sexo",
+   "datasets": [
+    "bz43-8ahq",
+    "m8fd-ahd9"
+   ],
+   "enfoque": "por_sexo",
+   "territorio": "Colombia",
+   "periodo": "ene.–jun. 2026",
+   "hallazgo": "17.493 víctimas, primer semestre más alto desde 2019",
+   "tecnica": "boletín de tarjetas",
+   "publicado": true,
+   "sensible": true
+  },
+  {
+   "codigo": "DC-008",
+   "fecha": "2026-11-01",
+   "tema": "Lluvia y temperatura por departamento",
+   "datasets": [
+    "s54a-sgyg",
+    "sbwg-7ju4"
+   ],
+   "enfoque": "clima_mensual",
+   "territorio": "Colombia (departamentos)",
+   "periodo": "oct. 2026 vs 2025",
+   "hallazgo": "−20 % de lluvia; 229 de 234 puestos más calientes",
+   "tecnica": "mapas 3D",
+   "publicado": true
+  },
+  {
+   "codigo": "DC-009",
+   "fecha": "2026-11-02",
+   "tema": "Hurto a personas en Cúcuta (verificación)",
+   "datasets": [
+    "4rxi-8m8d"
+   ],
+   "enfoque": "territorio_serie",
+   "territorio": "Cúcuta",
+   "periodo": "2019–sep. 2026",
+   "hallazgo": "salto de junio 2026 no verificado (posible subregistro previo)",
+   "tecnica": "—",
+   "publicado": null,
+   "nota": "código supuesto; ver hallazgos/hurto-cucuta-2026-verificacion.md"
+  },
+  {
+   "codigo": "DC-010",
+   "fecha": "2026-11-03",
+   "tema": "Temperatura y viento, octubre",
+   "datasets": [
+    "sbwg-7ju4",
+    "sgfv-3yp8"
+   ],
+   "enfoque": "clima_mensual",
+   "territorio": "Colombia",
+   "periodo": "oct. 2026",
+   "hallazgo": "−5 °C por cada 1.000 m; la altitud explica el 94 %",
+   "tecnica": "mapa de pelaje",
+   "publicado": true
+  },
+  {
+   "codigo": "DC-011",
+   "fecha": "2026-11-03",
+   "tema": "Sismo en Chaparral, Tolima",
+   "datasets": [
+    "sgc-feed"
+   ],
+   "enfoque": "evento",
+   "territorio": "Tolima",
+   "periodo": "3 nov. 2026",
+   "hallazgo": "magnitud 5,6; 26 sismos ≥4 desde el 20 sep.",
+   "tecnica": "mapa con relieve",
+   "publicado": true
+  },
+  {
+   "codigo": "DC-012",
+   "fecha": "2026-11-04",
+   "tema": "Grupos de investigación por ciudad y universidad",
+   "datasets": [
+    "hrhc-c4wu"
+   ],
+   "enfoque": "territorio_ranking",
+   "territorio": "Colombia (ciudades)",
+   "periodo": "2013–2021",
+   "hallazgo": "fuera de Bogotá, Medellín y Cali: 40,7 % → 48,3 %",
+   "tecnica": "carrera de barras",
+   "publicado": true
+  }
+ ]
+}

@@ -57,6 +57,8 @@ jobs:
           e = json.load(open(p)) if os.path.exists(p) else {}
           e["estado"] = e.get("estado") if e.get("estado") == "programado" else "producido"
           json.dump(e, open(p, "w"), ensure_ascii=False, indent=1)
+          if not c.startswith(("_", "P-")):
+              import subprocess; subprocess.run(["python", "pipeline/historial.py", "registrar", c, e["estado"]], check=True)
           PY
           done
       - uses: actions/upload-artifact@v4
@@ -93,7 +95,10 @@ jobs:
         run: |
           PUB=$(python3 -c "import json;print(str(json.load(open('config/config.json'))['publicar']).lower())")
           if [ "$PUB" != "true" ]; then echo "Modo prueba: no se programa nada en Buffer."; exit 0; fi
-          for c in ${{ steps.eps.outputs.lista }}; do python pipeline/buffer.py programar $c; done
+          for c in ${{ steps.eps.outputs.lista }}; do
+            python pipeline/buffer.py programar $c
+            case "$c" in _*|P-*) ;; *) python pipeline/historial.py registrar $c programado ;; esac
+          done
       - name: Guardar estado
         if: always() && steps.eps.outputs.lista != ''
         run: |

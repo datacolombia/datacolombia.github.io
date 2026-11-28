@@ -53,6 +53,18 @@ def main():
     cv = cfg["video"]
     inicio = cv["portada"] - cv["fundido"]           # segundo del video final en que empieza el cuerpo
 
+    # 0 · Sin repeticiones frente al historial (antes de gastar créditos)
+    import historial as HI
+    if not codigo.startswith(("_", "P-")):
+        for k in ("tema", "enfoque", "territorio"):
+            if not g.get(k):
+                raise SystemExit(f"Falta «{k}» en guion.json (ver README: contrato)")
+        e_h, a_h = HI.revisar(g, HI.cargar()["videos"])
+        for x in a_h:
+            print("AVISO historial:", x)
+        if e_h:
+            raise SystemExit("Repite información reciente: " + "; ".join(e_h))
+
     # 1 · Voz y tiempos de escena
     textos = [e["narracion"] for e in g["escenas"]]
     if sin_voz:  # prueba local sin API: 2,6 palabras por segundo

@@ -53,6 +53,35 @@ def revisar(video, guion, caps, cfg, sin_voz=False):
     for num in set(re.findall(r"\d[\d.,]*\d|\d", texto)):
         if num not in base.replace(texto, ""):
             avis.append(f"la cifra {num} del texto no aparece en la narración ni en la portada")
+    # Texto noticioso con fuente oficial y hashtags estratégicos (config/hashtags.json)
+    import os
+    ht = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "hashtags.json")))
+    tags = re.findall(r"#[\wÁÉÍÓÚÑáéíóúñü]+", texto)
+    if not (6 <= len(tags) <= 9):
+        err.append(f"{len(tags)} hashtags (deben ser 6–9: 3 fijos, 2–3 temáticos, 1–2 geográficos, 1 de descubrimiento)")
+    for f in ht["fijos"]:
+        if f not in tags:
+            err.append(f"falta el hashtag fijo {f}")
+    for v in ht["vetados"]:
+        if v.lower() in [t.lower() for t in tags]:
+            err.append(f"hashtag vetado {v}")
+    if not any(t in tags for t in ht["descubrimiento"]):
+        avis.append("sin hashtag de descubrimiento (#NoticiasColombia, #PeriodismoDeDatos o #DatosQueCuentan)")
+    cuerpo_txt = texto.split("Fuente:")[0]
+    lead = re.split(r"(?<=[.!?])\s", cuerpo_txt.strip())[0] if cuerpo_txt.strip() else ""
+    if not re.search(r"\d", lead) or len(lead.split()) > 40:
+        err.append("la primera frase debe ser un lead noticioso con la cifra principal (máximo 40 palabras)")
+    entidades = [f.get("entidad", "") for f in guion.get("fuentes", [])]
+    if entidades and not any(e and e in texto for e in entidades):
+        err.append("la línea «Fuente:» debe nombrar la entidad oficial que emite los datos: " + "; ".join(entidades))
+    if not re.search(r"Consulta: \d", texto):
+        err.append("falta «Consulta: <fecha>» en el texto")
+    for u in re.findall(r"(?:https?://)?(?:www\.)?([a-z0-9.-]+\.[a-z]{2,})(?:/\S*)?", texto.lower()):
+        if not (u.endswith(".gov.co") or u.endswith(".gob.co") or u in ("datos.gov.co",)):
+            err.append(f"enlace no oficial en el texto: {u} (solo fuentes oficiales .gov.co)")
+    for w in ("impactante", "alarmante", "increíble", "brutal", "escalofriante", "aterrador", "pero mira", "no vas a creer"):
+        if w in texto.lower():
+            err.append(f"lenguaje sensacionalista en el texto: «{w}»")
     if guion.get("sensible") and not re.search(r"\b(155|141|122|123|106|192)\b", texto):
         err.append("tema sensible sin líneas de atención en el texto")
     if guion.get("sensible") and re.search(r"[\U0001F300-\U0001FAFF]", texto):

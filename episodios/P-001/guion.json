@@ -1,6 +1,6 @@
 {
- "codigo": "DC-012",
- "estado": "listo",
+ "codigo": "P-001",
+ "estado": "prueba",
  "publicar_en": "2026-12-01T12:30:00-05:00",
  "sensible": false,
  "tecnica": "tarjetas",
@@ -44,5 +44,9 @@
  ],
  "cierre": 2.0,
  "texto_publicacion": "Entre enero y agosto de 2026 se denunciaron 180.923 hurtos a personas en Colombia, 7,2 % menos que en el mismo periodo de 2025 y 31,2 % menos que en 2023, cuando hubo 262.895 denuncias. Son casos denunciados: no todos los robos se denuncian. Septiembre y octubre se dejaron por fuera porque sus cifras aún son preliminares.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 27 nov. 2026.\n#DatosAbiertos #Colombia #DataColombia #Seguridad",
- "voz_grabada": "voz/grabacion.mp3"
+ "voz_grabada": "voz/grabacion.mp3",
+ "tema": "Hurto a personas",
+ "enfoque": "interanual",
+ "territorio": "Colombia",
+ "nota": "Episodio de prueba técnica, no se publica. La base de hurto tiene posible subregistro ene.–may. 2026 en algunas ciudades (hallazgos/hurto-cucuta-2026-verificacion.md)."
 }
