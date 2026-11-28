@@ -186,7 +186,7 @@ def url_imagen(url):
 
 
 def cancelar(codigo):
-    ep = os.path.join(RAIZ, "episodios", codigo)
+    ep = os.path.join(RAIZ, "carruseles" if codigo.startswith("CR-") else "episodios", codigo)
     estado_p = os.path.join(ep, "estado.json")
     estado = json.load(open(estado_p)) if os.path.exists(estado_p) else {}
     for s, p in (estado.get("buffer") or {}).items():

@@ -103,7 +103,7 @@
           k.innerHTML = `<div style="position:fixed;left:0;top:0;width:1080px;height:1920px;overflow:hidden"><img class="fotoimg" src="${c.foto}" style="width:1080px;height:1920px;object-fit:cover;transform-origin:50% 40%"></div>
             <div style="position:fixed;left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(12,30,63,.55) 0%,rgba(12,30,63,0) 28%,rgba(12,30,63,0) 50%,rgba(12,30,63,.88) 78%)"></div>
             <div class="frase" style="position:fixed;left:72px;top:1080px;width:930px;color:#fff">${(c.frase || "").replace("[", "<b>").replace("]", "</b>")}</div>
-            <div style="position:fixed;left:74px;top:1395px;font-size:24px;color:#cbd5e1">${c.credito || "Foto: Data Colombia"}${c.lugar ? " · " + c.lugar : ""}</div>`;
+            <div style="position:fixed;left:74px;top:1395px;font-size:24px;color:#cbd5e1">Imagen de referencia</div>`;
           fondoA(true, t0); tl.to("#head", { color: MARF, duration: 0.3 }, Math.max(0, t0 - 0.2)); entra(k, t0);
           tl.fromTo(k.querySelector(".fotoimg"), { scale: 1.0 }, { scale: 1.08, duration: Math.max(1, t1 - t0), ease: "none", immediateRender: false }, t0);
           tl.fromTo(k.querySelector(".frase"), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6, ease: IN, immediateRender: false }, t0 + 0.3);

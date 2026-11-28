@@ -16,7 +16,7 @@ Las piezas **nunca dependen** de estas fotos: si una foto no llega a tiempo, el 
 - Solo ajustes de exposición y color. Nada de edición generativa ni montajes.
 
 ## Reglas
-- La foto es **imagen de referencia**: ilustra el tema, no es evidencia del dato. El crédito dice «Foto: … / Data Colombia» y el lugar.
+- La foto es **imagen de referencia**: ilustra el tema, no es evidencia del dato. Se publica sin crédito de autor, con la leyenda «Imagen de referencia».
 - Personas identificables solo con su permiso; nunca menores de edad.
 - Temas sensibles (víctimas, violencia sexual, homicidios, desaparecidos): sin fotos de personas, escenas, armas ni lugares de hechos. En esos temas el plan dice «sin foto».
 - El flujo quita todos los metadatos (incluida la ubicación GPS) antes de publicar.
