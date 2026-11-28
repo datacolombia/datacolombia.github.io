@@ -26,19 +26,19 @@
  },
  "escenas": [
   {
-   "narracion": "Entre enero y agosto de 2026 se denunciaron 180.923 hurtos a personas en Colombia.",
-   "min": 4.0
+   "narracion": "Entre enero y agosto se denunciaron casi 181.000 hurtos a personas en Colombia.",
+   "min": 3.5
   },
   {
    "narracion": "Son 7,2 % menos que en el mismo periodo de 2025.",
-   "min": 3.5
+   "min": 3.0
   },
   {
-   "narracion": "Y 31,2 % menos que en 2023, cuando hubo 262.895 denuncias.",
-   "min": 3.5
+   "narracion": "Y 31,2 % menos que en 2023.",
+   "min": 3.0
   },
   {
-   "narracion": "Son casos denunciados: no todo robo se denuncia.",
+   "narracion": "Ojo: son casos denunciados, y no todo robo se denuncia.",
    "min": 3.0
   }
  ],

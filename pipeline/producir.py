@@ -61,6 +61,11 @@ def main():
             ws = t.split(); d = len(ws) / 2.6; step = d / max(len(ws), 1)
             narr.append({"mp3": None, "dur": d, "palabras": [(w, i * step, (i + 1) * step) for i, w in enumerate(ws)], "caracteres": len(t)})
     else:
+        hablados = sum(len(V.preparar(t)[1]) for t in textos)
+        tope = cfg["voz"].get("max_caracteres_hablados", 300)
+        if hablados > tope:
+            raise SystemExit(f"La narración tiene {hablados} caracteres hablados (las cifras se leen en palabras); el máximo es {tope}. "
+                             "Acórtala o redondea las cifras en la voz («casi 181.000») y deja la cifra exacta en pantalla.")
         if g.get("voz"):  # ajustes de voz propios del episodio (p. ej. otra voz para pruebas)
             cfg["voz"] = {**cfg["voz"], **g["voz"]}
         narr = V.narrar(textos, os.path.join(ep, "voz"), cfg["voz"])

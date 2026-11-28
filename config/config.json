@@ -6,8 +6,15 @@
     "nombre": "Icónica - Confident, Vibrant & Magnetic",
     "model_id": "eleven_multilingual_v2",
     "output_format": "mp3_44100_128",
-    "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": true, "speed": 1.0},
-    "velocidad_maxima": 1.12
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.0,
+      "use_speaker_boost": true,
+      "speed": 1.0
+    },
+    "velocidad_maxima": 1.12,
+    "max_caracteres_hablados": 300
   },
   "video": {
     "duracion_maxima": 30.0,
@@ -15,7 +22,7 @@
     "fundido": 0.25,
     "cierre": 2.0,
     "entrada_voz": 0.25,
-    "pausa_entre_escenas": 0.35,
+    "pausa_entre_escenas": 0.25,
     "subtitulo_max_caracteres": 42
   },
   "audio": {
@@ -27,10 +34,22 @@
     "pico_maximo_dbtp": -1.5
   },
   "buffer": {
-    "canales": ["tiktok", "instagram", "threads"],
+    "canales": [
+      "tiktok",
+      "instagram",
+      "threads"
+    ],
     "miniatura_ms": 700,
     "contenido_ia": true
   },
   "pages_base": "https://diegopenia.github.io/datacolombia-pipeline/videos/",
-  "palabras_vetadas_titulo": ["pero mira", "y no para", "bastaron", "récord", "increíble", "impactante", "brutal"]
+  "palabras_vetadas_titulo": [
+    "pero mira",
+    "y no para",
+    "bastaron",
+    "récord",
+    "increíble",
+    "impactante",
+    "brutal"
+  ]
 }
