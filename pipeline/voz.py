@@ -59,16 +59,49 @@ def normalizar_token(tok):
     return pre + signo + core + suf + post
 
 
+NO_SUSTANTIVO = {"de", "del", "por", "a", "al", "y", "o", "en", "entre", "para", "con", "sobre", "cada", "coma", "que", "como", "más", "menos", "punto"}
+FEMENINOS = {"mujeres", "personas", "víctimas", "denuncias", "muertes", "lesiones", "veces", "horas", "semanas", "familias", "niñas",
+             "viviendas", "empresas", "instituciones", "entidades", "estaciones", "toneladas", "hectáreas", "regiones", "noches", "madres"}
+
+
+def _apocope(hablado, siguiente):
+    """Concordancia de «uno» al final de una cifra: «ciento ochenta y un mil», «veintiún casos», «treinta y una personas»."""
+    hablado = re.sub(r"\bveintiuno (mil|millones)\b", r"veintiún \1", hablado)
+    hablado = re.sub(r"\buno (mil|millones)\b", r"un \1", hablado)
+    if not hablado.endswith("uno"):
+        return hablado
+    sig = siguiente.lower().strip(PUNT) if siguiente else ""
+    if not sig or sig in NO_SUSTANTIVO or not sig.isalpha():
+        return hablado  # «uno de cada cuatro», «treinta y uno por ciento»
+    if not (sig.endswith("s") or hablado == "uno"):
+        return hablado  # probablemente un año o un verbo: «en dos mil veintiuno hubo»
+    fem = sig in FEMENINOS or (sig.endswith("as") or sig.endswith("a")) and sig not in {"día", "días", "mapa", "problema", "programa", "sistema", "tema"}
+    if hablado.endswith("veintiuno"):
+        return hablado[:-len("veintiuno")] + ("veintiuna" if fem else "veintiún")
+    return hablado[:-3] + ("una" if fem else "un")
+
+
 def preparar(texto):
     """Tokens originales, texto hablado y el rango de caracteres de cada token en el texto hablado."""
     toks = texto.split()
     partes, rangos, pos = [], [], 0
-    for t in toks:
+    for i, t in enumerate(toks):
         h = normalizar_token(t)
+        if h != t and not re.fullmatch(r"(19|20)\d\d[.,;:]?", t):  # los años no concuerdan con el sustantivo
+            h = _apocope(h, toks[i + 1] if i + 1 < len(toks) else "")
         partes.append(h)
         rangos.append((pos, pos + len(h)))
         pos += len(h) + 1
     return toks, " ".join(partes), rangos
+
+
+ERRORES_LECTURA = [r"\buno (mil|millón|millones)\b", r"\bveintiuno (mil|millones)\b", r"\b(uno|veintiuno) (casos|hurtos|homicidios|municipios|departamentos|años|meses|días|contratos|puntos|millones)\b",
+                   r"\b(uno|veintiuno|un|veintiún) (personas|víctimas|mujeres|denuncias|muertes|lesiones|veces)\b", r"\d"]
+
+
+def revisar_lectura(hablado):
+    """Lista de problemas de pronunciación en el texto que se enviará a la voz (vacía si está bien)."""
+    return [m.group(0) for r in ERRORES_LECTURA for m in re.finditer(r, hablado)]
 
 
 def _llamar(clave, cfg, texto, prev, sig, velocidad):
@@ -211,4 +244,50 @@ def narrar_continuo(escenas, carpeta, cfg, velocidad=None, clave=None):
         # el segmento termina donde acaba la voz de la escena (sin el silencio previo a la siguiente)
         voz_fin = palabras[-1][2] if palabras else (t1 - t0)
         res.append({"mp3": seg, "dur": min(t1 - t0, voz_fin + 0.05), "palabras": palabras, "caracteres": len(hablado) if i == 0 else 0, "toma": os.path.basename(mp3)})
+    return res
+
+
+def silencios(path, ruido_db=-35, minimo=0.16):
+    """Pausas de la grabación [(inicio, fin)] con ffmpeg silencedetect."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", path, "-af", f"silencedetect=noise={ruido_db}dB:d={minimo}", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    ini = [float(x) for x in re.findall(r"silence_start: (-?[\d.]+)", r)]
+    fin = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r)]
+    return list(zip(ini, fin + [duracion(path)] * (len(ini) - len(fin))))
+
+
+def alinear_grabacion(escenas, grabacion, carpeta):
+    """Usa una grabación ya hecha (sin gastar créditos). Las escenas deben decir exactamente lo que dice la grabación.
+    Corta en las pausas más cercanas a la proporción de texto de cada escena y reparte los tiempos de las palabras
+    por caracteres dentro de cada tramo de voz."""
+    os.makedirs(carpeta, exist_ok=True)
+    total = duracion(grabacion)
+    sil = silencios(grabacion)
+    voz_ini = sil[0][1] if sil and sil[0][0] <= 0.05 else 0.0
+    voz_fin = sil[-1][0] if sil and sil[-1][1] >= total - 0.05 else total
+    prep = [preparar(t) for t in escenas]
+    largos = [len(p[1]) for p in prep]
+    import itertools
+    internos = [((a + b) / 2, a, b) for a, b in sil if a > voz_ini + 0.2 and b < voz_fin - 0.2]
+    tasa = sum(largos) / (voz_fin - voz_ini)  # caracteres por segundo de toda la grabación
+    mejor = None
+    for comb in itertools.combinations(internos, len(largos) - 1):  # cortes que dejan el ritmo más parejo entre escenas
+        lim = [voz_ini] + [c[0] for c in comb] + [voz_fin]
+        costo = sum(((lim[i + 1] - lim[i]) - L / tasa) ** 2 for i, L in enumerate(largos))
+        if mejor is None or costo < mejor[0]:
+            mejor = (costo, comb)
+    if mejor is None:
+        raise SystemExit("La grabación no tiene pausas suficientes para separar las escenas")
+    cortes = [(voz_ini, voz_ini, voz_ini)] + list(mejor[1])
+    res = []
+    bordes = [(voz_ini, None)] + [(c[2], c[1]) for c in cortes[1:]] + [(None, voz_fin)]
+    for i, (toks, hab, rangos) in enumerate(prep):
+        a = bordes[i][0]  # empieza la voz de la escena
+        b = bordes[i + 1][1]  # termina la voz de la escena
+        seg = os.path.join(carpeta, f"grabacion_escena_{i + 1:02d}.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", grabacion, "-ss", f"{max(0, a - 0.04):.3f}", "-to", f"{b + 0.08:.3f}",
+                        "-ac", "1", "-ar", "48000", seg], check=True)
+        n = max(len(hab), 1); d = b - a
+        palabras = [(t, d * r0 / n + 0.04, d * r1 / n + 0.04) for t, (r0, r1) in zip(toks, rangos)]
+        res.append({"mp3": seg, "dur": d + 0.08, "palabras": palabras, "caracteres": 0, "toma": "grabacion"})
     return res

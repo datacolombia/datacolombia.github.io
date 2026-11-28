@@ -61,15 +61,22 @@ def main():
             ws = t.split(); d = len(ws) / 2.6; step = d / max(len(ws), 1)
             narr.append({"mp3": None, "dur": d, "palabras": [(w, i * step, (i + 1) * step) for i, w in enumerate(ws)], "caracteres": len(t)})
     else:
+        problemas = [x for t in textos for x in V.revisar_lectura(V.preparar(t)[1])]
+        if problemas and not g.get("voz_grabada"):
+            raise SystemExit("La narración se leería mal: " + "; ".join(problemas) +
+                             ". Reescribe esas cifras (p. ej. «2.021 casos» en vez de «2021 casos») o ajusta pipeline/voz.py.")
         hablados = sum(len(V.preparar(t)[1]) for t in textos)
         tope = cfg["voz"].get("max_caracteres_hablados", 300)
-        if hablados > tope:
+        if hablados > tope and not g.get("voz_grabada"):
             raise SystemExit(f"La narración tiene {hablados} caracteres hablados (las cifras se leen en palabras); el máximo es {tope}. "
                              "Acórtala o redondea las cifras en la voz («casi 181.000») y deja la cifra exacta en pantalla.")
         if g.get("voz"):  # ajustes de voz propios del episodio (p. ej. otra voz para pruebas)
             cfg["voz"] = {**cfg["voz"], **g["voz"]}
         narrador = V.narrar_continuo if cfg["voz"].get("modo") == "continuo" else V.narrar
-        narr = narrador(textos, os.path.join(ep, "voz"), cfg["voz"])
+        if g.get("voz_grabada"):  # grabación suministrada: no se llama a ElevenLabs
+            narr = V.alinear_grabacion(textos, os.path.join(ep, g["voz_grabada"]), os.path.join(ep, "voz"))
+        else:
+            narr = narrador(textos, os.path.join(ep, "voz"), cfg["voz"])
 
     def tiempos(narr):
         T, t = [], 0.0
@@ -80,7 +87,7 @@ def main():
         return T, round(t + g.get("cierre", cv["cierre"]), 2)
 
     T, dur = tiempos(narr)
-    if inicio + dur > cv["duracion_maxima"] and not sin_voz:
+    if inicio + dur > cv["duracion_maxima"] and not sin_voz and not g.get("voz_grabada"):
         vmax = cfg["voz"]["velocidad_maxima"]
         print(f"Duración {inicio + dur:.1f} s > {cv['duracion_maxima']} s: se repite la voz a velocidad {vmax}")
         narr = narrador(textos, os.path.join(ep, "voz"), cfg["voz"], velocidad=vmax)
@@ -179,12 +186,13 @@ def main():
     # borra tomas de voz que ya no se usan (deja las de la última producción)
     usados = {os.path.basename(x["mp3"]).split("_escena_")[0].rsplit(".", 1)[0] for x in narr if x.get("mp3")} | {x.get("toma", "").rsplit(".", 1)[0] for x in narr}
     vd = os.path.join(ep, "voz")
-    if any(usados) and os.path.isdir(vd):
+    if any(usados) and os.path.isdir(vd) and not g.get("voz_grabada"):
         for f in os.listdir(vd):
             if not any(u and f.startswith(u) for u in usados):
                 os.remove(os.path.join(vd, f))
     rep = qa.revisar(final, g, caps, cfg, sin_voz=sin_voz)
     prod = {"codigo": codigo, "duracion": round(total, 2), "T": T, "caps": caps, "variante_musical": variante["nombre"],
+            "texto_hablado": [V.preparar(t)[1] for t in textos], "voz": g.get("voz_grabada") or cfg["voz"]["voice_id"],
             "caracteres_voz": sum(x["caracteres"] for x in narr), "qa": rep}
     json.dump(prod, open(os.path.join(ep, "produccion.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps(rep, ensure_ascii=False, indent=1))

@@ -1,63 +1,75 @@
 {
  "codigo": "DC-012",
- "duracion": 23.63,
+ "duracion": 23.79,
  "T": [
   0.0,
-  6.56,
-  12.16,
-  16.39,
-  20.38
+  6.08,
+  10.75,
+  14.94,
+  20.54
  ],
  "caps": [
   [
-   0.25,
-   1.6,
+   0.29,
+   1.51,
    "Entre enero y agosto"
   ],
   [
-   1.6,
-   4.49,
+   1.51,
+   4.05,
    "se denunciaron casi 181.000"
   ],
   [
-   4.49,
-   6.38,
+   4.05,
+   5.91,
    "hurtos a personas en Colombia."
   ],
   [
-   6.87,
-   9.49,
-   "Son 7,2 % menos que en"
+   6.37,
+   8.88,
+   "Son 7,2 % menos que en el"
   ],
   [
-   9.49,
-   12.01,
-   "el mismo periodo de 2025."
+   8.88,
+   10.58,
+   "mismo periodo del año pasado,"
   ],
   [
-   12.43,
-   16.24,
-   "Y 31,2 % menos que en 2023."
+   11.04,
+   14.76,
+   "y 31,2 % menos que en 2023."
   ],
   [
-   16.66,
-   18.24,
+   15.23,
+   16.95,
    "Son casos denunciados:"
   ],
   [
-   18.24,
-   20.2,
+   16.95,
+   18.9,
    "no todo robo se denuncia."
+  ],
+  [
+   18.9,
+   20.37,
+   "Datos que cuentan."
   ]
  ],
  "variante_musical": "Do mayor · I-II-vi-V · 73 BPM · arpegio lento · seno",
- "caracteres_voz": 298,
+ "texto_hablado": [
+  "Entre enero y agosto se denunciaron casi ciento ochenta y un mil hurtos a personas en Colombia.",
+  "Son siete coma dos por ciento menos que en el mismo periodo del año pasado,",
+  "y treinta y uno coma dos por ciento menos que en dos mil veintitrés.",
+  "Son casos denunciados: no todo robo se denuncia. Datos que cuentan."
+ ],
+ "voz": "voz/grabacion.mp3",
+ "caracteres_voz": 0,
  "qa": {
   "ok": true,
   "errores": [],
   "avisos": [],
-  "duracion": 23.63,
+  "duracion": 23.79,
   "lufs": -16.0,
-  "pico_dbfs": -3.2
+  "pico_dbfs": -2.7
  }
 }

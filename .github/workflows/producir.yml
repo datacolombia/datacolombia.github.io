@@ -48,6 +48,7 @@ jobs:
           HF_WORKERS: "2"
         run: |
           set -o pipefail
+          python pipeline/test_lectura.py
           for c in ${{ steps.eps.outputs.lista }}; do
             python pipeline/producir.py $c 2>&1 | tee build-$c.log
             python - "$c" <<'PY'

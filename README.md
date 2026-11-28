@@ -32,6 +32,7 @@ Flujo automático de **Data Colombia · Datos que cuentan**: datos abiertos de d
               "periodo": "...", "fecha": "27 nov. 2026", "lectura": "...<br/>...", "entidades": "Nombre oficial"},
   "escenas": [{"narracion": "Frase que dice la voz.", "min": 3.5}],   // una escena = una tarjeta/plano
   "cierre": 2.0,
+  "voz_grabada": "voz/grabacion.mp3",      // opcional: usa una grabación entregada en vez de ElevenLabs
   "texto_publicacion": "Hallazgo... \nFuente: <Entidad>, datos abiertos en www.datos.gov.co. Consulta: <fecha>.\n#DatosAbiertos #Colombia #DataColombia #Tema"
 }
 ```
