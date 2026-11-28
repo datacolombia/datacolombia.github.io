@@ -86,7 +86,7 @@ def programar(codigo, borrador=False):
             posts[s] = {"error": r.get("message")}
         else:
             posts[s] = {"id": r["post"]["id"], "dueAt": r["post"]["dueAt"], "canal": c["name"]}
-            print(f"{s}: programado {r['post']['id']} para {r['post']['dueAt']}")
+            print(f"{s}: {'borrador' if borrador else 'programado'} {r['post']['id']} {r['post']['dueAt'] or ''}")
     ok = any("id" in p for p in posts.values())
     estado.update({"estado": ("borrador" if borrador else "programado") if ok else "error", ("borradores" if borrador else "buffer"): posts, "video_url": url})
     json.dump(estado, open(estado_p, "w"), ensure_ascii=False, indent=1)
