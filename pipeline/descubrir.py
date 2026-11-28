@@ -160,12 +160,30 @@ def main():
             descartes[info.split(" (")[0]] = descartes.get(info.split(" (")[0], 0) + 1
             continue
         if x.get("_busqueda"):
-            p *= 1.5
+            p *= 1.15
         r = x["resource"]
         puntuados.append({"id": ds, "nombre": r.get("name"), "entidad": r.get("attribution"), "puntaje": p,
                           "en_catalogo": ds in catal, "busqueda": x.get("_busqueda"), "url": f"https://{DOM}/d/{ds}",
                           "descripcion": (r.get("description") or "")[:300], **{k: v for k, v in info.items() if k != "tipos"}, "_tipos": info["tipos"]})
     puntuados.sort(key=lambda d: -d["puntaje"])
+    # diversidad: máximo 4 por familia (búsqueda o tema de contratación) y 5 por categoría
+    def familia(c):
+        n = norm(c["nombre"])
+        if "secop" in n or "contrat" in n or "proceso" in n:
+            return "contratación"
+        return c.get("busqueda") or c.get("categoria") or "otra"
+    elegidos, por_fam, por_cat = [], {}, {}
+    for c in puntuados:
+        f, k = familia(c), c.get("categoria") or "otra"
+        if por_fam.get(f, 0) >= 4 or por_cat.get(k, 0) >= 5:
+            continue
+        por_fam[f] = por_fam.get(f, 0) + 1; por_cat[k] = por_cat.get(k, 0) + 1
+        c["familia"] = f
+        elegidos.append(c)
+        if len(elegidos) >= temas["candidatos_a_perfilar"]:
+            break
+    resto = [c for c in puntuados if c not in elegidos]
+    puntuados = elegidos + resto
     os.makedirs(os.path.join(RAIZ, "datos", "descubrimiento"), exist_ok=True)
     perfilados = []
     for c in puntuados[: temas["candidatos_a_perfilar"]]:
@@ -183,6 +201,16 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"  no se pudo perfilar {c['id']}: {e}")
     perfilados.sort(key=lambda d: -d["puntaje_final"])
+    for c in perfilados:  # orientación para el guion
+        p = c.get("perfil", {})
+        notas = []
+        if p.get("ultimo_mes_posible_preliminar"):
+            notas.append("último mes probablemente preliminar: usar meses cerrados")
+        if c.get("familia") == "contratación":
+            notas.append("contratación pública: estacionalidad fuerte (enero y ley de garantías); comparar mismo periodo y valores en pesos corrientes")
+        if c.get("meses_con_datos", 0) < 13:
+            notas.append("serie corta: sin comparación interanual")
+        c["notas"] = notas
     for c in perfilados + puntuados:
         c.pop("_tipos", None)
     json.dump({"generado": HOY.isoformat(), "revisados": len(vistos), "descartes": descartes,
