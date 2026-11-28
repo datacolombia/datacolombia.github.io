@@ -49,6 +49,9 @@ def analizar():
         if not p.get("sentAt"):
             continue
         t = datetime.fromisoformat(p["sentAt"].replace("Z", "+00:00")).astimezone(BOG)
+        mu = p.get("metricsUpdatedAt")
+        if not mu or (datetime.fromisoformat(mu.replace("Z", "+00:00")).astimezone(BOG) - t) < timedelta(hours=1):
+            p["m"] = {}  # métricas tomadas al publicar: Buffer aún no las actualiza
         filas.append({"canal": p["channelService"], "hora": t.strftime("%H:%M"), "franja": franja(t.hour), "dia": DIAS[t.weekday()],
                       "edad_h": round((ahora - t).total_seconds() / 3600), "vistas": p["m"].get("views") or p["m"].get("impressions") or p["m"].get("reach"),
                       "interaccion": sum(p["m"].get(k, 0) or 0 for k in ("likes", "comments", "shares", "saves", "reposts", "quotes", "reactions")),

@@ -22,8 +22,8 @@
 | tiktok | 2026-11-03 | 06:09 | madrugada | martes | 605 | 281 | 11 |
 | tiktok | 2026-11-04 | 11:04 | mediodía | miércoles | 576 | 290 | 12 |
 | tiktok | 2026-11-04 | 06:56 | madrugada | miércoles | 580 | 165 | 1 |
-| tiktok | 2026-11-27 | 23:48 | tarde noche | viernes | 11 | 0 | 0 |
-| tiktok | 2026-11-28 | 06:58 | madrugada | sábado | 4 | 0 | 0 |
+| tiktok | 2026-11-27 | 23:48 | tarde noche | viernes | 11 | — | 0 |
+| tiktok | 2026-11-28 | 06:58 | madrugada | sábado | 4 | — | 0 |
 
 ## Por canal y franja (publicaciones con 48 h o más)
 
