@@ -49,7 +49,11 @@ footer.sitio{background:var(--prusia);color:var(--tiza)}footer.sitio .in{max-wid
 footer.sitio img.lg{height:54px}footer.sitio img.pt{height:54px;border-radius:4px}footer.sitio p{margin:0;font-size:14px;color:var(--denim)}
 footer.sitio .lm{font-size:18px;color:#fff;font-weight:700}
 .ficha{display:grid;grid-template-columns:1fr 300px;gap:32px;align-items:start}.ficha .portada{width:100%;border-radius:6px;box-shadow:0 12px 30px rgba(12,30,63,.16);border:1px solid var(--denim)}
-@media(max-width:760px){.ficha{grid-template-columns:1fr}.ficha .portada{max-width:260px}.heroe .in{grid-template-columns:1fr}.heroe .marco{justify-self:start;max-width:300px}nav{margin-left:0}.heroe h1{font-size:30px}}"""
+.flecha{position:fixed;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid var(--denim);box-shadow:0 6px 18px rgba(12,30,63,.15);display:flex;align-items:center;justify-content:center;font-size:24px;text-decoration:none;color:var(--prusia);z-index:6}
+.flecha:hover{background:var(--zafiro);color:#fff}.flecha.izq{left:18px}.flecha.der{right:18px}
+.pasos{display:flex;justify-content:space-between;gap:16px;margin-top:2.5em;border-top:1px solid var(--denim);padding-top:1em}.pasos a{text-decoration:none;max-width:48%}.pasos .r{text-align:right;margin-left:auto}
+.pasos small{display:block;color:var(--pizarra);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+@media(max-width:760px){.flecha{top:auto;bottom:16px;transform:none}.ficha{grid-template-columns:1fr}.ficha .portada{max-width:260px}.heroe .in{grid-template-columns:1fr}.heroe .marco{justify-self:start;max-width:300px}nav{margin-left:0}.heroe h1{font-size:30px}}"""
 
 MENU = [("index.html#inicio", "Inicio"), ("index.html#expedientes", "Expedientes"), ("index.html#videos", "Videos"), ("index.html#carruseles", "Carruseles")]
 
@@ -65,6 +69,26 @@ def cabecera(titulo, activo=""):
 PIE = ("<footer class='sitio'><div class='in'><img class='lg' src='assets/logo-blanco.png' alt='Data Colombia'>"
        "<div><div class='lm'>Datos que cuentan.</div><p>Data Colombia explica Colombia a través de sus datos abiertos. "
        "Cada pieza tiene un expediente con sus fuentes oficiales, el método y sus limitaciones.</p></div></div></footer></body></html>")
+
+NAV_JS = """<script>
+(async () => {
+  const actual = location.pathname.split('/').pop().replace('.html', '');
+  let L = [];
+  try { L = await (await fetch('fichas.json', {cache: 'no-store'})).json(); } catch (e) { return; }
+  const i = L.findIndex(x => x.codigo === actual);
+  if (i < 0) return;
+  const ant = L[i + 1], sig = L[i - 1];  // la lista va de la más reciente a la más antigua
+  const a = (x, cls, txt) => x ? `<a class="${cls}" href="${x.codigo}.html" title="${x.titulo.replace(/"/g, '&quot;')}">${txt}</a>` : '';
+  document.body.insertAdjacentHTML('beforeend', a(ant, 'flecha izq', '&#8592;') + a(sig, 'flecha der', '&#8594;'));
+  const p = document.getElementById('pasos');
+  if (p) p.innerHTML = (ant ? `<a href="${ant.codigo}.html"><small>&#8592; Anterior</small>${ant.titulo}</a>` : '') +
+                       (sig ? `<a class="r" href="${sig.codigo}.html"><small>Siguiente &#8594;</small>${sig.titulo}</a>` : '');
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft' && ant) location.href = ant.codigo + '.html';
+    if (e.key === 'ArrowRight' && sig) location.href = sig.codigo + '.html';
+  });
+})();
+</script>"""
 
 
 def cargar(codigo):
@@ -250,7 +274,7 @@ def construir(codigo, salida):
     if corr:
         L.append("<h2>Correcciones y actualizaciones</h2><ul>" + "".join(f"<li>{E(x)}</li>" for x in corr) + "</ul>")
     L.append(f"<p class='cod' style='margin-top:3em'>Expediente actualizado el {datetime.now().strftime('%Y-%m-%d')}. "
-             "Data Colombia no modifica los registros originales.</p></main>" + PIE)
+             "Data Colombia no modifica los registros originales.</p><nav class='pasos' id='pasos'></nav></main>" + NAV_JS + PIE)
     open(os.path.join(salida, f"{codigo}.html"), "w").write("\n".join(L))
     json.dump({"codigo": codigo, "codigo_editorial": cod_ed, "tipo": tipo, "titulo": titulo, "tema": g.get("tema", ""), "pregunta": preg,
                "hallazgo": (ex.get("hallazgos") or g.get("hallazgos") or [None])[0] or h.get("hallazgo") or (hall[0] if hall else ""), "fecha": fecha, "imagen": img, "enlaces": enl},
@@ -264,6 +288,7 @@ def indice(salida):
     fichas = [json.load(open(os.path.join(salida, "fichas", f))) for f in os.listdir(os.path.join(salida, "fichas"))
               if os.path.exists(os.path.join(salida, f[:-5] + ".html"))]
     fichas.sort(key=lambda x: (x.get("fecha") or "", x["codigo"]), reverse=True)
+    json.dump([{"codigo": x["codigo"], "titulo": x["titulo"]} for x in fichas], open(os.path.join(salida, "fichas.json"), "w"), ensure_ascii=False)
 
     def tarjetas(lst):
         if not lst:
