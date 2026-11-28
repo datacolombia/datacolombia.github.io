@@ -1,3 +1,21 @@
 {
- "estado": "producido"
+ "estado": "borrador",
+ "borradores": {
+  "threads": {
+   "id": "6b0a5b1723fb5b77001c6fe4",
+   "dueAt": null,
+   "canal": "coidata"
+  },
+  "tiktok": {
+   "id": "6b0a5b17eab081a3f52323b1",
+   "dueAt": null,
+   "canal": "datacol"
+  },
+  "instagram": {
+   "id": "6b0a5b1770e80ae8f1d135a7",
+   "dueAt": null,
+   "canal": "coidata"
+  }
+ },
+ "video_url": "https://diegopenia.github.io/datacolombia-pipeline/videos/P-001.mp4"
 }
