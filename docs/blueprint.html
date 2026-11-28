@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blueprint Data Colombia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: un plano de servicio para operar y mantener el flujo, leído por el editor
+   IDEA la hoja de ruta de una sala de redacción: carriles de responsabilidad cruzados por el reloj del día
+   PICTURE el blueprint completo (8 etapas × 6 carriles, con líneas de interacción, visibilidad e interna y puntos de falla)
+   COLOUR marca Data Colombia: navy #0C1E3F en la cabecera, blanco, azul #1B52BA para lo visible, coral #DC4A38 para fallas
+   TYPE Inter Tight 700 + Inter
+   LAYOUT cabecera navy con hallazgo y cifras; reloj del día; blueprint a todo el ancho con desplazamiento horizontal; abajo, fallas, reglas y credenciales */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1426);--ink:light-dark(#0c1e3f,#e8edf5);--soft:light-dark(#4b5b75,#a9b6cb);--rule:light-dark(#cbd5e1,#2a3a57);--navy:#0c1e3f;--blue:light-dark(#1b52ba,#6f9bff);--coral:light-dark(#dc4a38,#ff8a78);--tint:light-dark(#f4f6f9,#111d33);--front:light-dark(#e8effc,#13254a);--back:light-dark(#f4f6f9,#0f1a2e);--sup:light-dark(#eef1f5,#0d1729)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,4.4vw,50px);text-wrap:balance;max-width:20ch}
+h2{font-size:clamp(24px,2.6vw,32px);margin-bottom:14px;text-wrap:balance}
+p{margin:0 0 12px;max-width:70ch}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.head{background:var(--navy);color:#f4f6f9}
+.head p{color:#cbd5e1;font-size:17px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;margin-bottom:22px;color:#fff}
+.brand i{display:block;width:6px;height:26px;background:#1b52ba}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:18px 28px;margin-top:28px;border-top:1px solid #2c4166;padding-top:20px}
+.figs b{display:block;font:700 clamp(30px,3.4vw,42px)/1 "Inter Tight",Inter,sans-serif;color:#fff;white-space:nowrap}
+.figs span{font-size:14px;color:#cbd5e1}
+.clock{position:relative;height:74px;margin-top:8px;border-bottom:2px solid var(--ink)}
+.clock .t{position:absolute;bottom:0;transform:translateX(-50%);text-align:center;font-size:13px;line-height:1.2;white-space:nowrap}
+.clock .t::after{content:"";display:block;width:2px;height:14px;margin:4px auto 0;background:currentColor}
+.clock .t b{display:block;font-variant-numeric:tabular-nums}
+.clock .t.pub{color:var(--blue)}
+.clock .t.sys{color:var(--soft)}
+.clock .fb{position:absolute;bottom:-12px;left:0;right:0;height:6px;background:repeating-linear-gradient(90deg,var(--blue) 0 2px,transparent 2px 1.389%);opacity:.45}
+.hours{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin-top:16px;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--soft)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rule)}
+.bp{display:grid;grid-template-columns:150px repeat(8,minmax(150px,1fr));min-width:1380px;font-size:14px;line-height:1.4}
+.bp>div{padding:10px 10px;border-right:1px solid var(--rule);overflow-wrap:anywhere}
+.bp .lane{font-weight:600;font-size:13px;background:var(--tint);position:sticky;left:0;z-index:1;border-right:2px solid var(--ink)}
+.bp .lane small{display:block;font-weight:400;color:var(--soft)}
+.bp .st{background:var(--navy);color:#fff;font-weight:600;border-right-color:#2c4166}
+.bp .st small{display:block;color:#9fb4d6;font-weight:400;font-variant-numeric:tabular-nums}
+.bp .ev{background:var(--bg)}
+.bp .au{background:var(--bg)}
+.bp .ed{background:var(--bg)}
+.bp .fr{background:var(--front)}
+.bp .ba{background:var(--back)}
+.bp .su{background:var(--sup)}
+.bp .line{grid-column:1/-1;border-top:2px dashed var(--soft);padding:2px 10px;font-size:12px;color:var(--soft);background:var(--bg);border-right:0}
+.bp .line.vis{border-top-color:var(--blue);color:var(--blue)}
+.bp .empty{color:var(--rule)}
+.bp .fail{display:block;margin-top:8px;padding:4px 6px;border-left:3px solid var(--coral);color:var(--coral);font-size:13px;background:color-mix(in srgb,var(--coral) 8%,transparent)}
+.bp .who{display:inline-block;font-size:12px;font-weight:600;color:var(--blue);margin-bottom:2px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;margin:14px 0 0;color:var(--soft)}
+.legend span::before{content:"";display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:middle;border:1px solid var(--rule)}
+.legend .l1::before{background:var(--front)}.legend .l2::before{background:var(--back)}.legend .l3::before{background:var(--sup)}.legend .l4::before{background:transparent;border:0;border-left:3px solid var(--coral)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 44px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--soft)}
+td code,p code{font-size:13px;background:var(--tint);padding:1px 4px;border-radius:3px;overflow-wrap:anywhere}
+ul{margin:0;padding-left:1.1em}
+li{margin-bottom:8px}
+.foot{background:var(--navy);color:#cbd5e1;font-size:14px}
+.foot a{color:#fff}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:600;flex:none;width:7.5em}.clock .t span{display:none}}
+</style>
+</head>
+<body>
+<header class="band head">
+ <div class="wrap">
+  <div class="brand"><i></i>Data Colombia · Datos que cuentan</div>
+  <h1>De los datos abiertos a cinco canales, todos los días, sin intervención obligatoria</h1>
+  <p>Plano de servicio del flujo completo: qué ve la audiencia, qué hace el editor, qué hace Claude en sus tareas programadas y qué sistemas lo sostienen. Actualizado el 28 de noviembre de 2026.</p>
+  <div class="figs" id="figs"></div>
+ </div>
+</header>
+
+<section class="band">
+ <div class="wrap">
+  <h2>El reloj de un día (hora de Bogotá)</h2>
+  <p class="note">Gris: procesos internos. Azul: publicación. La franja punteada es el flujo de Facebook, que revisa cada 20 minutos qué pieza ya llegó a su hora.</p>
+  <div class="clock" id="clock"><div class="fb"></div></div>
+  <div class="hours"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Blueprint del servicio</h2>
+  <p class="note">Ocho etapas de izquierda a derecha; la tabla se desplaza hacia los lados. Las líneas punteadas separan lo que la audiencia ve, lo que el editor decide y lo que ocurre detrás.</p>
+ </div>
+ <div class="wrap scroll"><div class="bp" id="bp"></div></div>
+ <div class="wrap legend"><span class="l1">Escenario visible (canales y avisos)</span><span class="l2">Tras bambalinas (Claude)</span><span class="l3">Procesos de soporte (GitHub Actions y servicios)</span><span class="l4">Punto de falla y su arreglo</span></div>
+</section>
+
+<section class="band" style="background:var(--tint)">
+ <div class="wrap cols">
+  <div>
+   <h2>Puntos de falla conocidos</h2>
+   <table class="stack"><thead><tr><th>Falla</th><th>Señal</th><th>Arreglo</th></tr></thead><tbody id="fails"></tbody></table>
+  </div>
+  <div>
+   <h2>Reglas que protegen la marca</h2>
+   <ul id="rules"></ul>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap cols">
+  <div>
+   <h2>Credenciales: las crea y renueva el editor</h2>
+   <p class="note">Secretos de GitHub en datacolombia/datacolombia.github.io. Claude nunca los escribe ni los lee.</p>
+   <table class="stack"><thead><tr><th>Secreto</th><th>Para qué</th><th>Cuándo se renueva</th></tr></thead><tbody id="keys"></tbody></table>
+  </div>
+  <div>
+   <h2>Dónde vive cada cosa</h2>
+   <table class="stack"><thead><tr><th>Pieza</th><th>Lugar</th></tr></thead><tbody id="where"></tbody></table>
+  </div>
+ </div>
+</section>
+
+<footer class="band foot">
+ <div class="wrap">
+  <p>Procedimiento: <code>CLAUDE.md</code> · contrato del episodio: <code>README.md</code> · mantenimiento: <code>MANTENIMIENTO.md</code>, en <a href="https://github.com/datacolombia/datacolombia.github.io">github.com/datacolombia/datacolombia.github.io</a>. Sitio público: <a href="https://datacolombia.github.io">datacolombia.github.io</a>.</p>
+  <p>Skills: video-diario-datacolombia (entrada al flujo), mantenimiento-datacolombia (salud y credenciales), kit-publicacion-datos-que-cuentan y produccion-mensual-datos-abiertos (criterio editorial).</p>
+ </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const figs=[["13","piezas por semana: 6 reels y 7 carruseles"],["5","canales: TikTok, Instagram, Threads, Facebook y el sitio"],["02:53","arranca la producción diaria"],["06:00","las piezas ya están listas para revisar"],["0","pasos obligatorios del editor en un día normal"]];
+document.getElementById("figs").innerHTML=figs.map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join("");
+
+const clock=[["01:17","Datos","sys"],["02:53","Producción","sys"],["06:00","Revisión","sys"],["07:40","Mañana","pub"],["12:40","Mediodía","pub"],["18:40","Noche","pub"],["22:00","Plazo de fotos","sys"]];
+const ck=document.getElementById("clock");
+ck.insertAdjacentHTML("beforeend",clock.map((c,i)=>{const [h,m]=c[0].split(":").map(Number);const x=(h*60+m)/1440*100;return `<div class="t ${c[2]}" style="left:${x}%;bottom:${i%2?30:0}px"><b>${esc(c[0])}</b><span>${esc(c[1])}</span></div>`}).join(""));
+
+const stages=[["Descubrir","domingos 05:23"],["Planificar","domingos 15:47"],["Consultar datos","diario 01:17"],["Producir","diario 02:53"],["Revisar y avisar","antes de las 06:00"],["Publicar","07:40 a 19:40, por franjas"],["Documentar","al publicar"],["Medir y ajustar","domingos 14:17"]];
+const lanes=[
+ {k:"ev",n:"Evidencia física",d:"lo que queda a la vista",c:["datos/_candidatos.json: 30 conjuntos perfilados","plan/AAAA-Www.md: tabla de la semana y tareas fotográficas","datos/<nombre>.json con la consulta SoQL","guion.json y carrusel.json; vistas previas","Mensaje en el chat y hoja de contacto","Reel 9:16, carrusel 4:5 y 9:16, texto con fuente y máximo 3 hashtags","Expediente en datacolombia.github.io/<código>.html","estado/estadisticas.md"]},
+ {k:"au",n:"Audiencia",d:"@datosquecuentan",c:["","","","","","Ve el reel o desliza el carrusel; guarda, comparte, sigue","Abre el expediente: consultas reproducibles, método y limitaciones","Sus vistas, guardados y compartidos vuelven al plan"]},
+ {line:"Línea de interacción"},
+ {k:"ed",n:"Editor",d:"Diego Peña",c:["","Lee el plan y pide cambios antes del lunes","Toma fotos opcionales y las sube a fotos/entrantes/AAAA-MM-DD/ antes de las 22:00 del día anterior","","Revisa a las 06:00. Puede decir «cancela DC-NNN» o «aprueba DC-NNN» (temas sensibles)","Nada obligatorio. Publicación manual solo como respaldo","","Aprueba la hora definitiva de cada franja y la fase 2 de formatos; renueva claves cuando fallan"]},
+ {line:"Línea de visibilidad",vis:1},
+ {k:"fr",n:"Escenario visible",d:"canales y avisos",c:["","Mensaje con la tabla de la semana y el enlace al plan","","","Aviso: códigos, horas, canales, enlaces, avisos de calidad y cómo cancelar","Buffer → TikTok, Instagram y Threads. API de Meta → página de Facebook Data Colombia","Sitio: la portada muestra la pieza más reciente con su gráfica","Resumen por canal, franja y formato en el aviso del plan"]},
+ {k:"ba",n:"Tras bambalinas",d:"Claude, tareas programadas",c:["Lee los candidatos y su esquema; agrega al catálogo los que funcionan","Arma dos piezas por día (reel y carrusel en franjas opuestas, sin repetir tema ni conjunto) con cifras reales y tareas fotográficas","Crea consultas nuevas si el plan las necesita","Verifica los datos; escribe el reel (pregunta, evidencia, descubrimiento, significado; ≤ 300 caracteres) y el carrusel (6–8 diapositivas); usa la foto si llegó","Mira todas las vistas previas, corrige y reintenta (máximo 2); anota en la bitácora","Marca «publicado» cada pieza que salió","Escribe el expediente: pregunta, método, hallazgos, limitaciones","Decide qué formatos repetir y cuáles revisar"]},
+ {line:"Línea de interacción interna"},
+ {k:"su",n:"Soporte",d:"GitHub Actions y servicios",c:["descubrir.yml recorre ≈8.500 conjuntos de datos.gov.co","historial.py (repeticiones, huella, franjas) y plan_md.py","datos.yml y consultar.py → API de datos.gov.co","producir.yml: voz ElevenLabs, subtítulos, render 3D, música y mezcla. carrusel.yml: capturas 4:5 y 9:16","qa.py y test_lectura.py revisan texto y lectura antes de gastar créditos","buffer.py → Buffer. facebook.yml cada 20 min → API de Meta. GitHub Pages sirve video e imágenes","expedientes.yml regenera el sitio","estadisticas.yml lee las métricas de Buffer"]}
+];
+const fallas={"0":"Salto que coincide con un cambio de registro → leer el esquema y desconfiar","2":"Mes reciente preliminar → usar el periodo cerrado","3":"Pieza re-producida gasta créditos → estado «publicado»","4":"Flujo falla → leer el log; 2 reintentos","5":"Clave de Facebook inválida (código 190) → renovar FB_PAGE_TOKEN","7":"Menos de 5 publicaciones de 48 h por franja → no fijar hora aún"};
+let h=`<div class="lane"></div>`+stages.map(s=>`<div class="st">${esc(s[0])}<small>${esc(s[1])}</small></div>`).join("");
+for(const l of lanes){
+ if(l.line){h+=`<div class="line${l.vis?" vis":""}">${esc(l.line)}</div>`;continue}
+ h+=`<div class="lane">${esc(l.n)}<small>${esc(l.d)}</small></div>`;
+ h+=l.c.map((t,i)=>{let f=(l.k==="su"&&fallas[i])?`<span class="fail">${esc(fallas[i])}</span>`:"";return `<div class="${l.k}">${t?esc(t):'<span class="empty">—</span>'}${f}</div>`}).join("");
+}
+document.getElementById("bp").innerHTML=h;
+
+const fails=[["Instagram rechaza el carrusel en Buffer","«does not support the 'carousel' post type»","Se envía como «post» con varias imágenes (corregido)"],["Buffer toma una imagen vieja","La diapositiva publicada no es la última versión","URLs con ?v=<huella> y espera a que GitHub Pages sirva la nueva"],["Pieza re-producida sin querer","Créditos de voz gastados","Toda pieza que salió queda en «publicado»"],["Clave de Facebook inválida","Publicar en Facebook: «Meta respondió 190»","Renovar FB_PAGE_TOKEN (ver MANTENIMIENTO.md)"],["Republicación Instagram → Facebook","Meta no dejó unir las cuentas","Facebook va por la API; no activar ambas cosas a la vez"],["Plan con repeticiones","historial.py plan sale con errores","Corregir el plan antes de las 02:53"]];
+document.getElementById("fails").innerHTML=fails.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${["Falla","Señal","Arreglo"][i]}">${esc(c)}</td>`).join("")}</tr>`).join("");
+
+const rules=["Modo prueba: nada se programa hasta que el editor diga «activa la publicación». Un carrusel puede salir antes solo con su autorización.","Temas sensibles: solo de lunes a viernes a las 12:40, sin foto, en borrador hasta «aprueba DC-NNN».","El carrusel del día nunca repite el tema ni el conjunto del reel, y va en la franja opuesta.","Cada titular se valida contra la serie completa; se separa el dato de su interpretación.","Fuentes oficiales; máximo 3 hashtags; nada de lenguaje sensacionalista.","Fotos propias opcionales, sin crédito de autor: solo «Imagen de referencia». Nunca imágenes generadas con IA como evidencia.","Cada pieza se publica una sola vez en cada red; el resultado queda en su estado.json.","Claude no cambia nombres de usuario ni ajustes de las cuentas."];
+document.getElementById("rules").innerHTML=rules.map(r=>`<li>${esc(r)}</li>`).join("");
+
+const keys=[["BUFFER_API_KEY","TikTok, Instagram y Threads","Si Buffer rechaza la autorización"],["ELEVENLABS_API_KEY","Voz de la narradora","Si la voz falla o se acaban los créditos"],["FB_PAGE_TOKEN","Página de Facebook","Si cambias la contraseña de Facebook o quitas la app"]];
+document.getElementById("keys").innerHTML=keys.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${["Secreto","Para qué","Cuándo"][i]}">${i?esc(c):"<code>"+esc(c)+"</code>"}</td>`).join("")}</tr>`).join("");
+
+const where=[["Procedimiento diario y semanal","CLAUDE.md"],["Contrato del episodio","README.md"],["Salud, claves y fallas","MANTENIMIENTO.md"],["Planes de la semana","plan/"],["Reels","episodios/DC-NNN/"],["Carruseles","carruseles/CR-NNN/"],["Fotos propias","fotos/entrantes/ y fotos/banco/"],["Bitácora e historial","estado/"],["Decisiones","Proyecto DataColombia en Claude"]];
+document.getElementById("where").innerHTML=where.map(r=>`<tr><td data-l="Pieza">${esc(r[0])}</td><td data-l="Lugar"><code>${esc(r[1])}</code></td></tr>`).join("");
+}
+</script>
+</body>
+</html>
