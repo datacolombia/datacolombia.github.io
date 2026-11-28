@@ -1,0 +1,14 @@
+{
+ "nota": "Secciones editoriales (Plan de crecimiento). 'meta' = porcentaje objetivo de videos en una ventana de 4 semanas. 'codigo' va en el código editorial DC-<codigo>-<NNN>; 'codigos_alternos' permite p. ej. SEG para seguridad dentro de Sociedad.",
+ "secciones": {
+  "cifras":    {"nombre": "Colombia en cifras", "codigo": "ECO", "meta": 20, "temas": "economía, empleo, inflación, precios, comercio, finanzas públicas, dólar"},
+  "por_dentro":{"nombre": "Colombia por dentro", "codigo": "TER", "meta": 20, "temas": "departamentos, municipios, población, migración, desigualdad, contratación territorial"},
+  "sociedad":  {"nombre": "La sociedad que somos", "codigo": "SOC", "codigos_alternos": ["SEG"], "meta": 25, "temas": "educación, salud, seguridad, violencia, cultura, condiciones de vida"},
+  "investiga": {"nombre": "Colombia investiga", "codigo": "CIE", "meta": 10, "temas": "ciencia, tecnología, innovación, universidades, producción científica"},
+  "ambiente":  {"nombre": "El territorio en transformación", "codigo": "AMB", "meta": 10, "temas": "clima, lluvia, deforestación, biodiversidad, riesgos y desastres"},
+  "detras":    {"nombre": "Detrás de los datos", "codigo": "MET", "meta": 15, "temas": "metodologías, inconsistencias, subregistro, cambios de registro; incluye la serie «Lo que los datos no cuentan»"}
+ },
+ "series": {
+  "no-cuentan": {"nombre": "Lo que los datos no cuentan", "seccion": "detras", "frecuencia": "cada 2 semanas (jueves)", "duracion_maxima": 45, "max_caracteres_hablados": 550}
+ }
+}

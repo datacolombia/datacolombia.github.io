@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Inter"; font-weight: 300; src: local("Inter Light"), local("Inter-Light"); }
+      @font-face { font-family: "Inter"; font-weight: 400; src: local("Inter Regular"), local("Inter-Regular"); }
+      @font-face { font-family: "Inter"; font-weight: 700; src: local("Inter Bold"), local("Inter-Bold"); }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Inter", sans-serif; overflow: hidden; }
+      .clip { position: absolute; inset: 0; }
+      #fondo { position: absolute; inset: 0; }
+      #marca { position: absolute; left: 60px; top: 150px; font-size: 26px; font-weight: 700; }
+      #marca span { display: inline-block; width: 10px; height: 40px; background: #1f6fe0; vertical-align: middle; margin-right: 14px; }
+      #codigo { position: absolute; right: 150px; top: 158px; font-size: 24px; font-weight: 400; opacity: .7; letter-spacing: .08em; }
+      #tema { position: absolute; left: 60px; top: 560px; width: 900px; font-size: 40px; font-weight: 400; line-height: 1.25; }
+      #regla { position: absolute; left: 60px; top: 650px; width: 110px; height: 6px; background: #1f6fe0; }
+      #cifra { position: absolute; left: 50px; top: 690px; font-size: 250px; font-weight: 700; letter-spacing: -0.045em; line-height: 1; white-space: nowrap; }
+      #texto { position: absolute; left: 62px; top: 960px; width: 900px; font-size: 52px; font-weight: 400; line-height: 1.22; }
+      #frase { position: absolute; left: 60px; top: 690px; width: 920px; font-size: 96px; font-weight: 300; line-height: 1.1; letter-spacing: -0.02em; }
+      #frase b { font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="1.5" data-width="1080" data-height="1920" data-fps="30">
+      <div class="clip" data-start="0" data-duration="1.5" data-track-index="0">
+        <div id="fondo"></div>
+        <div id="marca"><span></span>Datos que cuentan</div><div id="codigo"></div>
+        <div id="tema"></div><div id="regla"></div><div id="cifra"></div><div id="texto"></div><div id="frase"></div>
+      </div>
+    </div>
+    <script>
+      // Apertura alternativa (primer cuadro y miniatura): "cifra" = la cifra sola sobre azul marino; "frase" = una frase grande sobre marfil.
+      const A = __DATA__;
+      const q = (s) => document.querySelector(s), oscuro = A.modo === "cifra";
+      q("#fondo").style.background = oscuro ? "#14284b" : "linear-gradient(180deg,#f4f6f9 0%,#e6eaf0 100%)";
+      document.body.style.color = oscuro ? "#f4f6f9" : "#14284b"; q("#root").style.color = oscuro ? "#f4f6f9" : "#14284b";
+      q("#codigo").textContent = A.codigo || "";
+      if (A.modo === "cifra") { q("#tema").textContent = A.tema || ""; q("#cifra").textContent = A.cifra || ""; q("#texto").textContent = A.texto || "";
+        let fs = 250; const c = q("#cifra"); while (c.scrollWidth > 980 && fs > 130) { fs -= 10; c.style.fontSize = fs + "px"; } }
+      else { q("#tema").textContent = A.tema || ""; q("#frase").innerHTML = (A.texto || "").replace("[", "<b>").replace("]", "</b>"); q("#regla").style.top = "650px"; }
+      const tl = gsap.timeline({ paused: true }); tl.to({}, { duration: 1.5 }, 0);
+      window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

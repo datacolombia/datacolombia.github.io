@@ -34,12 +34,24 @@ def url_lista(url, intentos=30):
         try:
             req = urllib.request.Request(url, method="HEAD")
             with urllib.request.urlopen(req, timeout=30) as r:
-                if r.status == 200 and "video" in (r.headers.get("Content-Type") or ""):
+                if r.status == 200 and any(k in (r.headers.get("Content-Type") or "") for k in ("video", "image")):
                     return True
         except Exception:  # noqa: BLE001
             pass
         time.sleep(20)
     return False
+
+
+def texto_red(g, red, cfg):
+    """Texto por red: el mismo hecho y la misma fuente; cambia la invitación final (Plan de crecimiento)."""
+    t = g["texto_publicacion"]
+    if red == "threads":
+        return texto_corto(g)
+    cta = (cfg.get("buffer", {}).get("cta") or {}).get(red)
+    if cta and "Fuente:" in t:
+        a, b = t.split("Fuente:", 1)
+        t = a.rstrip() + "\n" + cta + "\nFuente:" + b
+    return t
 
 
 def texto_corto(g, limite=500):
@@ -79,6 +91,9 @@ def programar(codigo, borrador=False, ahora=False, solo=None):
     estado = json.load(open(estado_p)) if os.path.exists(estado_p) else {}
     if estado.get("buffer") and not borrador and not ahora:
         print("Ya programado:", estado["buffer"]); return
+    if g.get("sensible") and cfg["buffer"].get("sensibles_requieren_aprobacion") and not estado.get("aprobado") and not borrador and not ahora:
+        print("Tema sensible: queda como borrador hasta la aprobación explícita del usuario («aprueba DC-NNN»).")
+        borrador = True
     from datetime import datetime, timezone
     due = datetime.fromisoformat(g["publicar_en"]).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     ia = cfg["buffer"]["contenido_ia"]
@@ -94,8 +109,10 @@ def programar(codigo, borrador=False, ahora=False, solo=None):
             meta = {"tiktok": {"isAiGenerated": ia}}
         video = {"url": url}
         if s in ("instagram", "tiktok"):
-            video["metadata"] = {"thumbnailOffset": cfg["buffer"]["miniatura_ms"]}
-        inp = {"text": texto_corto(g) if s == "threads" else g["texto_publicacion"], "channelId": c["id"], "schedulingType": "automatic", "mode": "customScheduled",
+            prod_p = os.path.join(ep, "produccion.json")
+            mini = json.load(open(prod_p)).get("miniatura_ms") if os.path.exists(prod_p) else None
+            video["metadata"] = {"thumbnailOffset": mini or cfg["buffer"]["miniatura_ms"]}
+        inp = {"text": texto_red(g, s, cfg), "channelId": c["id"], "schedulingType": "automatic", "mode": "customScheduled",
                "dueAt": due, "aiAssisted": True, "assets": [{"video": video}]}
         if ahora:  # publicación inmediata pedida por el usuario
             inp["mode"] = "shareNow"; inp.pop("dueAt")
@@ -115,6 +132,52 @@ def programar(codigo, borrador=False, ahora=False, solo=None):
     json.dump(estado, open(estado_p, "w"), ensure_ascii=False, indent=1)
     if any("error" in p for p in posts.values()):
         sys.exit(1)
+
+
+def programar_carrusel(codigo, borrador=False, ahora=False):
+    """Carrusel: varias imágenes (Pages) en los canales de config.buffer.canales_carrusel (por defecto, Instagram)."""
+    cfg = json.load(open(os.path.join(RAIZ, "config", "config.json")))
+    car = os.path.join(RAIZ, "carruseles", codigo)
+    c = json.load(open(os.path.join(car, "carrusel.json")))
+    n = json.load(open(os.path.join(car, "produccion.json")))["diapositivas"]
+    urls = [f"{cfg['pages_carruseles']}{codigo}/slide_{i + 1:02d}.jpg" for i in range(n)]
+    for u in urls[:1] + urls[-1:]:
+        if not url_lista(u, intentos=30) and not url_imagen(u):
+            raise SystemExit(f"La imagen no está disponible en {u}")
+    est_p = os.path.join(car, "estado.json")
+    est = json.load(open(est_p)) if os.path.exists(est_p) else {}
+    if c.get("sensible") and cfg["buffer"].get("sensibles_requieren_aprobacion") and not est.get("aprobado") and not ahora:
+        borrador = True
+    from datetime import datetime, timezone
+    due = datetime.fromisoformat(c["publicar_en"]).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    posts = {}
+    for ch in canales():
+        sv = ch["service"]
+        if sv not in cfg["buffer"].get("canales_carrusel", ["instagram"]):
+            continue
+        inp = {"text": texto_red(c, sv, cfg), "channelId": ch["id"], "schedulingType": "automatic", "mode": "customScheduled", "dueAt": due,
+               "aiAssisted": True, "assets": [{"image": {"url": u}} for u in urls]}
+        if sv == "instagram":
+            inp["metadata"] = {"instagram": {"type": "carousel", "shouldShareToFeed": True}}
+        if ahora:
+            inp["mode"] = "shareNow"; inp.pop("dueAt")
+        if borrador:
+            inp.update({"mode": "addToQueue", "saveToDraft": True}); inp.pop("dueAt", None)
+        r = gql(CREAR, {"input": inp})["createPost"]
+        posts[sv] = {"id": r["post"]["id"], "dueAt": r["post"]["dueAt"]} if "post" in r else {"error": r.get("message")}
+        print(sv, posts[sv])
+    est.update({"estado": "borrador" if borrador else "programado", ("borradores" if borrador else "buffer"): posts, "imagenes": urls})
+    json.dump(est, open(est_p, "w"), ensure_ascii=False, indent=1)
+    if any("error" in p for p in posts.values()):
+        sys.exit(1)
+
+
+def url_imagen(url):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30) as r:
+            return r.status == 200 and "image" in (r.headers.get("Content-Type") or "")
+    except Exception:  # noqa: BLE001
+        return False
 
 
 def cancelar(codigo):
@@ -144,7 +207,22 @@ if __name__ == "__main__":
             if p_.get("id"):
                 gql("mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename } }", {"i": {"id": p_["id"]}}); print(f"{s_}: borrador eliminado")
         e["borradores"] = {}; e["estado"] = "publicado"; json.dump(e, open(os.path.join(ep, "estado.json"), "w"), ensure_ascii=False, indent=1)
+    elif accion == "aprobar":  # aprobación explícita de un tema sensible: programa a su hora (o ya, si la hora pasó)
+        cod = sys.argv[2]; ep = os.path.join(RAIZ, "episodios", cod); ep_e = os.path.join(ep, "estado.json")
+        e = json.load(open(ep_e)) if os.path.exists(ep_e) else {}
+        for s_, p_ in (e.get("borradores") or {}).items():
+            if p_.get("id"):
+                gql("mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename } }", {"i": {"id": p_["id"]}})
+        e.update({"aprobado": True, "borradores": {}}); json.dump(e, open(ep_e, "w"), ensure_ascii=False, indent=1)
+        from datetime import datetime, timezone
+        g_ = json.load(open(os.path.join(ep, "guion.json")))
+        futuro = datetime.fromisoformat(g_["publicar_en"]) > datetime.now(timezone.utc)
+        programar(cod, ahora=not futuro)
     elif accion == "borrador":
         programar(sys.argv[2], borrador=True)
+    elif accion == "carrusel":
+        programar_carrusel(sys.argv[2])
+    elif accion == "carrusel_borrador":
+        programar_carrusel(sys.argv[2], borrador=True)
     elif accion == "cancelar":
         cancelar(sys.argv[2])

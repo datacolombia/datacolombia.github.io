@@ -69,3 +69,12 @@ pip install numpy scipy pyloudnorm num2words
 export HYPERFRAMES_BROWSER_PATH=<ruta a chrome>
 python pipeline/producir.py _ejemplo --sin-voz
 ```
+
+## Formatos, secciones y carrusel (desde el 28 nov. 2026)
+
+- **Huella del video** (en `guion.json` y en el plan): `formato` (A, E, F, G, H; B, C y D en fase 2), `apertura` (portada, cifra, frase, movimiento), `sonido` (pad, pulso, piano), `duracion` (corta, media, larga), `fondo` (marfil, navy), `transicion` (fundido, corte, barrido). `pipeline/historial.py` la compara con los videos anteriores y bloquea la monotonía.
+- **Secciones** (`config/secciones.json`): `seccion` y, opcional, `codigo_seccion`; el código editorial `DC-<SECCIÓN>-<NNN>` aparece en la portada y en `produccion.json`. `"serie": "no-cuentan"` permite 45 s y 550 caracteres.
+- **Tarjetas nuevas**: `comparar`, `item`, `pictograma`, `frecuencia`, `histograma3d_foco` (ver `episodios/_formatos/`).
+- **Carrusel** (`carruseles/CR-NNN/carrusel.json`, ejemplo en `carruseles/_ejemplo/`): `python pipeline/carrusel.py CR-NNN`; el flujo `carrusel.yml` lo captura en 1080×1350, lo sube a Pages y lo programa en Instagram si `publicar` es true.
+- **Texto por red**: `buffer.py` agrega el llamado a la acción de `config.buffer.cta` antes de «Fuente:» y usa la versión corta en Threads.
+- **Temas sensibles**: quedan como borrador en Buffer hasta que el usuario diga «aprueba DC-NNN» (`buffer-aprobar.yml`).

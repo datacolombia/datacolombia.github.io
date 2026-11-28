@@ -51,7 +51,18 @@ def main():
     out = os.path.join(RAIZ, "build", codigo)
     shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
     cv = cfg["video"]
+    SEC = json.load(open(os.path.join(RAIZ, "config", "secciones.json")))
+    serie = SEC["series"].get(g.get("serie") or "")
+    if serie:  # p. ej. «Lo que los datos no cuentan»: 45 s y 550 caracteres hablados
+        cv["duracion_maxima"] = serie["duracion_maxima"]; cfg["voz"]["max_caracteres_hablados"] = serie["max_caracteres_hablados"]
+    apertura = g.get("apertura", "portada")
+    if apertura == "movimiento":  # sin portada: el video empieza ya en movimiento
+        cv["portada"] = 0.0; cv["fundido"] = 0.0
     inicio = cv["portada"] - cv["fundido"]           # segundo del video final en que empieza el cuerpo
+    # código editorial DC-<SECCIÓN>-<NNN> (Plan de crecimiento): va en la portada y en la apertura
+    num = "".join(ch for ch in codigo if ch.isdigit()).zfill(3)[-3:]
+    sec = SEC["secciones"].get(g.get("seccion") or "")
+    cod_ed = g.get("codigo_editorial") or (f"DC-{g.get('codigo_seccion') or sec['codigo']}-{num}" if sec and not codigo.startswith(("_", "P-")) else codigo)
 
     # 0 · Sin repeticiones frente al historial (antes de gastar créditos)
     import historial as HI
@@ -121,7 +132,7 @@ def main():
         if not os.path.exists(os.path.join(cuerpo, f)):
             shutil.copy(os.path.join(RAIZ, "kit", "tecnicas25", "tarjetas", f), cuerpo)
     D = json.load(open(os.path.join(cuerpo, "datos.json"))) if os.path.exists(os.path.join(cuerpo, "datos.json")) else {}
-    D.update({"T": T, "caps": caps, "DUR": dur})
+    D.update({"T": T, "caps": caps, "DUR": dur, "transicion": g.get("transicion", D.get("transicion", "fundido"))})
     html = open(os.path.join(cuerpo, "index.html")).read()
     if "__DATA__" not in html or "__DUR__" not in html:
         raise SystemExit("index.html debe usar __DATA__ y __DUR__ (ver CONTRATO.md)")
@@ -134,20 +145,29 @@ def main():
         raise SystemExit("lint de HyperFrames con errores")
     sh(HF + ["render", "-o", os.path.join(out, "cuerpo.mp4"), "-w", os.environ.get("HF_WORKERS", "4")], cwd=cuerpo, env=env)
 
-    # 3 · Portada (estática): una captura convertida en 1,5 s de video
-    port = os.path.join(out, "portada")
-    shutil.copytree(os.path.join(RAIZ, "kit", "portada"), port)
-    sil = json.load(open(os.path.join(RAIZ, "kit", "assets", "colombia_silueta.json")))
-    p = dict(g["portada"]); p["codigo"] = codigo
-    p = {k: (v.replace(" %", " %") if isinstance(v, str) else v) for k, v in p.items()}
-    p["sil"] = sil; num = "".join(ch for ch in codigo if ch.isdigit()).zfill(3)[-3:]; p["barnum"] = f"7 702026 {num}{int(num):03d} 4"
-    tpl = open(os.path.join(RAIZ, "kit", "portada.tpl.html")).read().replace("__DATA__", json.dumps(p, ensure_ascii=False))
-    open(os.path.join(port, "index.html"), "w").write(tpl)
-    sh(HF + ["snapshot", "-o", os.path.join(out, "snap_portada"), "--no-end", "--at", "1.5"], cwd=port, env=env)
-    png = sorted(f for f in os.listdir(os.path.join(out, "snap_portada")) if f.endswith(".png"))[0]
-    shutil.copy(os.path.join(out, "snap_portada", png), os.path.join(out, "portada.png"))
-    sh(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "30", "-t", str(cv["portada"]), "-i", os.path.join(out, "portada.png"),
-        "-vf", "scale=1080:1920,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", os.path.join(out, "portada.mp4")])
+    # 3 · Apertura: portada clásica, cifra sola, frase, o ninguna («movimiento»: el primer cuadro es el cuerpo)
+    if apertura in ("cifra", "frase"):
+        port = os.path.join(out, "portada"); shutil.copytree(os.path.join(RAIZ, "kit", "aperturas"), port)
+        A = {"modo": apertura, "codigo": cod_ed, "tema": g["portada"].get("tema", ""), "cifra": g["portada"].get("hallazgo_num", ""),
+             "texto": g.get("apertura_texto") or g["portada"].get("hallazgo_txt", "")}
+        open(os.path.join(port, "index.html"), "w").write(open(os.path.join(RAIZ, "kit", "aperturas", "index.tpl.html")).read().replace("__DATA__", json.dumps(A, ensure_ascii=False)))
+    elif apertura == "portada":
+        port = os.path.join(out, "portada")
+        shutil.copytree(os.path.join(RAIZ, "kit", "portada"), port)
+        sil = json.load(open(os.path.join(RAIZ, "kit", "assets", "colombia_silueta.json")))
+        p = dict(g["portada"]); p["codigo"] = cod_ed
+        p = {k: (v.replace(" %", "\u00a0%") if isinstance(v, str) else v) for k, v in p.items()}
+        p["sil"] = sil; p["barnum"] = f"7 702026 {num}{int(num):03d} 4"
+        tpl = open(os.path.join(RAIZ, "kit", "portada.tpl.html")).read().replace("__DATA__", json.dumps(p, ensure_ascii=False))
+        open(os.path.join(port, "index.html"), "w").write(tpl)
+    if apertura != "movimiento":
+        sh(HF + ["snapshot", "-o", os.path.join(out, "snap_portada"), "--no-end", "--at", "1.4" if apertura != "portada" else "1.5"], cwd=port, env=env)
+        png = sorted(f for f in os.listdir(os.path.join(out, "snap_portada")) if f.endswith(".png"))[0]
+        shutil.copy(os.path.join(out, "snap_portada", png), os.path.join(out, "portada.png"))
+        sh(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "30", "-t", str(cv["portada"]), "-i", os.path.join(out, "portada.png"),
+            "-vf", "scale=1080:1920,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", os.path.join(out, "portada.mp4")])
+    else:  # miniatura = un cuadro del final de la primera escena
+        sh(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(max(0.5, T[1] - 0.6)), "-i", os.path.join(out, "cuerpo.mp4"), "-frames:v", "1", os.path.join(out, "portada.png")])
 
     # 4 · Audio: voz + música etérea (variante nueva) con atenuación bajo la voz
     import pyloudnorm as pyln
@@ -160,7 +180,7 @@ def main():
             w = os.path.join(out, f"voz_{i}.wav"); wav_mono(nr["mp3"], w); x = leer(w)
             a = int((inicio + T[i] + cv["entrada_voz"]) * SR); b = min(n, a + len(x)); vz[a:b] += x[: b - a]
     firma = inicio + T[-1] + 0.3
-    mus, variante = componer(codigo, total, inicio, firma)
+    mus, variante = componer(codigo, total, inicio, firma, sonido=g.get("sonido", "pad"))
     mus = mus[:n] if len(mus) >= n else np.pad(mus, (0, n - len(mus)))
     meter = pyln.Meter(SR)
     ca = cfg["audio"]
@@ -186,7 +206,12 @@ def main():
 
     # 5 · Ensamblaje
     final = os.path.join(out, f"{codigo}.mp4")
-    sh(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(out, "portada.mp4"), "-i", os.path.join(out, "cuerpo.mp4"), "-i", os.path.join(out, "mezcla.wav"),
+    if apertura == "movimiento":
+        sh(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(out, "cuerpo.mp4"), "-i", os.path.join(out, "mezcla.wav"),
+            "-filter_complex", "[0:v]fps=30,format=yuv420p,setsar=1[v];[1:a]aformat=channel_layouts=stereo[au]", "-map", "[v]", "-map", "[au]",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", final])
+    else:
+      sh(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(out, "portada.mp4"), "-i", os.path.join(out, "cuerpo.mp4"), "-i", os.path.join(out, "mezcla.wav"),
         "-filter_complex", f"[0:v]fps=30,format=yuv420p,setsar=1,settb=AVTB[a];[1:v]fps=30,format=yuv420p,setsar=1,settb=AVTB[b];[a][b]xfade=transition=fade:duration={cv['fundido']}:offset={inicio}[v];[2:a]aformat=channel_layouts=stereo[au]",
         "-map", "[v]", "-map", "[au]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", final])
@@ -206,6 +231,8 @@ def main():
     rep = qa.revisar(final, g, caps, cfg, sin_voz=sin_voz)
     prod = {"codigo": codigo, "duracion": round(total, 2), "T": T, "caps": caps, "variante_musical": variante["nombre"],
             "texto_hablado": [V.preparar(t)[1] for t in textos], "voz": g.get("voz_grabada") or cfg["voz"]["voice_id"],
+            "codigo_editorial": cod_ed, "huella": HI.huella_de(g, D, total),
+            "miniatura_ms": int(1000 * max(0.5, T[1] - 0.6)) if apertura == "movimiento" else 700,
             "caracteres_voz": sum(x["caracteres"] for x in narr), "qa": rep}
     json.dump(prod, open(os.path.join(ep, "produccion.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps(rep, ensure_ascii=False, indent=1))

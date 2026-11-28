@@ -79,7 +79,7 @@ def reverb(x, seg=2.6, mezcla=0.3):
     y = np.fft.irfft(np.fft.rfft(x, N) * np.fft.rfft(ir, N), N)[:len(x)]
     return (1 - mezcla) * x + mezcla * y / max(np.max(np.abs(y)), 1e-9) * np.max(np.abs(x))
 
-def componer(video_id, total, inicio, firma_t):
+def componer(video_id, total, inicio, firma_t, sonido='pad'):
     """Música etérea: pads lentos (como la réplica de detenidos), capa de brillo, notas suaves según la textura,
     reverberación y cierre con la campana grave de las primeras réplicas en la tonalidad del video."""
     v = asignar(video_id); ch = acordes(v); beat = 60 / v['bpm']; bar = beat * 4
@@ -92,12 +92,20 @@ def componer(video_id, total, inicio, firma_t):
         x = sum(np.sin(2 * np.pi * hz(p) * tt) + np.sin(2 * np.pi * hz(p) * 1.0012 * tt) + 0.12 * np.sin(2 * np.pi * 2 * hz(p) * tt) for p in notas) / 2
         x *= np.minimum(1, tt / sw) * np.minimum(1, (dur - tt) / sw); add(x, t, g)
     tex = v['textura']; tim = v['timbre']
-    pad(ch[0], 0.0, inicio + 1.0, 0.05)
+    gpad = {'pad': 0.05, 'pulso': 0.035, 'piano': 0.03}.get(sonido, 0.05)
+    if sonido == 'piano': tex = 'piano'
+    pad(ch[0], 0.0, inicio + 1.0, gpad)
     t = inicio; k = 0; seg = bar * 2          # cada acorde dura dos compases: cambios lentos
     while t < firma_t - 0.05:
         c = ch[k % len(ch)]; dur = min(seg, firma_t - t)
-        pad(c, t, dur + 1.2, 0.05)
+        pad(c, t, dur + 1.2, gpad)
         steps = []; nb = int(round(seg / beat))
+        if sonido == 'pulso':  # pulso suave: un toque tonal corto en cada pulso, sin percusión ni ruido
+            for i in range(nb):
+                if t + i * beat >= firma_t - 0.2: break
+                m = int(0.18 * SR); tt = np.arange(m) / SR
+                f = hz(c[0] + (12 if i % 2 else 0)); x = np.sin(2 * np.pi * f * tt) * np.minimum(1, tt / 0.003) * np.exp(-tt / 0.05)
+                add(x, t + i * beat, 0.045 if i % 4 == 0 else 0.028)
         if tex == 'arpegio_lento': steps = [(i * beat, c[i % 3]) for i in range(nb)]
         elif tex == 'pendulo_lento': seq = [0, 1, 2, 1]; steps = [(i * beat, c[seq[i % 4]]) for i in range(nb)]
         elif tex == 'notas_largas': steps = [(0, c[2]), (bar, c[1])]
@@ -106,13 +114,18 @@ def componer(video_id, total, inicio, firma_t):
         elif tex == 'campana_suave': steps = [(0, c[0] + 12), (bar, c[2])]
         elif tex == 'respiracion': steps = [(beat * 2, c[2])]
         elif tex == 'brillo': steps = []
+        elif tex == 'piano': steps = [(0, c[0] + 12), (beat * 2, c[2] + 12), (bar + beat, c[1] + 12)]
         for j, (o, p) in enumerate(steps):
             if t + o >= firma_t - 0.2: continue
             g = 0.06 if tex != 'eco' else 0.06 * (0.55 ** (j % 3 if j < 3 else j - 3))
+            if tex == 'piano':  # nota de piano: ataque rápido, armónicos y caída natural
+                m = int(beat * 3 * SR); tt = np.arange(m) / SR; f = hz(p)
+                x = (np.sin(2*np.pi*f*tt) + 0.45*np.sin(2*np.pi*2*f*tt) + 0.2*np.sin(2*np.pi*3*f*tt)) * np.minimum(1, tt/0.004) * np.exp(-tt/0.7)
+                add(x, t + o, 0.05); continue
             add(nota(hz(p), beat * (3.0 if tex in ('notas_largas', 'campana_suave', 'respiracion') else 2.2), tim, g), t + o)
         t += seg; k += 1
     tonica = ch[0]; quedan = total - firma_t
-    pad(tonica, firma_t, quedan, 0.05, sw=0.8)
+    pad(tonica, firma_t, quedan, gpad, sw=0.8)
     tri = campana_firma(tonica[0]) if v['modo'] in ('mayor', 'mixolidio', 'lidio') else [r for r in campana_firma(tonica[0])]
     if v['modo'] in ('menor', 'dorico'): tri[1] -= 1
     m = int(min(2.6, quedan) * SR); tt = np.arange(m) / SR; e = np.minimum(1, tt / 0.004) * np.exp(-tt / 0.9)

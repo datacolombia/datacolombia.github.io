@@ -195,7 +195,18 @@
     "tiktok": "https://tiktok.com/@datacol/video/7713079222130052404",
     "instagram": "https://www.instagram.com/reel/DgRbnaeKW_D/",
     "threads": "https://www.threads.com/@coidata/post/DgRbwJpMZ2g"
-   }
+   },
+   "huella": {
+    "formato": "A",
+    "grafica": "barras3d",
+    "apertura": "portada",
+    "duracion": "media",
+    "escenas": "cortes",
+    "fondo": "marfil",
+    "camara": "cortes",
+    "sonido": "pad"
+   },
+   "seccion": "sociedad"
   },
   {
    "codigo": "DC-013",
@@ -233,7 +244,18 @@
    ],
    "publicado": null,
    "estado": "publicado",
-   "sensible": false
+   "sensible": false,
+   "huella": {
+    "formato": "A",
+    "grafica": "linea3d",
+    "apertura": "portada",
+    "duracion": "media",
+    "escenas": "cortes",
+    "fondo": "marfil",
+    "camara": "cortes",
+    "sonido": "pad"
+   },
+   "seccion": "cifras"
   }
  ]
 }

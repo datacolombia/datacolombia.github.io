@@ -1,0 +1,100 @@
+{
+ "codigo": "_ejemplo",
+ "estado": "ejemplo",
+ "publicar_en": "2026-12-05T11:30:00-05:00",
+ "seccion": "cifras",
+ "tema": "El dólar en 2026",
+ "basado_en": "DC-013",
+ "sensible": false,
+ "fuentes": [
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "32sa-8pi3"
+  }
+ ],
+ "texto_publicacion": "El precio promedio del dólar en Colombia bajó 15,3 % entre enero y agosto de 2026, de 3.693 a 3.127 pesos, y en noviembre volvió a subir a 3.366 pesos. En este carrusel: cómo se movió mes a mes, qué es la tasa representativa del mercado y cómo leer estos promedios.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 28 nov. 2026.\n#DataColombia #Dólar #DatosAbiertos",
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "El dólar en 2026: bajó hasta agosto y repunta en noviembre",
+   "subtitulo": "Promedio mensual de la tasa representativa del mercado",
+   "cifra": "−15,3 %"
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Enero de 2026",
+   "big": 3693,
+   "pre": "$",
+   "desc": "pesos por dólar, promedio del mes",
+   "barras": [
+    [
+     "Ene.",
+     3693
+    ],
+    [
+     "Mar.",
+     3715
+    ],
+    [
+     "May.",
+     3719
+    ],
+    [
+     "Jul.",
+     3272
+    ],
+    [
+     "Ago.",
+     3127
+    ]
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Agosto de 2026",
+   "big": 15.3,
+   "pre": "−",
+   "suf": " %",
+   "dec": 1,
+   "desc": "frente a enero: el promedio llegó a [3.127 pesos]"
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Noviembre de 2026",
+   "big": 3366,
+   "pre": "$",
+   "desc": "5,2 % más que en octubre; el 26 de noviembre la tasa fue de 3.630,89",
+   "barras": [
+    [
+     "Ago.",
+     3127
+    ],
+    [
+     "Sep.",
+     3184
+    ],
+    [
+     "Oct.",
+     3199
+    ],
+    [
+     "Nov.",
+     3366
+    ]
+   ]
+  },
+  {
+   "tipo": "metodo",
+   "texto": "La [tasa representativa del mercado] es el promedio de las operaciones de compra y venta de dólares de cada día. Aquí mostramos el [promedio mensual] de esas tasas diarias: un mes con días muy altos o muy bajos se suaviza."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Superintendencia Financiera de Colombia",
+   "conjunto": "Tasa de cambio representativa del mercado (TRM)",
+   "consulta": "28 nov. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

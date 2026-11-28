@@ -1,0 +1,84 @@
+{
+ "codigo": "_formatos",
+ "estado": "ejemplo",
+ "publicar_en": "2026-12-01T12:30:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4rxi-8m8d",
+   "consulta": "datos/hurto_mensual.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "Hurto a",
+   "personas"
+  ],
+  "tema": "Homicidios en Colombia",
+  "hallazgo_num": "10.484",
+  "hallazgo_txt": "homicidios entre enero y septiembre de 2026",
+  "periodo": "Ene.–ago. 2023 a 2026",
+  "fecha": "27 nov. 2026",
+  "lectura": "Casos denunciados.<br/>No todo robo se denuncia.",
+  "entidades": "Ministerio de Defensa Nacional"
+ },
+ "escenas": [
+  {
+   "narracion": "Entre enero y septiembre se registraron 10.484 homicidios.",
+   "min": 3.5
+  },
+  {
+   "narracion": "Ocho de cada diez, con arma de fuego.",
+   "min": 4.0
+  },
+  {
+   "narracion": "Es decir, uno cada 37 minutos.",
+   "min": 4.0
+  },
+  {
+   "narracion": "Primero: se denuncian más fraudes digitales.",
+   "min": 3.0
+  },
+  {
+   "narracion": "En 2025 hubo 5.526 muertes en vías; en 2026, 6.855.",
+   "min": 4.5
+  }
+ ],
+ "cierre": 2.0,
+ "texto_publicacion": "Entre enero y agosto de 2026 se denunciaron 180.923 hurtos a personas en Colombia, 7,2 % menos que en el mismo periodo de 2025. Frente a 2023, cuando se registraron 262.895 denuncias, la reducción es de 31,2 %. Las cifras corresponden a casos denunciados: no todos los robos se denuncian. Septiembre y octubre quedan por fuera porque aún son preliminares, y en algunas ciudades la base muestra un posible subregistro entre enero y mayo de 2026.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 27 nov. 2026.\n#DataColombia #Hurto #DatosAbiertos",
+ "tema": "Hurto a personas",
+ "enfoque": "interanual",
+ "territorio": "Colombia",
+ "nota": "Episodio de prueba técnica, no se publica. La base de hurto tiene posible subregistro ene.–may. 2026 en algunas ciudades (hallazgos/hurto-cucuta-2026-verificacion.md).",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "barras3d",
+   "contenido": "Hurtos ene.–ago. 2023–2026"
+  },
+  {
+   "escena": 2,
+   "tipo": "cifra",
+   "contenido": "−7,2 %"
+  },
+  {
+   "escena": 3,
+   "tipo": "cifra",
+   "contenido": "−31,2 %"
+  },
+  {
+   "escena": 4,
+   "tipo": "frase",
+   "contenido": "No todo robo se denuncia"
+  }
+ ],
+ "texto_threads": "Entre enero y agosto de 2026 se denunciaron 180.923 hurtos a personas en Colombia, 7,2 % menos que en el mismo periodo de 2025 y 31,2 % menos que en 2023. Son casos denunciados; septiembre y octubre aún son preliminares y algunas ciudades muestran posible subregistro entre enero y mayo.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 27 nov. 2026.\n#DataColombia #Hurto #DatosAbiertos",
+ "formato": "F",
+ "apertura": "cifra",
+ "sonido": "pulso",
+ "transicion": "barrido",
+ "seccion": "sociedad",
+ "codigo_seccion": "SEG"
+}

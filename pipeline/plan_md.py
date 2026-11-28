@@ -1,15 +1,16 @@
 """Convierte plan/AAAA-Www.json en un documento legible plan/AAAA-Www.md."""
 import json, sys, os
 
-TIPOS = {"barras3d": "Barras 3D", "barras": "Barras 2D", "cifra": "Cifra grande", "frase": "Frase resaltada", "mapa3d": "Mapa 3D", "linea3d": "Línea de tiempo 3D", "histograma3d": "Histograma 3D"}
+TIPOS = {"barras3d": "Barras 3D", "barras": "Barras 2D", "cifra": "Cifra grande", "frase": "Frase resaltada", "mapa3d": "Mapa 3D", "linea3d": "Línea de tiempo 3D", "histograma3d": "Histograma 3D", "comparar": "Antes y ahora", "item": "Tres datos", "frecuencia": "Escala humana (reloj)", "pictograma": "Pictograma", "portada": "Portada"}
+FORMATOS = {"A": "Cifra protagonista", "E": "Antes y ahora", "F": "Escala humana", "G": "Tres datos", "H": "Patrón en el calendario", "B": "Recorrido en el tiempo", "C": "Cuenta regresiva", "D": "Recorrido por el mapa", "carrusel": "Carrusel de Instagram"}
 
 
 def main(ruta):
     p = json.load(open(ruta))
     L = [f"# Plan de la semana {p['semana']} · {p['desde']} a {p['hasta']}", "", p.get("nota", ""), "",
-         "| Fecha | Hora | Tema | Enfoque | Gráfica principal | Estado de los datos |", "|---|---|---|---|---|---|"]
+         "| Fecha | Hora | Pieza y formato | Tema | Enfoque | Gráfica principal | Estado de los datos |", "|---|---|---|---|---|---|---|"]
     for d in p["dias"]:
-        L.append(f"| {d['dia'].capitalize()} {d['fecha'][8:]}/{d['fecha'][5:7]} | {d['hora']} | {d['tema']} | {d['enfoque']} | "
+        L.append(f"| {d['dia'].capitalize()} {d['fecha'][8:]}/{d['fecha'][5:7]} | {d['hora']} | {("Carrusel" if d.get("pieza") == "carrusel" else "Video " + d.get("formato", "") + " · " + FORMATOS.get(d.get("formato"), ""))}{" (hecho: " + d["hecho"] + ")" if d.get("hecho") else ""} | {d['tema']} | {d['enfoque']} | "
                  f"{TIPOS.get(d['graficas'][0]['tipo'], d['graficas'][0]['tipo'])} | {d['estado_datos'].split(':')[0]} |")
     for d in p["dias"]:
         L += ["", f"## {d['dia'].capitalize()} {d['fecha']} · {d['hora']} · {d['tema']}", "",
@@ -17,6 +18,7 @@ def main(ruta):
               f"- **Hallazgo preliminar:** {d['hallazgo_preliminar']}",
               f"- **Gráficas:** " + " → ".join(f"{g['escena']}. {TIPOS.get(g['tipo'], g['tipo'])}: {g['contenido']}" for g in d["graficas"]),
               f"- **Hashtags:** {' '.join(d['hashtags'])}",
+              f"- **Sección · rasgos:** {d.get('seccion', '')} · apertura {d.get('apertura', '')}, sonido {d.get('sonido', '')}, duración {d.get('duracion', '')}, fondo {d.get('fondo', '')}, transición {d.get('transicion', '')}",
               f"- **Riesgos:** {d['riesgos']}", f"- **Alternativa:** {d['alternativa']}"]
     open(ruta[:-5] + ".md", "w").write("\n".join(L) + "\n")
 

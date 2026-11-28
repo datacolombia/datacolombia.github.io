@@ -42,7 +42,16 @@
       "threads"
     ],
     "miniatura_ms": 700,
-    "contenido_ia": true
+    "contenido_ia": true,
+    "cta": {
+      "instagram": "Guarda esta publicación y compártela con quien le sirva.",
+      "tiktok": "Síguenos para entender Colombia con datos.",
+      "threads": ""
+    },
+    "sensibles_requieren_aprobacion": true,
+    "canales_carrusel": [
+      "instagram"
+    ]
   },
   "pages_base": "https://diegopenia.github.io/datacolombia-pipeline/videos/",
   "palabras_vetadas_titulo": [
@@ -53,5 +62,6 @@
     "increíble",
     "impactante",
     "brutal"
-  ]
+  ],
+  "pages_carruseles": "https://diegopenia.github.io/datacolombia-pipeline/carruseles/"
 }

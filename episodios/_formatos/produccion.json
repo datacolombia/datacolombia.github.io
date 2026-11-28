@@ -1,0 +1,89 @@
+{
+ "codigo": "_formatos",
+ "duracion": 22.33,
+ "T": [
+  0.0,
+  3.58,
+  7.58,
+  11.58,
+  14.58,
+  19.08
+ ],
+ "caps": [
+  [
+   0.25,
+   2.17,
+   "Entre enero y septiembre se"
+  ],
+  [
+   2.17,
+   3.45,
+   "registraron 10.484 homicidios."
+  ],
+  [
+   3.83,
+   5.37,
+   "Ocho de cada diez,"
+  ],
+  [
+   5.37,
+   7.03,
+   "con arma de fuego."
+  ],
+  [
+   7.83,
+   10.26,
+   "Es decir, uno cada 37 minutos."
+  ],
+  [
+   11.83,
+   12.21,
+   "Primero:"
+  ],
+  [
+   12.21,
+   14.26,
+   "se denuncian más fraudes digitales."
+  ],
+  [
+   14.83,
+   17.52,
+   "En 2025 hubo 5.526 muertes en vías;"
+  ],
+  [
+   17.52,
+   18.8,
+   "en 2026, 6.855."
+  ]
+ ],
+ "variante_musical": "Do mayor · I-bVII-IV-I · 63 BPM · arpegio lento · cristal",
+ "texto_hablado": [
+  "Entre enero y septiembre se registraron diez mil cuatrocientos ochenta y cuatro homicidios.",
+  "Ocho de cada diez, con arma de fuego.",
+  "Es decir, uno cada treinta y siete minutos.",
+  "Primero: se denuncian más fraudes digitales.",
+  "En dos mil veinticinco hubo cinco mil quinientos veintiséis muertes en vías; en dos mil veintiséis, seis mil ochocientos cincuenta y cinco."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "_formatos",
+ "huella": {
+  "formato": "F",
+  "grafica": "barras3d",
+  "apertura": "cifra",
+  "duracion": "media",
+  "escenas": "cortes",
+  "fondo": "marfil",
+  "camara": "cortes",
+  "sonido": "pulso"
+ },
+ "miniatura_ms": 700,
+ "caracteres_voz": 220,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 22.33,
+  "lufs": -16.0,
+  "pico_dbfs": -4.2
+ }
+}

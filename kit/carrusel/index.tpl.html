@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1350" />
+    <script src="gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Inter"; font-weight: 300; src: local("Inter Light"), local("Inter-Light"); }
+      @font-face { font-family: "Inter"; font-weight: 400; src: local("Inter Regular"), local("Inter-Regular"); }
+      @font-face { font-family: "Inter"; font-weight: 700; src: local("Inter Bold"), local("Inter-Bold"); }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1350px; overflow: hidden; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Inter", sans-serif; overflow: hidden; font-variant-numeric: tabular-nums; }
+      .clip { position: absolute; inset: 0; }
+      .sl { position: absolute; inset: 0; opacity: 0; padding: 0; }
+      .marfil { background: linear-gradient(180deg, #f4f6f9 0%, #e6eaf0 100%); color: #14284b; }
+      .navy { background: #14284b; color: #f4f6f9; }
+      .top { position: absolute; left: 80px; top: 70px; right: 80px; height: 40px; font-size: 24px; }
+      .top .m { display: inline-block; width: 8px; height: 30px; background: #1f6fe0; vertical-align: middle; margin-right: 12px; }
+      .top .b { font-weight: 700; vertical-align: middle; }
+      .top .c { position: absolute; right: 0; top: 4px; opacity: .65; letter-spacing: .08em; }
+      .pie { position: absolute; left: 80px; right: 80px; bottom: 60px; font-size: 22px; opacity: .7; display: flex; justify-content: space-between; }
+      .ov { position: absolute; left: 80px; top: 230px; width: 920px; font-size: 32px; }
+      .rule { position: absolute; left: 80px; top: 286px; width: 90px; height: 5px; background: #1f6fe0; }
+      .tit { position: absolute; left: 76px; top: 320px; width: 930px; font-size: 92px; font-weight: 700; line-height: 1.04; letter-spacing: -0.025em; }
+      .big { position: absolute; left: 72px; top: 330px; font-size: 220px; font-weight: 700; letter-spacing: -0.045em; line-height: 1; white-space: nowrap; }
+      .desc { position: absolute; left: 82px; top: 590px; width: 900px; font-size: 44px; line-height: 1.25; }
+      .txt { position: absolute; left: 82px; top: 340px; width: 910px; font-size: 48px; line-height: 1.32; font-weight: 400; }
+      .txt b { font-weight: 700; }
+      .bars { position: absolute; left: 80px; top: 1130px; width: 920px; height: 0; }
+      .bar { position: absolute; bottom: 0; }
+      .bl { position: absolute; text-align: center; font-size: 30px; font-weight: 700; }
+      .bx { position: absolute; text-align: center; font-size: 24px; opacity: .7; top: 12px; }
+      .flecha { position: absolute; right: 80px; bottom: 120px; font-size: 30px; font-weight: 700; color: #1f6fe0; }
+      .logo { position: absolute; left: 220px; top: 520px; width: 640px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="__DUR__" data-width="1080" data-height="1350" data-fps="30">
+      <div id="todo" class="clip" data-start="0" data-duration="__DUR__" data-track-index="0"></div>
+    </div>
+    <script>
+      // Carrusel de Instagram (4:5). Diapositiva i = segundo [i, i+1). Tipos: portada, cifra (con barras opcionales), texto, metodo, fuente, cierre.
+      const C = __DATA__;
+      const fmt = (v, d) => Number(v).toLocaleString("es-CO", { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 });
+      const res = (t) => String(t || "").replace(/\[(.+?)\]/g, "<b>$1</b>");
+      const tl = gsap.timeline({ paused: true }), todo = document.getElementById("todo"), N = C.diapositivas.length;
+      C.diapositivas.forEach((d, i) => {
+        const oscuro = d.fondo ? d.fondo === "navy" : (d.tipo === "portada" || d.tipo === "cierre" || i % 3 === 1);
+        const s = document.createElement("div"); s.className = "sl " + (oscuro ? "navy" : "marfil");
+        let h = `<div class="top"><span class="m"></span><span class="b">Datos que cuentan</span><span class="c">${C.codigo_editorial || ""}</span></div>`;
+        if (d.tipo === "portada") h += `<div class="ov">${C.seccion_nombre || ""}</div><div class="rule"></div><div class="tit">${res(d.titulo)}</div><div class="desc" style="top:${d.cifra ? 900 : 760}px">${res(d.subtitulo || "")}</div>${d.cifra ? `<div class="big" style="top:640px;font-size:200px;color:#8fb8ff">${d.cifra}</div>` : ""}<div class="flecha">Desliza →</div>`;
+        else if (d.tipo === "cifra") h += `<div class="ov">${d.ov || ""}</div><div class="rule"></div><div class="big">${(d.pre || "") + fmt(d.big, d.dec) + (d.suf || "")}</div><div class="desc">${res(d.desc || "")}</div><div class="bars"></div>`;
+        else if (d.tipo === "texto" || d.tipo === "metodo") h += `<div class="ov">${d.tipo === "metodo" ? "Cómo leer este dato" : (d.ov || "")}</div><div class="rule"></div><div class="txt">${res(d.texto)}</div>`;
+        else if (d.tipo === "fuente") h += `<div class="ov">Fuente</div><div class="rule"></div><div class="txt"><b>${d.entidad}</b><br/>${d.conjunto || ""}<br/><br/>Datos abiertos en www.datos.gov.co<br/>Consulta: ${d.consulta}</div>`;
+        else if (d.tipo === "cierre") h += `<img class="logo" src="logo-blanco.png"/><div class="desc" style="top:820px;text-align:center;width:920px;left:80px">${res(d.texto || "Colombia tiene historias. Las contamos con datos.")}</div>`;
+        h += `<div class="pie"><span>${C.tema || ""}</span><span>${i + 1} / ${N}</span></div>`;
+        s.innerHTML = h; todo.appendChild(s);
+        const big = s.querySelector(".big"); if (big) { let fs = parseInt(getComputedStyle(big).fontSize); while (big.scrollWidth > 940 && fs > 110) { fs -= 8; big.style.fontSize = fs + "px"; } }
+        const tit = s.querySelector(".tit"); if (tit) { let fs = 92; while (tit.scrollHeight > 420 && fs > 60) { fs -= 6; tit.style.fontSize = fs + "px"; }
+          // Portada: la cifra y el subtítulo van debajo del título, según su altura real
+          if (d.tipo === "portada") { let y = 320 + tit.scrollHeight + 50; const cf = s.querySelector(".big"), ds = s.querySelector(".desc");
+            if (cf) { cf.style.top = y + "px"; cf.style.fontSize = Math.min(200, 1150 - y - 120) + "px"; y += cf.offsetHeight + 40; }
+            if (ds) ds.style.top = Math.min(y, 1100) + "px"; } }
+        if (d.barras && d.barras.length) {
+          const bx = s.querySelector(".bars"), n = d.barras.length, W = 920, gap = 24, bw = Math.min(170, (W - gap * (n - 1)) / n), mx = Math.max(...d.barras.map((b) => b[1])), H = 340;
+          d.barras.forEach(([lab, v], j) => { const x = j * (bw + gap), hh = v / mx * H, last = j === n - 1;
+            bx.insertAdjacentHTML("beforeend", `<div class="bar" style="left:${x}px;width:${bw}px;height:${hh}px;background:${last ? "#1f6fe0" : (oscuro ? "#3a4d70" : "#c3cad4")}"></div><div class="bl" style="left:${x}px;width:${bw}px;top:${-hh - 46}px;color:${last ? (oscuro ? "#8fb8ff" : "#1f6fe0") : "inherit"}">${fmt(v, d.dec_barras || 0)}</div><div class="bx" style="left:${x}px;width:${bw}px">${lab}</div>`); });
+        }
+        tl.set(s, { opacity: 1 }, i); tl.set(s, { opacity: 0 }, i + 1);
+      });
+      tl.to({}, { duration: 0.01 }, N - 0.01);
+      window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

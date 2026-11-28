@@ -42,6 +42,16 @@ def revisar(video, guion, caps, cfg, sin_voz=False):
     for c in caps:
         if len(c[2]) > cfg["video"]["subtitulo_max_caracteres"] + 2:
             err.append(f"subtítulo largo: {c[2]}")
+    e2, a2 = revisar_texto(guion)
+    err += e2; avis += a2
+    return {"ok": not err, "errores": err, "avisos": avis, "duracion": round(dur, 2), "lufs": lufs, "pico_dbfs": pico}
+
+
+def revisar_texto(guion):
+    """Controles del texto de publicación (videos y carruseles): noticioso, fuente oficial, consulta, hashtags, límites por red."""
+    import json, re
+    err, avis = [], []
+    texto = guion.get("texto_publicacion", "")
     if not (40 <= len(texto.split()) <= 110):
         avis.append(f"texto de publicación con {len(texto.split())} palabras (sugerido 60–90)")
     if "Fuente:" not in texto or "datos.gov.co" not in texto:
@@ -88,4 +98,9 @@ def revisar(video, guion, caps, cfg, sin_voz=False):
         err.append("tema sensible sin líneas de atención en el texto")
     if guion.get("sensible") and re.search(r"[\U0001F300-\U0001FAFF]", texto):
         err.append("tema sensible con emojis")
-    return {"ok": not err, "errores": err, "avisos": avis, "duracion": round(dur, 2), "lufs": lufs, "pico_dbfs": pico}
+    from buffer import texto_red
+    cfg_ = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "config.json")))
+    for red in ("instagram", "tiktok"):
+        if len(texto_red(guion, red, cfg_)) > 2200:
+            err.append(f"el texto para {red} supera 2.200 caracteres")
+    return err, avis

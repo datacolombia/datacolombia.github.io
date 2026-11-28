@@ -1,0 +1,58 @@
+{
+ "tema": "Prueba de formatos",
+ "transicion": "barrido",
+ "tarjetas": [
+  {
+   "ov": "Homicidios · ene.–sep. 2026",
+   "big": 10484,
+   "desc": "en todo el país",
+   "fondo": "navy"
+  },
+  {
+   "ov": "Con arma de fuego",
+   "big": 78.5,
+   "suf": " %",
+   "dec": 1,
+   "desc": "8 de cada 10",
+   "fondo": "marfil",
+   "pictograma": {
+    "total": 10,
+    "resaltados": 8
+   }
+  },
+  {
+   "ov": "Escala humana",
+   "big": null,
+   "frase": "[Uno cada 37 minutos]",
+   "fondo": "navy",
+   "frecuencia": {
+    "vueltas": 3
+   }
+  },
+  {
+   "item": {
+    "n": 1,
+    "titulo": "Más fraudes digitales",
+    "texto": "Las transferencias no consentidas se duplicaron."
+   },
+   "fondo": "marfil"
+  },
+  {
+   "ov": "Muertes en vías",
+   "comparar": {
+    "a": {
+     "etiqueta": "Ene.–sep. 2025",
+     "valor": 5526,
+     "sub": "muertes"
+    },
+    "b": {
+     "etiqueta": "Ene.–sep. 2026",
+     "valor": 6855,
+     "sub": "muertes"
+    },
+    "delta": "+24 %"
+   },
+   "fondo": "marfil"
+  }
+ ]
+}

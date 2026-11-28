@@ -31,6 +31,90 @@ ENFOQUES = {
     "proporcion": "una cifra puesta en proporción (por cada 100.000, por día)",
     "contratacion": "montos, modalidades o proveedores de contratación pública",
 }
+FORMATOS = {
+    "A": "Cifra protagonista: gráfica, cifra, cifra, frase",
+    "B": "Recorrido en el tiempo: un plano por una línea 3D con paradas (fase 2)",
+    "C": "Cuenta regresiva: del 5 al 1 (fase 2)",
+    "D": "Recorrido por el mapa: vuelo o zoom sobre el mapa 3D (fase 2)",
+    "E": "Antes y ahora: pantalla dividida (tarjeta comparar)",
+    "F": "Escala humana: pictograma o «uno cada X» (pictograma, frecuencia)",
+    "G": "Tres datos: lista 1-2-3 con cortes secos (tarjetas item)",
+    "H": "Patrón en el calendario: histograma 3D con foco",
+}
+FASE2 = {"B", "C", "D"}
+RASGOS = ["formato", "grafica", "apertura", "duracion", "escenas", "fondo", "camara", "sonido"]
+APERTURAS = {"portada", "cifra", "frase", "movimiento"}
+SONIDOS = {"pad", "pulso", "piano"}
+
+
+def franja_duracion(seg):
+    return "corta" if seg <= 18.5 else ("larga" if seg >= 25.5 else "media")
+
+
+def franja_escenas(n):
+    return "plano" if n <= 1 else ("pocas" if n <= 3 else "cortes")
+
+
+def huella_de(g, datos=None, duracion=None):
+    """Los 8 rasgos de un video (o de un día del plan). Lo declarado en el guion/plan manda; lo demás se calcula."""
+    h = dict(g.get("huella") or {})
+    graf = g.get("graficas") or []
+    h.setdefault("formato", g.get("formato"))
+    h.setdefault("grafica", graf[0]["tipo"] if graf else None)
+    h.setdefault("apertura", g.get("apertura", "portada"))
+    if duracion:
+        h["duracion"] = franja_duracion(duracion)
+    h.setdefault("duracion", g.get("duracion"))
+    n = len(g.get("escenas") or graf or [])
+    h.setdefault("escenas", franja_escenas(n) if n else None)
+    if not h.get("fondo") and datos:
+        fondos = [t.get("fondo", "marfil") for t in datos.get("tarjetas", [])]
+        h["fondo"] = max(set(fondos), key=fondos.count) if fondos else None
+    h.setdefault("fondo", g.get("fondo"))
+    h.setdefault("camara", g.get("camara") or ("recorrido" if h.get("escenas") == "plano" else ("cortes" if g.get("transicion") == "corte" or h.get("escenas") == "cortes" else "fija")))
+    h.setdefault("sonido", g.get("sonido", "pad"))
+    return h
+
+
+def revisar_huella(item, previos):
+    """Reglas 1–3 frente a los 3 videos anteriores (los más recientes primero). La regla 8 (urgente) las salta."""
+    err = []
+    if item.get("urgente"):
+        return err
+    h = huella_de(item)
+    for k in ("formato", "apertura", "sonido"):
+        if not h.get(k):
+            err.append(f"falta el rasgo «{k}» (formato, apertura y sonido van en el guion/plan)")
+    if h.get("formato") and h["formato"] not in FORMATOS:
+        err.append(f"formato «{h['formato']}» no existe (A–H)")
+    if h.get("apertura") and h["apertura"] not in APERTURAS:
+        err.append(f"apertura «{h['apertura']}» no válida: {', '.join(sorted(APERTURAS))}")
+    if h.get("sonido") and h["sonido"] not in SONIDOS:
+        err.append(f"sonido «{h['sonido']}» no válido: {', '.join(sorted(SONIDOS))}")
+    prev = [huella_de(v) for v in previos[:3] if v.get("huella") or v.get("formato")]
+    if not prev:
+        return err
+    if h.get("formato") in [p.get("formato") for p in prev[:2]]:
+        err.append(f"el formato {h['formato']} repite uno de los 2 videos anteriores")
+    for k in ("grafica", "apertura", "fondo"):
+        if h.get(k) and h.get(k) == prev[0].get(k):
+            err.append(f"«{k}» = {h[k]} igual que el video anterior")
+    dif = lambda a, b: sum(1 for k in RASGOS if a.get(k) != b.get(k))
+    if dif(h, prev[0]) < 5:
+        err.append(f"difiere en {dif(h, prev[0])} de 8 rasgos del video anterior (mínimo 5)")
+    for p in prev[1:3]:
+        if dif(h, p) < 3:
+            err.append(f"difiere en {dif(h, p)} de 8 rasgos de un video reciente (mínimo 3)")
+    return err
+
+
+def publicados_antes(fecha, videos, excluir=None):
+    """Videos (no cancelados ni de prueba sin publicar) anteriores a la fecha, del más reciente al más antiguo."""
+    vs = [v for v in videos if v.get("codigo") != excluir and v.get("estado") != "cancelado" and v.get("publicado") is not False
+          and str(v.get("fecha")) < str(fecha)[:10] + "~"]
+    return sorted(vs, key=lambda v: (str(v.get("fecha")), v.get("codigo")), reverse=True)
+
+
 VENTANAS = {"dataset": 7, "dataset_enfoque": 30, "tema_territorio": 14, "hallazgo": 90}
 
 
@@ -82,7 +166,15 @@ def entrada(g, estado):
     return {"codigo": g["codigo"], "fecha": g["publicar_en"][:10], "tema": g.get("tema") or p.get("tema"), "datasets": datasets_de(g),
             "enfoque": g.get("enfoque"), "territorio": g.get("territorio"), "periodo": p.get("periodo"),
             "hallazgo": f"{p.get('hallazgo_num', '')} {p.get('hallazgo_txt', '')}".strip(), "tecnica": g.get("tecnica"),
-            "graficas": g.get("graficas"), "publicado": estado == "programado" or None, "estado": estado, "sensible": g.get("sensible", False)}
+            "graficas": g.get("graficas"), "publicado": estado in ("programado", "publicado") or None, "estado": estado, "sensible": g.get("sensible", False),
+            "seccion": g.get("seccion"), "huella": huella_produccion(g)}
+
+
+def huella_produccion(g):
+    p = os.path.join(RAIZ, "episodios", g["codigo"], "produccion.json")
+    if os.path.exists(p):
+        return json.load(open(p)).get("huella") or huella_de(g)
+    return huella_de(g)
 
 
 def registrar(codigo, estado):
@@ -99,11 +191,13 @@ def main():
     if acc == "revisar":
         g = json.load(open(os.path.join(RAIZ, "episodios", sys.argv[2], "guion.json")))
         e, a = revisar(g, h["videos"])
+        e += revisar_huella(g, publicados_antes(g["publicar_en"], h["videos"], excluir=g["codigo"]))
     elif acc == "plan":
         plan = json.load(open(sys.argv[2]))
         e, a, previos = [], [], list(h["videos"])
-        principal = [d["graficas"][0]["tipo"] for d in plan["dias"]]
-        todas = [g["tipo"] for d in plan["dias"] for g in d["graficas"]]
+        vid = [d for d in plan["dias"] if d.get("pieza", "video") == "video"]
+        principal = [d["graficas"][0]["tipo"] for d in vid]
+        todas = [g["tipo"] for d in vid for g in d["graficas"]]
         for t in set(principal):
             if principal.count(t) > 2:
                 e.append(f"la gráfica principal «{t}» se usa {principal.count(t)} días (máximo 2 por semana)")
@@ -113,13 +207,35 @@ def main():
         tres_d = {t for t in todas if t in ("mapa3d", "linea3d", "histograma3d")}
         if len(tres_d) < 2:
             e.append("la semana debe incluir al menos dos de: mapa3d, linea3d, histograma3d")
+        videos = [d for d in vid if not d.get("hecho")]  # los días ya producidos están en el historial
+        hs = [huella_de(d) for d in videos]
+        fmts = [x.get("formato") for x in hs]
+        if len(set(fmts)) < min(4, len(videos)):
+            e.append(f"{len(set(fmts))} formatos distintos en la semana (mínimo {min(4, len(videos))})")
+        for f in set(fmts):
+            if fmts.count(f) > 2:
+                e.append(f"el formato {f} se usa {fmts.count(f)} veces (máximo 2)")
+        if fmts.count("A") > 1:
+            e.append("el formato A (cifra protagonista) más de una vez en la semana")
+        durs = [x.get("duracion") for x in hs]
+        if "corta" not in durs or "larga" not in durs:
+            e.append("la semana necesita al menos un video corto (15–18 s) y uno largo (26–30 s)")
+        fase2 = plan.get("fase", 1) >= 2
+        if fase2 and ("plano" not in [x.get("escenas") for x in hs] or "cortes" not in [x.get("escenas") for x in hs]):
+            e.append("la semana necesita un plano secuencia y un video de cortes rápidos")
+        for f in fmts:
+            if f in FASE2 and not fase2:
+                e.append(f"el formato {f} es de la fase 2 (aún no disponible)")
         for d in plan["dias"]:
             if len(d.get("hashtags", [])) > 3:
                 e.append(f"{d['fecha']}: {len(d['hashtags'])} hashtags (máximo 3)")
         for d in plan["dias"]:
+            if d.get("pieza", "video") != "video" or d.get("hecho"):
+                continue
             ee, aa = revisar(d, previos)
+            ee += revisar_huella(d, publicados_antes(d["fecha"], previos))
             e += [f"{d['fecha']}: {x}" for x in ee]; a += [f"{d['fecha']}: {x}" for x in aa]
-            previos.append({**d, "codigo": d.get("codigo", "plan-" + d["fecha"]), "datasets": datasets_de(d), "publicado": True})
+            previos.append({**d, "codigo": d.get("codigo", "plan-" + d["fecha"]), "datasets": datasets_de(d), "publicado": True, "huella": huella_de(d)})
     elif acc == "registrar":
         registrar(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "producido"); return
     for x in e:
