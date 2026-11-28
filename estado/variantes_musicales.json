@@ -97,5 +97,14 @@
   "textura": "arpegio_lento",
   "timbre": "cristal",
   "nombre": "Do mayor · I-iii-IV-I · 78 BPM · arpegio lento · cristal"
+ },
+ "P-001": {
+  "tonica": 0,
+  "modo": "mayor",
+  "prog": "I-vi-ii-V",
+  "bpm": 83,
+  "textura": "arpegio_lento",
+  "timbre": "vidrio",
+  "nombre": "Do mayor · I-vi-ii-V · 83 BPM · arpegio lento · vidrio"
  }
 }

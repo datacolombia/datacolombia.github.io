@@ -1,5 +1,5 @@
 {
- "codigo": "DC-012",
+ "codigo": "P-001",
  "duracion": 23.79,
  "T": [
   0.0,
@@ -55,7 +55,7 @@
    "Datos que cuentan."
   ]
  ],
- "variante_musical": "Do mayor · I-II-vi-V · 73 BPM · arpegio lento · seno",
+ "variante_musical": "Do mayor · I-vi-ii-V · 83 BPM · arpegio lento · vidrio",
  "texto_hablado": [
   "Entre enero y agosto se denunciaron casi ciento ochenta y un mil hurtos a personas en Colombia.",
   "Son siete coma dos por ciento menos que en el mismo periodo del año pasado,",
@@ -70,6 +70,6 @@
   "avisos": [],
   "duracion": 23.79,
   "lufs": -16.0,
-  "pico_dbfs": -2.7
+  "pico_dbfs": -2.4
  }
 }
