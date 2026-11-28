@@ -67,21 +67,31 @@ jobs:
             build/*/portada.png
             build-*.log
           retention-days: 14
-      - name: Publicar en Pages y programar en Buffer
+      - name: Subir video a GitHub Pages (vista previa y fuente para Buffer)
+        if: steps.eps.outputs.lista != ''
+        run: |
+          git config user.name "datacolombia-bot"; git config user.email "actions@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null; then
+            git fetch -q origin gh-pages && git worktree add -q /tmp/pages origin/gh-pages && cd /tmp/pages && git checkout -q -B gh-pages
+          else
+            git worktree add -q --detach /tmp/pages && cd /tmp/pages && git checkout -q --orphan gh-pages && git rm -rf -q . && cd -
+            cd /tmp/pages
+          fi
+          mkdir -p videos && touch .nojekyll
+          for c in ${{ steps.eps.outputs.lista }}; do
+            [ -f "$GITHUB_WORKSPACE/build/$c/$c.mp4" ] || continue
+            cp "$GITHUB_WORKSPACE/build/$c/$c.mp4" videos/; cp "$GITHUB_WORKSPACE/build/$c/portada.png" "videos/$c.png"
+          done
+          ls -1 videos/*.mp4 2>/dev/null | sort | head -n -14 | while read f; do rm -f "$f" "${f%.mp4}.png"; done
+          printf '<!doctype html><meta charset="utf-8"><title>Data Colombia · videos</title><body style="font-family:sans-serif">%s</body>' "$(ls -1 videos/*.mp4 | sort -r | sed 's#.*#<p><a href="&">&</a></p>#')" > index.html
+          git add -A && git commit -q -m "Videos" && git push -q origin gh-pages || echo "sin cambios"
+      - name: Programar en Buffer
         if: steps.eps.outputs.lista != ''
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: |
           PUB=$(python3 -c "import json;print(str(json.load(open('config/config.json'))['publicar']).lower())")
           if [ "$PUB" != "true" ]; then echo "Modo prueba: no se programa nada en Buffer."; exit 0; fi
-          git config user.name "datacolombia-bot"; git config user.email "actions@users.noreply.github.com"
-          git fetch origin gh-pages || true
-          rm -rf /tmp/pages && git worktree add /tmp/pages origin/gh-pages 2>/dev/null || (git worktree add --detach /tmp/pages && cd /tmp/pages && git checkout --orphan gh-pages && git rm -rf -q . ; true)
-          mkdir -p /tmp/pages/videos && touch /tmp/pages/.nojekyll
-          for c in ${{ steps.eps.outputs.lista }}; do cp build/$c/$c.mp4 /tmp/pages/videos/; cp build/$c/portada.png /tmp/pages/videos/$c.png; done
-          cd /tmp/pages && ls -1 videos/*.mp4 | sort | head -n -14 | while read f; do git rm -q -f "$f" "${f%.mp4}.png" 2>/dev/null || rm -f "$f"; done
-          git add -A && git commit -q -m "Videos para publicar" && git push -q origin HEAD:gh-pages
-          cd "$GITHUB_WORKSPACE"
           for c in ${{ steps.eps.outputs.lista }}; do python pipeline/buffer.py programar $c; done
       - name: Guardar estado
         if: always() && steps.eps.outputs.lista != ''

@@ -170,9 +170,15 @@ def main():
 
     # 6 · Controles y vistas previas
     prev = os.path.join(ep, "preview"); shutil.rmtree(prev, ignore_errors=True); os.makedirs(prev)
-    marcas = [0.7] + [round(inicio + T[i] + 1.2, 2) for i in range(len(T) - 1)] + [round(total - 0.6, 2)]
+    marcas = [0.7] + [round(inicio + T[i + 1] - 0.6, 2) for i in range(len(T) - 1)] + [round(total - 0.6, 2)]
     for j, s in enumerate(marcas):
         sh(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(s), "-i", final, "-frames:v", "1", "-vf", "scale=540:-1", "-q:v", "4", os.path.join(prev, f"{j:02d}_{s:05.2f}s.jpg")])
+    usados = {os.path.basename(x["mp3"]) for x in narr if x.get("mp3")}  # borra tomas de voz que ya no se usan
+    vd = os.path.join(ep, "voz")
+    if usados and os.path.isdir(vd):
+        for f in os.listdir(vd):
+            if f.endswith(".mp3") and f not in usados:
+                os.remove(os.path.join(vd, f)); os.remove(os.path.join(vd, f[:-4] + ".json")) if os.path.exists(os.path.join(vd, f[:-4] + ".json")) else None
     rep = qa.revisar(final, g, caps, cfg, sin_voz=sin_voz)
     prod = {"codigo": codigo, "duracion": round(total, 2), "T": T, "caps": caps, "variante_musical": variante["nombre"],
             "caracteres_voz": sum(x["caracteres"] for x in narr), "qa": rep}

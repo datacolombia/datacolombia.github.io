@@ -128,24 +128,37 @@ def narrar(escenas, carpeta, cfg, velocidad=None, clave=None):
     return res
 
 
-def subtitulos(palabras, offset, maxc=42):
-    """Agrupa palabras en líneas de hasta maxc caracteres; corta preferentemente en puntuación."""
-    caps, linea, t0, t1 = [], [], None, None
-
-    def cerrar():
-        if linea:
-            texto = " ".join(linea).replace(" %", " %").replace(" °C", " °C")
-            caps.append([round(offset + t0, 2), round(offset + t1 + 0.12, 2), texto])
-
-    for w, a, b in palabras:
-        if linea and len(" ".join(linea + [w])) > maxc:
-            cerrar(); linea, t0 = [], None
-        if t0 is None:
-            t0 = a
-        linea.append(w); t1 = b
-        if w[-1] in ".;:?!" and len(" ".join(linea)) > maxc * 0.45:
-            cerrar(); linea, t0 = [], None
-    cerrar()
+def subtitulos(palabras, offset, maxc=36):
+    """Líneas equilibradas de hasta maxc caracteres por escena (sin una palabra suelta al final);
+    corta preferentemente después de puntuación."""
+    import math
+    caps = []
+    # bloques separados por puntuación fuerte
+    bloques, cur = [], []
+    for w in palabras:
+        cur.append(w)
+        if w[0][-1] in ".;:?!":
+            bloques.append(cur); cur = []
+    if cur:
+        bloques.append(cur)
+    for b in bloques:
+        txt = " ".join(w for w, _, _ in b)
+        import itertools
+        ws = [w for w, _, _ in b]
+        mejor = None
+        for n in range(1, len(ws) + 1):  # menor número de líneas posible y, con ese número, las más parejas
+            for cortes in itertools.combinations(range(1, len(ws)), n - 1):
+                partes = [ws[i:j] for i, j in zip((0,) + cortes, cortes + (len(ws),))]
+                largos = [len(" ".join(x)) for x in partes]
+                if max(largos) <= maxc and (mejor is None or max(largos) < mejor[0]):
+                    mejor = (max(largos), cortes)
+            if mejor:
+                break
+        cortes = mejor[1] if mejor else ()
+        lineas = [b[i:j] for i, j in zip((0,) + cortes, cortes + (len(b),))]
+        for l in lineas:
+            texto = " ".join(w for w, _, _ in l).replace(" %", "\u00a0%").replace(" °C", "\u00a0°C")
+            caps.append([round(offset + l[0][1], 2), round(offset + l[-1][2] + 0.12, 2), texto])
     for i in range(len(caps) - 1):  # sin solapes ni huecos menores de 0,2 s
         if caps[i + 1][0] - caps[i][1] < 0.2:
             caps[i][1] = caps[i + 1][0]
