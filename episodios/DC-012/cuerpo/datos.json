@@ -1,0 +1,8 @@
+{"tema": "Hurto a personas · enero a agosto",
+ "tarjetas": [
+  {"ov": "Hurtos denunciados · ene.–ago. 2026", "big": 180923, "dec": 0, "desc": "casos en todo el país", "fondo": "marfil",
+   "barras": [["2023", 262895], ["2024", 212804], ["2025", 194903], ["2026", 180923]]},
+  {"ov": "Frente a ene.–ago. 2025", "big": 7.2, "pre": "−", "suf": " %", "dec": 1, "desc": "194.903 denuncias en 2025", "fondo": "navy"},
+  {"ov": "Frente a ene.–ago. 2023", "big": 31.2, "pre": "−", "suf": " %", "dec": 1, "desc": "262.895 denuncias en 2023", "fondo": "marfil"},
+  {"ov": "Para leer el dato", "big": null, "frase": "Son casos denunciados: [no todo robo se denuncia].", "fondo": "navy"}
+ ]}
