@@ -61,6 +61,8 @@ def main():
             ws = t.split(); d = len(ws) / 2.6; step = d / max(len(ws), 1)
             narr.append({"mp3": None, "dur": d, "palabras": [(w, i * step, (i + 1) * step) for i, w in enumerate(ws)], "caracteres": len(t)})
     else:
+        if g.get("voz"):  # ajustes de voz propios del episodio (p. ej. otra voz para pruebas)
+            cfg["voz"] = {**cfg["voz"], **g["voz"]}
         narr = V.narrar(textos, os.path.join(ep, "voz"), cfg["voz"])
 
     def tiempos(narr):
