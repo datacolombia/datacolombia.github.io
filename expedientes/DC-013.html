@@ -1,0 +1,46 @@
+<!doctype html><html lang='es'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Expediente DC-013 · Data Colombia</title><link rel='icon' href='assets/patron.png'><style>:root{--prusia:#0C1E3F;--tiza:#F4F6F9;--zafiro:#1B52BA;--bermellon:#DC4A38;--denim:#CBD5E1;--pizarra:#55657a}
+*{box-sizing:border-box}body{font-family:Inter,Roboto,system-ui,sans-serif;background:var(--tiza);color:var(--prusia);margin:0;line-height:1.5}
+a{color:var(--zafiro)}header.sitio{background:#fff;border-bottom:1px solid var(--denim);position:sticky;top:0;z-index:5}
+.barra{max-width:1040px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--prusia)}.marca img{height:46px}
+.lema{font-size:14px;color:var(--pizarra);border-left:2px solid var(--denim);padding-left:12px}
+nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--prusia);font-size:15px;padding:6px 10px;border-radius:4px}
+nav a:hover,nav a.activo{background:var(--tiza);color:var(--zafiro)}
+main{max-width:860px;margin:0 auto;padding:36px 24px 70px}h1{font-size:34px;line-height:1.15;margin:.2em 0}
+h2{font-size:21px;margin-top:2em;border-top:3px solid var(--zafiro);padding-top:.6em}
+.cod{color:var(--pizarra);letter-spacing:.06em;font-size:13px;text-transform:uppercase}
+.preg{font-size:22px;background:var(--prusia);color:var(--tiza);padding:18px 22px;border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--denim);padding:6px 8px;text-align:left;vertical-align:top}
+code{background:#e6eaf0;padding:2px 5px;border-radius:3px;font-size:13px;word-break:break-all}li{margin:.35em 0}
+video{width:100%;max-width:360px;border-radius:8px;background:#000}
+.heroe{background:#fff;border-bottom:1px solid var(--denim)}.heroe .in{max-width:1040px;margin:0 auto;padding:48px 24px;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.heroe img.logo{width:280px;max-width:80%}.heroe .grande{font-size:30px;font-weight:700;margin:.5em 0 .3em}.heroe p{font-size:17px;color:#2c3b57}
+.heroe img.patron{width:100%;max-width:360px;justify-self:end;border-radius:6px}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding:0;list-style:none}
+.tarjeta{background:#fff;border:1px solid var(--denim);border-radius:8px;padding:16px;margin:0}.tarjeta a{text-decoration:none;color:var(--prusia)}
+.tarjeta .t{font-weight:700;font-size:17px;margin:.3em 0}.etiqueta{display:inline-block;font-size:12px;padding:2px 8px;border-radius:10px;background:var(--tiza);color:var(--zafiro)}
+.etiqueta.car{color:var(--bermellon)}.vacio{color:var(--pizarra)}
+footer.sitio{background:var(--prusia);color:var(--tiza);margin-top:40px}footer.sitio .in{max-width:1040px;margin:0 auto;padding:28px 24px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+footer.sitio img{height:54px}footer.sitio p{margin:0;font-size:14px;color:var(--denim)}footer.sitio .lm{font-size:18px;color:#fff;font-weight:700}
+@media(max-width:720px){.heroe .in{grid-template-columns:1fr}.heroe img.patron{justify-self:start;max-width:220px}nav{margin-left:0}}</style></head><body><header class='sitio'><div class='barra'><a class='marca' href='index.html#inicio'><img src='assets/logo-navy.png' alt='Data Colombia'></a><span class='lema'>Datos que cuentan</span><nav><a href='index.html#inicio'>Inicio</a><a href='index.html#expedientes' class=activo>Expedientes</a><a href='index.html#videos'>Videos</a><a href='index.html#carruseles'>Carruseles</a><a href='index.html#metodo'>Cómo trabajamos</a></nav></div></header>
+<main>
+<div class='cod'>Expediente DC-013 · Video</div><h1>Tasa de cambio del dólar en 2026</h1>
+<p>Tasa de cambio del dólar · Colombia · Video</p>
+<h2>Hallazgos</h2><ul>
+<li>Dólar · promedio mensual de la TRM: $3.693 pesos por dólar en enero de 2026</li>
+<li>Enero a agosto de 2026: −15,3 % bajó el promedio mensual: $3.127 en agosto</li>
+<li>Noviembre de 2026: $3.366 promedio del mes: 5,2 % más que en octubre</li>
+<li>La TRM llegó a $3.630,89, el valor más alto desde mayo.</li>
+</ul>
+<h2>Fuentes y consultas</h2><table><tr><th>Entidad emisora</th><th>Conjunto de datos</th><th>Consulta (SoQL)</th></tr>
+<tr><td>Superintendencia Financiera de Colombia</td><td><a href='https://www.datos.gov.co/d/32sa-8pi3'>Tasa de Cambio Representativa del Mercado- TRM</a><br><span class='cod' style='text-transform:none'>32sa-8pi3 · actualizado 2026-11-27</span></td><td><code>{&quot;$select&quot;: &quot;date_trunc_ym(vigenciadesde) as mes, avg(valor) as promedio, min(valor) as minimo, max(valor) as maximo, count(*) as dias&quot;, &quot;$where&quot;: &quot;vigenciadesde &gt;= &#x27;2023-01-01T00:00:00&#x27;&quot;, &quot;$group&quot;: &quot;mes&quot;, &quot;$order&quot;: &quot;mes&quot;, &quot;$limit&quot;: 200}</code><br>47 filas · extraído 2026-11-28 04:17 · <a href='https://www.datos.gov.co/resource/32sa-8pi3.json?%24select=date_trunc_ym%28vigenciadesde%29+as+mes%2C+avg%28valor%29+as+promedio%2C+min%28valor%29+as+minimo%2C+max%28valor%29+as+maximo%2C+count%28%2A%29+as+dias&amp;%24where=vigenciadesde+%3E%3D+%272023-01-01T00%3A00%3A00%27&amp;%24group=mes&amp;%24order=mes&amp;%24limit=200'>repetir la consulta</a></td></tr>
+<tr><td>Superintendencia Financiera de Colombia</td><td><a href='https://www.datos.gov.co/d/32sa-8pi3'>Tasa de Cambio Representativa del Mercado- TRM</a><br><span class='cod' style='text-transform:none'>32sa-8pi3 · actualizado 2026-11-27</span></td><td><code>{&quot;$select&quot;: &quot;vigenciadesde, vigenciahasta, valor&quot;, &quot;$where&quot;: &quot;vigenciadesde &gt;= &#x27;2025-11-01T00:00:00&#x27;&quot;, &quot;$order&quot;: &quot;vigenciadesde&quot;, &quot;$limit&quot;: 500}</code><br>250 filas · extraído 2026-11-28 11:42 · <a href='https://www.datos.gov.co/resource/32sa-8pi3.json?%24select=vigenciadesde%2C+vigenciahasta%2C+valor&amp;%24where=vigenciadesde+%3E%3D+%272025-11-01T00%3A00%3A00%27&amp;%24order=vigenciadesde&amp;%24limit=500'>repetir la consulta</a></td></tr>
+</table>
+<h2>Método</h2>
+<p>Promedio de las tasas diarias publicadas. Noviembre: tasas vigentes hasta el 30.</p>
+<h2>Limitaciones</h2><ul><li>Las cifras corresponden a los registros publicados en la fecha de consulta y pueden actualizarse.</li></ul>
+<h2>Piezas</h2>
+<video controls preload='none' poster='https://diegopenia.github.io/datacolombia-pipeline/videos/DC-013.png' src='https://diegopenia.github.io/datacolombia-pipeline/videos/DC-013.mp4'></video>
+<p><b>Narración:</b> En 2026, el dólar se abarató frente al peso. Su promedio mensual bajó 15 % entre enero y agosto. En noviembre volvió a subir, 5 % más que en octubre. El 26 de noviembre llegó a 3.631 pesos, el valor más alto desde mayo.</p>
+<p><b>Texto de publicación:</b><br>El precio promedio del dólar en Colombia bajó 15,3 % entre enero y agosto de 2026, de 3.693 a 3.127 pesos, según la tasa representativa del mercado (TRM). En noviembre volvió a subir: promedió 3.366 pesos, 5,2 % más que en octubre, y el 26 de noviembre la tasa llegó a 3.630,89 pesos, el valor más alto desde finales de mayo. Las cifras son promedios mensuales de las tasas diarias publicadas; noviembre incluye la tasa vigente hasta el día 30.<br>Fuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 28 nov. 2026.<br>#DataColombia #Dólar #DatosAbiertos</p>
+<p class='cod' style='margin-top:3em'>Expediente generado el 2026-11-28. Data Colombia no modifica los registros originales: las cifras se recalculan con código a partir de las consultas de esta página.</p></main><footer class='sitio'><div class='in'><img src='assets/logo-blanco.png' alt='Data Colombia'><div><div class='lm'>Datos que cuentan.</div><p>Data Colombia explica Colombia a través de sus datos abiertos. Fuentes oficiales en www.datos.gov.co; consultas reproducibles y limitaciones en cada expediente.</p></div></div></footer></body></html>
