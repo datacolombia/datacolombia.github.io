@@ -68,11 +68,10 @@
  "pages_carruseles": "https://datacolombia.github.io/carruseles/",
  "facebook": {
   "pagina": "Data Colombia",
-  "page_id": "61597238601382",
+  "page_id": "1394221123782327",
   "url": "https://www.facebook.com/profile.php?id=61597238601382",
-  "publicacion": "manual desde Meta Business Suite (prueba del 28 nov. 2026); la republicación automática desde Instagram está bloqueada: Meta no dejó unir @datosquecuentan a la cuenta de Meta con Facebook",
-  "activo": false,
-  "cta": "",
-  "nota_activo": "Se activa cuando el secreto FB_PAGE_TOKEN esté en GitHub y «python pipeline/facebook.py comprobar» responda con la página Data Colombia."
+  "publicacion": "automática con la API de Meta (facebook.yml cada 20 min, desde el 28 nov. 2026)",
+  "activo": true,
+  "cta": ""
  }
 }
