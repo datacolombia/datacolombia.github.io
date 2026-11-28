@@ -1,0 +1,151 @@
+{
+ "id": "g3ye-85bb",
+ "nombre": "Laura Ejercicio",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 6.2307,
+ "en_catalogo": false,
+ "busqueda": "SECOP II Contratos Electrónicos",
+ "url": "https://www.datos.gov.co/d/g3ye-85bb",
+ "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 159,
+ "categoria": "Gastos Gubernamentales",
+ "fechas": [
+  "fecha_inicio_liquidacion",
+  "fecha_fin_liquidacion",
+  "fecha_de_firma",
+  "fecha_de_inicio_del_contrato",
+  "fecha_de_fin_del_contrato"
+ ],
+ "familia": "SECOP II Contratos Electrónicos",
+ "columnas": {
+  "modalidad_de_contratacion": "Text",
+  "origen_de_los_recursos": "Text",
+  "dias_adicionados": "Number",
+  "puntos_del_acuerdo": "Text",
+  "nombre_entidad": "Text",
+  "nit_entidad": "Number",
+  "valor_pagado": "Number",
+  "pilares_del_acuerdo": "Text",
+  "valor_pendiente_de_ejecucion": "Number",
+  "valor_pendiente_de_pago": "Number",
+  "valor_facturado": "Number",
+  "valor_de_pago_adelantado": "Number",
+  "departamento": "Text",
+  "codigo_entidad": "Number",
+  "ciudad": "Text",
+  "valor_del_contrato": "Number",
+  "fecha_inicio_liquidacion": "Calendar date",
+  "reversion": "Text",
+  "saldo_cdp": "Number",
+  "valor_amortizado": "Number",
+  "fecha_fin_liquidacion": "Calendar date",
+  "localizaci_n": "Text",
+  "orden": "Text",
+  "fecha_de_firma": "Calendar date",
+  "fecha_de_inicio_del_contrato": "Calendar date",
+  "fecha_de_fin_del_contrato": "Calendar date",
+  "documento_proveedor": "Text",
+  "obligaciones_postconsumo": "Text",
+  "proveedor_adjudicado": "Text",
+  "habilita_pago_adelantado": "Text",
+  "liquidaci_n": "Text",
+  "obligaci_n_ambiental": "Text",
+  "saldo_vigencia": "Number",
+  "es_pyme": "Text",
+  "espostconflicto": "Text",
+  "urlproceso": "URL",
+  "destino_gasto": "Text",
+  "sector": "Text",
+  "es_grupo": "Text",
+  "rama": "Text",
+  "valor_pendiente_de": "Number",
+  "entidad_centralizada": "Text",
+  "proceso_de_compra": "Text",
+  "id_contrato": "Text",
+  "referencia_del_contrato": "Text",
+  "estado_contrato": "Text",
+  "tipodocproveedor": "Text",
+  "codigo_de_categoria_principal": "Text",
+  "justificacion_modalidad_de": "Text",
+  "condiciones_de_entrega": "Text",
+  "descripcion_del_proceso": "Text",
+  "tipo_de_contrato": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_firma",
+  "serie_mensual": {
+   "2024-10": 140,
+   "2024-11": 167,
+   "2024-12": 280,
+   "2025-01": 99,
+   "2025-02": 104,
+   "2025-03": 160,
+   "2025-04": 217,
+   "2025-05": 207,
+   "2025-06": 160,
+   "2025-07": 182,
+   "2025-08": 136,
+   "2025-09": 179,
+   "2025-10": 254,
+   "2025-11": 183,
+   "2025-12": 283,
+   "2026-01": 123,
+   "2026-02": 96,
+   "2026-03": 174,
+   "2026-04": 154,
+   "2026-05": 146,
+   "2026-06": 148,
+   "2026-07": 198,
+   "2026-08": 117,
+   "2026-09": 140,
+   "2026-10": 173,
+   "2026-11": 92
+  },
+  "variacion_interanual_3m": -24.4,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2025-12",
+   "z": 2.31
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -49.7,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "departamento",
+  "top_12_meses": [
+   [
+    "Distrito Capital de Bogotá",
+    565
+   ],
+   [
+    "Cundinamarca",
+    184
+   ],
+   [
+    "Antioquia",
+    170
+   ],
+   [
+    "Valle del Cauca",
+    125
+   ],
+   [
+    "Santander",
+    84
+   ],
+   [
+    "Boyacá",
+    63
+   ],
+   [
+    "Bolívar",
+    63
+   ],
+   [
+    "Tolima",
+    62
+   ]
+  ],
+  "filas_total": 14713
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

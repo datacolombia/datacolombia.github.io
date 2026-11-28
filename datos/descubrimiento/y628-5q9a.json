@@ -1,0 +1,81 @@
+{
+ "id": "y628-5q9a",
+ "nombre": "Accidentalidad en Barranquilla victimas",
+ "entidad": "Alcaldía Distrital de Barranquilla, Atlántico",
+ "puntaje": 3.2981999999999996,
+ "en_catalogo": false,
+ "busqueda": "accidentes de tránsito",
+ "url": "https://www.datos.gov.co/d/y628-5q9a",
+ "descripcion": "Contiene información sobre las victimas reportadas en accidentes ocurridos en el distrito de Barranquilla según los informes policiales de accidentes de tránsito (IPAT). La información de la vigencia actual es preliminar y está sujeta a cambios.",
+ "dias_desde_actualizacion": 38,
+ "vistas_mes": 372,
+ "categoria": "Transporte",
+ "fechas": [
+  "fecha_accidente"
+ ],
+ "familia": "accidentes de tránsito",
+ "columnas": {
+  "clase_accidente": "Text",
+  "sexo_victima": "Text",
+  "fecha_accidente": "Calendar date",
+  "gravedad_accidente": "Text",
+  "edad_victima": "Number",
+  "direccion_accidente": "Text",
+  "condicion_victima": "Text",
+  "cantidad_victimas": "Number"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_accidente",
+  "serie_mensual": {
+   "2024-10": 182,
+   "2024-11": 207,
+   "2024-12": 219,
+   "2025-01": 162,
+   "2025-02": 167,
+   "2025-03": 194,
+   "2025-04": 162,
+   "2025-05": 169,
+   "2025-06": 167,
+   "2025-07": 191,
+   "2025-08": 215,
+   "2025-09": 258,
+   "2025-10": 259,
+   "2025-11": 253,
+   "2025-12": 275,
+   "2026-01": 211,
+   "2026-02": 183,
+   "2026-03": 68,
+   "2026-04": 91,
+   "2026-05": 136,
+   "2026-06": 99,
+   "2026-07": 143,
+   "2026-08": 117,
+   "2026-09": 181
+  },
+  "variacion_interanual_3m": -33.6,
+  "periodo_variacion": "2026-07…2026-09 vs 2025-07…2025-09",
+  "mes_atipico": {
+   "mes": "2025-12",
+   "z": 1.77
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -29.8,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "sexo_victima",
+  "top_12_meses": [
+   [
+    "M",
+    1168
+   ],
+   [
+    "F",
+    347
+   ],
+   [
+    null,
+    18
+   ]
+  ],
+  "filas_total": 19666
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

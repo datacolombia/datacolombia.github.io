@@ -1,0 +1,107 @@
+{
+ "id": "sgfv-3yp8",
+ "nombre": "Velocidad del Viento",
+ "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
+ "puntaje": 4.2573,
+ "en_catalogo": false,
+ "busqueda": "calidad del aire",
+ "url": "https://www.datos.gov.co/d/sgfv-3yp8",
+ "descripcion": "Contiene datos de humedad del aire registrada a 2 metros y cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM).",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 942,
+ "categoria": "Ambiente y Desarrollo Sostenible",
+ "fechas": [
+  "fechaobservacion"
+ ],
+ "familia": "calidad del aire",
+ "columnas": {
+  "longitud": "Number",
+  "nombreestacion": "Text",
+  "latitud": "Number",
+  "codigoestacion": "Text",
+  "fechaobservacion": "Calendar date",
+  "zonahidrografica": "Text",
+  "codigosensor": "Text",
+  "municipio": "Text",
+  "valorobservado": "Number",
+  "descripcionsensor": "Text",
+  "unidadmedida": "Text",
+  "departamento": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fechaobservacion",
+  "serie_mensual": {
+   "2024-10": 1256719,
+   "2024-11": 2622358,
+   "2024-12": 2664802,
+   "2025-01": 2659057,
+   "2025-02": 307860,
+   "2025-03": 1105007,
+   "2025-04": 1217362,
+   "2025-05": 1168701,
+   "2025-06": 1422943,
+   "2025-07": 1587097,
+   "2025-08": 1518885,
+   "2025-09": 1450020,
+   "2025-10": 1631858,
+   "2025-11": 1742554,
+   "2025-12": 1842888,
+   "2026-01": 1754469,
+   "2026-02": 1649798,
+   "2026-03": 1840288,
+   "2026-04": 1545883,
+   "2026-05": 1574153,
+   "2026-06": 1527509,
+   "2026-07": 2044594,
+   "2026-08": 941734,
+   "2026-09": 1577496,
+   "2026-10": 1750512,
+   "2026-11": 1279152
+  },
+  "variacion_interanual_3m": -7.2,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2024-12",
+   "z": 2.05
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -26.6,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "departamento",
+  "top_12_meses": [
+   [
+    "ANTIOQUIA",
+    1589926
+   ],
+   [
+    "CUNDINAMARCA",
+    1174247
+   ],
+   [
+    "BOYACÁ",
+    1153840
+   ],
+   [
+    "SANTANDER",
+    934429
+   ],
+   [
+    "NARIÑO",
+    766510
+   ],
+   [
+    "TOLIMA",
+    653809
+   ],
+   [
+    "Antioquia",
+    631771
+   ],
+   [
+    "HUILA",
+    589896
+   ]
+  ],
+  "filas_total": 179077600
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

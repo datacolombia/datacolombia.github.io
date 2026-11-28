@@ -1,0 +1,104 @@
+{
+ "id": "mxk5-ce6w",
+ "nombre": "Información financiera con fines de supervisión – CUIF por moneda Entidades vigiladas",
+ "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
+ "puntaje": 3.195,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/mxk5-ce6w",
+ "descripcion": "Información financiera con fines de supervisión – CUIF por moneda Entidades vigiladas sin cierres en cuentas de ingresos y gastos (cuentas 4 y 5)",
+ "dias_desde_actualizacion": 10,
+ "vistas_mes": 28018,
+ "categoria": "Hacienda y Crédito Público",
+ "fechas": [
+  "fecha_corte"
+ ],
+ "familia": "Hacienda y Crédito Público",
+ "columnas": {
+  "fecha_corte": "Calendar date",
+  "nombre_entidad": "Text",
+  "tipo_entidad": "Number",
+  "nombre_tipo_entidad": "Text",
+  "moneda": "Number",
+  "codigo_entidad": "Number",
+  "signo_valor": "Text",
+  "valor": "Number",
+  "nombre_cuenta": "Text",
+  "nombre_moneda": "Text",
+  "cuenta": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_corte",
+  "serie_mensual": {
+   "2024-10": 160259,
+   "2024-11": 161378,
+   "2024-12": 174559,
+   "2025-01": 151120,
+   "2025-02": 154067,
+   "2025-03": 156002,
+   "2025-04": 157308,
+   "2025-05": 158482,
+   "2025-06": 172931,
+   "2025-07": 160063,
+   "2025-08": 160972,
+   "2025-09": 161331,
+   "2025-10": 161531,
+   "2025-11": 162401,
+   "2025-12": 175278,
+   "2026-01": 153333,
+   "2026-02": 469821,
+   "2026-03": 158573,
+   "2026-04": 160251,
+   "2026-05": 161042,
+   "2026-06": 175111,
+   "2026-07": 162245,
+   "2026-08": 162616,
+   "2026-09": 162529
+  },
+  "variacion_interanual_3m": 1.0,
+  "periodo_variacion": "2026-07…2026-09 vs 2025-07…2025-09",
+  "mes_atipico": {
+   "mes": "2026-02",
+   "z": 4.67
+  },
+  "ultimo_mes_vs_anio_anterior_pct": 0.7,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "nombre_tipo_entidad",
+  "top_12_meses": [
+   [
+    "ESTABLECIMIENTOS BANCARIOS",
+    650882
+   ],
+   [
+    "COMPANIAS DE SEGUROS GENERALES",
+    241971
+   ],
+   [
+    "COMPANIAS DE SEGUROS DE VIDA",
+    213293
+   ],
+   [
+    "COMPANIAS DE FINANCIAMIENTO COMERCI",
+    165643
+   ],
+   [
+    "SOCIEDADES FIDUCIARIAS",
+    153946
+   ],
+   [
+    "COMISIONISTAS  DE BOLSA DE VALORES",
+    115254
+   ],
+   [
+    "INSTITUCIONES OFICIALES ESPECIALES",
+    101575
+   ],
+   [
+    "COOPERATIVAS CARACTER FINANCIERO",
+    77571
+   ]
+  ],
+  "filas_total": 22517290
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

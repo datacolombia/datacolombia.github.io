@@ -1,0 +1,146 @@
+{
+ "id": "rtxx-3nky",
+ "nombre": "CODIGO ENTIDAD",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 6.4239,
+ "en_catalogo": false,
+ "busqueda": "SECOP II Contratos Electrónicos",
+ "url": "https://www.datos.gov.co/d/rtxx-3nky",
+ "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 231,
+ "categoria": "Gastos Gubernamentales",
+ "fechas": [
+  "ultima_actualizacion",
+  "fecha_de_fin_del_contrato",
+  "fecha_de_inicio_del_contrato",
+  "fecha_de_firma",
+  "fecha_fin_liquidacion",
+  "fecha_inicio_liquidacion"
+ ],
+ "familia": "SECOP II Contratos Electrónicos",
+ "columnas": {
+  "proceso_de_compra": "Text",
+  "ultima_actualizacion": "Calendar date",
+  "tipo_de_contrato": "Text",
+  "valor_pendiente_de": "Number",
+  "codigo_entidad": "Number",
+  "ciudad": "Text",
+  "localizaci_n": "Text",
+  "orden": "Text",
+  "fecha_de_fin_del_contrato": "Calendar date",
+  "modalidad_de_contratacion": "Text",
+  "tipodocproveedor": "Text",
+  "valor_pendiente_de_ejecucion": "Number",
+  "liquidaci_n": "Text",
+  "valor_de_pago_adelantado": "Number",
+  "codigo_proveedor": "Text",
+  "valor_del_contrato": "Number",
+  "fecha_de_inicio_del_contrato": "Calendar date",
+  "valor_facturado": "Number",
+  "valor_pendiente_de_pago": "Number",
+  "valor_pagado": "Number",
+  "saldo_vigencia": "Number",
+  "dias_adicionados": "Number",
+  "nombre_representante_legal": "Text",
+  "nacionalidad_representante_legal": "Text",
+  "tipo_de_identificaci_n_representante_legal": "Text",
+  "nit_entidad": "Number",
+  "nombre_entidad": "Text",
+  "fecha_de_firma": "Calendar date",
+  "saldo_cdp": "Number",
+  "recursos_propios": "Number",
+  "sector": "Text",
+  "rama": "Text",
+  "id_contrato": "Text",
+  "entidad_centralizada": "Text",
+  "referencia_del_contrato": "Text",
+  "estado_contrato": "Text",
+  "descripcion_del_proceso": "Text",
+  "fecha_fin_liquidacion": "Calendar date",
+  "fecha_inicio_liquidacion": "Calendar date",
+  "recursos_de_credito": "Number",
+  "recursos_propios_alcald_as_gobernaciones_y_resguardos_ind_genas_": "Number",
+  "sistema_general_de_regal_as": "Number",
+  "sistema_general_de_participaciones": "Number",
+  "g_nero_representante_legal": "Text",
+  "identificaci_n_representante_legal": "Text",
+  "valor_amortizado": "Number"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_firma",
+  "serie_mensual": {
+   "2024-10": 83097,
+   "2024-11": 59913,
+   "2024-12": 45334,
+   "2025-01": 144966,
+   "2025-02": 159751,
+   "2025-03": 94592,
+   "2025-04": 66634,
+   "2025-05": 62444,
+   "2025-06": 51288,
+   "2025-07": 77775,
+   "2025-08": 68610,
+   "2025-09": 83699,
+   "2025-10": 83542,
+   "2025-11": 74459,
+   "2025-12": 49247,
+   "2026-01": 487374,
+   "2026-02": 22252,
+   "2026-03": 17155,
+   "2026-04": 16137,
+   "2026-05": 15331,
+   "2026-06": 21199,
+   "2026-07": 103917,
+   "2026-08": 98076,
+   "2026-09": 88818,
+   "2026-10": 80502,
+   "2026-11": 53840
+  },
+  "variacion_interanual_3m": 13.4,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2026-01",
+   "z": 4.49
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -27.7,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "ciudad",
+  "top_12_meses": [
+   [
+    "No Definido",
+    181843
+   ],
+   [
+    "Bogotá",
+    155040
+   ],
+   [
+    "Cali",
+    74220
+   ],
+   [
+    "Medellín",
+    49153
+   ],
+   [
+    "Barranquilla",
+    28117
+   ],
+   [
+    "Cartagena",
+    22736
+   ],
+   [
+    "Bucaramanga",
+    21334
+   ],
+   [
+    "Cúcuta",
+    20035
+   ]
+  ],
+  "filas_total": 5738381
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

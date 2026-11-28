@@ -1,0 +1,101 @@
+{
+ "id": "gepp-dxcs",
+ "nombre": "VIOLENCIA INTRAFAMILIAR",
+ "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+ "puntaje": 3.799,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/gepp-dxcs",
+ "descripcion": "Se define toda acción en la que se maltrate física o psicológicamente a cualquier miembro del núcleo familiar o, cuando la persona que realice el maltrato esté encargada del cuidado de uno o varios miembros de una familia en su domicilio o residencia. Se mide en víctimas.",
+ "dias_desde_actualizacion": 10,
+ "vistas_mes": 341,
+ "categoria": "Seguridad y Defensa",
+ "fechas": [
+  "fecha_hecho"
+ ],
+ "familia": "Seguridad y Defensa",
+ "columnas": {
+  "zona": "Text",
+  "cantidad": "Number",
+  "cod_muni": "Text",
+  "municipio": "Text",
+  "departamento": "Text",
+  "fecha_hecho": "Calendar date",
+  "cod_depto": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_hecho",
+  "serie_mensual": {
+   "2024-10": 4234,
+   "2024-11": 3852,
+   "2024-12": 2983,
+   "2025-01": 3988,
+   "2025-02": 3566,
+   "2025-03": 4177,
+   "2025-04": 4096,
+   "2025-05": 4000,
+   "2025-06": 3986,
+   "2025-07": 4505,
+   "2025-08": 4433,
+   "2025-09": 4489,
+   "2025-10": 4148,
+   "2025-11": 3939,
+   "2025-12": 2865,
+   "2026-01": 4374,
+   "2026-02": 4165,
+   "2026-03": 4644,
+   "2026-04": 4253,
+   "2026-05": 4719,
+   "2026-06": 4329,
+   "2026-07": 4427,
+   "2026-08": 4575,
+   "2026-09": 4181,
+   "2026-10": 3663
+  },
+  "variacion_interanual_3m": -5.0,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2026-05",
+   "z": 1.34
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -11.7,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "departamento",
+  "top_12_meses": [
+   [
+    "ANTIOQUIA",
+    6487
+   ],
+   [
+    "CUNDINAMARCA",
+    5504
+   ],
+   [
+    "VALLE DEL CAUCA",
+    3728
+   ],
+   [
+    "SANTANDER",
+    2983
+   ],
+   [
+    "BOYACA",
+    2943
+   ],
+   [
+    "ATLANTICO",
+    2200
+   ],
+   [
+    "TOLIMA",
+    2047
+   ],
+   [
+    "HUILA",
+    1783
+   ]
+  ],
+  "filas_total": 679674
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "dgnf-6h7v",
+ "nombre": "Monitoreo Calidad de Aire departamento del Magdalena",
+ "entidad": "Corporación Autónoma Regional del Magdalena, Magdalena",
+ "puntaje": 4.419449999999999,
+ "en_catalogo": false,
+ "busqueda": "calidad del aire",
+ "url": "https://www.datos.gov.co/d/dgnf-6h7v",
+ "descripcion": "Conjunto de datos registrados como resultado del  proceso de monitoreo del Sistema de Vigilancia de la Calidad del Aire del departamento del Magdalena.  Parámetros muestreados PST y PM10 a partir del año 2000.  Los datos de presiones no aparecen en algunos registros debido al tipo de equipos (low-vo",
+ "dias_desde_actualizacion": 32,
+ "vistas_mes": 171,
+ "categoria": "Ambiente y Desarrollo Sostenible",
+ "fechas": [
+  "fecha"
+ ],
+ "familia": "calidad del aire",
+ "columnas": {
+  "lf_horometro_min": "Number",
+  "pa": "Number",
+  "estacion": "Text",
+  "cpm_g_m3": "Number",
+  "po_pa": "Number",
+  "wi_gr": "Number",
+  "filtro_no": "Number",
+  "ta_c": "Number",
+  "ta_k": "Number",
+  "porcdif": "Number",
+  "li_horometro_min": "Number",
+  "qstd_m3_min": "Number",
+  "pravg": "Number",
+  "qr_m3_min": "Number",
+  "wn_gr": "Number",
+  "fecha": "Calendar date",
+  "muestra_no": "Number",
+  "prf": "Number",
+  "vstd_m3": "Number",
+  "wf_gr": "Number",
+  "pri": "Number",
+  "parametro": "Text",
+  "t_min": "Number"
+ },
+ "perfil": {
+  "columna_fecha": "fecha",
+  "serie_mensual": {
+   "2026-09": 43
+  },
+  "filas_total": 43
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

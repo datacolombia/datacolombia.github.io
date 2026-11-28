@@ -1,0 +1,65 @@
+{
+ "id": "32sa-8pi3",
+ "nombre": "Tasa de Cambio Representativa del Mercado- TRM",
+ "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
+ "puntaje": 3.388,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/32sa-8pi3",
+ "descripcion": "La Tasa de Cambio Representativa del Mercado–TRM corresponde al promedio ponderado de las operaciones de compra y venta de contado de dólares de los Estados Unidos de América a cambio de moneda legal colombiana.\nSe adjunta archivo con explicación detallada.",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 12814,
+ "categoria": "Economía y Finanzas",
+ "fechas": [
+  "vigenciadesde",
+  "vigenciahasta"
+ ],
+ "familia": "Economía y Finanzas",
+ "columnas": {
+  "unidad": "Text",
+  "valor": "Number",
+  "vigenciadesde": "Calendar date",
+  "vigenciahasta": "Calendar date"
+ },
+ "perfil": {
+  "columna_fecha": "vigenciadesde",
+  "serie_mensual": {
+   "2024-10": 22,
+   "2024-11": 19,
+   "2024-12": 20,
+   "2025-01": 19,
+   "2025-02": 19,
+   "2025-03": 20,
+   "2025-04": 20,
+   "2025-05": 21,
+   "2025-06": 17,
+   "2025-07": 21,
+   "2025-08": 20,
+   "2025-09": 20,
+   "2025-10": 22,
+   "2025-11": 17,
+   "2025-12": 20,
+   "2026-01": 19,
+   "2026-02": 19,
+   "2026-03": 20,
+   "2026-04": 20,
+   "2026-05": 19,
+   "2026-06": 17,
+   "2026-07": 21,
+   "2026-08": 19,
+   "2026-09": 21,
+   "2026-10": 22,
+   "2026-11": 16
+  },
+  "variacion_interanual_3m": 0.0,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2026-10",
+   "z": 1.61
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -5.9,
+  "ultimo_mes_posible_preliminar": false,
+  "filas_total": 8395
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

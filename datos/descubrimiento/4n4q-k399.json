@@ -2,7 +2,7 @@
  "id": "4n4q-k399",
  "nombre": "Multas y Sanciones SECOP I",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 12.7755,
+ "puntaje": 9.79455,
  "en_catalogo": false,
  "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
  "url": "https://www.datos.gov.co/d/4n4q-k399",
@@ -15,6 +15,7 @@
   "fecha_de_publicacion",
   "fecha_de_firmeza"
  ],
+ "familia": "contratación",
  "columnas": {
   "nombre_entidad": "Text",
   "documento_contratista": "Text",
@@ -82,5 +83,5 @@
   ],
   "filas_total": 1718
  },
- "extraido": "2026-11-28T03:26:23.256479+00:00"
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
 }

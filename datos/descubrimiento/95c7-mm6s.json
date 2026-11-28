@@ -1,0 +1,101 @@
+{
+ "id": "95c7-mm6s",
+ "nombre": "TRATA DE PERSONAS",
+ "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+ "puntaje": 3.932,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/95c7-mm6s",
+ "descripcion": "Trata de personas: se incluyen dos delitos (tráfico de migrantes, trata de personas), comprendidos en el Título III del Capitulo quinto del Código penal. Estos delitos se consideraron debido a su relación con la autonomía personal, especialmente en las zonas de frontera.\n\n•\tTráfico de migrantes (Art",
+ "dias_desde_actualizacion": 10,
+ "vistas_mes": 193,
+ "categoria": "Seguridad y Defensa",
+ "fechas": [
+  "fecha_hecho"
+ ],
+ "familia": "Seguridad y Defensa",
+ "columnas": {
+  "departamento": "Text",
+  "cantidad": "Number",
+  "cod_depto": "Text",
+  "municipio": "Text",
+  "fecha_hecho": "Calendar date",
+  "cod_muni": "Text",
+  "descripcion_conducta": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_hecho",
+  "serie_mensual": {
+   "2024-10": 20,
+   "2024-11": 20,
+   "2024-12": 1,
+   "2025-01": 29,
+   "2025-02": 26,
+   "2025-03": 20,
+   "2025-04": 29,
+   "2025-05": 16,
+   "2025-06": 25,
+   "2025-07": 17,
+   "2025-08": 30,
+   "2025-09": 15,
+   "2025-10": 20,
+   "2025-11": 18,
+   "2025-12": 6,
+   "2026-01": 39,
+   "2026-02": 65,
+   "2026-03": 63,
+   "2026-04": 49,
+   "2026-05": 61,
+   "2026-06": 41,
+   "2026-07": 43,
+   "2026-08": 29,
+   "2026-09": 23,
+   "2026-10": 7
+  },
+  "variacion_interanual_3m": -9.2,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2026-02",
+   "z": 2.14
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -65.0,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "departamento",
+  "top_12_meses": [
+   [
+    "BOGOTA D.C.",
+    224
+   ],
+   [
+    "ANTIOQUIA",
+    42
+   ],
+   [
+    "NORTE DE SANTANDER",
+    29
+   ],
+   [
+    "VALLE DEL CAUCA",
+    21
+   ],
+   [
+    "BOLIVAR",
+    15
+   ],
+   [
+    "CESAR",
+    15
+   ],
+   [
+    "SANTANDER",
+    10
+   ],
+   [
+    "CUNDINAMARCA",
+    8
+   ]
+  ],
+  "filas_total": 5320
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

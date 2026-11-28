@@ -2,7 +2,7 @@
  "id": "esjx-krut",
  "nombre": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 12.550500000000001,
+ "puntaje": 9.62205,
  "en_catalogo": true,
  "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
  "url": "https://www.datos.gov.co/d/esjx-krut",
@@ -23,6 +23,7 @@
   "fecha_de_apertura_efectiva",
   "fecha_de_publicacion_fase"
  ],
+ "familia": "contratación",
  "columnas": {
   "ciudad_entidad": "Text",
   "departamento_entidad": "Text",
@@ -129,5 +130,5 @@
   ],
   "filas_total": 30715
  },
- "extraido": "2026-11-28T03:26:23.256479+00:00"
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
 }

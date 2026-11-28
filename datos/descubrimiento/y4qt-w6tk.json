@@ -1,0 +1,115 @@
+{
+ "id": "y4qt-w6tk",
+ "nombre": "REGISTROS SANITARIOS DE DISPOSITIVOS MÉDICOS Y OTRAS TECNOLOGÍAS",
+ "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+ "puntaje": 3.917,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/y4qt-w6tk",
+ "descripcion": "Contiene el listado de los Registros Sanitarios correspondientes a la Dirección de Dispositivos Médicos y otras Tecnologías",
+ "dias_desde_actualizacion": 11,
+ "vistas_mes": 2093,
+ "categoria": "Salud y Protección Social",
+ "fechas": [
+  "fecha_vencimiento"
+ ],
+ "familia": "Salud y Protección Social",
+ "columnas": {
+  "expediente": "Number",
+  "prodcuto": "Text",
+  "modalidad": "Text",
+  "nombre_rol": "Text",
+  "grupo": "Text",
+  "estado_registro": "Text",
+  "pais_titular": "Text",
+  "marca": "Text",
+  "pais_rol": "Text",
+  "ciudad_titular": "Text",
+  "presentacion_comercial": "Text",
+  "registro_sanitario": "Text",
+  "fecha_vencimiento": "Calendar date",
+  "titular": "Text",
+  "rol": "Text",
+  "usos": "Text",
+  "nivel_riesgo": "Text",
+  "vida_util": "Text",
+  "observaciones": "Text",
+  "ciudad_rol": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_vencimiento",
+  "serie_mensual": {
+   "2024-10": 1054,
+   "2024-11": 737,
+   "2024-12": 1748,
+   "2025-01": 630,
+   "2025-02": 605,
+   "2025-03": 1628,
+   "2025-04": 683,
+   "2025-05": 484,
+   "2025-06": 787,
+   "2025-07": 1023,
+   "2025-08": 674,
+   "2025-09": 943,
+   "2025-10": 801,
+   "2025-11": 942,
+   "2025-12": 1016,
+   "2026-01": 424,
+   "2026-02": 837,
+   "2026-03": 737,
+   "2026-04": 1470,
+   "2026-05": 1214,
+   "2026-06": 1234,
+   "2026-07": 680,
+   "2026-08": 1577,
+   "2026-09": 3855,
+   "2026-10": 1102,
+   "2026-11": 3897
+  },
+  "variacion_interanual_3m": 170.2,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2026-09",
+   "z": 4.17
+  },
+  "ultimo_mes_vs_anio_anterior_pct": 313.7,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "ciudad_titular",
+  "top_12_meses": [
+   [
+    "BOGOTA",
+    153042
+   ],
+   [
+    null,
+    99792
+   ],
+   [
+    "ITAGUI",
+    12674
+   ],
+   [
+    "CALI",
+    9925
+   ],
+   [
+    "MEDELLIN",
+    9315
+   ],
+   [
+    "YUMBO",
+    7536
+   ],
+   [
+    "FUNZA",
+    5568
+   ],
+   [
+    "COTA",
+    5436
+   ]
+  ],
+  "filas_total": 436472
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

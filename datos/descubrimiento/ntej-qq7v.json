@@ -1,0 +1,100 @@
+{
+ "id": "ntej-qq7v",
+ "nombre": "LESIONES ACCIDENTES DE TRÁNSITO",
+ "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+ "puntaje": 4.687399999999999,
+ "en_catalogo": false,
+ "busqueda": "accidentes de tránsito",
+ "url": "https://www.datos.gov.co/d/ntej-qq7v",
+ "descripcion": "es toda acción donde una persona causa algún tipo de daño o lesión corporal a otra mediante la participación de cualquier vehículo (accidente de tránsito), se mide en víctimas.",
+ "dias_desde_actualizacion": 10,
+ "vistas_mes": 302,
+ "categoria": "Seguridad y Defensa",
+ "fechas": [
+  "fecha_hecho"
+ ],
+ "familia": "accidentes de tránsito",
+ "columnas": {
+  "municipio": "Text",
+  "cod_muni": "Text",
+  "departamento": "Text",
+  "cantidad": "Number",
+  "cod_depto": "Text",
+  "fecha_hecho": "Calendar date"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_hecho",
+  "serie_mensual": {
+   "2024-10": 4033,
+   "2024-11": 3263,
+   "2024-12": 2945,
+   "2025-01": 3567,
+   "2025-02": 3330,
+   "2025-03": 4107,
+   "2025-04": 3963,
+   "2025-05": 3560,
+   "2025-06": 3911,
+   "2025-07": 4216,
+   "2025-08": 4411,
+   "2025-09": 4277,
+   "2025-10": 4083,
+   "2025-11": 3822,
+   "2025-12": 2947,
+   "2026-01": 3999,
+   "2026-02": 3933,
+   "2026-03": 4818,
+   "2026-04": 4415,
+   "2026-05": 4845,
+   "2026-06": 4263,
+   "2026-07": 4347,
+   "2026-08": 4475,
+   "2026-09": 4273,
+   "2026-10": 3876
+  },
+  "variacion_interanual_3m": -1.2,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2026-05",
+   "z": 1.71
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -5.1,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "departamento",
+  "top_12_meses": [
+   [
+    "VALLE DEL CAUCA",
+    5646
+   ],
+   [
+    "CUNDINAMARCA",
+    4307
+   ],
+   [
+    "ANTIOQUIA",
+    4039
+   ],
+   [
+    "TOLIMA",
+    3054
+   ],
+   [
+    "BOGOTA D.C.",
+    3006
+   ],
+   [
+    "SANTANDER",
+    2580
+   ],
+   [
+    "RISARALDA",
+    2562
+   ],
+   [
+    "BOLIVAR",
+    2496
+   ]
+  ],
+  "filas_total": 647958
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

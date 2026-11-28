@@ -1,0 +1,100 @@
+{
+ "id": "uav5-b85g",
+ "nombre": "HOMICIDIO EN ACCIDENTE DE TRÁNSITO",
+ "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+ "puntaje": 4.4597,
+ "en_catalogo": false,
+ "busqueda": "accidentes de tránsito",
+ "url": "https://www.datos.gov.co/d/uav5-b85g",
+ "descripcion": "homicidio no intencional como resultado de un comportamiento negligente, temerario o descuidado durante la utilización de un vehículo que no esté dirigido intencionalmente\na la víctima. Se mide en víctimas",
+ "dias_desde_actualizacion": 10,
+ "vistas_mes": 163,
+ "categoria": "Seguridad y Defensa",
+ "fechas": [
+  "fecha_hecho"
+ ],
+ "familia": "accidentes de tránsito",
+ "columnas": {
+  "municipio": "Text",
+  "cod_depto": "Text",
+  "cantidad": "Number",
+  "departamento": "Text",
+  "cod_muni": "Text",
+  "fecha_hecho": "Calendar date"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_hecho",
+  "serie_mensual": {
+   "2024-10": 651,
+   "2024-11": 500,
+   "2024-12": 618,
+   "2025-01": 615,
+   "2025-02": 421,
+   "2025-03": 609,
+   "2025-04": 573,
+   "2025-05": 540,
+   "2025-06": 722,
+   "2025-07": 651,
+   "2025-08": 688,
+   "2025-09": 579,
+   "2025-10": 640,
+   "2025-11": 667,
+   "2025-12": 671,
+   "2026-01": 623,
+   "2026-02": 595,
+   "2026-03": 749,
+   "2026-04": 778,
+   "2026-05": 841,
+   "2026-06": 734,
+   "2026-07": 772,
+   "2026-08": 849,
+   "2026-09": 765,
+   "2026-10": 595
+  },
+  "variacion_interanual_3m": 15.8,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2026-08",
+   "z": 1.85
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -7.0,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "departamento",
+  "top_12_meses": [
+   [
+    "ANTIOQUIA",
+    1213
+   ],
+   [
+    "VALLE DEL CAUCA",
+    763
+   ],
+   [
+    "BOGOTA D.C.",
+    672
+   ],
+   [
+    "CUNDINAMARCA",
+    638
+   ],
+   [
+    "SANTANDER",
+    413
+   ],
+   [
+    "NORTE DE SANTANDER",
+    392
+   ],
+   [
+    "HUILA",
+    367
+   ],
+   [
+    "META",
+    324
+   ]
+  ],
+  "filas_total": 129049
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

@@ -2,7 +2,7 @@
  "id": "jbjy-vk9h",
  "nombre": "SECOP II - Contratos Electrónicos",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 11.557500000000001,
+ "puntaje": 8.86075,
  "en_catalogo": true,
  "busqueda": "SECOP II Contratos Electrónicos",
  "url": "https://www.datos.gov.co/d/jbjy-vk9h",
@@ -23,6 +23,7 @@
   "fecha_fin_liquidacion",
   "fecha_inicio_reversi_n"
  ],
+ "familia": "contratación",
  "columnas": {
   "codigo_entidad": "Number",
   "tipo_de_documento_ordenador_de_pago": "Text",
@@ -195,5 +196,5 @@
   ],
   "filas_total": 5738381
  },
- "extraido": "2026-11-28T03:26:23.256479+00:00"
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
 }

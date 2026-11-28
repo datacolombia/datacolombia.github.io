@@ -1,0 +1,77 @@
+{
+ "id": "qzsc-9esp",
+ "nombre": "Tasas de interés activas por tipo de crédito – Últimos dos meses",
+ "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
+ "puntaje": 3.43,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/qzsc-9esp",
+ "descripcion": "Este conjunto de datos contiene la información correspondiente a los últimos dos meses previos a la fecha de corte actual. Para consultar la información histórica ir al vínculo: https://www.datos.gov.co/Econom-a-y-Finanzas/Tasas-de-inter-s-activas-por-tipo-de-cr-dito/w9zh-vetq/about_data \n\nA partir ",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 3476,
+ "categoria": "Economía y Finanzas",
+ "fechas": [
+  "fecha_corte"
+ ],
+ "familia": "Economía y Finanzas",
+ "columnas": {
+  "tipo_entidad": "Number",
+  "tipo_de_persona": "Text",
+  "antiguedad_de_la_empresa": "Text",
+  "codigo_municipio": "Text",
+  "tipo_de_tasa": "Text",
+  "montos_desembolsados": "Number",
+  "codigo_ciiu": "Text",
+  "nombre_entidad": "Text",
+  "tama_o_de_empresa": "Text",
+  "tasa_efectiva_promedio": "Number",
+  "margen_adicional_a_la": "Number",
+  "nombre_tipo_entidad": "Text",
+  "numero_de_creditos": "Number",
+  "clase_deudor": "Text",
+  "sexo": "Text",
+  "rango_monto_desembolsado": "Text",
+  "producto_de_cr_dito": "Text",
+  "grupo_etnico": "Text",
+  "tipo_de_garant_a": "Text",
+  "fecha_corte": "Calendar date",
+  "tipo_de_cr_dito": "Text",
+  "plazo_de_cr_dito": "Text",
+  "codigo_entidad": "Number"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_corte",
+  "serie_mensual": {
+   "2026-07": 4358197,
+   "2026-08": 3489587,
+   "2026-09": 3697177,
+   "2026-10": 4742906,
+   "2026-11": 2818260
+  },
+  "categoria": "sexo",
+  "top_12_meses": [
+   [
+    "Masculino",
+    9251226
+   ],
+   [
+    "Femenino",
+    8307815
+   ],
+   [
+    "No aplica",
+    1509858
+   ],
+   [
+    "No binario",
+    37171
+   ],
+   [
+    "TransGenero",
+    57
+   ]
+  ],
+  "filas_total": 19106127
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

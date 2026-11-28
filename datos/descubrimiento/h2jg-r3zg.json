@@ -1,0 +1,104 @@
+{
+ "id": "h2jg-r3zg",
+ "nombre": "Tarjetas de crédito y débito",
+ "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
+ "puntaje": 3.192,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/h2jg-r3zg",
+ "descripcion": "La información corresponde al número de tarjetas de crédito y débito vigentes a la fecha de corte, vigentes durante el mes, canceladas y bloqueadas, saldo de la cartera por compras y avances por franquicia y las compras y retiros con las tarjetas débito de los establecimientos de crédito.\n\nNotaLa ac",
+ "dias_desde_actualizacion": 10,
+ "vistas_mes": 1221,
+ "categoria": "Economía y Finanzas",
+ "fechas": [
+  "fechacorte"
+ ],
+ "familia": "Economía y Finanzas",
+ "columnas": {
+  "codigoentidad": "Number",
+  "persona_natural": "Number",
+  "nombre_uca": "Text",
+  "persona_juridica": "Number",
+  "fechacorte": "Calendar date",
+  "subcuenta": "Number",
+  "total_tarjetas": "Number",
+  "nombreentidad": "Text",
+  "descripcion": "Text",
+  "tipoentidad": "Number",
+  "cod_uca": "Number"
+ },
+ "perfil": {
+  "columna_fecha": "fechacorte",
+  "serie_mensual": {
+   "2024-10": 1359,
+   "2024-11": 1371,
+   "2024-12": 1375,
+   "2025-01": 1372,
+   "2025-02": 1370,
+   "2025-03": 1375,
+   "2025-04": 1372,
+   "2025-05": 1380,
+   "2025-06": 1384,
+   "2025-07": 1378,
+   "2025-08": 1374,
+   "2025-09": 1388,
+   "2025-10": 1393,
+   "2025-11": 1387,
+   "2025-12": 1395,
+   "2026-01": 1391,
+   "2026-02": 1336,
+   "2026-03": 1403,
+   "2026-04": 1406,
+   "2026-05": 1391,
+   "2026-06": 1400,
+   "2026-07": 1407,
+   "2026-08": 1413,
+   "2026-09": 1423
+  },
+  "variacion_interanual_3m": 2.5,
+  "periodo_variacion": "2026-07…2026-09 vs 2025-07…2025-09",
+  "mes_atipico": {
+   "mes": "2026-08",
+   "z": 1.73
+  },
+  "ultimo_mes_vs_anio_anterior_pct": 2.5,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "nombreentidad",
+  "top_12_meses": [
+   [
+    "BANCO DAVIVIENDA S.A.",
+    1034
+   ],
+   [
+    "SCOTIABANK COLPATRIA S.A.",
+    917
+   ],
+   [
+    "BANCOLOMBIA S.A.",
+    889
+   ],
+   [
+    "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+    769
+   ],
+   [
+    "BANCO DE BOGOTA S. A.",
+    769
+   ],
+   [
+    "BANCO CAJA SOCIAL S.A.",
+    693
+   ],
+   [
+    "BANCO COOMEVA S.A.",
+    661
+   ],
+   [
+    "BANCO DE OCCIDENTE S.A.",
+    660
+   ]
+  ],
+  "filas_total": 187236
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "uext-mhny",
+ "nombre": "Humedad del Aire",
+ "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
+ "puntaje": 4.1446,
+ "en_catalogo": false,
+ "busqueda": "calidad del aire",
+ "url": "https://www.datos.gov.co/d/uext-mhny",
+ "descripcion": "Contiene datos de humedad del aire registrada a 2 metros y cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM).",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 653,
+ "categoria": "Ambiente y Desarrollo Sostenible",
+ "fechas": [
+  "fechaobservacion"
+ ],
+ "familia": "calidad del aire",
+ "columnas": {
+  "descripcionsensor": "Text",
+  "nombreestacion": "Text",
+  "longitud": "Number",
+  "valorobservado": "Number",
+  "departamento": "Text",
+  "codigosensor": "Text",
+  "unidadmedida": "Text",
+  "municipio": "Text",
+  "fechaobservacion": "Calendar date",
+  "latitud": "Number",
+  "codigoestacion": "Text",
+  "zonahidrografica": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fechaobservacion",
+  "serie_mensual": {
+   "2024-10": 858229,
+   "2024-11": 1091538,
+   "2024-12": 1151506,
+   "2025-01": 1116668,
+   "2025-02": 172213,
+   "2025-03": 532314,
+   "2025-04": 547313,
+   "2025-05": 498188,
+   "2025-06": 564847,
+   "2025-07": 621295,
+   "2025-08": 588574,
+   "2025-09": 531164,
+   "2025-10": 603318,
+   "2025-11": 641516,
+   "2025-12": 660689,
+   "2026-01": 659119,
+   "2026-02": 586148,
+   "2026-03": 648169,
+   "2026-04": 585908,
+   "2026-05": 601422,
+   "2026-06": 589849,
+   "2026-07": 761228,
+   "2026-08": 364192,
+   "2026-09": 597712,
+   "2026-10": 649841,
+   "2026-11": 464732
+  },
+  "variacion_interanual_3m": -6.5,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2024-12",
+   "z": 2.37
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -27.6,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "departamento",
+  "top_12_meses": [
+   [
+    "ANTIOQUIA",
+    533276
+   ],
+   [
+    "CUNDINAMARCA",
+    493395
+   ],
+   [
+    "BOYACÁ",
+    359673
+   ],
+   [
+    "SANTANDER",
+    304836
+   ],
+   [
+    "NARIÑO",
+    279581
+   ],
+   [
+    "LA GUAJIRA",
+    249500
+   ],
+   [
+    "BOGOTÁ",
+    235861
+   ],
+   [
+    "NORTE DE SANTANDER",
+    235386
+   ]
+  ],
+  "filas_total": 90690153
+ },
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
+}

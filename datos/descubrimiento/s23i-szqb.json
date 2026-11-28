@@ -2,7 +2,7 @@
  "id": "s23i-szqb",
  "nombre": "Contratos Electronicos Alcaldía de Cúcuta",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 11.712,
+ "puntaje": 8.979199999999999,
  "en_catalogo": false,
  "busqueda": "SECOP II Contratos Electrónicos",
  "url": "https://www.datos.gov.co/d/s23i-szqb",
@@ -18,6 +18,7 @@
   "fecha_de_fin_del_contrato",
   "fecha_inicio_liquidacion"
  ],
+ "familia": "contratación",
  "columnas": {
   "obligaciones_postconsumo": "Text",
   "dias_adicionados": "Number",
@@ -131,5 +132,5 @@
   ],
   "filas_total": 28316
  },
- "extraido": "2026-11-28T03:26:23.256479+00:00"
+ "extraido": "2026-11-28T03:33:33.764299+00:00"
 }
