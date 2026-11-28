@@ -1,0 +1,69 @@
+{
+ "id": "s54a-sgyg",
+ "nombre": "Precipitación",
+ "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
+ "actualizado": "2026-11-27T19:20:03+00:00",
+ "url": "https://www.datos.gov.co/d/s54a-sgyg",
+ "columnas": [
+  {
+   "campo": "codigoestacion",
+   "nombre": "CodigoEstacion",
+   "tipo": "text"
+  },
+  {
+   "campo": "codigosensor",
+   "nombre": "CodigoSensor",
+   "tipo": "text"
+  },
+  {
+   "campo": "fechaobservacion",
+   "nombre": "FechaObservacion",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "valorobservado",
+   "nombre": "ValorObservado",
+   "tipo": "number"
+  },
+  {
+   "campo": "nombreestacion",
+   "nombre": "NombreEstacion",
+   "tipo": "text"
+  },
+  {
+   "campo": "departamento",
+   "nombre": "Departamento",
+   "tipo": "text"
+  },
+  {
+   "campo": "municipio",
+   "nombre": "Municipio",
+   "tipo": "text"
+  },
+  {
+   "campo": "zonahidrografica",
+   "nombre": "ZonaHidrografica",
+   "tipo": "text"
+  },
+  {
+   "campo": "latitud",
+   "nombre": "Latitud",
+   "tipo": "number"
+  },
+  {
+   "campo": "longitud",
+   "nombre": "Longitud",
+   "tipo": "number"
+  },
+  {
+   "campo": "descripcionsensor",
+   "nombre": "DescripcionSensor",
+   "tipo": "text"
+  },
+  {
+   "campo": "unidadmedida",
+   "nombre": "UnidadMedida",
+   "tipo": "text"
+  }
+ ]
+}

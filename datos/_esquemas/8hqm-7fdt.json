@@ -1,0 +1,159 @@
+{
+ "id": "8hqm-7fdt",
+ "nombre": "Desaparecidos en Colombia - Histórico septiembre de 2026",
+ "entidad": "Instituto Nacional de Medicina Legal y Ciencias Forenses, Bogotá D.C.",
+ "actualizado": "2026-11-24T17:38:30+00:00",
+ "url": "https://www.datos.gov.co/d/8hqm-7fdt",
+ "columnas": [
+  {
+   "campo": "id",
+   "nombre": "ID",
+   "tipo": "text"
+  },
+  {
+   "campo": "entidad_que_realiza_el_registro_de_la_desaparicion",
+   "nombre": "Entidad que realiza el registro de la desaparición",
+   "tipo": "text"
+  },
+  {
+   "campo": "estado_de_la_desaparicion",
+   "nombre": "Estado de la desaparición",
+   "tipo": "text"
+  },
+  {
+   "campo": "clasificacion_de_la_desaparicion",
+   "nombre": "Clasificación de la desaparición",
+   "tipo": "text"
+  },
+  {
+   "campo": "sexo_del_desaparecido",
+   "nombre": "Sexo del desaparecido",
+   "tipo": "text"
+  },
+  {
+   "campo": "grupo_mayor_y_menor_de_edad_del_desaparecido",
+   "nombre": "Grupo mayor y menor de edad del desaparecido",
+   "tipo": "text"
+  },
+  {
+   "campo": "grupo_de_edad_quinquenal_del_desaparecido",
+   "nombre": "Grupo de edad quinquenal del desaparecido",
+   "tipo": "text"
+  },
+  {
+   "campo": "grupo_de_edad_judicial_del_desaparecido",
+   "nombre": "Grupo de edad judicial del desaparecido",
+   "tipo": "text"
+  },
+  {
+   "campo": "ciclo_vital_del_desaparecido",
+   "nombre": "Ciclo vital del desaparecido",
+   "tipo": "text"
+  },
+  {
+   "campo": "estado_civil_del_desaparecido",
+   "nombre": "Estado civil del desaparecido",
+   "tipo": "text"
+  },
+  {
+   "campo": "escolaridad_del_desaparecido",
+   "nombre": "Escolaridad del desaparecido",
+   "tipo": "text"
+  },
+  {
+   "campo": "identidad_de_genero_del_desaparecido",
+   "nombre": "Identidad de género del desaparecido",
+   "tipo": "text"
+  },
+  {
+   "campo": "orientacion_sexual_del_desaparecido",
+   "nombre": "Orientación sexual del desaparecido",
+   "tipo": "text"
+  },
+  {
+   "campo": "transgenero",
+   "nombre": "Transgénero",
+   "tipo": "text"
+  },
+  {
+   "campo": "pueblo_indigena_del_desaparecido",
+   "nombre": "Pueblo indígena del desaparecido",
+   "tipo": "text"
+  },
+  {
+   "campo": "pertenencia_etnica_del_desaparecido",
+   "nombre": "Pertenencia étnica del desaparecido",
+   "tipo": "text"
+  },
+  {
+   "campo": "pertenencia_grupal",
+   "nombre": "Pertenencia grupal del desaparecido",
+   "tipo": "text"
+  },
+  {
+   "campo": "pais_de_nacimiento_del_desaparecido",
+   "nombre": "País de nacimiento del desaparecido",
+   "tipo": "text"
+  },
+  {
+   "campo": "fecha_de_la_desaparicion",
+   "nombre": "Fecha de la desaparición",
+   "tipo": "text"
+  },
+  {
+   "campo": "a_o_de_la_desaparicion",
+   "nombre": "Año de la desaparición",
+   "tipo": "text"
+  },
+  {
+   "campo": "mes_de_la_desaparicion",
+   "nombre": "Mes de la desaparición",
+   "tipo": "text"
+  },
+  {
+   "campo": "dia_de_la_desaparicion",
+   "nombre": "Día de la desaparición",
+   "tipo": "text"
+  },
+  {
+   "campo": "pais_donde_ocurre_la_desaparicion",
+   "nombre": "País donde ocurre la desaparición",
+   "tipo": "text"
+  },
+  {
+   "campo": "codigo_dane_departamento",
+   "nombre": "Codigo Dane Departamento",
+   "tipo": "text"
+  },
+  {
+   "campo": "departamento_donde_ocurre_la_desaparicion_dane",
+   "nombre": "Departamento donde ocurre la desaparición DANE",
+   "tipo": "text"
+  },
+  {
+   "campo": "codigo_dane_municipio",
+   "nombre": "Codigo Dane Municipio",
+   "tipo": "text"
+  },
+  {
+   "campo": "municipio_donde_ocurre_la_desaparicion_dane",
+   "nombre": "Municipio donde ocurre la desaparición DANE",
+   "tipo": "text"
+  },
+  {
+   "campo": "zona_donde_ocurre_la_desaparicion",
+   "nombre": "Zona donde ocurre la desaparición",
+   "tipo": "text"
+  },
+  {
+   "campo": "contexto",
+   "nombre": "Contexto",
+   "tipo": "text"
+  },
+  {
+   "campo": "localidad_donde_ocurre_la_desaparicion",
+   "nombre": "Localidad donde ocurre la desaparición",
+   "tipo": "text"
+  }
+ ]
+}

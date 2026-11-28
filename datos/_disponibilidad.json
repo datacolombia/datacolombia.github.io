@@ -1,0 +1,82 @@
+{
+ "revisado": "2026-11-28T02:33:32.390314+00:00",
+ "conjuntos": [
+  {
+   "n": 1,
+   "id": "4rxi-8m8d",
+   "conjunto": "Hurto a personas",
+   "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+   "actualizado": "2026-11-17T20:50:26+00:00"
+  },
+  {
+   "n": 2,
+   "id": "4v6r-wu98",
+   "conjunto": "Delitos informáticos",
+   "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+   "actualizado": "2026-11-17T21:08:28+00:00"
+  },
+  {
+   "n": 3,
+   "id": "m8fd-ahd9",
+   "conjunto": "Homicidio",
+   "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+   "actualizado": "2026-11-17T21:34:14+00:00"
+  },
+  {
+   "n": 4,
+   "id": "bz43-8ahq",
+   "conjunto": "Delitos sexuales",
+   "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+   "actualizado": "2026-11-17T21:13:57+00:00"
+  },
+  {
+   "n": 5,
+   "id": "8rpn-wpty",
+   "conjunto": "Afectación de miembros de la Fuerza Pública",
+   "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+   "actualizado": "2026-11-17T20:22:16+00:00"
+  },
+  {
+   "n": 6,
+   "id": "wy34-4u9y",
+   "conjunto": "Cifras de víctimas por hechos (nacional)",
+   "entidad": "Unidad Administrativa Especial para la Atención y Reparación Integral a las Víctimas, Bogotá D.C.",
+   "actualizado": "2026-11-12T21:55:48+00:00"
+  },
+  {
+   "n": 7,
+   "id": "uea5-is6n",
+   "conjunto": "Histórico de personas desmovilizadas",
+   "entidad": "AGENCIA PARA LA REINCORPORACIÓN Y LA NORMALIZACIÓN",
+   "actualizado": "2026-11-02T23:51:34+00:00"
+  },
+  {
+   "n": 8,
+   "id": "8hqm-7fdt",
+   "conjunto": "Desaparecidos en Colombia (histórico)",
+   "entidad": "Instituto Nacional de Medicina Legal y Ciencias Forenses, Bogotá D.C.",
+   "actualizado": "2026-11-24T17:38:30+00:00"
+  },
+  {
+   "n": 9,
+   "id": "e97j-vuf7",
+   "conjunto": "Colombianos detenidos en el exterior",
+   "entidad": "Ministerio de Relaciones Exteriores - MinExterior, Bogotá D.C.",
+   "actualizado": "2026-10-09T17:51:48+00:00"
+  },
+  {
+   "n": 10,
+   "id": "s54a-sgyg",
+   "conjunto": "Precipitación",
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
+   "actualizado": "2026-11-27T19:20:03+00:00"
+  },
+  {
+   "n": 11,
+   "id": "sbwg-7ju4",
+   "conjunto": "Temperatura ambiente del aire",
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
+   "actualizado": "2026-11-27T19:20:13+00:00"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "bz43-8ahq",
+ "nombre": "DELITOS SEXUALES",
+ "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+ "actualizado": "2026-11-17T21:13:57+00:00",
+ "url": "https://www.datos.gov.co/d/bz43-8ahq",
+ "columnas": [
+  {
+   "campo": "fecha_hecho",
+   "nombre": "FECHA HECHO",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "cod_depto",
+   "nombre": "COD_DEPTO",
+   "tipo": "text"
+  },
+  {
+   "campo": "departamento",
+   "nombre": "DEPARTAMENTO",
+   "tipo": "text"
+  },
+  {
+   "campo": "cod_muni",
+   "nombre": "COD_MUNI",
+   "tipo": "text"
+  },
+  {
+   "campo": "municipio",
+   "nombre": "MUNICIPIO",
+   "tipo": "text"
+  },
+  {
+   "campo": "zona",
+   "nombre": "ZONA",
+   "tipo": "text"
+  },
+  {
+   "campo": "sexo",
+   "nombre": "SEXO",
+   "tipo": "text"
+  },
+  {
+   "campo": "cantidad",
+   "nombre": "CANTIDAD",
+   "tipo": "number"
+  }
+ ]
+}

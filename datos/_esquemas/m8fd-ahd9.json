@@ -1,0 +1,64 @@
+{
+ "id": "m8fd-ahd9",
+ "nombre": "HOMICIDIO",
+ "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+ "actualizado": "2026-11-17T21:34:14+00:00",
+ "url": "https://www.datos.gov.co/d/m8fd-ahd9",
+ "columnas": [
+  {
+   "campo": "fecha_hecho",
+   "nombre": "FECHA HECHO",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "cod_depto",
+   "nombre": "COD_DEPTO",
+   "tipo": "text"
+  },
+  {
+   "campo": "departamento",
+   "nombre": "DEPARTAMENTO",
+   "tipo": "text"
+  },
+  {
+   "campo": "cod_muni",
+   "nombre": "COD_MUNI",
+   "tipo": "text"
+  },
+  {
+   "campo": "municipio",
+   "nombre": "MUNICIPIO",
+   "tipo": "text"
+  },
+  {
+   "campo": "zona",
+   "nombre": "ZONA",
+   "tipo": "text"
+  },
+  {
+   "campo": "sexo",
+   "nombre": "SEXO",
+   "tipo": "text"
+  },
+  {
+   "campo": "arma_medio",
+   "nombre": "ARMA MEDIO",
+   "tipo": "text"
+  },
+  {
+   "campo": "_modalidad_presunta",
+   "nombre": " MODALIDAD PRESUNTA",
+   "tipo": "text"
+  },
+  {
+   "campo": "spoa_caracterizacion",
+   "nombre": "SPOA_CARACTERIZACION",
+   "tipo": "text"
+  },
+  {
+   "campo": "cantidad",
+   "nombre": "CANTIDAD",
+   "tipo": "number"
+  }
+ ]
+}

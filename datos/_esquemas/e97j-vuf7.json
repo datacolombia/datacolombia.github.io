@@ -1,0 +1,69 @@
+{
+ "id": "e97j-vuf7",
+ "nombre": "Colombianos detenidos en el exterior",
+ "entidad": "Ministerio de Relaciones Exteriores - MinExterior, Bogotá D.C.",
+ "actualizado": "2026-10-09T17:51:48+00:00",
+ "url": "https://www.datos.gov.co/d/e97j-vuf7",
+ "columnas": [
+  {
+   "campo": "fecha_publicaci_n",
+   "nombre": "FECHA PUBLICACIÓN",
+   "tipo": "text"
+  },
+  {
+   "campo": "pais_prisi_n",
+   "nombre": "PAIS PRISIÓN",
+   "tipo": "text"
+  },
+  {
+   "campo": "consulado",
+   "nombre": "CONSULADO",
+   "tipo": "text"
+  },
+  {
+   "campo": "delito",
+   "nombre": "DELITO",
+   "tipo": "text"
+  },
+  {
+   "campo": "extraditado_y_o_repatriado",
+   "nombre": "EXTRADITADO Y O REPATRIADO",
+   "tipo": "text"
+  },
+  {
+   "campo": "situaci_n_jur_dica",
+   "nombre": "SITUACIÓN JURÍDICA",
+   "tipo": "text"
+  },
+  {
+   "campo": "g_nero",
+   "nombre": "GÉNERO",
+   "tipo": "text"
+  },
+  {
+   "campo": "grupo_edad",
+   "nombre": "GRUPO EDAD",
+   "tipo": "text"
+  },
+  {
+   "campo": "geocoded_column",
+   "nombre": "UBICACIÓN PAÍS",
+   "tipo": "location"
+  },
+  {
+   "campo": "cantidad",
+   "nombre": "CANTIDAD",
+   "tipo": "number"
+  },
+  {
+   "campo": "latitud",
+   "nombre": "LATITUD",
+   "tipo": "number"
+  },
+  {
+   "campo": "longitud",
+   "nombre": "LONGITUD",
+   "tipo": "number"
+  }
+ ]
+}

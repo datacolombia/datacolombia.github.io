@@ -1,0 +1,39 @@
+{
+ "id": "uea5-is6n",
+ "nombre": "Histórico de personas desmovilizadas",
+ "entidad": "AGENCIA PARA LA REINCORPORACIÓN Y LA NORMALIZACIÓN",
+ "actualizado": "2026-11-02T23:51:34+00:00",
+ "url": "https://www.datos.gov.co/d/uea5-is6n",
+ "columnas": [
+  {
+   "campo": "departamento",
+   "nombre": "Departamento",
+   "tipo": "text"
+  },
+  {
+   "campo": "departamento_de_residencia_dane",
+   "nombre": "Departamento de Residencia DANE",
+   "tipo": "text"
+  },
+  {
+   "campo": "anhodesmovilizacion",
+   "nombre": "Año Desmovilización",
+   "tipo": "number"
+  },
+  {
+   "campo": "numerodesmovilizados",
+   "nombre": "Número Desmovilizados",
+   "tipo": "number"
+  },
+  {
+   "campo": "fechacorte",
+   "nombre": "FechaCorte",
+   "tipo": "text"
+  },
+  {
+   "campo": "fechaactualizacion",
+   "nombre": "FechaActualizacion",
+   "tipo": "text"
+  }
+ ]
+}

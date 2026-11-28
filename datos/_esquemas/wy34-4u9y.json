@@ -1,0 +1,64 @@
+{
+ "id": "wy34-4u9y",
+ "nombre": "Cifras de Víctimas por Hechos Nacional",
+ "entidad": "Unidad Administrativa Especial para la Atención y Reparación Integral a las Víctimas, Bogotá D.C.",
+ "actualizado": "2026-11-12T21:55:48+00:00",
+ "url": "https://www.datos.gov.co/d/wy34-4u9y",
+ "columnas": [
+  {
+   "campo": "fecha_corte",
+   "nombre": "FECHA_CORTE",
+   "tipo": "text"
+  },
+  {
+   "campo": "nom_rpt",
+   "nombre": "NOM_RPT",
+   "tipo": "text"
+  },
+  {
+   "campo": "param_hecho",
+   "nombre": "PARAM_HECHO",
+   "tipo": "text"
+  },
+  {
+   "campo": "hecho",
+   "nombre": "HECHO",
+   "tipo": "text"
+  },
+  {
+   "campo": "sexo",
+   "nombre": "SEXO",
+   "tipo": "text"
+  },
+  {
+   "campo": "etnia",
+   "nombre": "ETNIA",
+   "tipo": "text"
+  },
+  {
+   "campo": "discapacidad",
+   "nombre": "DISCAPACIDAD",
+   "tipo": "text"
+  },
+  {
+   "campo": "ciclo_vital",
+   "nombre": "CICLO_VITAL",
+   "tipo": "text"
+  },
+  {
+   "campo": "per_ocu",
+   "nombre": "PER_OCU",
+   "tipo": "number"
+  },
+  {
+   "campo": "per_sa",
+   "nombre": "PER_SA",
+   "tipo": "number"
+  },
+  {
+   "campo": "eventos",
+   "nombre": "EVENTOS",
+   "tipo": "number"
+  }
+ ]
+}

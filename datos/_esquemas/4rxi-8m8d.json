@@ -1,0 +1,39 @@
+{
+ "id": "4rxi-8m8d",
+ "nombre": "HURTO PERSONAS",
+ "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+ "actualizado": "2026-11-17T20:50:26+00:00",
+ "url": "https://www.datos.gov.co/d/4rxi-8m8d",
+ "columnas": [
+  {
+   "campo": "fecha_hecho",
+   "nombre": "FECHA HECHO",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "cod_depto",
+   "nombre": "COD_DEPTO",
+   "tipo": "text"
+  },
+  {
+   "campo": "departamento",
+   "nombre": "DEPARTAMENTO",
+   "tipo": "text"
+  },
+  {
+   "campo": "cod_muni",
+   "nombre": "COD_MUNI",
+   "tipo": "text"
+  },
+  {
+   "campo": "municipio",
+   "nombre": "MUNICIPIO",
+   "tipo": "text"
+  },
+  {
+   "campo": "cantidad",
+   "nombre": "CANTIDAD",
+   "tipo": "number"
+  }
+ ]
+}
