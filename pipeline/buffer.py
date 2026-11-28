@@ -140,8 +140,12 @@ def programar_carrusel(codigo, borrador=False, ahora=False):
     car = os.path.join(RAIZ, "carruseles", codigo)
     c = json.load(open(os.path.join(car, "carrusel.json")))
     n = json.load(open(os.path.join(car, "produccion.json")))["diapositivas"]
-    urls = [f"{cfg['pages_carruseles']}{codigo}/slide_{i + 1:02d}.jpg" for i in range(n)]
-    urls_v = [f"{cfg['pages_carruseles']}{codigo}/slide_v_{i + 1:02d}.jpg" for i in range(n)]  # 9:16 para TikTok
+    # ?v=<huella> evita que Buffer reciba una versión anterior guardada en la caché de GitHub Pages
+    import hashlib
+    b = os.path.join(RAIZ, "build", codigo, "slide_01.jpg")
+    v = hashlib.sha1(open(b, "rb").read()).hexdigest()[:10] if os.path.exists(b) else str(int(os.path.getmtime(os.path.join(car, "produccion.json"))))
+    urls = [f"{cfg['pages_carruseles']}{codigo}/slide_{i + 1:02d}.jpg?v={v}" for i in range(n)]
+    urls_v = [f"{cfg['pages_carruseles']}{codigo}/slide_v_{i + 1:02d}.jpg?v={v}" for i in range(n)]  # 9:16 para TikTok
     for u in urls[:1] + urls[-1:]:
         if not url_lista(u, intentos=30) and not url_imagen(u):
             raise SystemExit(f"La imagen no está disponible en {u}")

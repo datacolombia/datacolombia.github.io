@@ -63,7 +63,8 @@ jobs:
             # Un carrusel puede publicarse aunque el sistema esté en modo prueba si su carrusel.json dice "publicar": true (autorización explícita del usuario)
             P1=$(python3 -c "import json;print(str(json.load(open('carruseles/$c/carrusel.json')).get('publicar', False)).lower())")
             if [ "$PUB" != "true" ] && [ "$P1" != "true" ]; then echo "Modo prueba: $c no se programa en Buffer."; continue; fi
-            for i in $(seq 1 20); do python3 -c "import sys,urllib.request;sys.exit(0 if urllib.request.urlopen('https://datacolombia.github.io/carruseles/$c/slide_01.jpg',timeout=30).status==200 else 1)" 2>/dev/null && break; echo "esperando GitHub Pages ($i)"; sleep 20; done
+            # Espera a que GitHub Pages sirva la versión nueva (misma huella que la diapositiva recién producida)
+            for i in $(seq 1 30); do python3 -c "import sys,hashlib,urllib.request,time;l=open('build/$c/slide_01.jpg','rb').read();r=urllib.request.urlopen('https://datacolombia.github.io/carruseles/$c/slide_01.jpg?t=%d'%time.time(),timeout=30).read();sys.exit(0 if hashlib.sha1(l).digest()==hashlib.sha1(r).digest() else 1)" 2>/dev/null && break; echo "esperando GitHub Pages ($i)"; sleep 20; done
             python pipeline/buffer.py carrusel $c
           done
       - name: Guardar estado
