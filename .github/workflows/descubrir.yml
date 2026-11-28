@@ -1,0 +1,22 @@
+name: Descubrir temas en el catálogo
+on:
+  schedule:
+    - cron: "23 10 * * 0"   # domingos 05:23, hora de Bogotá
+  workflow_dispatch:
+concurrency: { group: descubrir, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  descubrir:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python pipeline/descubrir.py
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "datacolombia-bot"; git config user.email "actions@users.noreply.github.com"
+          git add datos; git commit -q -m "Descubrimiento semanal de temas" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

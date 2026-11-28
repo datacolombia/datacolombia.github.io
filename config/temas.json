@@ -1,0 +1,36 @@
+{
+  "nota": "Pesos para el descubrimiento automático en todo el catálogo de datos.gov.co. Sube o baja un peso para orientar la búsqueda. 'busquedas' se consultan siempre, además del ranking general.",
+  "categorias": {
+    "Salud y Protección Social": 1.3, "Educación": 1.2, "Seguridad y Defensa": 1.2, "Justicia y Derecho": 1.1,
+    "Ambiente y Desarrollo Sostenible": 1.3, "Transporte": 1.2, "Vivienda, Ciudad y Territorio": 1.0,
+    "Agricultura y Desarrollo Rural": 1.0, "Minas y Energía": 1.0, "Economía y Finanzas": 1.1, "Trabajo": 1.1,
+    "Inclusión Social y Reconciliación": 1.1, "Gastos Gubernamentales": 1.2, "Organismos de Control": 1.1,
+    "Comercio, Industria y Turismo": 1.0, "Ciencia, Tecnología e Innovación": 1.0, "Cultura": 0.9,
+    "Deporte y Recreación": 0.8, "Estadísticas Nacionales": 1.1, "Función pública": 0.5
+  },
+  "palabras_interes": {
+    "secop": 1.4, "contrat": 1.3, "cúcuta": 1.5, "cucuta": 1.5, "norte de santander": 1.3, "dengue": 1.4, "accidente": 1.3,
+    "siniestr": 1.3, "calidad del aire": 1.4, "deforest": 1.4, "incendio": 1.3, "agua": 1.1, "vacun": 1.2, "nacimiento": 1.2,
+    "defunci": 1.2, "migra": 1.3, "empleo": 1.2, "precio": 1.2, "saber 11": 1.3, "matrícula": 1.1, "deserción": 1.2,
+    "violencia": 1.2, "multas": 1.2, "sanciones": 1.2, "tutela": 1.1, "energía": 1.1, "turismo": 1.0, "vuelos": 1.2,
+    "pasajeros": 1.1, "salud mental": 1.3, "suicid": 1.0, "embarazo": 1.2
+  },
+  "palabras_descarte": [
+    "activos de información", "índice de información clasificada", "esquema de publicación", "planta de personal",
+    "inventario", "directorio", "plan anual de adquisiciones", "registro de activos", "tablas de retención",
+    "funcionarios", "organigrama", "caracterización de usuarios", "programa de gestión documental", "plan de acción",
+    "pqrs", "peticiones, quejas", "test", "prueba"
+  ],
+  "busquedas": [
+    "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+    "SECOP II Contratos Electrónicos",
+    "Norte de Santander",
+    "accidentes de tránsito",
+    "dengue",
+    "calidad del aire",
+    "incendios forestales",
+    "saber 11"
+  ],
+  "candidatos_a_perfilar": 30,
+  "frescura_maxima_dias": 75
+}
