@@ -1,69 +1,75 @@
 {
-  "publicar": false,
-  "nota_publicar": "false = modo prueba: produce el video y las vistas previas pero no programa nada en Buffer. Cambiar a true para publicar.",
-  "voz": {
-    "voice_id": "LDiVNBR2CSRy9OaE1TXD",
-    "nombre": "Data Colombia - Narradora (Voice Design, propia; inspirada en Icónica)",
-    "model_id": "eleven_multilingual_v2",
-    "output_format": "mp3_44100_128",
-    "voice_settings": {
-      "stability": 0.35,
-      "similarity_boost": 0.9,
-      "style": 0.15,
-      "use_speaker_boost": true,
-      "speed": 0.95
-    },
-    "velocidad_maxima": 1.12,
-    "max_caracteres_hablados": 300,
-    "modo": "continuo",
-    "referencia": "config/voz_referencia.mp3 (vista previa elegida por el usuario); ajustes elegidos con pipeline/probar_voz.py: toma continua, la más parecida en tono, variación y timbre"
+ "publicar": false,
+ "nota_publicar": "false = modo prueba: produce el video y las vistas previas pero no programa nada en Buffer. Cambiar a true para publicar.",
+ "voz": {
+  "voice_id": "LDiVNBR2CSRy9OaE1TXD",
+  "nombre": "Data Colombia - Narradora (Voice Design, propia; inspirada en Icónica)",
+  "model_id": "eleven_multilingual_v2",
+  "output_format": "mp3_44100_128",
+  "voice_settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.9,
+   "style": 0.15,
+   "use_speaker_boost": true,
+   "speed": 0.95
   },
-  "video": {
-    "duracion_maxima": 30.0,
-    "portada": 1.5,
-    "fundido": 0.25,
-    "cierre": 2.0,
-    "entrada_voz": 0.25,
-    "pausa_entre_escenas": 0.25,
-    "subtitulo_max_caracteres": 36
-  },
-  "audio": {
-    "voz_lufs": -16.0,
-    "musica_lufs": -27.0,
-    "musica_lufs_sensible": -30.0,
-    "atenuacion_bajo_voz_db": 9.0,
-    "total_lufs": -16.0,
-    "pico_maximo_dbtp": -1.5
-  },
-  "buffer": {
-    "canales": [
-      "tiktok",
-      "instagram",
-      "threads"
-    ],
-    "miniatura_ms": 700,
-    "contenido_ia": true,
-    "cta": {
-      "instagram": "Guarda esta publicación y compártela con quien le sirva.",
-      "tiktok": "Síguenos para entender Colombia con datos.",
-      "threads": ""
-    },
-    "sensibles_requieren_aprobacion": true,
-    "canales_carrusel": [
-      "instagram",
-      "tiktok",
-      "threads"
-    ]
-  },
-  "pages_base": "https://datacolombia.github.io/videos/",
-  "palabras_vetadas_titulo": [
-    "pero mira",
-    "y no para",
-    "bastaron",
-    "récord",
-    "increíble",
-    "impactante",
-    "brutal"
+  "velocidad_maxima": 1.12,
+  "max_caracteres_hablados": 300,
+  "modo": "continuo",
+  "referencia": "config/voz_referencia.mp3 (vista previa elegida por el usuario); ajustes elegidos con pipeline/probar_voz.py: toma continua, la más parecida en tono, variación y timbre"
+ },
+ "video": {
+  "duracion_maxima": 30.0,
+  "portada": 1.5,
+  "fundido": 0.25,
+  "cierre": 2.0,
+  "entrada_voz": 0.25,
+  "pausa_entre_escenas": 0.25,
+  "subtitulo_max_caracteres": 36
+ },
+ "audio": {
+  "voz_lufs": -16.0,
+  "musica_lufs": -27.0,
+  "musica_lufs_sensible": -30.0,
+  "atenuacion_bajo_voz_db": 9.0,
+  "total_lufs": -16.0,
+  "pico_maximo_dbtp": -1.5
+ },
+ "buffer": {
+  "canales": [
+   "tiktok",
+   "instagram",
+   "threads"
   ],
-  "pages_carruseles": "https://datacolombia.github.io/carruseles/"
+  "miniatura_ms": 700,
+  "contenido_ia": true,
+  "cta": {
+   "instagram": "Guarda esta publicación y compártela con quien le sirva.",
+   "tiktok": "Síguenos para entender Colombia con datos.",
+   "threads": ""
+  },
+  "sensibles_requieren_aprobacion": true,
+  "canales_carrusel": [
+   "instagram",
+   "tiktok",
+   "threads"
+  ]
+ },
+ "pages_base": "https://datacolombia.github.io/videos/",
+ "palabras_vetadas_titulo": [
+  "pero mira",
+  "y no para",
+  "bastaron",
+  "récord",
+  "increíble",
+  "impactante",
+  "brutal"
+ ],
+ "pages_carruseles": "https://datacolombia.github.io/carruseles/",
+ "facebook": {
+  "pagina": "Data Colombia",
+  "page_id": "61597238601382",
+  "url": "https://www.facebook.com/profile.php?id=61597238601382",
+  "publicacion": "manual desde Meta Business Suite (prueba del 28 nov. 2026); la republicación automática desde Instagram está bloqueada: Meta no dejó unir @datosquecuentan a la cuenta de Meta con Facebook"
+ }
 }
