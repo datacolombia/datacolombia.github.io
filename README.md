@@ -27,6 +27,10 @@ Flujo automático de **Data Colombia · Datos que cuentan**: datos abiertos de d
   "publicar_en": "2026-12-01T12:30:00-05:00",
   "sensible": false,                       // true: música más baja, líneas de atención, sin emojis
   "tecnica": "tarjetas",
+  "tema": "Homicidios por tipo de arma",       // obligatorios (historial y plan)
+  "enfoque": "modalidad",                      // ver ENFOQUES en pipeline/historial.py
+  "territorio": "Colombia",
+  "graficas": [{"escena": 1, "tipo": "cifra", "contenido": "..."}],
   "fuentes": [{"entidad": "Ministerio de Defensa Nacional", "dataset": "4rxi-8m8d", "consulta": "datos/hurto_mensual.json"}],
   "portada": {"titulo": ["Línea 1", "Línea 2"], "tema": "...", "hallazgo_num": "+40,2 %", "hallazgo_txt": "...",
               "periodo": "...", "fecha": "27 nov. 2026", "lectura": "...<br/>...", "entidades": "Nombre oficial"},
@@ -44,6 +48,11 @@ Flujo automático de **Data Colombia · Datos que cuentan**: datos abiertos de d
 - Plantilla base de 25 s: `kit/tecnicas25/tarjetas/` (tarjeta con cifra, barras 2D `barras` o 3D `barras3d` con three.js, o frase con `[resaltado]`). Las técnicas largas de `kit/tecnicas/` sirven de referencia y deben adaptarse a `D.T`.
 
 Duración: portada 1,5 s + cuerpo + cierre ≤ 30 s. La voz entra 0,25 s después de cada inicio de escena; si no cabe, se repite a velocidad 1,12 y, si aun así no cabe, la producción falla y hay que acortar la narración (unas 50 palabras en total).
+
+## Plan semanal e historial
+
+- `plan/<AAAA-Www>.json` y `.md`: tema, enfoque, gráficas, fuentes, hallazgo preliminar, hashtags y alternativa por día. Se prepara los domingos (tarea «Data Colombia · plan de la semana») y la tarea diaria lo sigue.
+- `estado/historial.json`: todos los videos (DC-001 en adelante) con conjunto, enfoque, territorio y hallazgo. `pipeline/historial.py` bloquea repeticiones (mismo conjunto < 7 días; mismo conjunto y enfoque < 30 días; misma cifra principal < 90 días) y registra cada episodio al producirlo o programarlo.
 
 ## Controles automáticos (pipeline/qa.py)
 

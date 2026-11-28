@@ -1,0 +1,373 @@
+{
+ "semana": "2026-W49",
+ "desde": "2026-11-28",
+ "hasta": "2026-12-05",
+ "generado": "2026-11-27T23:40:00-05:00",
+ "nota": "Plan propuesto con datos consultados el 27 nov. 2026. Las cifras marcadas «por verificar» se confirman el día de producción; si no pasan los controles, se usa la alternativa y se avisa.",
+ "dias": [
+  {
+   "fecha": "2026-11-28",
+   "dia": "sábado",
+   "hora": "11:30",
+   "formato": "Histórico / serie",
+   "tema": "Tasa de cambio del dólar",
+   "enfoque": "serie_historica",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Superintendencia Financiera de Colombia",
+     "dataset": "32sa-8pi3"
+    }
+   ],
+   "pregunta": "¿Cómo se movió el dólar en 2026 y dónde está hoy frente a enero?",
+   "hallazgo_preliminar": "Promedio mensual de la TRM: 3.693 pesos en enero, 3.127 en agosto (−15 %) y 3.366 en noviembre (parcial, sube de nuevo).",
+   "estado_datos": "verificado (serie diaria completa)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "barras3d",
+     "contenido": "TRM promedio en ene., mar., may., jul., sep. y nov. 2026"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "−15 % de enero a agosto"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "3.366 pesos en noviembre: sube 5 % frente a octubre"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Qué es la TRM: el promedio de lo que se negocia cada día"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DatosAbiertos",
+    "#DataColombia",
+    "#Colombia",
+    "#Dólar",
+    "#TRM",
+    "#Economía",
+    "#NoticiasColombia"
+   ],
+   "riesgos": "Noviembre incompleto: decirlo en pantalla («hasta el 27 de noviembre»).",
+   "alternativa": "Serie 2023–2026 por años si se prefiere menos coyuntura."
+  },
+  {
+   "fecha": "2026-11-30",
+   "dia": "lunes",
+   "hora": "12:30",
+   "formato": "Clima",
+   "tema": "Lluvia por departamento, última semana de noviembre",
+   "enfoque": "territorio_ranking",
+   "territorio": "Colombia (departamentos)",
+   "fuentes": [
+    {
+     "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales (IDEAM)",
+     "dataset": "s54a-sgyg"
+    }
+   ],
+   "pregunta": "¿Dónde llovió más entre el 23 y el 29 de noviembre y cómo se compara con la semana anterior?",
+   "hallazgo_preliminar": "Por consultar el lunes (la semana termina el domingo 29).",
+   "estado_datos": "por verificar (control de calidad de sensores: fuera días >250 mm y puestos con <6 días de datos)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "barras3d",
+     "contenido": "5 departamentos con más lluvia promedio por puesto de control"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "Puesto de control con más lluvia de la semana (mm)"
+    },
+    {
+     "escena": 3,
+     "tipo": "barras",
+     "contenido": "Semana anterior frente a esta, nivel nacional"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Lectura: lluvia acumulada en milímetros"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DatosAbiertos",
+    "#DataColombia",
+    "#Colombia",
+    "#Clima",
+    "#Lluvias",
+    "#IDEAM",
+    "#NoticiasColombia"
+   ],
+   "riesgos": "DC-008 y DC-010 usaron el clima hace ~28 días con enfoque mensual; este es por territorio y semanal (permitido).",
+   "alternativa": "Temperatura máxima de la semana por departamento (sbwg-7ju4)."
+  },
+  {
+   "fecha": "2026-12-01",
+   "dia": "martes",
+   "hora": "18:30",
+   "formato": "Seguridad",
+   "tema": "Homicidios por tipo de arma",
+   "enfoque": "modalidad",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "m8fd-ahd9"
+    }
+   ],
+   "pregunta": "¿Con qué armas se cometen los homicidios en 2026 y qué cambió?",
+   "hallazgo_preliminar": "Ene.–sep. 2026: 10.484 homicidios (10.469 en 2025, estable). 78,5 % con arma de fuego, 16,3 % con arma blanca; 27 con dron o explosivo lanzado desde dron (19 en 2025).",
+   "estado_datos": "verificado ene.–sep. (octubre preliminar, se excluye)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "cifra",
+     "contenido": "8 de cada 10 homicidios, con arma de fuego (78,5 %)"
+    },
+    {
+     "escena": 2,
+     "tipo": "barras",
+     "contenido": "Arma de fuego, arma blanca, contundentes, explosivos (2026)"
+    },
+    {
+     "escena": 3,
+     "tipo": "barras3d",
+     "contenido": "Homicidios con dron o explosivos: 2023–2026"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Total estable: 10.484 frente a 10.469"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DatosAbiertos",
+    "#DataColombia",
+    "#Colombia",
+    "#Seguridad",
+    "#Homicidios",
+    "#PeriodismoDeDatos",
+    "#NoticiasColombia"
+   ],
+   "riesgos": "La categoría «dron» existe solo desde 2025: no comparar con años anteriores sin decirlo.",
+   "alternativa": "Homicidios por zona urbana/rural."
+  },
+  {
+   "fecha": "2026-12-02",
+   "dia": "miércoles",
+   "hora": "12:30",
+   "formato": "Delitos informáticos",
+   "tema": "Fraude digital por tipo de delito",
+   "enfoque": "modalidad",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "4v6r-wu98"
+    }
+   ],
+   "pregunta": "¿Qué delitos informáticos crecen más en 2026, en plena temporada de compras?",
+   "hallazgo_preliminar": "Ene.–oct.: transferencias no consentidas 5.377 (2.534 en 2025, más del doble); hurto por medios informáticos 46.766 (+39 %). Por verificar con ene.–sep. porque octubre puede ser preliminar.",
+   "estado_datos": "por verificar (octubre 2026 cae frente a oct. 2025: usar ene.–sep.)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "barras3d",
+     "contenido": "Transferencias no consentidas 2023–2026 (ene.–sep.)"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "Hurto por medios informáticos, variación"
+    },
+    {
+     "escena": 3,
+     "tipo": "barras",
+     "contenido": "Los 4 artículos del Código Penal con más casos"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Consejo oficial de prevención (solo si viene de fuente .gov.co)"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DatosAbiertos",
+    "#DataColombia",
+    "#Colombia",
+    "#Ciberseguridad",
+    "#FraudeDigital",
+    "#PeriodismoDeDatos",
+    "#NoticiasColombia"
+   ],
+   "riesgos": "DC-001 y DC-004 usaron este conjunto con enfoques de cruce y serie; este es por modalidad (permitido).",
+   "alternativa": "Delitos informáticos por departamento (por cada 100.000 habitantes) si no se confirma."
+  },
+  {
+   "fecha": "2026-12-03",
+   "dia": "jueves",
+   "hora": "18:30",
+   "formato": "Descubrimiento",
+   "tema": "Muertes en accidentes de tránsito",
+   "enfoque": "interanual",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "uav5-b85g"
+    }
+   ],
+   "pregunta": "¿Aumentaron las muertes en vías en 2026?",
+   "hallazgo_preliminar": "Ene.–sep. 2026: 6.855 frente a 5.526 en 2025 (+24 %), después de cuatro años estables (5.300–5.500). El domingo concentra 1,9 veces lo del miércoles.",
+   "estado_datos": "por verificar: salto atípico; contrastar con la Agencia Nacional de Seguridad Vial y Medicina Legal antes de titular",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "barras3d",
+     "contenido": "Muertes ene.–sep., 2022–2026"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "+24 % frente a 2025"
+    },
+    {
+     "escena": 3,
+     "tipo": "barras",
+     "contenido": "Muertes por día de la semana (domingo, el más alto)"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Diciembre: el mes con más desplazamientos"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DatosAbiertos",
+    "#DataColombia",
+    "#Colombia",
+    "#SeguridadVial",
+    "#AccidentesDeTránsito",
+    "#Movilidad",
+    "#NoticiasColombia"
+   ],
+   "riesgos": "Si el salto no se confirma con una fuente oficial, el video se hace solo con el día de la semana (enfoque dia_semana).",
+   "alternativa": "Muertes en vías por día de la semana, 2025–2026."
+  },
+  {
+   "fecha": "2026-12-04",
+   "dia": "viernes",
+   "hora": "12:30",
+   "formato": "Territorio",
+   "tema": "Contratación de la Alcaldía de Cúcuta",
+   "enfoque": "contratacion",
+   "territorio": "Cúcuta",
+   "fuentes": [
+    {
+     "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+     "dataset": "esjx-krut"
+    }
+   ],
+   "pregunta": "¿Cómo contrata la Alcaldía de Cúcuta y qué pasó con la Ley de Garantías?",
+   "hallazgo_preliminar": "2026: 7.610 procesos publicados, 93,9 % por contratación directa (89,4 % en 2025). En enero se publicaron 4.320 (57 % del año); de febrero a junio, unos 40 por mes, en el periodo de la Ley de Garantías.",
+   "estado_datos": "por verificar: confirmar fechas de la Ley de Garantías 2026 en fuente oficial y revisar el valor (precio base de la contratación directa pasa de 209.500 millones de pesos en 2025 a 1,49 billones en 2026: posible error de registro, no usar sin revisar)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "barras3d",
+     "contenido": "Procesos publicados por mes, ene.–oct. 2026"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "93,9 % por contratación directa"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "4.320 procesos en enero"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Ley de Garantías: qué restringe y cuándo"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DatosAbiertos",
+    "#DataColombia",
+    "#Colombia",
+    "#Cúcuta",
+    "#NorteDeSantander",
+    "#ContrataciónPública",
+    "#SECOP"
+   ],
+   "riesgos": "Tema con lectura política: lenguaje descriptivo, sin juicios; la Ley de Garantías se cita desde fuente oficial (Función Pública / Senado).",
+   "alternativa": "Procesos por modalidad 2024–2026 sin el componente electoral."
+  },
+  {
+   "fecha": "2026-12-05",
+   "dia": "sábado",
+   "hora": "11:30",
+   "formato": "Descubrimiento",
+   "tema": "Registros sanitarios de dispositivos médicos",
+   "enfoque": "interanual",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA)",
+     "dataset": "y4qt-w6tk"
+    }
+   ],
+   "pregunta": "¿Cuántos dispositivos médicos se autorizan y por qué subieron en 2026?",
+   "hallazgo_preliminar": "El descubrimiento marca +170 % en los últimos tres meses cerrados frente a 2025. Por verificar qué cuenta cada fila (registros nuevos, renovaciones o modificaciones).",
+   "estado_datos": "por verificar",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "barras3d",
+     "contenido": "Registros por año 2023–2026"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "Variación de los últimos tres meses"
+    },
+    {
+     "escena": 3,
+     "tipo": "barras",
+     "contenido": "Tipos de dispositivo con más registros"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Qué es un registro sanitario"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DatosAbiertos",
+    "#DataColombia",
+    "#Colombia",
+    "#Salud",
+    "#INVIMA",
+    "#SaludPública",
+    "#PeriodismoDeDatos"
+   ],
+   "riesgos": "Si el salto es un cambio de registro, se reemplaza por el tema mejor puntuado del descubrimiento del domingo 29.",
+   "alternativa": "Primer candidato del descubrimiento del 29 de noviembre."
+  }
+ ]
+}
