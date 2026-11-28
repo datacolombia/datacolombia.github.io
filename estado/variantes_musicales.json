@@ -1,0 +1,83 @@
+{
+ "01-robo-pantalla": {
+  "tonica": 2,
+  "modo": "menor",
+  "prog": "i-VI-III-VII",
+  "bpm": 76,
+  "textura": "arpegio_lento",
+  "timbre": "seno",
+  "nombre": "Re menor · i-VI-III-VII · 76 BPM · arpegio lento · seno"
+ },
+ "02-sabado": {
+  "tonica": 7,
+  "modo": "mayor",
+  "prog": "I-V-vi-IV",
+  "bpm": 84,
+  "textura": "pendulo_lento",
+  "timbre": "cristal",
+  "nombre": "Sol mayor · I-V-vi-IV · 84 BPM · pendulo lento · cristal"
+ },
+ "03-homicidios": {
+  "tonica": 9,
+  "modo": "dorico",
+  "prog": "i-iv-i-V+",
+  "bpm": 66,
+  "textura": "respiracion",
+  "timbre": "seno",
+  "nombre": "La dorico · i-iv-i-V+ · 66 BPM · respiracion · seno"
+ },
+ "04-informaticos": {
+  "tonica": 4,
+  "modo": "menor",
+  "prog": "i-iv-VII-III",
+  "bpm": 80,
+  "textura": "eco",
+  "timbre": "cristal",
+  "nombre": "Mi menor · i-iv-VII-III · 80 BPM · eco · cristal"
+ },
+ "05-calle-celular": {
+  "tonica": 5,
+  "modo": "lidio",
+  "prog": "I-II-vi-V",
+  "bpm": 78,
+  "textura": "gotas",
+  "timbre": "vidrio",
+  "nombre": "Fa lidio · I-II-vi-V · 78 BPM · gotas · vidrio"
+ },
+ "06-detenidos": {
+  "tonica": 0,
+  "modo": "menor",
+  "prog": "i-VII-VI-V+",
+  "bpm": 72,
+  "textura": "notas_largas",
+  "timbre": "seno",
+  "nombre": "Do menor · i-VII-VI-V+ · 72 BPM · notas largas · seno"
+ },
+ "07-violencia-sexual": {
+  "tonica": 10,
+  "modo": "mayor",
+  "prog": "I-iii-IV-I",
+  "bpm": 60,
+  "textura": "brillo",
+  "timbre": "seno",
+  "nombre": "Sib mayor · I-iii-IV-I · 60 BPM · brillo · seno"
+ },
+ "08-lluvia": {
+  "tonica": 3,
+  "modo": "mixolidio",
+  "prog": "I-vi-ii-V",
+  "bpm": 70,
+  "textura": "campana_suave",
+  "timbre": "vidrio",
+  "nombre": "Mib mixolidio · I-vi-ii-V · 70 BPM · campana suave · vidrio"
+ },
+ "_ejemplo": {
+  "tonica": 0,
+  "modo": "mayor",
+  "prog": "I-V-vi-IV",
+  "bpm": 68,
+  "textura": "arpegio_lento",
+  "timbre": "vidrio",
+  "nombre": "Do mayor · I-V-vi-IV · 68 BPM · arpegio lento · vidrio"
+ }
+}

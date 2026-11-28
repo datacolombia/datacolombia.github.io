@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <!-- Datos que cuentan · Réplica del formato boletín (una cifra por tarjeta, fondo que cambia de color) con la línea gráfica propia -->
+    <!-- Datos: API DELITOS SEXUALES (bz43-8ahq) y HOMICIDIO (m8fd-ahd9), MinDefensa, fecha del hecho; corte 30 sep. 2026, se usa ene.–jun. por rezago de registro -->
+    <script src="gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Inter"; font-weight: 300; src: local("Inter Light"), local("Inter-Light"); }
+      @font-face { font-family: "Inter"; font-weight: 400; src: local("Inter Regular"), local("Inter-Regular"); }
+      @font-face { font-family: "Inter"; font-weight: 700; src: local("Inter Bold"), local("Inter-Bold"); }
+      :root { --navy: #14284b; --slate: #55657a; --azul: #1f6fe0; --marfil: #f2f4f8; --gris: #c3cad4; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Inter", sans-serif; overflow: hidden; background: var(--marfil); font-variant-numeric: tabular-nums; }
+      .clip { position: absolute; inset: 0; }
+      #bg { position: absolute; inset: 0; background: #f2f4f8; }
+      #head { position: absolute; left: 60px; top: 150px; width: 870px; height: 60px; color: var(--navy); }
+      #mark { position: absolute; left: 0; top: 6px; width: 10px; height: 40px; background: var(--azul); }
+      #brand { position: absolute; left: 24px; top: 6px; font-size: 26px; font-weight: 700; line-height: 1.05; }
+      #issue { position: absolute; right: 0; top: 4px; font-size: 21px; text-align: right; line-height: 1.3; opacity: 0.75; }
+      .card { position: absolute; inset: 0; opacity: 0; }
+      .ov { position: absolute; left: 60px; top: 330px; font-size: 27px; font-weight: 400; }
+      .rule { position: absolute; left: 60px; top: 378px; width: 84px; height: 4px; }
+      .big { position: absolute; left: 52px; top: 410px; font-size: 210px; font-weight: 700; letter-spacing: -0.04em; line-height: 1; }
+      .desc { position: absolute; left: 62px; top: 650px; width: 860px; font-size: 36px; font-weight: 400; line-height: 1.3; }
+      .delta { position: absolute; left: 62px; opacity: 0; font-size: 44px; font-weight: 700; }
+      .light { color: #f2f4f8; } .dark { color: #14284b; }
+      /* Tarjeta 1: barras */
+      .bar { position: absolute; bottom: 0; width: 180px; background: var(--gris); }
+      .bl { position: absolute; width: 180px; text-align: center; font-size: 28px; font-weight: 700; color: var(--navy); }
+      .bx { position: absolute; width: 180px; text-align: center; font-size: 22px; color: var(--slate); }
+      #bars { position: absolute; left: 60px; top: 1320px; width: 870px; height: 0; }
+      #stamp { position: absolute; left: 570px; top: 862px; padding: 8px 16px; border: 3px solid var(--azul); color: var(--azul); font-size: 24px; font-weight: 700; letter-spacing: 0.06em; opacity: 0; }
+      #pend { position: absolute; left: 60px; top: 1368px; opacity: 0; font-size: 22px; color: var(--slate); }
+      #pend b { background: var(--navy); color: #fff; padding: 3px 10px; border-radius: 4px; font-weight: 700; margin-right: 8px; }
+      /* Tarjeta frase */
+      #frase { position: absolute; left: 60px; top: 440px; width: 860px; font-size: 66px; font-weight: 300; line-height: 1.22; color: var(--navy); }
+      #frase b { font-weight: 700; white-space: nowrap; background: linear-gradient(transparent 60%, rgba(31,111,224,0.3) 60%, rgba(31,111,224,0.3) 92%, transparent 92%) no-repeat 0 0 / 0% 100%; }
+      /* Tarjeta días */
+      .drow { position: absolute; left: 60px; width: 870px; height: 260px; }
+      .dlab { position: absolute; left: 0; top: 0; font-size: 28px; font-weight: 700; }
+      .dnote { position: absolute; right: 0; top: 0; font-size: 26px; font-weight: 700; }
+      .db { position: absolute; bottom: 40px; width: 96px; }
+      .dx { position: absolute; bottom: 0; width: 96px; text-align: center; font-size: 22px; color: var(--slate); }
+      .avg { position: absolute; left: 0; width: 870px; height: 0; border-top: 2px dashed #8a96a8; }
+      /* Tarjeta agenda */
+      .ag { position: absolute; left: 60px; width: 870px; height: 190px; border-top: 2px solid #c9d0da; }
+      .agn { position: absolute; left: 0; top: 34px; font-size: 110px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; color: var(--navy); }
+      .agk { position: absolute; left: 0; top: 14px; font-size: 18px; letter-spacing: 0.12em; color: var(--slate); }
+      .agt { position: absolute; left: 270px; top: 44px; width: 600px; font-size: 36px; font-weight: 700; color: var(--navy); line-height: 1.15; }
+      .ags { position: absolute; left: 270px; top: 92px; width: 600px; font-size: 26px; color: var(--slate); line-height: 1.25; }
+      #bar2 { position: absolute; left: 60px; top: 842px; width: 14px; height: 180px; background: var(--azul); }
+      #endname { position: absolute; left: 96px; top: 836px; font-size: 88px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.02; color: var(--navy); opacity: 0; }
+      #endline { position: absolute; left: 100px; top: 1036px; font-size: 30px; color: var(--slate); opacity: 0; }
+      .cap { position: absolute; left: 60px; width: 870px; top: 1440px; text-align: center; font-size: 38px; font-weight: 700; line-height: 1.25; color: var(--navy); opacity: 0; }
+      .cap span { background: rgba(255,255,255,0.94); padding: 6px 14px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="48" data-width="1080" data-height="1920" data-fps="30">
+      <div id="sc-cards" class="clip" data-start="0" data-duration="45" data-track-index="0">
+        <div id="bg"></div>
+        <div id="head"><div id="mark"></div><div id="brand">Datos que<br />cuentan</div><div id="issue">Boletín de datos abiertos<br />__FECHA__</div></div>
+
+        <div class="card dark" id="k1">
+          <div class="ov">Colombia · delitos sexuales · ene.–jun. 2026</div><div class="rule" style="background:#14284b"></div>
+          <div class="big" id="n1">0</div>
+          <div class="desc">víctimas registradas en el primer semestre</div>
+          <div class="delta" id="d1" style="top:720px;color:#1f6fe0">▲ +3 % frente a 2025</div>
+          <div id="stamp">MÁS ALTO DESDE 2019</div>
+          <div id="bars"></div>
+          <div id="pend"><b>jul.–sep.</b>todavía en registro: por eso se compara el semestre</div>
+        </div>
+
+        <div class="card light" id="k2">
+          <div class="ov">Víctimas de delitos sexuales · ene.–jun. 2026</div><div class="rule" style="background:#1f6fe0"></div>
+          <div class="big" id="n2">0 %</div>
+          <div class="desc" id="t2">fueron mujeres</div>
+        </div>
+
+        <div class="card light" id="k3">
+          <div class="ov">Víctimas de homicidio · ene.–jun. 2026</div><div class="rule" style="background:#1f6fe0"></div>
+          <div class="big" id="n3">0 %</div>
+          <div class="desc" id="t3">fueron hombres</div>
+        </div>
+
+        <div class="card dark" id="k4">
+          <div class="ov">En el mismo semestre</div><div class="rule" style="background:#14284b"></div>
+          <div id="frase"></div>
+        </div>
+
+        <div class="card light" id="k5">
+          <div class="ov">Víctimas hombres · primer semestre</div><div class="rule" style="background:#f2f4f8"></div>
+          <div class="big" id="n5">0 %</div>
+          <div class="desc" id="t5"></div>
+        </div>
+
+        <div class="card dark" id="k6">
+          <div class="ov">Por día de la semana · 2025</div><div class="rule" style="background:#14284b"></div>
+          <div class="desc" style="top:420px;font-size:58px;font-weight:700;line-height:1.1">No ocurren el mismo día</div>
+          <div class="drow" id="r1" style="top:600px"></div>
+          <div class="drow" id="r2" style="top:960px"></div>
+        </div>
+
+        <div class="card dark" id="k7">
+          <div class="ov">Si te pasó o sabes de alguien</div><div class="rule" style="background:#14284b"></div>
+          <div class="desc" style="top:420px;font-size:58px;font-weight:700;line-height:1.1">Líneas gratuitas</div>
+          <div id="ags"></div>
+        </div>
+      </div>
+      <div id="sc-end" class="clip" data-start="44.3" data-duration="3.7" data-track-index="1">
+        <div id="bar2"></div>
+        <div id="endname">Datos que<br />cuentan</div>
+        <div id="endline">Cada mes, lo que dicen los datos abiertos</div>
+      </div>
+      <div id="caps" class="clip" data-start="0" data-duration="48" data-track-index="2"></div>
+    </div>
+
+    <script>
+      const D = __DATA__;
+      const fmt = (v) => Math.round(v).toLocaleString("es-CO");
+      const $ = (s) => document.querySelector(s);
+      const tl = gsap.timeline({ paused: true });
+      const IN = "power2.out", OUT = "power2.in", MOVE = "power2.inOut";
+      const NAVY = "#14284b", MARF = "#f2f4f8", AZUL = "#1f6fe0";
+
+      // Cabecera: cambia de color con el fondo
+      const headTo = (c, t) => tl.to("#head", { color: c, duration: 0.4, ease: MOVE }, t);
+      const markTo = (c, t) => tl.to("#mark", { backgroundColor: c, duration: 0.4, ease: MOVE }, t);
+      const bgTo = (c, t) => tl.to("#bg", { backgroundColor: c, duration: 0.5, ease: MOVE }, t);
+      const cardIn = (id, t) => { tl.fromTo(id + " .ov", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, ease: IN, immediateRender: false }, t);
+        tl.fromTo(id + " .rule", { scaleX: 0, transformOrigin: "0 50%" }, { scaleX: 1, duration: 0.5, ease: MOVE, immediateRender: false }, t + 0.1);
+        tl.set(id, { opacity: 1 }, t); };
+      const cardOut = (id, t) => tl.to(id, { opacity: 0, duration: 0.3, ease: OUT }, t);
+      const count = (el, to, t, dur, suf = "") => { const o = { v: 0 }; tl.fromTo(o, { v: 0 }, { v: to, duration: dur, ease: "power2.out", immediateRender: false, onUpdate: () => { $(el).textContent = fmt(o.v) + suf; } }, t); };
+      const rise = (sel, t) => tl.fromTo(sel, { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.45, ease: IN, immediateRender: false }, t);
+
+      tl.set("#bar2", { scaleY: 0, transformOrigin: "50% 0%" }, 0);
+      tl.fromTo("#head", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: IN }, 0.1);
+
+      // 1 · Primer semestre (marfil) — barras con la última resaltada y sello, como la referencia
+      const C = D.c1; const T = D.T;
+      const bars = $("#bars"), maxv = Math.max(...C.serie.map((s) => s[1])), BH = 340;
+      const BX = C.serie.map((s, i) => { const x = i * 230, h = s[1] / maxv * BH, last = i === C.serie.length - 1;
+        const b = document.createElement("div"); b.className = "bar"; b.style.left = x + "px"; b.style.height = h + "px"; if (last) b.style.background = AZUL; bars.appendChild(b);
+        const l = document.createElement("div"); l.className = "bl"; l.style.left = x + "px"; l.style.top = (-h - 44) + "px"; l.textContent = fmt(s[1]); if (last) l.style.color = AZUL; bars.appendChild(l);
+        const xl = document.createElement("div"); xl.className = "bx"; xl.style.left = x + "px"; xl.style.top = "12px"; xl.textContent = s[0]; bars.appendChild(xl);
+        return [b, l]; });
+      cardIn("#k1", T[0] + 0.2);
+      count("#n1", C.total, T[0] + 0.5, 1.6);
+      rise("#k1 .desc", T[0] + 0.7);
+      BX.forEach(([b, l], i) => { tl.fromTo(b, { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.6, ease: MOVE, immediateRender: false }, T[0] + 1.2 + i * 0.25);
+        tl.fromTo(l, { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, T[0] + 1.6 + i * 0.25); });
+      tl.fromTo("#stamp", { opacity: 0, scale: 1.6, rotation: -4 }, { opacity: 1, scale: 1, rotation: -4, duration: 0.35, ease: "back.out(1.6)", immediateRender: false }, T[0] + 4.4);
+      rise("#d1", T[0] + 6.0);
+      rise("#pend", T[0] + 6.6);
+      cardOut("#k1", T[1] - 0.35);
+
+      // 2 · Mujeres víctimas (azul marino)
+      bgTo(NAVY, T[1] - 0.3); headTo(MARF, T[1] - 0.3); markTo(AZUL, T[1] - 0.3);
+      $("#t2").textContent = `fueron mujeres: ${fmt(D.c2.mujeres)} de ${fmt(D.c2.total)}`;
+      cardIn("#k2", T[1] + 0.1); count("#n2", D.c2.pct, T[1] + 0.3, 1.2, " %"); rise("#k2 .desc", T[1] + 0.8);
+      cardOut("#k2", T[2] - 0.35);
+
+      // 3 · Cruce con Homicidio: la cifra entra como espejo (giro vertical)
+      $("#t3").textContent = `fueron hombres: ${fmt(D.c3.hombres)} de ${fmt(D.c3.total)}`;
+      cardIn("#k3", T[2] + 0.05);
+      tl.fromTo("#n3", { rotationX: 90, transformPerspective: 900, transformOrigin: "50% 50%" }, { rotationX: 0, duration: 0.6, ease: "power3.out", immediateRender: false }, T[2] + 0.1);
+      count("#n3", D.c3.pct, T[2] + 0.1, 1.2, " %"); rise("#k3 .desc", T[2] + 0.7);
+      cardOut("#k3", T[3] - 0.35);
+
+      // 4 · Frase con dato (marfil), subrayado que se dibuja como en la referencia
+      bgTo(MARF, T[3] - 0.3); headTo(NAVY, T[3] - 0.3);
+      $("#frase").innerHTML = D.c4.frase.replace("[", '<b id="hl">').replace("]", "</b>");
+      cardIn("#k4", T[3] + 0.1);
+      tl.fromTo("#frase", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6, ease: IN, immediateRender: false }, T[3] + 0.3);
+      tl.fromTo("#hl", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.8, ease: MOVE, immediateRender: false }, T[3] + 1.6);
+      cardOut("#k4", T[4] - 0.35);
+
+      // 5 · Hombres víctimas (azul)
+      bgTo(AZUL, T[4] - 0.3); headTo(MARF, T[4] - 0.3); markTo(MARF, T[4] - 0.3);
+      $("#t5").textContent = `de ${fmt(D.c5.antes)} en ${D.c5.a} a ${fmt(D.c5.ahora)} en ${D.c5.b}`;
+      cardIn("#k5", T[4] + 0.1); tl.call(() => {}, null, T[4]);
+      const o5 = { v: 0 }; tl.fromTo(o5, { v: 0 }, { v: D.c5.pct, duration: 1.2, ease: "power2.out", immediateRender: false, onUpdate: () => { $("#n5").textContent = "+" + fmt(o5.v) + " %"; } }, T[4] + 0.3);
+      rise("#k5 .desc", T[4] + 0.8);
+      cardOut("#k5", T[5] - 0.35);
+
+      // 6 · Cruce por día de la semana (marfil): dos filas de 7 barras contra su propio promedio
+      bgTo(MARF, T[5] - 0.3); headTo(NAVY, T[5] - 0.3); markTo(AZUL, T[5] - 0.3);
+      const DIAS = ["L", "M", "M", "J", "V", "S", "D"];
+      const row = (id, s, color, lab, note) => { const r = $(id), avg = s.reduce((a, b) => a + b, 0) / 7, mx = Math.max(...s), H = 170;
+        r.innerHTML = `<div class="dlab" style="color:${color}">${lab}</div><div class="dnote" style="color:${color}">${note}</div>`;
+        const bs = s.map((v, i) => { const b = document.createElement("div"); b.className = "db"; b.style.left = (i * 124) + "px"; b.style.height = (v / mx * H) + "px"; b.style.background = v === mx ? color : "#c3cad4"; r.appendChild(b);
+          const x = document.createElement("div"); x.className = "dx"; x.style.left = (i * 124) + "px"; x.textContent = DIAS[i]; r.appendChild(x); return b; });
+        const a = document.createElement("div"); a.className = "avg"; a.style.bottom = (40 + avg / mx * H) + "px"; r.appendChild(a); return bs; };
+      const pct = (s, i) => Math.round((s[i] / (s.reduce((a, b) => a + b, 0) / 7) - 1) * 100);
+      const ss = D.c6.sexuales, hh = D.c6.homicidios;
+      const b1 = row("#r1", ss, AZUL, "Delitos sexuales", `miércoles +${pct(ss, 2)} %`);
+      const b2 = row("#r2", hh, NAVY, "Homicidios", `domingo +${pct(hh, 6)} %`);
+      cardIn("#k6", T[5] + 0.1); rise("#k6 .desc", T[5] + 0.3);
+      tl.fromTo("#r1 .dlab, #r1 .dx", { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, T[5] + 0.7);
+      tl.fromTo(b1, { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.45, ease: MOVE, stagger: 0.07, immediateRender: false }, T[5] + 0.8);
+      tl.fromTo(["#r1 .avg", "#r1 .dnote"], { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, T[5] + 1.6);
+      tl.fromTo("#r2 .dlab, #r2 .dx", { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, T[5] + 2.2);
+      tl.fromTo(b2, { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.45, ease: MOVE, stagger: 0.07, immediateRender: false }, T[5] + 2.3);
+      tl.fromTo(["#r2 .avg", "#r2 .dnote"], { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, T[5] + 3.1);
+      cardOut("#k6", T[6] - 0.35);
+
+      // 7 · Agenda de ayuda (como la agenda de horas de la referencia)
+      const ags = $("#ags");
+      const AG = D.c7.map(([n, t, s], i) => { const e = document.createElement("div"); e.className = "ag"; e.style.top = (600 + i * 230) + "px";
+        e.innerHTML = `<div class="agk">LÍNEA</div><div class="agn">${n}</div><div class="agt">${t}</div><div class="ags">${s}</div>`; ags.appendChild(e); return e; });
+      cardIn("#k7", T[6] + 0.1); rise("#k7 .desc", T[6] + 0.3);
+      tl.fromTo(AG, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: IN, stagger: 0.35, immediateRender: false }, T[6] + 0.7);
+
+      // Cierre: salida en orden inverso y firma de la serie
+      const tE = T[7];
+      tl.to(AG.slice().reverse(), { opacity: 0, duration: 0.25, ease: OUT, stagger: 0.08 }, tE);
+      tl.to(["#k7 .desc", "#k7 .rule", "#k7 .ov"], { opacity: 0, duration: 0.3, ease: OUT, stagger: 0.06 }, tE + 0.3);
+      tl.to("#head", { opacity: 0, duration: 0.35, ease: OUT }, tE + 0.5);
+      tl.to("#bar2", { scaleY: 1, duration: 0.6, ease: MOVE }, tE + 1.1);
+      tl.fromTo("#endname", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.6, ease: IN }, tE + 1.5);
+      tl.fromTo("#endline", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, tE + 2.0);
+
+      // Subtítulos
+      const caps = $("#caps");
+      D.caps.forEach(([a, b, s], i) => { const e = document.createElement("div"); e.className = "cap"; e.id = "c" + i; e.innerHTML = `<span>${s}</span>`; caps.appendChild(e);
+        tl.fromTo(e, { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, a); tl.to(e, { opacity: 0, duration: 0.15, ease: "none" }, b); });
+      tl.to({}, { duration: 0.01 }, 47.99);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

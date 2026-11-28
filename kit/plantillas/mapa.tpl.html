@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <!-- Datos que cuentan · Réplica de recorrido por mapa con pictograma de proporción (técnica del post de Statista sobre estudiantes por docente) -->
+    <!-- Datos: cruce de las APIs DELITOS INFORMÁTICOS (4v6r-wu98) y HURTO PERSONAS (4rxi-8m8d), jul.–sep. 2026, por departamento -->
+    <!-- Mapa: límites departamentales del Marco Geoestadístico Nacional 2018 del DANE (vía github.com/caticoa3/colombia_mapa) -->
+    <script src="gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Inter"; font-weight: 300; src: local("Inter Light"), local("Inter-Light"); }
+      @font-face { font-family: "Inter"; font-weight: 400; src: local("Inter Regular"), local("Inter-Regular"); }
+      @font-face { font-family: "Inter"; font-weight: 700; src: local("Inter Bold"), local("Inter-Bold"); }
+      :root { --navy: #14284b; --slate: #55657a; --azul: #1f6fe0; --tierra: #d3d9e1; --gris: #a3acb7; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Inter", sans-serif; color: var(--navy); overflow: hidden;
+        background: linear-gradient(180deg, #f4f6f9 0%, #eef1f5 55%, #e6eaf0 100%); font-variant-numeric: tabular-nums; }
+      .clip { position: absolute; inset: 0; }
+      #cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+      #map { position: absolute; left: 0; top: 0; overflow: visible; }
+      #veil { position: absolute; left: 0; top: 0; width: 1080px; height: 640px; background: linear-gradient(180deg, rgba(244,246,249,1) 70%, rgba(244,246,249,0) 100%); }
+      #t1 { position: absolute; left: 60px; top: 236px; font-size: 70px; font-weight: 700; letter-spacing: -0.01em; opacity: 0; }
+      #t2 { position: absolute; left: 60px; top: 320px; font-size: 70px; font-weight: 300; letter-spacing: -0.01em; opacity: 0; }
+      #sub { position: absolute; left: 62px; top: 428px; width: 820px; font-size: 28px; line-height: 1.3; color: var(--slate); opacity: 0; }
+      /* Tarjeta del pictograma, como en la referencia: blanco translúcido, sin sombra */
+      #card { position: absolute; left: 584px; top: 760px; width: 346px; padding: 26px 26px 22px; border-radius: 14px; background: rgba(255,255,255,0.62); opacity: 0; }
+      .k { font-size: 21px; color: var(--slate); line-height: 1.25; }
+      .grid { display: grid; grid-template-columns: repeat(5, 40px); gap: 12px; margin: 10px 0 16px; }
+      .dot { width: 40px; height: 40px; border-radius: 50%; }
+      .g { background: var(--gris); }
+      .b { background: var(--navy); }
+      .pw { width: 40px; height: 40px; overflow: hidden; }
+      #num { font-size: 92px; font-weight: 700; line-height: 1; letter-spacing: -0.02em; margin-top: 4px; }
+      #name { position: absolute; font-size: 40px; font-weight: 400; color: var(--navy); white-space: nowrap; opacity: 0; }
+      #tag { position: absolute; font-size: 22px; font-weight: 700; color: #fff; background: var(--azul); padding: 6px 12px; border-radius: 6px; white-space: nowrap; opacity: 0; }
+      #note { position: absolute; left: 584px; width: 346px; font-size: 26px; font-weight: 700; line-height: 1.25; color: var(--navy); opacity: 0; }
+      #legend { position: absolute; left: 584px; top: 1180px; width: 346px; padding: 18px 22px; border-radius: 12px; background: rgba(255,255,255,0.62); font-size: 21px; color: var(--slate); opacity: 0; }
+      #legend .row { display: flex; align-items: center; gap: 12px; margin: 6px 0; }
+      #legend .sw { width: 26px; height: 18px; border-radius: 3px; }
+      #sa { position: absolute; left: 70px; top: 600px; opacity: 0; font-size: 18px; color: var(--slate); }
+      #bar { position: absolute; left: 60px; top: 842px; width: 14px; height: 180px; background: var(--azul); }
+      #endname { position: absolute; left: 96px; top: 836px; font-size: 88px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.02; opacity: 0; }
+      #endline { position: absolute; left: 100px; top: 1036px; font-size: 30px; color: var(--slate); opacity: 0; }
+      .cap { position: absolute; left: 60px; width: 870px; top: 1420px; text-align: center; font-size: 38px; font-weight: 700; line-height: 1.25; opacity: 0; }
+      .cap span { background: rgba(255,255,255,0.94); padding: 6px 14px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="45" data-width="1080" data-height="1920" data-fps="30">
+      <div id="sc-map" class="clip" data-start="0" data-duration="42" data-track-index="0">
+        <div id="cam"><svg id="map"></svg></div>
+        <div id="sa"><svg id="sasvg" width="90" height="90"></svg><div>San Andrés y Providencia</div></div>
+        <div id="veil"></div>
+        <div id="t1">¿Te roban más en la calle</div>
+        <div id="t2">o en el celular?</div>
+        <div id="sub"></div>
+        <div id="card">
+          <div class="k" id="k1">Por cada 10 hurtos a personas</div>
+          <div class="grid" id="ggrid"></div>
+          <div class="k" id="k2">hubo estos delitos informáticos</div>
+          <div class="grid" id="bgrid"></div>
+          <div id="num">0</div>
+        </div>
+        <div id="name"></div>
+        <div id="tag"></div>
+        <div id="note"></div>
+        <div id="legend"></div>
+      </div>
+      <div id="sc-end" class="clip" data-start="41.4" data-duration="3.6" data-track-index="1">
+        <div id="bar"></div>
+        <div id="endname">Datos que<br />cuentan</div>
+        <div id="endline">Cada mes, lo que dicen los datos abiertos</div>
+      </div>
+      <div id="caps" class="clip" data-start="0" data-duration="45" data-track-index="2"></div>
+    </div>
+
+    <script>
+      const DATA = __DATA__;
+      const NS = "http://www.w3.org/2000/svg";
+      const mk = (tag, at, parent) => { const e = document.createElementNS(NS, tag); Object.entries(at).forEach(([a, b]) => e.setAttribute(a, b)); parent.appendChild(e); return e; };
+      const dec = (v) => v.toLocaleString("es-CO", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+      const ratio = (d) => d.inf / d.hur * 10;
+      const byC = {}; DATA.deptos.forEach((d) => (byC[d.c] = d));
+      const NAT = DATA.nacional.inf / DATA.nacional.hur * 10;
+
+      // Mapa base (límites del DANE). Vista general: escala 1, origen en (90, 560)
+      const map = document.getElementById("map");
+      map.setAttribute("width", DATA.W); map.setAttribute("height", DATA.H); map.setAttribute("viewBox", `0 0 ${DATA.W} ${DATA.H}`);
+      const P = {};
+      DATA.deptos.forEach((d) => { P[d.c] = mk("path", { d: d.d, fill: "#d3d9e1", stroke: "#ffffff", "stroke-width": 1.6, "stroke-linejoin": "round", "vector-effect": "non-scaling-stroke" }, map); });
+      mk("path", { d: DATA.sanandres, fill: "#d3d9e1", stroke: "#ffffff", "stroke-width": 1 }, document.getElementById("sasvg"));
+      document.getElementById("sub").textContent = `Delitos informáticos por cada 10 hurtos a personas, ${DATA.periodo}`;
+
+      const BASE = { x: 90, y: 560, s: 1 };
+      const camFor = (d) => { const [x0, y0, x1, y1] = d.bb, w = x1 - x0, h = y1 - y0; const s = Math.min(380 / w, 440 / h, 5.5); const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2; return { x: 300 - s * cx, y: 1000 - s * cy, s }; };
+
+      // Pictograma
+      const gg = document.getElementById("ggrid"), bg = document.getElementById("bgrid");
+      const G = []; for (let i = 0; i < 10; i++) { const e = document.createElement("div"); e.className = "dot g"; gg.appendChild(e); G.push(e); }
+      const B = []; for (let i = 0; i < 15; i++) { const w = document.createElement("div"); w.className = "pw"; const e = document.createElement("div"); e.className = "dot b"; w.appendChild(e); bg.appendChild(w); B.push(w); }
+      const numEl = document.getElementById("num"), nameEl = document.getElementById("name"), tagEl = document.getElementById("tag");
+
+      const tl = gsap.timeline({ paused: true });
+      const IN = "power2.out", OUT = "power2.in", MOVE = "power2.inOut";
+      tl.set("#cam", { x: BASE.x, y: BASE.y, scale: BASE.s }, 0);
+      tl.set("#bar", { scaleY: 0, transformOrigin: "50% 0%" }, 0);
+      tl.fromTo("#cam", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: IN }, 0.1);
+      tl.fromTo("#t1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.6, ease: IN }, 0.2);
+      tl.fromTo("#t2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.6, ease: IN }, 0.45);
+      tl.fromTo("#sub", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 0.8);
+      tl.fromTo("#sa", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 1.0);
+      tl.to("#sa", { opacity: 0, duration: 0.4, ease: OUT }, 3.6);
+
+      // Recorrido: una parada cada 5,4 s; la última (la sorpresa) dura más
+      const STOPS = DATA.paradas, T0 = 4.0, STEP = 5.4;
+      const cardTop = 760;
+      STOPS.forEach((c, i) => {
+        const d = byC[c], r = ratio(d), t = T0 + i * STEP, last = i === STOPS.length - 1, hold = last ? 6.4 : STEP;
+        const cam = camFor(d);
+        tl.to("#cam", { x: cam.x, y: cam.y, scale: cam.s, duration: 1.0, ease: MOVE }, t);
+        tl.to(P[c], { attr: { fill: "#1f4fae" }, duration: 0.5, ease: IN }, t + 0.6);
+        // Contenido de la tarjeta para esta parada
+        tl.call(() => { numEl.textContent = "0"; nameEl.textContent = d.n; tagEl.textContent = d.r; }, null, t + 0.5);
+        tl.fromTo("#card", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: IN, immediateRender: false }, t + 0.9);
+        tl.set(G, { scale: 0 }, t + 0.5); tl.set(B, { scale: 0, width: 40 }, t + 0.5);
+        tl.to(G, { scale: 1, duration: 0.25, ease: "back.out(2)", stagger: 0.04 }, t + 1.1);
+        const full = Math.floor(r), frac = r - full;
+        const bl = B.slice(0, Math.min(15, full + (frac > 0.04 ? 1 : 0)));
+        bl.forEach((w, j) => { if (j === full) tl.set(w, { width: Math.max(6, Math.round(40 * frac)) }, t + 0.5); });
+        tl.set(bl, { display: "block" }, t + 0.5); if (bl.length < B.length) tl.set(B.slice(bl.length), { display: "none" }, t + 0.5);
+        tl.to(bl, { scale: 1, duration: 0.25, ease: "back.out(2)", stagger: 0.09 }, t + 1.7);
+        const o = { v: 0 };
+        tl.fromTo(o, { v: 0 }, { v: r, duration: 0.09 * bl.length + 0.3, ease: "power1.out", immediateRender: false, onUpdate: () => { numEl.textContent = dec(o.v); } }, t + 1.7);
+        // Nombre y región junto al departamento (como el país en la referencia)
+        const nx = cam.x + cam.s * d.cx, ny = cam.y + cam.s * d.bb[3] + 24;
+        tl.set("#name", { left: Math.max(70, Math.min(nx - 120, 360)), top: Math.min(ny, 1330) }, t + 0.5);
+        tl.set("#tag", { left: Math.max(70, Math.min(nx - 120, 360)), top: Math.min(ny, 1330) + 56 }, t + 0.5);
+        tl.fromTo(["#name", "#tag"], { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.4, ease: IN, stagger: 0.1, immediateRender: false }, t + 1.2);
+        if (last) {
+          const note = document.getElementById("note"); note.textContent = "Más delitos informáticos que hurtos a personas";
+          tl.set("#note", { top: 1330 }, t);
+          tl.fromTo("#note", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.4, ease: IN, immediateRender: false }, t + 3.2);
+          tl.to("#note", { opacity: 0, duration: 0.3, ease: OUT }, t + hold - 0.5);
+        }
+        tl.to(["#card", "#name", "#tag"], { opacity: 0, duration: 0.3, ease: OUT }, t + hold - 0.4);
+        if (!last) tl.to(P[c], { attr: { fill: "#d3d9e1" }, duration: 0.5, ease: OUT }, t + hold);
+      });
+
+      // Vista del país: coroplético por proporción + cifra nacional (como el promedio de la OCDE)
+      const tMap = T0 + (STOPS.length - 1) * STEP + 6.4;
+      const FIN = { x: 30, y: 600, s: 0.62 };
+      tl.to("#cam", { x: FIN.x, y: FIN.y, scale: FIN.s, duration: 1.2, ease: MOVE }, tMap);
+      const BINS = [{ max: 3, c: "#a9c3ec", l: "menos de 3" }, { max: 5, c: "#6f9be0", l: "3 a 5" }, { max: 8, c: "#2f62c4", l: "5 a 8" }, { max: 99, c: "#14284b", l: "8 o más" }];
+      const colorOf = (r) => BINS.find((b) => r < b.max).c;
+      const ok = DATA.deptos.filter((d) => d.hur >= DATA.umbral).sort((a, b) => ratio(a) - ratio(b));
+      const few = DATA.deptos.filter((d) => d.hur < DATA.umbral);
+      ok.forEach((d, i) => tl.to(P[d.c], { attr: { fill: colorOf(ratio(d)) }, duration: 0.4, ease: IN }, tMap + 1.0 + i * 0.05));
+      few.forEach((d) => tl.to(P[d.c], { attr: { fill: "#e6eaef" }, duration: 0.4, ease: IN }, tMap + 1.0));
+      const legend = document.getElementById("legend");
+      legend.innerHTML = BINS.map((b) => `<div class="row"><div class="sw" style="background:${b.c}"></div>${b.l}</div>`).join("") +
+        `<div class="row"><div class="sw" style="background:#e6eaef;border:1px solid #c9d0d8"></div>menos de ${DATA.umbral} hurtos</div>`;
+      tl.call(() => { numEl.textContent = "0"; nameEl.textContent = "Colombia"; tagEl.textContent = "promedio del país"; }, null, tMap + 0.2);
+      tl.set(G, { scale: 0 }, tMap + 0.2); tl.set(B, { scale: 0, width: 40 }, tMap + 0.2);
+      tl.set("#card", { top: 660, left: 620, width: 310 }, tMap + 0.2);
+      tl.set("#name", { left: 622, top: 1104 }, tMap + 0.2); tl.set("#tag", { left: 622, top: 1158 }, tMap + 0.2);
+      tl.fromTo("#card", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: IN, immediateRender: false }, tMap + 1.6);
+      tl.to(G, { scale: 1, duration: 0.25, ease: "back.out(2)", stagger: 0.04 }, tMap + 1.8);
+      const nf = Math.floor(NAT), nfr = NAT - nf, nb = B.slice(0, nf + (nfr > 0.04 ? 1 : 0));
+      tl.set(nb[nf], { width: Math.round(40 * nfr) }, tMap + 0.2);
+      tl.set(nb, { display: "block" }, tMap + 0.2); tl.set(B.slice(nb.length), { display: "none" }, tMap + 0.2);
+      tl.to(nb, { scale: 1, duration: 0.25, ease: "back.out(2)", stagger: 0.09 }, tMap + 2.3);
+      const on = { v: 0 };
+      tl.fromTo(on, { v: 0 }, { v: NAT, duration: 0.7, ease: "power1.out", immediateRender: false, onUpdate: () => { numEl.textContent = dec(on.v); } }, tMap + 2.3);
+      tl.fromTo(["#name", "#tag"], { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.4, ease: IN, stagger: 0.1, immediateRender: false }, tMap + 2.0);
+      tl.set("#legend", { top: 1206, left: 620, width: 310 }, tMap);
+      tl.fromTo("#legend", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: IN }, tMap + 3.0);
+
+      // Cierre: salida en orden inverso a la entrada y firma de la serie
+      const tEnd = 40.4;
+      tl.to(["#legend", "#tag", "#name", "#card"], { opacity: 0, duration: 0.3, ease: OUT, stagger: 0.06 }, tEnd);
+      tl.to("#cam", { opacity: 0, duration: 0.5, ease: OUT }, tEnd + 0.3);
+      tl.to(["#sub", "#t2", "#t1"], { opacity: 0, duration: 0.35, ease: OUT, stagger: 0.08 }, tEnd + 0.5);
+      tl.to("#bar", { scaleY: 1, duration: 0.6, ease: MOVE }, 41.6);
+      tl.fromTo("#endname", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.6, ease: IN }, 42.0);
+      tl.fromTo("#endline", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 42.5);
+
+      // Subtítulos (texto de la voz), calculados desde los datos
+      const caps = document.getElementById("caps");
+      const st = (i) => T0 + i * STEP;
+      const C = [
+        [0.3, 3.9, "¿Te roban más en la calle o en el celular? Depende de dónde vivas."],
+        ...STOPS.map((c, i) => { const d = byC[c], last = i === STOPS.length - 1;
+          const txt = i === 0 ? `En ${d.n}, por cada 10 hurtos hubo ${dec(ratio(d))} delitos informáticos.` : last ? `Y en ${d.n}, ${dec(ratio(d))}: más robos por internet que en la calle.` : `En ${d.n}, ${dec(ratio(d))}.`;
+          return [st(i) + 0.9, st(i) + (last ? 6.0 : 5.1), txt]; }),
+        [tMap + 1.4, tMap + 4.9, `En todo el país, ${dec(NAT)} por cada 10 hurtos.`],
+        [tMap + 5.1, 40.3, "Son denuncias: donde se denuncia menos en la calle, lo digital pesa más."]
+      ];
+      C.forEach(([a, b, s], i) => { const e = document.createElement("div"); e.className = "cap"; e.id = "c" + i; e.innerHTML = `<span>${s}</span>`; caps.appendChild(e);
+        tl.fromTo(e, { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, a); tl.to(e, { opacity: 0, duration: 0.15, ease: "none" }, b); });
+      tl.to({}, { duration: 0.01 }, 44.99);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

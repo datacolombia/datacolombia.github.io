@@ -1,0 +1,179 @@
+"""Produce un episodio: voz -> tiempos -> render del cuerpo -> portada -> música -> mezcla -> ensamblaje -> controles.
+
+Uso: python pipeline/producir.py DC-012 [--sin-voz]
+Lee episodios/<codigo>/guion.json y episodios/<codigo>/cuerpo/ (index.html + datos.json).
+Deja build/<codigo>/<codigo>.mp4, episodios/<codigo>/preview/*.jpg y episodios/<codigo>/produccion.json.
+"""
+import json, os, re, shutil, subprocess, sys, wave
+
+import numpy as np
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(RAIZ, "pipeline"))
+sys.path.insert(0, os.path.join(RAIZ, "kit", "scripts"))
+import voz as V  # noqa: E402
+import qa  # noqa: E402
+
+HF = ["npx", "--yes", "hyperframes@0.8.225"]
+SR = 48000
+
+
+def sh(cmd, cwd=None, **kw):
+    print("$", " ".join(cmd) if isinstance(cmd, list) else cmd, flush=True)
+    r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, **kw)
+    if r.returncode:
+        print(r.stdout[-4000:], r.stderr[-4000:])
+        raise SystemExit(f"Falló: {cmd}")
+    return r.stdout
+
+
+def wav_mono(src, dst):
+    sh(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ac", "1", "-ar", str(SR), dst])
+
+
+def leer(p):
+    with wave.open(p) as w:
+        return np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32767
+
+
+def escribir(p, x):
+    with wave.open(p, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
+
+
+def main():
+    codigo = sys.argv[1]
+    sin_voz = "--sin-voz" in sys.argv
+    cfg = json.load(open(os.path.join(RAIZ, "config", "config.json")))
+    ep = os.path.join(RAIZ, "episodios", codigo)
+    g = json.load(open(os.path.join(ep, "guion.json")))
+    out = os.path.join(RAIZ, "build", codigo)
+    shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
+    cv = cfg["video"]
+    inicio = cv["portada"] - cv["fundido"]           # segundo del video final en que empieza el cuerpo
+
+    # 1 · Voz y tiempos de escena
+    textos = [e["narracion"] for e in g["escenas"]]
+    if sin_voz:  # prueba local sin API: 2,6 palabras por segundo
+        narr = []
+        for t in textos:
+            ws = t.split(); d = len(ws) / 2.6; step = d / max(len(ws), 1)
+            narr.append({"mp3": None, "dur": d, "palabras": [(w, i * step, (i + 1) * step) for i, w in enumerate(ws)], "caracteres": len(t)})
+    else:
+        narr = V.narrar(textos, os.path.join(ep, "voz"), cfg["voz"])
+
+    def tiempos(narr):
+        T, t = [], 0.0
+        for e, n in zip(g["escenas"], narr):
+            T.append(round(t, 2))
+            t += max(e.get("min", 0), cv["entrada_voz"] + n["dur"] + cv["pausa_entre_escenas"])
+        T.append(round(t, 2))
+        return T, round(t + g.get("cierre", cv["cierre"]), 2)
+
+    T, dur = tiempos(narr)
+    if inicio + dur > cv["duracion_maxima"] and not sin_voz:
+        vmax = cfg["voz"]["velocidad_maxima"]
+        print(f"Duración {inicio + dur:.1f} s > {cv['duracion_maxima']} s: se repite la voz a velocidad {vmax}")
+        narr = V.narrar(textos, os.path.join(ep, "voz"), cfg["voz"], velocidad=vmax)
+        T, dur = tiempos(narr)
+    if inicio + dur > cv["duracion_maxima"] + 0.01:
+        raise SystemExit(f"El video dura {inicio + dur:.1f} s: acorta la narración (máximo {cv['duracion_maxima']} s).")
+    caps = []
+    for i, n in enumerate(narr):
+        caps += V.subtitulos(n["palabras"], T[i] + cv["entrada_voz"], cv["subtitulo_max_caracteres"])
+
+    # 2 · Cuerpo: inyecta datos, tiempos, subtítulos y duración en la composición
+    cuerpo = os.path.join(out, "cuerpo")
+    shutil.copytree(os.path.join(ep, "cuerpo"), cuerpo)
+    for f in ("gsap.min.js", "hyperframes.json", "package.json", "logo-navy.png"):
+        if not os.path.exists(os.path.join(cuerpo, f)):
+            shutil.copy(os.path.join(RAIZ, "kit", "tecnicas", "07-violencia-sexual", f), cuerpo)
+    shutil.copy(os.path.join(RAIZ, "kit", "assets", "logo-blanco.png"), cuerpo)
+    D = json.load(open(os.path.join(cuerpo, "datos.json"))) if os.path.exists(os.path.join(cuerpo, "datos.json")) else {}
+    D.update({"T": T, "caps": caps, "DUR": dur})
+    html = open(os.path.join(cuerpo, "index.html")).read()
+    if "__DATA__" not in html or "__DUR__" not in html:
+        raise SystemExit("index.html debe usar __DATA__ y __DUR__ (ver CONTRATO.md)")
+    html = html.replace("__DATA__", json.dumps(D, ensure_ascii=False)).replace("__DUR__", str(dur))
+    open(os.path.join(cuerpo, "index.html"), "w").write(html)
+    env = dict(os.environ)
+    lint = subprocess.run(HF + ["lint"], cwd=cuerpo, capture_output=True, text=True, env=env)
+    print(lint.stdout[-3000:], lint.stderr[-1500:])
+    if lint.returncode:
+        raise SystemExit("lint de HyperFrames con errores")
+    sh(HF + ["render", "-o", os.path.join(out, "cuerpo.mp4"), "-w", os.environ.get("HF_WORKERS", "4")], cwd=cuerpo, env=env)
+
+    # 3 · Portada (estática): una captura convertida en 1,5 s de video
+    port = os.path.join(out, "portada")
+    shutil.copytree(os.path.join(RAIZ, "kit", "portada"), port)
+    sil = json.load(open(os.path.join(RAIZ, "kit", "assets", "colombia_silueta.json")))
+    p = dict(g["portada"]); p["codigo"] = codigo
+    p = {k: (v.replace(" %", " %") if isinstance(v, str) else v) for k, v in p.items()}
+    p["sil"] = sil; num = "".join(ch for ch in codigo if ch.isdigit()).zfill(3)[-3:]; p["barnum"] = f"7 702026 {num}{int(num):03d} 4"
+    tpl = open(os.path.join(RAIZ, "kit", "portada.tpl.html")).read().replace("__DATA__", json.dumps(p, ensure_ascii=False))
+    open(os.path.join(port, "index.html"), "w").write(tpl)
+    sh(HF + ["snapshot", "-o", os.path.join(out, "snap_portada"), "--no-end", "--at", "1.5"], cwd=port, env=env)
+    png = sorted(f for f in os.listdir(os.path.join(out, "snap_portada")) if f.endswith(".png"))[0]
+    shutil.copy(os.path.join(out, "snap_portada", png), os.path.join(out, "portada.png"))
+    sh(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "30", "-t", str(cv["portada"]), "-i", os.path.join(out, "portada.png"),
+        "-vf", "scale=1080:1920,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", os.path.join(out, "portada.mp4")])
+
+    # 4 · Audio: voz + música etérea (variante nueva) con atenuación bajo la voz
+    import pyloudnorm as pyln
+    from musica import componer
+    total = inicio + dur
+    n = int(total * SR)
+    vz = np.zeros(n)
+    if not sin_voz:
+        for i, nr in enumerate(narr):
+            w = os.path.join(out, f"voz_{i}.wav"); wav_mono(nr["mp3"], w); x = leer(w)
+            a = int((inicio + T[i] + cv["entrada_voz"]) * SR); b = min(n, a + len(x)); vz[a:b] += x[: b - a]
+    firma = inicio + T[-1] + 0.3
+    mus, variante = componer(codigo, total, inicio, firma)
+    mus = mus[:n] if len(mus) >= n else np.pad(mus, (0, n - len(mus)))
+    meter = pyln.Meter(SR)
+    ca = cfg["audio"]
+    objetivo_m = ca["musica_lufs_sensible"] if g.get("sensible") else ca["musica_lufs"]
+    mus = mus * 10 ** ((objetivo_m - meter.integrated_loudness(mus)) / 20)
+    if np.any(vz):
+        vz = vz * 10 ** ((ca["voz_lufs"] - meter.integrated_loudness(vz)) / 20)
+        # envolvente de la voz (ventana 50 ms) -> atenuación suave de la música
+        k = int(0.05 * SR); e = np.sqrt(np.convolve(vz ** 2, np.ones(k) / k, "same"))
+        activo = (e > 10 ** (-45 / 20)).astype(float)
+        k2 = int(0.35 * SR); activo = np.convolve(activo, np.ones(k2) / k2, "same").clip(0, 1)
+        mus = mus * 10 ** (-ca["atenuacion_bajo_voz_db"] * activo / 20)
+    t = np.arange(int(0.8 * SR)) / SR
+    golpe = np.sin(2 * np.pi * (55 + 40 * np.exp(-t / 0.05)) * t) * np.minimum(1, t / 0.002) * np.exp(-t / 0.25)
+    mix = vz + mus
+    mix[int(0.15 * SR): int(0.15 * SR) + len(golpe)] += 0.08 * golpe
+    li = meter.integrated_loudness(mix)
+    mix = mix * 10 ** ((ca["total_lufs"] - li) / 20)
+    lim = 10 ** (ca["pico_maximo_dbtp"] / 20) * 0.92
+    a = np.abs(mix); over = a > lim
+    mix[over] = np.sign(mix[over]) * (lim + (1 - lim) * np.tanh((a[over] - lim) / (1 - lim)))
+    escribir(os.path.join(out, "mezcla.wav"), mix)
+
+    # 5 · Ensamblaje
+    final = os.path.join(out, f"{codigo}.mp4")
+    sh(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(out, "portada.mp4"), "-i", os.path.join(out, "cuerpo.mp4"), "-i", os.path.join(out, "mezcla.wav"),
+        "-filter_complex", f"[0:v]fps=30,format=yuv420p,setsar=1,settb=AVTB[a];[1:v]fps=30,format=yuv420p,setsar=1,settb=AVTB[b];[a][b]xfade=transition=fade:duration={cv['fundido']}:offset={inicio}[v];[2:a]aformat=channel_layouts=stereo[au]",
+        "-map", "[v]", "-map", "[au]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", final])
+
+    # 6 · Controles y vistas previas
+    prev = os.path.join(ep, "preview"); shutil.rmtree(prev, ignore_errors=True); os.makedirs(prev)
+    marcas = [0.7] + [round(inicio + T[i] + 1.2, 2) for i in range(len(T) - 1)] + [round(total - 0.6, 2)]
+    for j, s in enumerate(marcas):
+        sh(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(s), "-i", final, "-frames:v", "1", "-vf", "scale=540:-1", "-q:v", "4", os.path.join(prev, f"{j:02d}_{s:05.2f}s.jpg")])
+    rep = qa.revisar(final, g, caps, cfg, sin_voz=sin_voz)
+    prod = {"codigo": codigo, "duracion": round(total, 2), "T": T, "caps": caps, "variante_musical": variante["nombre"],
+            "caracteres_voz": sum(x["caracteres"] for x in narr), "qa": rep}
+    json.dump(prod, open(os.path.join(ep, "produccion.json"), "w"), ensure_ascii=False, indent=1)
+    print(json.dumps(rep, ensure_ascii=False, indent=1))
+    if not rep["ok"]:
+        raise SystemExit("Controles de calidad con errores: " + "; ".join(rep["errores"]))
+
+
+if __name__ == "__main__":
+    main()

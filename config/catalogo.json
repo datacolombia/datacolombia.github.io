@@ -1,0 +1,13 @@
+[
+  {"n": 1, "id": "4rxi-8m8d", "conjunto": "Hurto a personas", "entidad": "Ministerio de Defensa Nacional", "notas": "Mensual, corte al mes anterior; septiembre suele llegar preliminar."},
+  {"n": 2, "id": "4v6r-wu98", "conjunto": "Delitos informáticos", "entidad": "Ministerio de Defensa Nacional", "notas": "Por artículo del Código Penal (269A–269J); serie desde 2009."},
+  {"n": 3, "id": "m8fd-ahd9", "conjunto": "Homicidio", "entidad": "Ministerio de Defensa Nacional", "notas": "Sexo, arma, modalidad, departamento; serie desde 2003."},
+  {"n": 4, "id": "bz43-8ahq", "conjunto": "Delitos sexuales", "entidad": "Ministerio de Defensa Nacional", "notas": "Víctimas por fecha del hecho: rezago de registro, usar periodos cerrados. Tema sensible."},
+  {"n": 5, "id": "8rpn-wpty", "conjunto": "Afectación de miembros de la Fuerza Pública", "entidad": "Ministerio de Defensa Nacional", "notas": "Asesinados y heridos por departamento."},
+  {"n": 6, "id": "wy34-4u9y", "conjunto": "Cifras de víctimas por hechos (nacional)", "entidad": "Unidad para la Atención y Reparación Integral a las Víctimas", "notas": "Registro no es ocurrencia. Tema sensible."},
+  {"n": 7, "id": "uea5-is6n", "conjunto": "Histórico de personas desmovilizadas", "entidad": "Agencia para la Reincorporación y la Normalización", "notas": "Serie anual; muy pocos casos recientes."},
+  {"n": 8, "id": "8hqm-7fdt", "conjunto": "Desaparecidos en Colombia (histórico)", "entidad": "Instituto Nacional de Medicina Legal y Ciencias Forenses", "notas": "Saltos por registros masivos: verificar antes de titular. Tema sensible."},
+  {"n": 9, "id": "e97j-vuf7", "conjunto": "Colombianos detenidos en el exterior", "entidad": "Ministerio de Relaciones Exteriores", "notas": "Cortes irregulares; Venezuela congelada; cortes 2022-01 y 2023-01 duplicados."},
+  {"n": 10, "id": "s54a-sgyg", "conjunto": "Precipitación", "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales (IDEAM)", "notas": "Sensores; filtrar por fecha siempre; control de calidad obligatorio.", "pesado": true},
+  {"n": 11, "id": "sbwg-7ju4", "conjunto": "Temperatura ambiente del aire", "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales (IDEAM)", "notas": "Filtrar 0–45 °C y mínimo de lecturas por mes.", "pesado": true}
+]

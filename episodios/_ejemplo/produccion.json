@@ -1,0 +1,52 @@
+{
+ "codigo": "_ejemplo",
+ "duracion": 18.9,
+ "T": [
+  0.0,
+  5.98,
+  11.97,
+  15.65
+ ],
+ "caps": [
+  [
+   0.25,
+   2.56,
+   "Entre enero y septiembre, los delitos"
+  ],
+  [
+   2.56,
+   4.48,
+   "informáticos denunciados subieron 40,2 %"
+  ],
+  [
+   4.48,
+   5.75,
+   "frente a 2025."
+  ],
+  [
+   6.23,
+   9.31,
+   "En el mismo periodo, el hurto a personas"
+  ],
+  [
+   9.31,
+   11.73,
+   "en la calle bajó 6,2 %."
+  ],
+  [
+   12.22,
+   15.42,
+   "El robo se está mudando a la pantalla."
+  ]
+ ],
+ "variante_musical": "Do mayor · I-V-vi-IV · 68 BPM · arpegio lento · vidrio",
+ "caracteres_voz": 195,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 18.9,
+  "lufs": -16.0,
+  "pico_dbfs": -5.1
+ }
+}

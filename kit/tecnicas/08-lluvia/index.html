@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Inter"; font-weight: 300; src: local("Inter Light"), local("Inter-Light"); }
+      @font-face { font-family: "Inter"; font-weight: 400; src: local("Inter Regular"), local("Inter-Regular"); }
+      @font-face { font-family: "Inter"; font-weight: 700; src: local("Inter Bold"), local("Inter-Bold"); }
+      :root { --navy: #14284b; --slate: #55657a; --azul: #1f6fe0; --coral: #e0664f; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Inter", sans-serif; color: var(--navy); overflow: hidden; background: #eef1f5; font-variant-numeric: tabular-nums; }
+      .clip { position: absolute; inset: 0; }
+      #mapv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      #t1 { position: absolute; left: 60px; top: 190px; font-size: 76px; font-weight: 700; letter-spacing: -0.015em; opacity: 0; }
+      #t2 { position: absolute; left: 62px; top: 282px; font-size: 38px; font-weight: 300; opacity: 0; }
+      #note { position: absolute; left: 62px; top: 346px; width: 900px; font-size: 30px; line-height: 1.32; color: var(--slate); opacity: 0; }
+      #date { position: absolute; left: 60px; top: 500px; font-size: 56px; font-weight: 700; letter-spacing: -0.01em; opacity: 0; }
+      #dial { position: absolute; left: 470px; top: 486px; opacity: 0; overflow: visible; }
+      #legend { position: absolute; left: 880px; top: 520px; width: 140px; height: 140px; opacity: 0; }
+      #lbar { position: absolute; left: 0; bottom: 0; width: 16px; border-radius: 8px 8px 2px 2px; background: linear-gradient(0deg, #c6d4ea 0%, #5f91e2 45%, #183a8c 100%); }
+      .lt { position: absolute; left: 26px; font-size: 22px; color: var(--slate); transform: translateY(50%); }
+      .lt::before { content: ""; position: absolute; left: -12px; top: 50%; width: 8px; height: 2px; background: #8a96a8; }
+      #lunit { position: absolute; left: -40px; top: -40px; font-size: 22px; font-weight: 700; color: var(--slate); white-space: nowrap; }
+      .yl { position: absolute; top: 1262px; width: 400px; text-align: center; font-size: 36px; font-weight: 700; opacity: 0; }
+      .yl span { display: block; font-size: 26px; font-weight: 400; color: var(--slate); }
+      #chkey { position: absolute; left: 60px; top: 500px; width: 960px; display: flex; flex-wrap: wrap; gap: 10px 26px; font-size: 26px; color: var(--slate); opacity: 0; }
+      #chkey div { display: flex; align-items: center; gap: 10px; }
+      #chkey i { display: inline-block; width: 30px; height: 20px; border-radius: 3px; }
+      .card { position: absolute; left: 600px; top: 1030px; width: 430px; padding: 22px 24px; border-radius: 14px; background: rgba(255,255,255,0.72); opacity: 0; }
+      .card .k { font-size: 28px; color: var(--slate); line-height: 1.3; }
+      .card .n { font-size: 104px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.02; margin: 4px 0; }
+      .card .s { font-size: 30px; font-weight: 700; line-height: 1.25; }
+      .row { display: flex; justify-content: space-between; font-size: 32px; font-weight: 700; margin-top: 10px; }
+      .row b { font-weight: 700; }
+      .tot { margin-top: 16px; padding-top: 12px; border-top: 2px solid #c9d0da; font-size: 30px; color: var(--slate); }
+      .tot b { color: var(--navy); }
+      .key { display: flex; align-items: center; gap: 10px; font-size: 26px; color: var(--slate); margin-top: 12px; }
+      .key i { display: inline-block; width: 20px; height: 20px; border-radius: 50%; border: 2px solid #fff; }
+      #bar { position: absolute; left: 60px; top: 842px; width: 14px; height: 180px; background: var(--azul); }
+      #endname { position: absolute; left: 96px; top: 836px; font-size: 88px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.02; opacity: 0; }
+      #endline { position: absolute; left: 100px; top: 1036px; font-size: 30px; color: var(--slate); opacity: 0; }
+      .cap { position: absolute; left: 60px; width: 870px; top: 1490px; text-align: center; font-size: 38px; font-weight: 700; line-height: 1.25; opacity: 0; }
+      .cap span { background: rgba(255,255,255,0.94); padding: 6px 14px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+      #bar, #bar2 { visibility: hidden; }
+      #endname { left: 220px !important; top: 780px !important; }
+      #endline { left: 253px !important; top: 1050px !important; font-size: 42px !important; color: #14284b !important; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="49" data-width="1080" data-height="1920" data-fps="30">
+      <video id="mapv" class="clip" src="mapa.mp4" muted playsinline data-start="0" data-duration="46" data-track-index="0"></video>
+      <div id="sc-ui" class="clip" data-start="0" data-duration="46" data-track-index="1">
+        <div id="t1">Lluvia de octubre</div>
+        <div id="t2">Colombia, del 1 al 30 de octubre</div>
+        <div id="note"></div>
+        <div id="date">1 de octubre</div>
+        <svg id="dial" width="110" height="110" viewBox="-55 -55 110 110"></svg>
+        <div id="legend"><div id="lunit">mm al día</div><div id="lbar"></div></div>
+        <div class="yl" id="y25" style="left:92px">2025<span>octubre</span></div>
+        <div class="yl" id="y26" style="left:600px">2026<span>octubre</span></div>
+        <div id="chkey"></div>
+        <div class="card" id="cr">
+          <div class="k">Lluvia de octubre frente a 2025, por departamento</div>
+          <div id="rows"></div>
+          <div class="tot" id="tot"></div>
+        </div>
+        <div class="card" id="ct">
+          <div class="k">Puestos más calientes que en octubre de 2025</div>
+          <div class="n" id="nt">0</div>
+          <div class="s" id="st"></div>
+          <div class="key"><i style="background:#e0664f"></i>más caliente&nbsp;&nbsp;<i style="background:#1f6fe0"></i>más fresco</div>
+        </div>
+      </div>
+      <div id="sc-end" class="clip" data-start="45.6" data-duration="3.4" data-track-index="2">
+        <div id="bar"></div>
+        <div id="endname"><img src="logo-navy.png" alt="Data Colombia" style="width:640px;display:block" /></div>
+        <div id="endline">Datos que cuentan.</div>
+      </div>
+      <div id="caps" class="clip" data-start="0" data-duration="49" data-track-index="3"></div>
+    </div>
+
+    <script>
+      const D = {"est": 341, "px_mm": 3.0, "p": {"grow": [3.6, 4.5], "anim": [4.5, 20.5], "flat": [22.0, 23.2], "cross": [23.2, 24.2], "choro": [24.2, 32.6], "chorofade": [32.6, 33.2]}, "bins": [["#e0664f", "más de 30 % menos"], ["#ee9f8d", "15 a 30 % menos"], ["#f6d3ca", "hasta 15 % menos"], ["#a9c3ec", "hasta 15 % más"], ["#1f6fe0", "más de 15 % más"], ["#e6e9ee", "pocos puestos de control"]], "deps": [["Tolima", -42], ["Valle del Cauca", -37], ["Cundinamarca", -30], ["Antioquia", -26], ["Córdoba", 21]], "lluvia": {"pct": 20, "menos": 211}, "temp": {"up": 229, "n": 234, "t": 33.4}, "caps": [[0.3, 4.2, "¿Cómo llovió este octubre, departamento por departamento?"], [4.6, 10.4, "A la izquierda, octubre de 2025. A la derecha, octubre de 2026."], [10.6, 15.6, "En Antioquia, 40 de 50 puestos de control midieron menos lluvia."], [15.8, 22.0, "Cundinamarca, Valle y Tolima también quedaron más secos."], [24.6, 28.6, "Tolima recibió 42 % menos lluvia que hace un año."], [28.8, 32.6, "Córdoba, en cambio, 21 % más. En el país, 20 % menos."], [33.6, 38.8, "Y casi todo el país tuvo más calor: 229 de 234 puestos."], [39.0, 44.7, "En Huila y Tolima subió en todos sus puestos, más de 1 °C."]]};
+      const NS = "http://www.w3.org/2000/svg";
+      const $ = (s) => document.querySelector(s);
+      const mk = (tag, at, p) => { const e = document.createElementNS(NS, tag); Object.entries(at).forEach(([a, b]) => e.setAttribute(a, b)); p.appendChild(e); return e; };
+      const tl = gsap.timeline({ paused: true });
+      const IN = "power2.out", OUT = "power2.in", MOVE = "power2.inOut";
+      const P = D.p;
+      $("#note").textContent = `La altura es la lluvia de cada día (promedio de la última semana) medida por ${D.est} puestos de control automáticos. Donde no hay puestos cerca, el mapa queda plano.`;
+
+      const lb = $("#lbar"); lb.style.height = (D.px_mm * 42) + "px";
+      [10, 20, 30, 40].forEach((v) => { const t = document.createElement("div"); t.className = "lt"; t.style.bottom = (D.px_mm * v) + "px"; t.textContent = v; $("#legend").appendChild(t); });
+
+      // Dial de días con el número del día al centro
+      const dial = $("#dial"), R = 40, C = 2 * Math.PI * R;
+      mk("circle", { r: R, fill: "none", stroke: "#c9d0da", "stroke-width": 3 }, dial);
+      for (let i = 0; i < 30; i++) { const a = i / 30 * Math.PI * 2 - Math.PI / 2, r1 = 44, r2 = i % 5 === 0 ? 54 : 49;
+        mk("line", { x1: Math.cos(a) * r1, y1: Math.sin(a) * r1, x2: Math.cos(a) * r2, y2: Math.sin(a) * r2, stroke: "#8a96a8", "stroke-width": i % 5 === 0 ? 2.5 : 1.5 }, dial); }
+      const arc = mk("circle", { r: R, fill: "none", stroke: "#1f6fe0", "stroke-width": 6, "stroke-linecap": "round", transform: "rotate(-90)", "stroke-dasharray": `${C}`, "stroke-dashoffset": `${C}` }, dial);
+      const dT = mk("text", { x: 0, y: 11, "text-anchor": "middle", "font-size": 30, "font-weight": 700, fill: "#14284b", "font-family": "Inter" }, dial); dT.textContent = "1";
+      const setDay = (d) => { const n = Math.min(30, Math.floor(d) + 1); $("#date").textContent = `${n} de octubre`; dT.textContent = n; arc.setAttribute("stroke-dashoffset", C * (1 - Math.min(1, (d + 1) / 30))); };
+
+      tl.fromTo("#t1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.6, ease: IN }, 0.2);
+      tl.fromTo("#t2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.6, ease: IN }, 0.45);
+      tl.fromTo("#note", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 0.9);
+      tl.fromTo(["#y25", "#y26"], { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5, ease: IN, stagger: 0.15 }, 2.0);
+      tl.fromTo(["#date", "#dial", "#legend"], { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5, ease: IN, stagger: 0.12 }, 3.2);
+      const od = { d: 0 };
+      tl.fromTo(od, { d: 0 }, { d: 29, duration: P.anim[1] - P.anim[0], ease: "none", immediateRender: false, onUpdate: () => setDay(od.d) }, P.anim[0]);
+      tl.call(() => setDay(0), null, 0.01);
+
+      // Paso al mapa único: cambio por departamento
+      tl.to(["#legend", "#dial", "#date", "#y26", "#y25"], { opacity: 0, duration: 0.3, ease: OUT, stagger: 0.05 }, P.flat[0]);
+      const ck = $("#chkey"); ck.innerHTML = D.bins.map(([c, l]) => `<div><i style="background:${c}"></i>${l}</div>`).join("");
+      tl.fromTo("#chkey", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: IN, immediateRender: false }, P.choro[0] + 0.6);
+      $("#rows").innerHTML = D.deps.map(([n, p]) => `<div class="row"><span>${n}</span><b style="color:${p < 0 ? "#c8503a" : "#1f6fe0"}">${p > 0 ? "+" : "−"}${Math.abs(p)} %</b></div>`).join("");
+      $("#tot").innerHTML = `En el país: <b>−${D.lluvia.pct} %</b>`;
+      tl.fromTo("#cr", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: IN, immediateRender: false }, P.choro[0] + 0.9);
+      tl.fromTo("#rows .row", { opacity: 0, x: -10 }, { opacity: 1, x: 0, duration: 0.3, ease: IN, stagger: 0.5, immediateRender: false }, P.choro[0] + 1.3);
+      tl.fromTo("#tot", { opacity: 0 }, { opacity: 1, duration: 0.4, immediateRender: false }, P.choro[0] + 4.4);
+      tl.to(["#cr", "#chkey"], { opacity: 0, duration: 0.3, ease: OUT }, P.chorofade[0]);
+
+      // Temperatura
+      const t0 = D.temp.t;
+      tl.fromTo("#ct", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: IN, immediateRender: false }, t0);
+      const ot = { v: 0 }; tl.fromTo(ot, { v: 0 }, { v: D.temp.up, duration: 2.2, ease: "power1.inOut", immediateRender: false, onUpdate: () => { $("#nt").textContent = Math.round(ot.v); } }, t0);
+      $("#st").innerHTML = `de ${D.temp.n}. En Huila y Tolima,<br />todos subieron más de 1&nbsp;°C`;
+      tl.fromTo("#st", { opacity: 0 }, { opacity: 1, duration: 0.4, immediateRender: false }, t0 + 2.2);
+      tl.fromTo("#ct .key", { opacity: 0 }, { opacity: 1, duration: 0.4, immediateRender: false }, t0 + 2.6);
+
+      const tE = 44.8;
+      tl.to(["#ct", "#note", "#t2", "#t1"], { opacity: 0, duration: 0.35, ease: OUT, stagger: 0.08 }, tE);
+      tl.to("#mapv", { opacity: 0, duration: 0.5, ease: OUT }, tE + 0.3);
+      tl.set("#bar", { scaleY: 0, transformOrigin: "50% 0%" }, 0);
+      tl.to("#bar", { scaleY: 1, duration: 0.6, ease: MOVE }, 46.0);
+      tl.fromTo("#endname", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.6, ease: IN }, 46.4);
+      tl.fromTo("#endline", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 46.9);
+
+      const caps = $("#caps");
+      D.caps.forEach(([a, b, s], i) => { const e = document.createElement("div"); e.className = "cap"; e.id = "c" + i; e.innerHTML = `<span>${s}</span>`; caps.appendChild(e);
+        tl.fromTo(e, { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, a); tl.to(e, { opacity: 0, duration: 0.15, ease: "none" }, b); });
+      tl.to({}, { duration: 0.01 }, 48.99);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

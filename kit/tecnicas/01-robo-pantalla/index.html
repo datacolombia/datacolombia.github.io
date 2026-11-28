@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Inter"; font-weight: 300; src: local("Inter Light"), local("Inter-Light"); }
+      @font-face { font-family: "Inter"; font-weight: 400; src: local("Inter Regular"), local("Inter-Regular"); }
+      @font-face { font-family: "Inter"; font-weight: 700; src: local("Inter Bold"), local("Inter-Bold"); }
+      :root { --navy: #14284b; --slate: #55657a; --azul: #1f6fe0; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Inter", sans-serif; color: var(--navy); overflow: hidden;
+        background: linear-gradient(180deg, #f4f6f9 0%, #eef1f5 55%, #e6eaf0 100%); font-variant-numeric: tabular-nums; }
+      .clip { position: absolute; inset: 0; }
+      #over { position: absolute; left: 60px; top: 200px; font-size: 28px; font-weight: 700; letter-spacing: 0.06em; opacity: 0; }
+      #over b { color: var(--azul); }
+      .t1 { position: absolute; left: 60px; top: 250px; font-size: 72px; font-weight: 700; letter-spacing: -0.01em; opacity: 0; }
+      .t2 { position: absolute; left: 60px; top: 334px; font-size: 72px; font-weight: 300; letter-spacing: -0.01em; opacity: 0; }
+      .sub { position: absolute; left: 62px; top: 440px; width: 820px; font-size: 28px; line-height: 1.3; color: var(--slate); opacity: 0; }
+      .blk { position: absolute; left: 280px; width: 560px; background: var(--navy); }
+      .band { position: absolute; left: 280px; width: 560px; background: var(--azul); }
+      .tick { position: absolute; left: 96px; width: 170px; font-size: 32px; font-weight: 700; display: flex; align-items: center; gap: 14px; opacity: 0; }
+      .tick i { display: block; width: 28px; height: 4px; background: currentColor; }
+      .pill { position: absolute; padding: 6px 16px; border-radius: 10px; background: #fff; color: var(--navy); font-size: 44px; font-weight: 700; opacity: 0; box-shadow: 0 1px 0 rgba(20,40,75,0.08); }
+      .delta { position: absolute; left: 862px; font-size: 40px; font-weight: 700; color: var(--azul); opacity: 0; }
+      #fact { position: absolute; left: 0; top: 0; width: 1080px; height: 1300px; background: var(--azul); color: #fff; }
+      #fover { position: absolute; left: 60px; top: 220px; font-size: 28px; font-weight: 700; letter-spacing: 0.06em; opacity: 0; }
+      #ftext { position: absolute; left: 60px; top: 290px; width: 900px; font-size: 64px; font-weight: 300; line-height: 1.22; opacity: 0; }
+      #ftext b { font-weight: 700; }
+      #endname { position: absolute; left: 220px; top: 780px; opacity: 0; }
+      #endline { position: absolute; left: 253px; top: 1050px; font-size: 42px; color: var(--navy); opacity: 0; }
+      .cap { position: absolute; left: 60px; width: 870px; top: 1440px; text-align: center; font-size: 38px; font-weight: 700; line-height: 1.25; opacity: 0; }
+      .cap span { background: rgba(255,255,255,0.94); padding: 6px 14px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="35" data-width="1080" data-height="1920" data-fps="30">
+      <div id="sc-a" class="clip" data-start="0" data-duration="11" data-track-index="0">
+        <div id="over">ANTES <b>Y AHORA</b></div>
+        <div class="t1" id="a1">Hurto a personas</div><div class="t2" id="a2">en Colombia</div>
+        <div class="sub" id="as">Casos denunciados de enero a septiembre de cada año</div>
+        <div class="band" id="aband"></div><div class="blk" id="ablk"></div>
+        <div class="tick" id="at0">2025 <i></i></div><div class="tick" id="at1" style="color:#1f6fe0">2026 <i></i></div>
+        <div class="pill" id="ap0"></div><div class="pill" id="ap1"></div><div class="delta" id="ad"></div>
+      </div>
+      <div id="sc-b" class="clip" data-start="10.8" data-duration="11" data-track-index="1">
+        <div class="t1" id="b1">Delitos informáticos</div><div class="t2" id="b2">en Colombia</div>
+        <div class="sub" id="bs">Casos denunciados de enero a septiembre de cada año</div>
+        <div class="band" id="bband"></div><div class="blk" id="bblk"></div>
+        <div class="tick" id="bt0">2025 <i></i></div><div class="tick" id="bt1" style="color:#1f6fe0">2026 <i></i></div>
+        <div class="pill" id="bp0"></div><div class="pill" id="bp1"></div><div class="delta" id="bd"></div>
+      </div>
+      <div id="sc-c" class="clip" data-start="21.6" data-duration="9.6" data-track-index="2">
+        <div id="fact"><div id="fover">DATO</div><div id="ftext"></div></div>
+      </div>
+      <div id="sc-end" class="clip" data-start="31" data-duration="4" data-track-index="3">
+        <div id="endname"><img src="logo-navy.png" alt="Data Colombia" style="width:640px;display:block" /></div>
+        <div id="endline">Datos que cuentan.</div>
+      </div>
+      <div id="caps" class="clip" data-start="0" data-duration="35" data-track-index="4"></div>
+    </div>
+    <script>
+      const D = { hurto: [220035, 206353], info: [53619, 75186], transf: [2273, 4914] };
+      const fmt = (v) => Math.round(v).toLocaleString("es-CO");
+      const $ = (s) => document.querySelector(s);
+      const tl = gsap.timeline({ paused: true });
+      const IN = "power2.out", OUT = "power2.in", MOVE = "power2.inOut";
+      const TOP = 640, BOT = 1560, H = BOT - TOP;       // el valor mayor de cada escena ocupa toda la altura
+      const yOf = (v, mx) => BOT - v / mx * H;
+
+      // Escena A: el bloque baja de 2025 a 2026 y la franja azul muestra lo que se redujo
+      const [h0, h1] = D.hurto, ya0 = yOf(h0, h0), ya1 = yOf(h1, h0);
+      tl.set("#ablk", { top: ya0, height: BOT - ya0 }, 0); tl.set("#aband", { top: ya0, height: ya1 - ya0, scaleY: 0, transformOrigin: "50% 0%" }, 0);
+      tl.fromTo("#over", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5, ease: IN }, 0.2);
+      tl.fromTo("#a1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.6, ease: IN }, 0.35);
+      tl.fromTo("#a2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.6, ease: IN }, 0.5);
+      tl.fromTo("#as", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 0.8);
+      tl.fromTo("#ablk", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 1.0, ease: MOVE }, 1.0);
+      tl.set("#at0", { top: ya0 - 22 }, 0); tl.set("#ap0", { left: 300, top: ya0 - 34 }, 0);
+      tl.to(["#at0", "#ap0"], { opacity: 1, duration: 0.4, ease: IN, stagger: 0.1 }, 1.9);
+      const oa = { v: 0 }; tl.fromTo(oa, { v: 0 }, { v: h0, duration: 0.9, ease: IN, immediateRender: false, onUpdate: () => { $("#ap0").textContent = fmt(oa.v); } }, 1.9);
+      tl.to("#ablk", { scaleY: (BOT - ya1) / (BOT - ya0), duration: 1.6, ease: MOVE }, 3.6);
+      tl.to("#aband", { scaleY: 1, duration: 1.6, ease: MOVE }, 3.6);
+      tl.set("#at1", { top: ya1 - 22 + 60 }, 0); tl.set("#ap1", { left: 580, top: ya1 + 30 }, 0);
+      tl.to("#at1", { opacity: 1, duration: 0.4, ease: IN }, 5.0);
+      const ob = { v: h0 }; tl.fromTo("#ap1", { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, 5.0);
+      tl.fromTo(ob, { v: h0 }, { v: h1, duration: 0.8, ease: IN, immediateRender: false, onUpdate: () => { $("#ap1").textContent = fmt(ob.v); } }, 5.0);
+      $("#ad").textContent = "−6,2 %"; tl.set("#ad", { top: ya0 - 8 }, 0);
+      tl.fromTo("#ad", { opacity: 0, x: -10 }, { opacity: 1, x: 0, duration: 0.4, ease: IN, immediateRender: false }, 5.6);
+      tl.to(["#ad", "#ap1", "#at1", "#ap0", "#at0", "#aband", "#ablk", "#as", "#a2", "#a1"], { opacity: 0, duration: 0.3, ease: OUT, stagger: 0.04 }, 10.3);
+
+      // Escena B: el bloque sube de 2025 a 2026 y la franja azul muestra lo que aumentó
+      const [i0, i1] = D.info, yb0 = yOf(i0, i1), yb1 = yOf(i1, i1);
+      tl.set("#bblk", { top: yb0, height: BOT - yb0 }, 10.8); tl.set("#bband", { top: yb1, height: yb0 - yb1, scaleY: 0, transformOrigin: "50% 100%" }, 10.8);
+      tl.fromTo("#b1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.6, ease: IN }, 11.0);
+      tl.fromTo("#b2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.6, ease: IN }, 11.15);
+      tl.fromTo("#bs", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 11.4);
+      tl.fromTo("#bblk", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 1.0, ease: MOVE }, 11.6);
+      tl.set("#bt0", { top: yb0 - 22 }, 10.8); tl.set("#bp0", { left: 300, top: yb0 + 24 }, 10.8);
+      tl.fromTo(["#bt0", "#bp0"], { opacity: 0 }, { opacity: 1, duration: 0.4, ease: IN, stagger: 0.1, immediateRender: false }, 12.5);
+      const oc = { v: 0 }; tl.fromTo(oc, { v: 0 }, { v: i0, duration: 0.9, ease: IN, immediateRender: false, onUpdate: () => { $("#bp0").textContent = fmt(oc.v); } }, 12.5);
+      tl.to("#bband", { scaleY: 1, duration: 1.6, ease: MOVE }, 14.2);
+      tl.set("#bt1", { top: yb1 - 22 }, 10.8); tl.set("#bp1", { left: 300, top: yb1 - 34 }, 10.8);
+      tl.fromTo(["#bt1", "#bp1"], { opacity: 0 }, { opacity: 1, duration: 0.4, ease: IN, stagger: 0.1, immediateRender: false }, 15.6);
+      const od = { v: i0 }; tl.fromTo(od, { v: i0 }, { v: i1, duration: 0.8, ease: IN, immediateRender: false, onUpdate: () => { $("#bp1").textContent = fmt(od.v); } }, 15.6);
+      $("#bd").textContent = "+40,2 %"; tl.set("#bd", { top: (yb0 + yb1) / 2 - 24 }, 10.8);
+      tl.fromTo("#bd", { opacity: 0, x: -10 }, { opacity: 1, x: 0, duration: 0.4, ease: IN, immediateRender: false }, 16.3);
+      tl.to(["#bd", "#bp1", "#bt1", "#bp0", "#bt0", "#bband", "#bblk", "#bs", "#b2", "#b1", "#over"], { opacity: 0, duration: 0.3, ease: OUT, stagger: 0.04 }, 21.1);
+
+      // Escena C: dato destacado sobre panel azul, como el "FACT" de la referencia
+      $("#ftext").innerHTML = `Las transferencias sin consentimiento <b>pasaron de ${fmt(D.transf[0])} a ${fmt(D.transf[1])}</b>: más del doble que de enero a septiembre de 2025.`;
+      tl.fromTo("#fact", { y: -1300 }, { y: 0, duration: 0.7, ease: MOVE }, 21.6);
+      tl.fromTo("#fover", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.4, ease: IN, immediateRender: false }, 22.2);
+      tl.fromTo("#ftext", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.6, ease: IN, immediateRender: false }, 22.4);
+      tl.to(["#ftext", "#fover"], { opacity: 0, duration: 0.3, ease: OUT }, 30.2);
+      tl.to("#fact", { y: -1300, duration: 0.6, ease: MOVE }, 30.4);
+
+      // Cierre
+      tl.fromTo("#endname", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.6, ease: IN }, 31.2);
+      tl.fromTo("#endline", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 31.7);
+
+      const C = [[0.3, 5.4, "Hurtos a personas denunciados de enero a septiembre."], [5.6, 10.2, "En 2026 fueron 206.353: 6,2 % menos que en 2025."],
+        [11.0, 15.8, "En el mismo periodo, los delitos informáticos…"], [16.0, 21.0, "…pasaron de 53.619 a 75.186: 40,2 % más."],
+        [22.4, 30.1, "Una parte de ese aumento: las transferencias sin consentimiento se duplicaron."]];
+      C.forEach(([a, b, s], i) => { const e = document.createElement("div"); e.className = "cap"; e.id = "c" + i; e.innerHTML = `<span>${s.replace(/ %/g, "&nbsp;%")}</span>`; $("#caps").appendChild(e);
+        tl.fromTo(e, { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, a); tl.to(e, { opacity: 0, duration: 0.15, ease: "none" }, b); });
+      tl.to({}, { duration: 0.01 }, 34.99);
+      window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+    </script>
+  </body>
+</html>

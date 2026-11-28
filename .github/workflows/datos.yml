@@ -1,0 +1,33 @@
+name: Consultar datos abiertos
+on:
+  schedule:
+    - cron: "17 9 * * *"   # 04:17 hora de Bogotá
+  push:
+    branches: [main]
+    paths: ["consultas/**"]
+  workflow_dispatch:
+concurrency: { group: datos, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  datos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Consultar
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            F=$(git diff --name-only HEAD~1 HEAD -- consultas | while read f; do [ -f "$f" ] && echo "$f"; done)
+            python pipeline/consultar.py $F
+          else
+            python pipeline/consultar.py
+          fi
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "datacolombia-bot"; git config user.email "actions@users.noreply.github.com"
+          git add datos; git commit -q -m "Datos actualizados" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

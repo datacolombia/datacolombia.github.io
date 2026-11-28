@@ -1,0 +1,2 @@
+{"nombre": "hurto_mensual", "dataset": "4rxi-8m8d",
+ "params": {"$select": "date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos", "$where": "fecha_hecho >= '2023-01-01T00:00:00'", "$group": "mes", "$order": "mes", "$limit": 5000}}

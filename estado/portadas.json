@@ -1,0 +1,122 @@
+[
+ {
+  "id": "01-robo-pantalla",
+  "codigo": "DC-001",
+  "titulo": [
+   "Hurto y delitos",
+   "informáticos"
+  ],
+  "tema": "Hurto a personas y delitos informáticos",
+  "hallazgo_num": "+40,2 %",
+  "hallazgo_txt": "delitos informáticos; el hurto en la calle bajó 6,2 %",
+  "periodo": "Ene.–sep. 2026 frente a 2025",
+  "fecha": "31 oct. 2026",
+  "lectura": "Casos denunciados.<br/>No todo robo se denuncia.",
+  "entidades": "Ministerio de Defensa Nacional"
+ },
+ {
+  "id": "02-sabado",
+  "codigo": "DC-002",
+  "titulo": [
+   "Hurto por día",
+   "de la semana"
+  ],
+  "tema": "Hurto a personas por día de la semana",
+  "hallazgo_num": "2023",
+  "hallazgo_txt": "año en que el sábado superó al viernes como el día con más casos",
+  "periodo": "2010 – sep. 2026",
+  "fecha": "2 nov. 2026",
+  "lectura": "Casos denunciados,<br/>por día del hecho.",
+  "entidades": "Ministerio de Defensa Nacional"
+ },
+ {
+  "id": "03-homicidios",
+  "codigo": "DC-003",
+  "titulo": [
+   "Homicidios por",
+   "departamento"
+  ],
+  "tema": "Homicidios por departamento",
+  "hallazgo_num": "9,4 %",
+  "hallazgo_txt": "de los homicidios del país en 2026; en 2003, 3,5 %",
+  "periodo": "2003–2026, corte a sep. 2026",
+  "fecha": "31 oct. 2026",
+  "lectura": "Porcentaje del total<br/>nacional de cada año.",
+  "entidades": "Ministerio de Defensa Nacional"
+ },
+ {
+  "id": "04-informaticos",
+  "codigo": "DC-004",
+  "titulo": [
+   "Delitos",
+   "informáticos"
+  ],
+  "tema": "Delitos informáticos, serie histórica",
+  "hallazgo_num": "+14 %",
+  "hallazgo_txt": "jul.–sep. 2026 frente a 2025; año récord",
+  "periodo": "2009–2026, corte a sep. 2026",
+  "fecha": "31 oct. 2026",
+  "lectura": "Septiembre de 2026<br/>es preliminar.",
+  "entidades": "Ministerio de Defensa Nacional"
+ },
+ {
+  "id": "05-calle-celular",
+  "codigo": "DC-005",
+  "titulo": [
+   "Delitos informáticos",
+   "por cada 10 hurtos"
+  ],
+  "tema": "Delitos informáticos por cada 10 hurtos",
+  "hallazgo_num": "11,0",
+  "hallazgo_txt": "en Córdoba, por cada 10 hurtos; en el país, 3,5",
+  "periodo": "Jul.–sep. 2026",
+  "fecha": "31 oct. 2026",
+  "lectura": "Casos denunciados,<br/>por departamento.",
+  "entidades": "Ministerio de Defensa Nacional"
+ },
+ {
+  "id": "06-detenidos",
+  "codigo": "DC-006",
+  "titulo": [
+   "Colombianos detenidos",
+   "en el exterior"
+  ],
+  "tema": "Colombianos detenidos en el exterior",
+  "hallazgo_num": "28.733",
+  "hallazgo_txt": "la cifra más alta desde 2018; Chile +18 %, Ecuador −35 %",
+  "periodo": "Sep. 2018 – oct. 2026",
+  "fecha": "1 nov. 2026",
+  "lectura": "País según el<br/>consulado que atiende.",
+  "entidades": "Ministerio de Relaciones Exteriores"
+ },
+ {
+  "id": "07-violencia-sexual",
+  "codigo": "DC-007",
+  "titulo": [
+   "Víctimas de",
+   "delitos sexuales"
+  ],
+  "tema": "Víctimas de delitos sexuales y de homicidio, por sexo",
+  "hallazgo_num": "17.493",
+  "hallazgo_txt": "víctimas, el primer semestre más alto desde 2019",
+  "periodo": "Ene.–jun. 2026",
+  "fecha": "1 nov. 2026",
+  "lectura": "Líneas de ayuda:<br/>155 · 141 · 122.",
+  "entidades": "Ministerio de Defensa Nacional"
+ },
+ {
+  "id": "08-lluvia",
+  "codigo": "DC-008",
+  "titulo": [
+   "Lluvia y temperatura",
+   "en octubre"
+  ],
+  "tema": "Lluvia y temperatura por departamento",
+  "hallazgo_num": "−20 %",
+  "hallazgo_txt": "de lluvia; 229 de 234 puestos de control, más calientes",
+  "periodo": "1–30 oct. 2026 frente a 2025",
+  "fecha": "1 nov. 2026",
+  "lectura": "Puestos de control<br/>automáticos, depurados.",
+  "entidades": "Instituto de Hidrología, Meteorología y Estudios Ambientales (IDEAM)"
+ }
+]

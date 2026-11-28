@@ -1,0 +1,25 @@
+{
+ "codigo": "_ejemplo",
+ "estado": "ejemplo",
+ "publicar_en": "2026-12-01T12:30:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "fuentes": [{"entidad": "Ministerio de Defensa Nacional", "dataset": "4v6r-wu98"}, {"entidad": "Ministerio de Defensa Nacional", "dataset": "4rxi-8m8d"}],
+ "portada": {
+  "titulo": ["Hurto y delitos", "informáticos"],
+  "tema": "Hurto a personas y delitos informáticos",
+  "hallazgo_num": "+40,2 %",
+  "hallazgo_txt": "delitos informáticos; el hurto en la calle bajó 6,2 %",
+  "periodo": "Ene.–sep. 2026 frente a 2025",
+  "fecha": "31 oct. 2026",
+  "lectura": "Casos denunciados.<br/>No todo robo se denuncia.",
+  "entidades": "Ministerio de Defensa Nacional"
+ },
+ "escenas": [
+  {"narracion": "Entre enero y septiembre, los delitos informáticos denunciados subieron 40,2 % frente a 2025.", "min": 4.0},
+  {"narracion": "En el mismo periodo, el hurto a personas en la calle bajó 6,2 %.", "min": 3.5},
+  {"narracion": "El robo se está mudando a la pantalla.", "min": 3.0}
+ ],
+ "cierre": 2.0,
+ "texto_publicacion": "Entre enero y septiembre de 2026, los delitos informáticos denunciados en Colombia aumentaron 40,2 % frente al mismo periodo de 2025, mientras el hurto a personas en la calle bajó 6,2 %. Las cifras corresponden a casos denunciados; no todos los hechos se denuncian y el último mes puede ser preliminar.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 31 oct. 2026.\n#DatosAbiertos #Colombia #DataColombia #Seguridad"
+}

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Inter"; font-weight: 300; src: local("Inter Light"), local("Inter-Light"); }
+      @font-face { font-family: "Inter"; font-weight: 400; src: local("Inter Regular"), local("Inter-Regular"); }
+      @font-face { font-family: "Inter"; font-weight: 700; src: local("Inter Bold"), local("Inter-Bold"); }
+      :root { --navy: #1b2a3a; --slate: #4a5a6e; --tenue: #8a96a3; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Inter", sans-serif; color: var(--navy);
+        background: linear-gradient(180deg, #e6e8eb 0%, #f6f7f8 30%, #f4f5f6 70%, #e3e5e8 100%); font-variant-numeric: tabular-nums; }
+      .clip { position: absolute; inset: 0; }
+      #t1 { position: absolute; left: 60px; top: 250px; font-size: 76px; font-weight: 300; letter-spacing: -0.01em; opacity: 0; }
+      #t2 { position: absolute; left: 60px; top: 340px; font-size: 76px; font-weight: 700; letter-spacing: -0.01em; opacity: 0; }
+      #sub { position: absolute; left: 60px; top: 450px; width: 870px; font-size: 30px; color: var(--slate); line-height: 1.35; opacity: 0; }
+      #race { position: absolute; left: 0; top: 580px; width: 1080px; height: 760px; }
+      .row { position: absolute; left: 0; width: 1080px; height: 70px; }
+      .lab { position: absolute; right: 640px; top: 14px; width: 380px; text-align: right; font-size: 30px; font-weight: 400; white-space: nowrap; }
+      .bar { position: absolute; left: 460px; top: 6px; height: 50px; width: 0; }
+      .val { position: absolute; top: 12px; font-size: 32px; font-weight: 700; white-space: nowrap; }
+      .yr { position: absolute; right: 150px; top: 1205px; font-size: 130px; font-weight: 700; color: var(--slate); letter-spacing: -0.02em; opacity: 0; }
+      #ytag { position: absolute; right: 152px; top: 1360px; font-size: 28px; color: var(--slate); opacity: 0; }
+      #note { position: absolute; left: 470px; width: 460px; font-size: 40px; text-align: right; font-weight: 700; color: var(--navy); line-height: 1.25; opacity: 0; }
+      #note small { display: block; font-size: 26px; font-weight: 400; color: var(--slate); }
+            /* Zoom septiembre */
+      #zt { position: absolute; left: 60px; top: 540px; width: 870px; font-size: 44px; font-weight: 700; line-height: 1.15; opacity: 0; }
+      #zs { position: absolute; left: 60px; top: 668px; font-size: 28px; color: var(--slate); opacity: 0; }
+      #zoom { position: absolute; left: 0; top: 790px; width: 1080px; height: 640px; }
+      .zrow { position: absolute; left: 0; width: 1080px; height: 96px; opacity: 0; }
+      .zlab { position: absolute; right: 640px; top: 22px; width: 380px; text-align: right; font-size: 30px; white-space: nowrap; }
+      .zb25 { position: absolute; left: 460px; top: 10px; height: 30px; width: 0; background: #c9ced5; }
+      .zb26 { position: absolute; left: 460px; top: 46px; height: 36px; width: 0; }
+      .zv { position: absolute; top: 44px; font-size: 28px; font-weight: 700; white-space: nowrap; }
+      #zleg { position: absolute; left: 60px; top: 718px; font-size: 24px; color: var(--slate); opacity: 0; }
+      /* Cierre común de la serie: barra azul + firma */
+      #endbar { position: absolute; left: 60px; top: 842px; width: 14px; height: 180px; background: #1f6fe0; transform-origin: 50% 0%; transform: scaleY(0); }
+      #endname { position: absolute; left: 96px; top: 836px; font-size: 88px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.02; opacity: 0; }
+      #endline { position: absolute; left: 100px; top: 1036px; font-size: 30px; color: var(--slate); opacity: 0; }
+      .cap { position: absolute; left: 60px; width: 870px; top: 1405px; text-align: center; font-size: 40px; font-weight: 700; line-height: 1.25; opacity: 0; color: var(--navy); }
+      .cap span { background: rgba(255,255,255,0.92); padding: 6px 14px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+      #bar, #bar2, #endbar { visibility: hidden; }
+      #endname { left: 220px !important; top: 780px !important; }
+      #endline { left: 253px !important; top: 1050px !important; font-size: 42px !important; color: #14284b !important; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="50" data-width="1080" data-height="1920" data-fps="30">
+      <div id="sc-race" class="clip" data-start="0" data-duration="38" data-track-index="0">
+        <div id="t1">Homicidios</div>
+        <div id="t2">por departamento</div>
+        <div id="sub">Porcentaje de los homicidios del país, por departamento</div>
+        <div id="race"></div>
+        <div id="years"></div>
+        <div id="ytag">enero a septiembre</div>
+        <div id="note"></div>
+      </div>
+      <div id="sc-zoom" class="clip" data-start="37.5" data-duration="10" data-track-index="1">
+        <div id="zt">Septiembre: solo dos de los seis subieron</div>
+        <div id="zs">Homicidios, sept. 2026 (preliminar) frente a sept. 2025</div>
+        <div id="zoom"></div>
+        <div id="zleg">gris: sept. 2025 · color: sept. 2026</div>
+      </div>
+      <div id="sc-end" class="clip" data-start="46.6" data-duration="3.4" data-track-index="2">
+        <div id="endbar"></div>
+        <div id="endname"><img src="logo-navy.png" alt="Data Colombia" style="width:640px;display:block" /></div>
+        <div id="endline">Datos que cuentan.</div>
+      </div>
+      <div id="caps" class="clip" data-start="0" data-duration="50" data-track-index="4">
+        <div class="cap" id="c1"><span>Así se reparten los homicidios de Colombia desde 2003.</span></div>
+        <div class="cap" id="c2"><span>Antioquia y Valle se turnan el primer lugar.</span></div>
+        <div class="cap" id="c3"><span>Atlántico pasó de 3,5 % a 9,4 % del total.</span></div>
+        <div class="cap" id="c4"><span>En 2026 superó a Bogotá por primera vez desde 2003.</span></div>
+        <div class="cap" id="c5"><span>En septiembre solo subieron Atlántico y Norte de Santander.</span></div>
+      </div>
+    </div>
+
+    <script>
+      // Datos inyectados desde la consulta a la API (data/homicidio_depto.json)
+      const DATA = {"nombres": {"5": "Antioquia", "76": "Valle del Cauca", "11": "Bogotá", "54": "Norte de Santander", "25": "Cundinamarca", "66": "Risaralda", "17": "Caldas", "8": "Atlántico", "50": "Meta", "52": "Nariño", "19": "Cauca", "68": "Santander", "23": "Córdoba", "73": "Tolima", "13": "Bolívar", "47": "Magdalena"}, "anios": {"2003": {"total": 22619, "d": {"5": 4197, "76": 3944, "11": 1605, "54": 1330, "25": 887, "66": 809, "17": 804, "8": 789, "50": 679, "52": 511, "19": 393, "68": 637, "23": 247, "73": 582, "13": 596, "47": 650}}, "2004": {"total": 18963, "d": {"5": 2446, "76": 4168, "11": 1570, "54": 862, "25": 571, "66": 879, "17": 753, "8": 716, "50": 600, "52": 467, "19": 423, "68": 549, "23": 224, "73": 419, "13": 424, "47": 478}}, "2005": {"total": 16888, "d": {"5": 2195, "76": 3431, "11": 1657, "54": 761, "25": 394, "66": 875, "17": 663, "8": 583, "50": 486, "52": 709, "19": 512, "68": 482, "23": 170, "73": 349, "13": 416, "47": 379}}, "2006": {"total": 15870, "d": {"5": 2073, "76": 3358, "11": 1346, "54": 750, "25": 412, "66": 771, "17": 570, "8": 546, "50": 606, "52": 737, "19": 498, "68": 499, "23": 227, "73": 325, "13": 454, "47": 355}}, "2007": {"total": 15251, "d": {"5": 1946, "76": 3153, "11": 1336, "54": 690, "25": 460, "66": 694, "17": 440, "8": 496, "50": 436, "52": 734, "19": 560, "68": 492, "23": 287, "73": 393, "13": 369, "47": 359}}, "2008": {"total": 14752, "d": {"5": 2213, "76": 2909, "11": 1330, "54": 560, "25": 367, "66": 738, "17": 429, "8": 442, "50": 431, "52": 683, "19": 567, "68": 458, "23": 442, "73": 318, "13": 317, "47": 311}}, "2009": {"total": 15337, "d": {"5": 2798, "76": 2935, "11": 1317, "54": 522, "25": 365, "66": 576, "17": 386, "8": 493, "50": 403, "52": 631, "19": 568, "68": 491, "23": 507, "73": 395, "13": 349, "47": 315}}, "2010": {"total": 14871, "d": {"5": 2737, "76": 2928, "11": 1321, "54": 479, "25": 349, "66": 484, "17": 371, "8": 545, "50": 368, "52": 605, "19": 560, "68": 357, "23": 558, "73": 341, "13": 346, "47": 304}}, "2011": {"total": 15663, "d": {"5": 2920, "76": 3452, "11": 1632, "54": 570, "25": 426, "66": 391, "17": 326, "8": 520, "50": 380, "52": 578, "19": 576, "68": 322, "23": 550, "73": 337, "13": 323, "47": 343}}, "2012": {"total": 15833, "d": {"5": 3053, "76": 3538, "11": 1262, "54": 623, "25": 381, "66": 379, "17": 315, "8": 540, "50": 392, "52": 653, "19": 630, "68": 308, "23": 355, "73": 383, "13": 374, "47": 371}}, "2013": {"total": 14820, "d": {"5": 2456, "76": 3427, "11": 1268, "54": 509, "25": 515, "66": 354, "17": 299, "8": 505, "50": 312, "52": 575, "19": 517, "68": 345, "23": 352, "73": 345, "13": 412, "47": 330}}, "2014": {"total": 12841, "d": {"5": 1971, "76": 2722, "11": 1334, "54": 404, "25": 427, "66": 321, "17": 271, "8": 509, "50": 309, "52": 475, "19": 515, "68": 303, "23": 320, "73": 344, "13": 396, "47": 215}}, "2015": {"total": 12334, "d": {"5": 1890, "76": 2588, "11": 1340, "54": 367, "25": 452, "66": 311, "17": 218, "8": 561, "50": 304, "52": 441, "19": 585, "68": 270, "23": 267, "73": 325, "13": 401, "47": 190}}, "2016": {"total": 12045, "d": {"5": 1861, "76": 2374, "11": 1263, "54": 510, "25": 448, "66": 286, "17": 214, "8": 541, "50": 294, "52": 440, "19": 528, "68": 276, "23": 330, "73": 321, "13": 378, "47": 201}}, "2017": {"total": 11957, "d": {"5": 1919, "76": 2375, "11": 1134, "54": 512, "25": 430, "66": 274, "17": 186, "8": 554, "50": 278, "52": 533, "19": 561, "68": 238, "23": 257, "73": 315, "13": 399, "47": 198}}, "2018": {"total": 12573, "d": {"5": 2439, "76": 2220, "11": 1064, "54": 521, "25": 394, "66": 218, "17": 202, "8": 547, "50": 272, "52": 631, "19": 674, "68": 239, "23": 363, "73": 271, "13": 384, "47": 213}}, "2019": {"total": 12547, "d": {"5": 2336, "76": 2228, "11": 1052, "54": 510, "25": 377, "66": 225, "17": 162, "8": 509, "50": 218, "52": 571, "19": 771, "68": 297, "23": 402, "73": 265, "13": 377, "47": 259}}, "2020": {"total": 12010, "d": {"5": 2025, "76": 2200, "11": 1024, "54": 553, "25": 339, "66": 202, "17": 151, "8": 519, "50": 276, "52": 564, "19": 794, "68": 280, "23": 300, "73": 226, "13": 417, "47": 291}}, "2021": {"total": 13685, "d": {"5": 2113, "76": 2561, "11": 1126, "54": 590, "25": 435, "66": 224, "17": 173, "8": 698, "50": 319, "52": 569, "19": 812, "68": 322, "23": 347, "73": 376, "13": 413, "47": 373}}, "2022": {"total": 13536, "d": {"5": 1899, "76": 2211, "11": 1017, "54": 480, "25": 392, "66": 224, "17": 141, "8": 677, "50": 285, "52": 533, "19": 873, "68": 394, "23": 411, "73": 361, "13": 632, "47": 502}}, "2023": {"total": 13555, "d": {"5": 1749, "76": 2318, "11": 1084, "54": 537, "25": 442, "66": 250, "17": 134, "8": 727, "50": 273, "52": 446, "19": 843, "68": 412, "23": 304, "73": 376, "13": 691, "47": 516}}, "2024": {"total": 13497, "d": {"5": 1684, "76": 2283, "11": 1214, "54": 520, "25": 410, "66": 267, "17": 144, "8": 930, "50": 249, "52": 358, "19": 827, "68": 493, "23": 253, "73": 298, "13": 699, "47": 559}}, "2025": {"total": 14038, "d": {"5": 1755, "76": 2398, "11": 1186, "54": 793, "25": 481, "66": 396, "17": 141, "8": 856, "50": 339, "52": 299, "19": 848, "68": 491, "23": 182, "73": 326, "13": 724, "47": 588}}, "2026": {"total": 10432, "d": {"5": 1308, "76": 1803, "11": 819, "54": 496, "25": 280, "66": 230, "17": 131, "8": 982, "50": 229, "52": 232, "19": 562, "68": 361, "23": 120, "73": 322, "13": 436, "47": 349}}}, "sep": {"2026": {"total": 966, "d": {"76": 166, "5": 123, "11": 77, "8": 61, "19": 58, "54": 50}}, "2025": {"total": 1213, "d": {"76": 209, "5": 172, "11": 84, "8": 59, "19": 90, "54": 46}}}};
+      // Paleta categórica de la referencia (estimada visualmente): un color fijo por categoría
+      const COLOR = { "76": "#f47b20", "5": "#111111", "11": "#8b6cf0", "8": "#2a9df4", "54": "#79b729", "19": "#f2c12e",
+        "25": "#14a5a0", "47": "#e05a8a", "13": "#6c7a89", "52": "#b5651d", "68": "#5b8def", "66": "#9bc53d",
+        "17": "#c04b4b", "50": "#2e7d6b", "23": "#d4a017", "73": "#7a5195" };
+      const YEARS = Object.keys(DATA.anios).sort();
+      const CODES = Object.keys(DATA.nombres);
+      const share = (y, c) => (DATA.anios[y].d[c] || 0) / DATA.anios[y].total * 100;
+      const fmtP = (v) => v.toLocaleString("es-CO", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + " %";
+      const TOP = 8, ROW = 80, PX = 18; // 1 punto porcentual = 18 px (20 % = 360 px)
+
+      const race = document.getElementById("race");
+      const el = {};
+      CODES.forEach((c) => {
+        const r = document.createElement("div"); r.className = "row"; r.id = "r" + c;
+        r.innerHTML = `<div class="lab">${DATA.nombres[c]}</div><div class="bar" style="background:${COLOR[c]}"></div><div class="val"></div>`;
+        race.appendChild(r);
+        el[c] = { row: r, bar: r.querySelector(".bar"), val: r.querySelector(".val"), p: { v: 0 } };
+      });
+      const yearsBox = document.getElementById("years");
+      YEARS.forEach((y) => { const d = document.createElement("div"); d.className = "yr"; d.id = "y" + y; d.textContent = y; yearsBox.appendChild(d); });
+
+      const rankOf = (y) => CODES.slice().sort((a, b) => share(y, b) - share(y, a));
+      const tl = gsap.timeline({ paused: true });
+      const IN = "power2.out", OUT = "power2.in", MOVE = "power2.inOut";
+
+      const setYear = (y, t, dur) => {
+        const order = rankOf(y);
+        order.forEach((c, i) => {
+          const s = share(y, c), e = el[c], vis = i < TOP;
+          tl.to(e.row, { y: vis ? i * ROW : TOP * ROW, opacity: vis ? 1 : 0, duration: dur, ease: MOVE }, t);
+          tl.to(e.bar, { width: s * PX, duration: dur, ease: MOVE }, t);
+          tl.to(e.p, { v: s, duration: dur, ease: MOVE, onUpdate: () => { e.val.textContent = fmtP(e.p.v); e.val.style.left = (460 + e.p.v * PX + 16) + "px"; } }, t);
+        });
+      };
+
+      // 0-3 s: título y primer año
+      tl.fromTo("#t1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: IN }, 0.1);
+      tl.fromTo("#t2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: IN }, 0.3);
+      tl.fromTo("#sub", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 0.6);
+      CODES.forEach((c) => tl.set(el[c].row, { y: TOP * ROW, opacity: 0 }, 0));
+      setYear(YEARS[0], 0.8, 1.2);
+      tl.fromTo("#y" + YEARS[0], { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.5, ease: IN }, 0.8);
+
+      // 3-35,2 s: un año cada 1,4 s; el contador sube como odómetro (técnica de la referencia)
+      const STEP = 1.4;
+      YEARS.slice(1).forEach((y, k) => {
+        const t = 3 + k * STEP, prev = YEARS[k];
+        setYear(y, t, 0.9);
+        tl.to("#y" + prev, { y: -150, opacity: 0.25, duration: 0.5, ease: MOVE }, t);
+        tl.to("#y" + prev, { opacity: 0, duration: 0.3, ease: OUT }, t + 0.6);
+        tl.fromTo("#y" + y, { y: 90, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: MOVE }, t);
+      });
+      const tEnd = 3 + (YEARS.length - 2) * STEP + 0.9; // llegada a 2026
+      tl.fromTo("#ytag", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: IN }, tEnd - STEP + 0.5);
+
+      // Nota final sobre Atlántico (cifras calculadas de los datos)
+      const note = document.getElementById("note");
+      const y0 = YEARS[0], yN = YEARS[YEARS.length - 1];
+      note.innerHTML = `Atlántico: ${fmtP(share(y0, "8"))} → ${fmtP(share(yN, "8"))}<small>por primera vez por encima de Bogotá</small>`;
+      const atlRank = rankOf(yN).indexOf("8");
+      note.style.top = "1215px"; note.style.left = "60px"; note.style.width = "870px";
+      tl.to(["#years", "#ytag"], { opacity: 0, duration: 0.3, ease: OUT }, tEnd + 0.4);
+      tl.fromTo("#note", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.5, ease: IN }, tEnd + 0.6);
+      tl.to(["#t1", "#t2", "#sub", "#race", "#years", "#ytag", "#note"], { opacity: 0, duration: 0.4, ease: OUT }, 37.3);
+
+      // 37,5-47 s: zoom al último mes disponible
+      const Z = DATA.sep, zc = Object.keys(Z["2026"].d).sort((a, b) => Z["2026"].d[b] - Z["2026"].d[a]);
+      const zmax = Math.max(...zc.map((c) => Math.max(Z["2026"].d[c], Z["2025"].d[c])));
+      const zoom = document.getElementById("zoom");
+      zc.forEach((c, i) => {
+        const a = Z["2025"].d[c], b = Z["2026"].d[c], up = b > a;
+        const r = document.createElement("div"); r.className = "zrow"; r.id = "z" + c; r.style.top = i * 96 + "px";
+        r.innerHTML = `<div class="zlab">${DATA.nombres[c]}</div><div class="zb25" id="za${c}"></div><div class="zb26" id="zb${c}" style="background:${COLOR[c]}"></div>` +
+          `<div class="zv" style="left:${460 + (b / zmax) * 380 + 14}px">${a} → ${b}${up ? " ▲" : ""}</div>`;
+        zoom.appendChild(r);
+        tl.fromTo(r, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: IN }, 38.6 + i * 0.25);
+        tl.fromTo("#za" + c, { width: 0 }, { width: (a / zmax) * 380, duration: 0.7, ease: IN }, 38.6 + i * 0.25);
+        tl.fromTo("#zb" + c, { width: 0 }, { width: (b / zmax) * 380, duration: 0.7, ease: IN }, 38.9 + i * 0.25);
+      });
+      tl.fromTo("#zt", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: IN }, 37.7);
+      tl.fromTo("#zs", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 38.0);
+      tl.fromTo("#zleg", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 40.5);
+      // Cierre: se recoge en orden inverso a la entrada y la barra azul firma (igual que en la réplica de líneas)
+      tl.to(zc.slice().reverse().map((c) => "#z" + c), { opacity: 0, duration: 0.3, ease: OUT, stagger: 0.06 }, 46.0);
+      tl.to(["#zleg", "#zs", "#zt"], { opacity: 0, duration: 0.35, ease: OUT, stagger: 0.08 }, 46.3);
+      tl.fromTo("#endbar", { scaleY: 0 }, { scaleY: 1, duration: 0.6, ease: "power2.inOut" }, 46.8);
+      tl.fromTo("#endname", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.6, ease: IN }, 47.2);
+      tl.fromTo("#endline", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 47.7);
+
+      // Subtítulos
+      [["#c1", 0.4, 5.6], ["#c2", 5.8, 16.8], ["#c3", 17.0, 33.4], ["#c4", 33.6, 37.2], ["#c5", 37.8, 46.5]].forEach(([s, a, b]) => {
+        tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, a);
+        tl.to(s, { opacity: 0, duration: 0.15, ease: "none" }, b);
+      });
+      tl.to({}, { duration: 0.01 }, 49.99);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

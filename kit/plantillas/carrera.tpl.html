@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <!-- Datos que cuentan · Réplica de carrera de barras (técnica del reel de Statista) con datos de la API HOMICIDIO (m8fd-ahd9) -->
+    <!-- Porcentaje del total nacional por departamento, 2003 a 2026 (2026 = ene.–sep.) + zoom septiembre 2026 vs 2025. Consulta 31 oct. 2026 -->
+    <script src="gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Inter"; font-weight: 300; src: local("Inter Light"), local("Inter-Light"); }
+      @font-face { font-family: "Inter"; font-weight: 400; src: local("Inter Regular"), local("Inter-Regular"); }
+      @font-face { font-family: "Inter"; font-weight: 700; src: local("Inter Bold"), local("Inter-Bold"); }
+      :root { --navy: #1b2a3a; --slate: #4a5a6e; --tenue: #8a96a3; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Inter", sans-serif; color: var(--navy);
+        background: linear-gradient(180deg, #e6e8eb 0%, #f6f7f8 30%, #f4f5f6 70%, #e3e5e8 100%); font-variant-numeric: tabular-nums; }
+      .clip { position: absolute; inset: 0; }
+      #t1 { position: absolute; left: 60px; top: 250px; font-size: 76px; font-weight: 300; letter-spacing: -0.01em; opacity: 0; }
+      #t2 { position: absolute; left: 60px; top: 340px; font-size: 76px; font-weight: 700; letter-spacing: -0.01em; opacity: 0; }
+      #sub { position: absolute; left: 60px; top: 450px; width: 870px; font-size: 30px; color: var(--slate); line-height: 1.35; opacity: 0; }
+      #race { position: absolute; left: 0; top: 580px; width: 1080px; height: 760px; }
+      .row { position: absolute; left: 0; width: 1080px; height: 70px; }
+      .lab { position: absolute; right: 640px; top: 14px; width: 380px; text-align: right; font-size: 30px; font-weight: 400; white-space: nowrap; }
+      .bar { position: absolute; left: 460px; top: 6px; height: 50px; width: 0; }
+      .val { position: absolute; top: 12px; font-size: 32px; font-weight: 700; white-space: nowrap; }
+      .yr { position: absolute; right: 150px; top: 1205px; font-size: 130px; font-weight: 700; color: var(--slate); letter-spacing: -0.02em; opacity: 0; }
+      #ytag { position: absolute; right: 152px; top: 1360px; font-size: 28px; color: var(--slate); opacity: 0; }
+      #note { position: absolute; left: 470px; width: 460px; font-size: 40px; text-align: right; font-weight: 700; color: var(--navy); line-height: 1.25; opacity: 0; }
+      #note small { display: block; font-size: 26px; font-weight: 400; color: var(--slate); }
+            /* Zoom septiembre */
+      #zt { position: absolute; left: 60px; top: 540px; width: 870px; font-size: 44px; font-weight: 700; line-height: 1.15; opacity: 0; }
+      #zs { position: absolute; left: 60px; top: 668px; font-size: 28px; color: var(--slate); opacity: 0; }
+      #zoom { position: absolute; left: 0; top: 790px; width: 1080px; height: 640px; }
+      .zrow { position: absolute; left: 0; width: 1080px; height: 96px; opacity: 0; }
+      .zlab { position: absolute; right: 640px; top: 22px; width: 380px; text-align: right; font-size: 30px; white-space: nowrap; }
+      .zb25 { position: absolute; left: 460px; top: 10px; height: 30px; width: 0; background: #c9ced5; }
+      .zb26 { position: absolute; left: 460px; top: 46px; height: 36px; width: 0; }
+      .zv { position: absolute; top: 44px; font-size: 28px; font-weight: 700; white-space: nowrap; }
+      #zleg { position: absolute; left: 60px; top: 718px; font-size: 24px; color: var(--slate); opacity: 0; }
+      /* Cierre común de la serie: barra azul + firma */
+      #endbar { position: absolute; left: 60px; top: 842px; width: 14px; height: 180px; background: #1f6fe0; transform-origin: 50% 0%; transform: scaleY(0); }
+      #endname { position: absolute; left: 96px; top: 836px; font-size: 88px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.02; opacity: 0; }
+      #endline { position: absolute; left: 100px; top: 1036px; font-size: 30px; color: var(--slate); opacity: 0; }
+      .cap { position: absolute; left: 60px; width: 870px; top: 1405px; text-align: center; font-size: 40px; font-weight: 700; line-height: 1.25; opacity: 0; color: var(--navy); }
+      .cap span { background: rgba(255,255,255,0.92); padding: 6px 14px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="50" data-width="1080" data-height="1920" data-fps="30">
+      <div id="sc-race" class="clip" data-start="0" data-duration="38" data-track-index="0">
+        <div id="t1">Atlántico ya pesa más</div>
+        <div id="t2">que Bogotá en homicidios</div>
+        <div id="sub">Porcentaje de los homicidios del país, por departamento</div>
+        <div id="race"></div>
+        <div id="years"></div>
+        <div id="ytag">enero a septiembre</div>
+        <div id="note"></div>
+      </div>
+      <div id="sc-zoom" class="clip" data-start="37.5" data-duration="10" data-track-index="1">
+        <div id="zt">Septiembre: solo dos de los seis subieron</div>
+        <div id="zs">Homicidios, sept. 2026 (preliminar) frente a sept. 2025</div>
+        <div id="zoom"></div>
+        <div id="zleg">gris: sept. 2025 · color: sept. 2026</div>
+      </div>
+      <div id="sc-end" class="clip" data-start="46.6" data-duration="3.4" data-track-index="2">
+        <div id="endbar"></div>
+        <div id="endname">Datos que<br />cuentan</div>
+        <div id="endline">Cada mes, lo que dicen los datos abiertos</div>
+      </div>
+      <div id="caps" class="clip" data-start="0" data-duration="50" data-track-index="4">
+        <div class="cap" id="c1"><span>Así se reparten los homicidios de Colombia desde 2003.</span></div>
+        <div class="cap" id="c2"><span>Antioquia y Valle se turnan el primer lugar.</span></div>
+        <div class="cap" id="c3"><span>Pero mira a Atlántico: pasó de 3,5 % a 9,4 % del total.</span></div>
+        <div class="cap" id="c4"><span>En 2026 superó a Bogotá por primera vez desde 2003.</span></div>
+        <div class="cap" id="c5"><span>En septiembre solo subieron Atlántico y Norte de Santander.</span></div>
+      </div>
+    </div>
+
+    <script>
+      // Datos inyectados desde la consulta a la API (data/homicidio_depto.json)
+      const DATA = __DATA__;
+      // Paleta categórica de la referencia (estimada visualmente): un color fijo por categoría
+      const COLOR = { "76": "#f47b20", "5": "#111111", "11": "#8b6cf0", "8": "#2a9df4", "54": "#79b729", "19": "#f2c12e",
+        "25": "#14a5a0", "47": "#e05a8a", "13": "#6c7a89", "52": "#b5651d", "68": "#5b8def", "66": "#9bc53d",
+        "17": "#c04b4b", "50": "#2e7d6b", "23": "#d4a017", "73": "#7a5195" };
+      const YEARS = Object.keys(DATA.anios).sort();
+      const CODES = Object.keys(DATA.nombres);
+      const share = (y, c) => (DATA.anios[y].d[c] || 0) / DATA.anios[y].total * 100;
+      const fmtP = (v) => v.toLocaleString("es-CO", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + " %";
+      const TOP = 8, ROW = 80, PX = 18; // 1 punto porcentual = 18 px (20 % = 360 px)
+
+      const race = document.getElementById("race");
+      const el = {};
+      CODES.forEach((c) => {
+        const r = document.createElement("div"); r.className = "row"; r.id = "r" + c;
+        r.innerHTML = `<div class="lab">${DATA.nombres[c]}</div><div class="bar" style="background:${COLOR[c]}"></div><div class="val"></div>`;
+        race.appendChild(r);
+        el[c] = { row: r, bar: r.querySelector(".bar"), val: r.querySelector(".val"), p: { v: 0 } };
+      });
+      const yearsBox = document.getElementById("years");
+      YEARS.forEach((y) => { const d = document.createElement("div"); d.className = "yr"; d.id = "y" + y; d.textContent = y; yearsBox.appendChild(d); });
+
+      const rankOf = (y) => CODES.slice().sort((a, b) => share(y, b) - share(y, a));
+      const tl = gsap.timeline({ paused: true });
+      const IN = "power2.out", OUT = "power2.in", MOVE = "power2.inOut";
+
+      const setYear = (y, t, dur) => {
+        const order = rankOf(y);
+        order.forEach((c, i) => {
+          const s = share(y, c), e = el[c], vis = i < TOP;
+          tl.to(e.row, { y: vis ? i * ROW : TOP * ROW, opacity: vis ? 1 : 0, duration: dur, ease: MOVE }, t);
+          tl.to(e.bar, { width: s * PX, duration: dur, ease: MOVE }, t);
+          tl.to(e.p, { v: s, duration: dur, ease: MOVE, onUpdate: () => { e.val.textContent = fmtP(e.p.v); e.val.style.left = (460 + e.p.v * PX + 16) + "px"; } }, t);
+        });
+      };
+
+      // 0-3 s: título y primer año
+      tl.fromTo("#t1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: IN }, 0.1);
+      tl.fromTo("#t2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: IN }, 0.3);
+      tl.fromTo("#sub", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 0.6);
+      CODES.forEach((c) => tl.set(el[c].row, { y: TOP * ROW, opacity: 0 }, 0));
+      setYear(YEARS[0], 0.8, 1.2);
+      tl.fromTo("#y" + YEARS[0], { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.5, ease: IN }, 0.8);
+
+      // 3-35,2 s: un año cada 1,4 s; el contador sube como odómetro (técnica de la referencia)
+      const STEP = 1.4;
+      YEARS.slice(1).forEach((y, k) => {
+        const t = 3 + k * STEP, prev = YEARS[k];
+        setYear(y, t, 0.9);
+        tl.to("#y" + prev, { y: -150, opacity: 0.25, duration: 0.5, ease: MOVE }, t);
+        tl.to("#y" + prev, { opacity: 0, duration: 0.3, ease: OUT }, t + 0.6);
+        tl.fromTo("#y" + y, { y: 90, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: MOVE }, t);
+      });
+      const tEnd = 3 + (YEARS.length - 2) * STEP + 0.9; // llegada a 2026
+      tl.fromTo("#ytag", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: IN }, tEnd - STEP + 0.5);
+
+      // Nota final sobre Atlántico (cifras calculadas de los datos)
+      const note = document.getElementById("note");
+      const y0 = YEARS[0], yN = YEARS[YEARS.length - 1];
+      note.innerHTML = `Atlántico: ${fmtP(share(y0, "8"))} → ${fmtP(share(yN, "8"))}<small>por primera vez por encima de Bogotá</small>`;
+      const atlRank = rankOf(yN).indexOf("8");
+      note.style.top = "1215px"; note.style.left = "60px"; note.style.width = "870px";
+      tl.to(["#years", "#ytag"], { opacity: 0, duration: 0.3, ease: OUT }, tEnd + 0.4);
+      tl.fromTo("#note", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.5, ease: IN }, tEnd + 0.6);
+      tl.to(["#t1", "#t2", "#sub", "#race", "#years", "#ytag", "#note"], { opacity: 0, duration: 0.4, ease: OUT }, 37.3);
+
+      // 37,5-47 s: zoom al último mes disponible
+      const Z = DATA.sep, zc = Object.keys(Z["2026"].d).sort((a, b) => Z["2026"].d[b] - Z["2026"].d[a]);
+      const zmax = Math.max(...zc.map((c) => Math.max(Z["2026"].d[c], Z["2025"].d[c])));
+      const zoom = document.getElementById("zoom");
+      zc.forEach((c, i) => {
+        const a = Z["2025"].d[c], b = Z["2026"].d[c], up = b > a;
+        const r = document.createElement("div"); r.className = "zrow"; r.id = "z" + c; r.style.top = i * 96 + "px";
+        r.innerHTML = `<div class="zlab">${DATA.nombres[c]}</div><div class="zb25" id="za${c}"></div><div class="zb26" id="zb${c}" style="background:${COLOR[c]}"></div>` +
+          `<div class="zv" style="left:${460 + (b / zmax) * 380 + 14}px">${a} → ${b}${up ? " ▲" : ""}</div>`;
+        zoom.appendChild(r);
+        tl.fromTo(r, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: IN }, 38.6 + i * 0.25);
+        tl.fromTo("#za" + c, { width: 0 }, { width: (a / zmax) * 380, duration: 0.7, ease: IN }, 38.6 + i * 0.25);
+        tl.fromTo("#zb" + c, { width: 0 }, { width: (b / zmax) * 380, duration: 0.7, ease: IN }, 38.9 + i * 0.25);
+      });
+      tl.fromTo("#zt", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: IN }, 37.7);
+      tl.fromTo("#zs", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 38.0);
+      tl.fromTo("#zleg", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 40.5);
+      // Cierre: se recoge en orden inverso a la entrada y la barra azul firma (igual que en la réplica de líneas)
+      tl.to(zc.slice().reverse().map((c) => "#z" + c), { opacity: 0, duration: 0.3, ease: OUT, stagger: 0.06 }, 46.0);
+      tl.to(["#zleg", "#zs", "#zt"], { opacity: 0, duration: 0.35, ease: OUT, stagger: 0.08 }, 46.3);
+      tl.fromTo("#endbar", { scaleY: 0 }, { scaleY: 1, duration: 0.6, ease: "power2.inOut" }, 46.8);
+      tl.fromTo("#endname", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.6, ease: IN }, 47.2);
+      tl.fromTo("#endline", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 47.7);
+
+      // Subtítulos
+      [["#c1", 0.4, 5.6], ["#c2", 5.8, 16.8], ["#c3", 17.0, 33.4], ["#c4", 33.6, 37.2], ["#c5", 37.8, 46.5]].forEach(([s, a, b]) => {
+        tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, a);
+        tl.to(s, { opacity: 0, duration: 0.15, ease: "none" }, b);
+      });
+      tl.to({}, { duration: 0.01 }, 49.99);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

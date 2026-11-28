@@ -1,0 +1,47 @@
+{
+ "tema": "Hurto y delitos informáticos",
+ "tarjetas": [
+  {
+   "ov": "Delitos informáticos · ene.–sep.",
+   "big": 40.2,
+   "pre": "+",
+   "suf": " %",
+   "dec": 1,
+   "desc": "frente al mismo periodo de 2025",
+   "fondo": "marfil",
+   "barras": [
+    [
+     "2023",
+     52100
+    ],
+    [
+     "2024",
+     61800
+    ],
+    [
+     "2025",
+     66300
+    ],
+    [
+     "2026",
+     92950
+    ]
+   ]
+  },
+  {
+   "ov": "Hurto a personas · ene.–sep.",
+   "big": 6.2,
+   "pre": "−",
+   "suf": " %",
+   "dec": 1,
+   "desc": "frente al mismo periodo de 2025",
+   "fondo": "navy"
+  },
+  {
+   "ov": "En resumen",
+   "big": null,
+   "frase": "El robo se está mudando [a la pantalla].",
+   "fondo": "marfil"
+  }
+ ]
+}

@@ -1,2 +1,60 @@
 # datacolombia-pipeline
-Flujo automático de Data Colombia: datos abiertos a video con voz y redes
+
+Flujo automático de **Data Colombia · Datos que cuentan**: datos abiertos de datos.gov.co → video vertical de 20–30 s con voz (ElevenLabs) → TikTok, Instagram y Threads (Buffer), de lunes a sábado.
+
+## Cómo funciona
+
+| Paso | Quién | Dónde |
+|---|---|---|
+| 1. Consulta diaria de los conjuntos del catálogo (esquemas, fecha de actualización) y de cada archivo de `consultas/` | GitHub Actions `datos.yml` (04:17, hora de Bogotá; también al subir una consulta nueva) | `datos/` |
+| 2. Elegir el hallazgo del día, verificarlo, escribir guion, narración, composición y texto de publicación | Tarea programada de Claude (lunes a sábado, ~06:40) | `episodios/DC-NNN/` |
+| 3. Voz, subtítulos sincronizados, render, portada, música, mezcla, ensamblaje y controles de calidad | GitHub Actions `producir.yml` (se dispara al subir el guion) | `build/`, vistas previas en `episodios/DC-NNN/preview/` |
+| 4. Publicar el MP4 en GitHub Pages y programarlo en Buffer para la hora `publicar_en` | `producir.yml` (solo si `config/config.json` → `"publicar": true`) | `episodios/DC-NNN/estado.json` |
+| 5. Aviso con vista previa al menos 4 h antes; cancelar si hace falta | Tarea de Claude / `cancelar.yml` | |
+
+**Control «a»:** cada video queda programado y sale solo. Para frenarlo: borrarlo en la app de Buffer, pedírselo a Claude o correr *Actions → Cancelar publicación* con el código.
+
+**Modo prueba:** con `"publicar": false` se produce todo pero no se programa nada.
+
+## Contrato de un episodio (`episodios/DC-NNN/`)
+
+`guion.json`
+```json
+{
+  "codigo": "DC-012",
+  "estado": "listo",                       // "listo" dispara la producción
+  "publicar_en": "2026-12-01T12:30:00-05:00",
+  "sensible": false,                       // true: música más baja, líneas de atención, sin emojis
+  "tecnica": "tarjetas",
+  "fuentes": [{"entidad": "Ministerio de Defensa Nacional", "dataset": "4rxi-8m8d", "consulta": "datos/hurto_mensual.json"}],
+  "portada": {"titulo": ["Línea 1", "Línea 2"], "tema": "...", "hallazgo_num": "+40,2 %", "hallazgo_txt": "...",
+              "periodo": "...", "fecha": "27 nov. 2026", "lectura": "...<br/>...", "entidades": "Nombre oficial"},
+  "escenas": [{"narracion": "Frase que dice la voz.", "min": 3.5}],   // una escena = una tarjeta/plano
+  "cierre": 2.0,
+  "texto_publicacion": "Hallazgo... \nFuente: <Entidad>, datos abiertos en www.datos.gov.co. Consulta: <fecha>.\n#DatosAbiertos #Colombia #DataColombia #Tema"
+}
+```
+
+`cuerpo/index.html`: composición HyperFrames (1080×1920, 30 fps). Debe usar:
+- `const D = __DATA__;` — el flujo inyecta `cuerpo/datos.json` + `T` (segundo de inicio de cada escena y, al final, del cierre), `caps` (`[inicio, fin, texto]` de los subtítulos sincronizados con la voz) y `DUR`.
+- `__DUR__` en los `data-duration` y `tl.to({}, {duration: 0.01}, D.DUR - 0.01)`.
+- La escena `i` ocupa de `D.T[i]` a `D.T[i+1]`; el cierre con logo empieza en `D.T[D.T.length-1]`.
+- Plantilla base de 25 s: `kit/tecnicas25/tarjetas/` (tarjeta con cifra, barras opcionales o frase con `[resaltado]`). Las técnicas largas de `kit/tecnicas/` sirven de referencia y deben adaptarse a `D.T`.
+
+Duración: portada 1,5 s + cuerpo + cierre ≤ 30 s. La voz entra 0,25 s después de cada inicio de escena; si no cabe, se repite a velocidad 1,12 y, si aun así no cabe, la producción falla y hay que acortar la narración (unas 50 palabras en total).
+
+## Controles automáticos (pipeline/qa.py)
+
+Duración ≤ 30 s, 1080×1920, audio presente, sonoridad −20 a −13 LUFS, subtítulos ≤ 42 caracteres, título sin palabras vetadas ni preguntas, texto con «Fuente: … www.datos.gov.co», cifras del texto presentes en la narración o la portada, temas sensibles con líneas de atención y sin emojis.
+
+## Secretos
+
+`ELEVENLABS_API_KEY`, `BUFFER_API_KEY` (Settings → Secrets and variables → Actions). Voz: «Icónica», `G5fUGgDJhRU7jqXTv65B`, Eleven Multilingual v2.
+
+## Prueba local
+
+```
+pip install numpy scipy pyloudnorm num2words
+export HYPERFRAMES_BROWSER_PATH=<ruta a chrome>
+python pipeline/producir.py _ejemplo --sin-voz
+```

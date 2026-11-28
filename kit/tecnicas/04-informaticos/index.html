@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Inter"; font-weight: 400; src: local("Inter Regular"), local("Inter-Regular"); }
+      @font-face { font-family: "Inter"; font-weight: 700; src: local("Inter Bold"), local("Inter-Bold"); }
+      :root { --navy: #1b2a3a; --slate: #4a5a6e; --tenue: #8a96a3; --azul: #1f6fe0; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Inter", sans-serif; color: var(--navy);
+        background: linear-gradient(180deg, #e4e6e9 0%, #f5f6f7 28%, #f3f4f5 72%, #e1e3e6 100%); font-variant-numeric: tabular-nums; }
+      .clip { position: absolute; inset: 0; }
+      #bar { position: absolute; left: 60px; top: 250px; width: 14px; height: 0; background: var(--azul); }
+      #title { position: absolute; left: 96px; top: 244px; width: 834px; font-size: 64px; font-weight: 700; line-height: 1.08; letter-spacing: -0.01em; opacity: 0; }
+      .sub { position: absolute; left: 96px; top: 400px; width: 834px; font-size: 30px; color: var(--slate); line-height: 1.3; opacity: 0; }
+      #mark { position: absolute; right: 150px; top: 1488px; font-size: 26px; font-weight: 700; color: var(--navy); opacity: 0.85; }
+      svg.full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      .plot { position: absolute; left: 0; top: 0; height: 1920px; width: 0; overflow: hidden; }
+      .lab { position: absolute; left: 0; top: 0; font-size: 25px; font-weight: 700; white-space: nowrap; opacity: 0; }
+      .call { position: absolute; background: #fff; border-radius: 8px; padding: 10px 14px; font-size: 22px; line-height: 1.25; color: var(--navy);
+        box-shadow: 0 2px 10px rgba(27,42,58,0.18); opacity: 0; width: 290px; }
+      .call b { display: block; font-size: 22px; }
+      /* Parte 2: mismas reglas tipográficas que las etiquetas de la parte 1 */
+      #big { position: absolute; left: 650px; top: 604px; font-size: 84px; font-weight: 700; letter-spacing: -0.02em; color: var(--navy); opacity: 0; }
+      #bigsub { position: absolute; left: 654px; top: 708px; width: 270px; font-size: 25px; line-height: 1.3; color: var(--slate); opacity: 0; }
+      .zlab { position: absolute; left: 654px; font-size: 25px; font-weight: 700; white-space: nowrap; opacity: 0; }
+      #prelim { position: absolute; font-size: 22px; color: var(--slate); white-space: nowrap; opacity: 0; }
+      /* Cierre: la firma usa la misma barra azul del título */
+      #endbar { position: absolute; left: 60px; top: 842px; width: 14px; height: 0; background: var(--azul); }
+      #endname { position: absolute; left: 96px; top: 836px; font-size: 88px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.02; opacity: 0; }
+      #endline { position: absolute; left: 100px; top: 1036px; font-size: 30px; color: var(--slate); opacity: 0; }
+      .cap { position: absolute; left: 60px; width: 870px; top: 1390px; text-align: center; font-size: 38px; font-weight: 700; line-height: 1.25; opacity: 0; }
+      .cap span { background: rgba(255,255,255,0.94); padding: 6px 14px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+      #bar, #bar2 { visibility: hidden; }
+      #endname { left: 220px !important; top: 780px !important; }
+      #endline { left: 253px !important; top: 1050px !important; font-size: 42px !important; color: #14284b !important; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="50" data-width="1080" data-height="1920" data-fps="30">
+      <div id="sc-head" class="clip" data-start="0" data-duration="50" data-track-index="0">
+        <div id="bar"></div>
+        <div id="title">Delitos informáticos denunciados en Colombia</div>
+        <div class="sub" id="sub1">Delitos informáticos denunciados por año, 2009 a 2026 (2026: enero a septiembre)</div>
+        <div class="sub" id="sub2">Delitos informáticos por mes, julio a septiembre: 2025 frente a 2026</div>
+        <div id="mark">Datos que cuentan</div>
+      </div>
+      <div id="sc-chart" class="clip" data-start="0" data-duration="40.4" data-track-index="1">
+        <div id="p1" class="clip">
+          <svg id="chart" class="full" viewBox="0 0 1080 1920"></svg>
+          <div id="plot" class="plot"><svg id="lines" width="1080" height="1920" viewBox="0 0 1080 1920"></svg></div>
+          <div id="labs"></div>
+          <div id="calls"></div>
+        </div>
+      </div>
+      <div id="sc-zoom" class="clip" data-start="39.8" data-duration="7.4" data-track-index="2">
+        <div id="p2" class="clip">
+          <svg id="zgrid" class="full" viewBox="0 0 1080 1920"></svg>
+          <div id="zplot" class="plot"><svg id="zlines" width="1080" height="1920" viewBox="0 0 1080 1920"></svg></div>
+          <svg id="zdots" class="full" viewBox="0 0 1080 1920"></svg>
+          <div id="big">+0 %</div>
+          <div id="bigsub"></div>
+          <div class="zlab" id="z26"></div>
+          <div class="zlab" id="z25"></div>
+          <div id="prelim">septiembre: dato preliminar</div>
+        </div>
+      </div>
+      <div id="sc-end" class="clip" data-start="46.6" data-duration="3.4" data-track-index="3">
+        <div id="endname"><img src="logo-navy.png" alt="Data Colombia" style="width:640px;display:block" /></div>
+        <div id="endline">Datos que cuentan.</div>
+      </div>
+      <div id="caps" class="clip" data-start="0" data-duration="50" data-track-index="4">
+        <div class="cap" id="c1"><span>En 2009 la ley creó los delitos informáticos. Así han cambiado.</span></div>
+        <div class="cap" id="c2"><span>Hasta 2016 no pasaban de 10.000 denuncias al año.</span></div>
+        <div class="cap" id="c3"><span>Con la cuarentena de 2020 se duplicaron de un año a otro.</span></div>
+        <div class="cap" id="c4"><span>El hurto por medios informáticos siempre fue el más común.</span></div>
+        <div class="cap" id="c5"><span>De enero a septiembre de 2026 ya hay más casos que en cualquier año completo.</span></div>
+        <div class="cap" id="c6"><span>De julio a septiembre hubo 14 % más casos que en 2025.</span></div>
+      </div>
+    </div>
+
+    <script>
+      const DATA = {"fuente": "API DELITOS INFORMÁTICOS (4v6r-wu98), datos.gov.co, consulta 31 oct. 2026", "nota": "2026 = enero a septiembre", "series": {"I": {"2009": 231, "2010": 456, "2011": 901, "2012": 2554, "2013": 3774, "2014": 2868, "2015": 4816, "2016": 5573, "2017": 9647, "2018": 11927, "2019": 11447, "2020": 18244, "2021": 19663, "2022": 26262, "2023": 31095, "2024": 37045, "2025": 38659, "2026": 42981}, "A": {"2009": 183, "2010": 268, "2011": 453, "2012": 417, "2013": 360, "2014": 334, "2015": 1107, "2016": 1240, "2017": 2020, "2018": 2775, "2019": 3180, "2020": 7613, "2021": 8453, "2022": 12482, "2023": 11406, "2024": 16192, "2025": 14020, "2026": 14255}, "F": {"2009": 27, "2010": 56, "2011": 150, "2012": 147, "2013": 215, "2014": 242, "2015": 975, "2016": 1346, "2017": 2055, "2018": 3140, "2019": 3155, "2020": 10629, "2021": 12776, "2022": 11636, "2023": 10155, "2024": 10935, "2025": 8582, "2026": 8705}, "G": {"2009": 4, "2010": 14, "2011": 29, "2012": 15, "2013": 24, "2014": 43, "2015": 129, "2016": 123, "2017": 287, "2018": 842, "2019": 1254, "2020": 5792, "2021": 5528, "2022": 5023, "2023": 4716, "2024": 5604, "2025": 3787, "2026": 2892}, "J": {"2009": 8, "2010": 27, "2011": 3, "2012": 11, "2013": 229, "2014": 168, "2015": 280, "2016": 226, "2017": 743, "2018": 1381, "2019": 1736, "2020": 3711, "2021": 3338, "2022": 3628, "2023": 3494, "2024": 3436, "2025": 2962, "2026": 4914}, "O": {"2009": 18, "2010": 23, "2011": 28, "2012": 36, "2013": 27, "2014": 21, "2015": 97, "2016": 143, "2017": 305, "2018": 1214, "2019": 1320, "2020": 3370, "2021": 2466, "2022": 2962, "2023": 2383, "2024": 1633, "2025": 1318, "2026": 1439}}, "trimestre": {"2025": 20562, "2026": 23471}, "quincena_sep": {"2025": 3218, "2026": 3342}, "mensual": {"meses": ["Jul", "Ago", "Sep"], "2025": [7549, 6450, 6563], "2026": [8960, 8586, 5925], "preliminar": "Sep 2026"}};
+      const NS = "http://www.w3.org/2000/svg";
+      const mk = (tag, at, parent) => { const e = document.createElementNS(NS, tag); Object.entries(at).forEach(([a, b]) => e.setAttribute(a, b)); parent.appendChild(e); return e; };
+      const txt = (parent, x, y, s, anchor) => { const t = mk("text", { x, y, "text-anchor": anchor || "middle", "font-size": 24, fill: "#4a5a6e", "font-family": "Inter" }, parent); t.textContent = s; return t; };
+      const fmt = (n) => Math.round(n).toLocaleString("es-CO");
+      const curve = (pts) => { let d = `M${pts[0][0]},${pts[0][1]}`; for (let i = 0; i < pts.length - 1; i++) { const p0 = pts[Math.max(0, i - 1)], p1 = pts[i], p2 = pts[i + 1], p3 = pts[Math.min(pts.length - 1, i + 2)];
+        d += ` C${p1[0] + (p2[0] - p0[0]) / 6},${p1[1] + (p2[1] - p0[1]) / 6} ${p2[0] - (p3[0] - p1[0]) / 6},${p2[1] - (p3[1] - p1[1]) / 6} ${p2[0]},${p2[1]}`; } return d; };
+
+      // ---------- Parte 1: carrera anual ----------
+      const SER = [
+        { k: "T", name: "Total", color: "#111111", w: 6 },
+        { k: "I", name: "Hurto informático", color: "#c0392b", w: 5 },
+        { k: "A", name: "Acceso abusivo", color: "#1f6fe0", w: 5 },
+        { k: "F", name: "Datos personales", color: "#159a86", w: 5 },
+        { k: "J", name: "Transferencias", color: "#e07b1f", w: 5 },
+        { k: "G", name: "Suplantación web", color: "#8e5cc4", w: 5 },
+        { k: "O", name: "Otros", color: "#8a96a3", w: 4 }
+      ];
+      const YEARS = Object.keys(DATA.series.I).map(Number).sort((a, b) => a - b);
+      const val = (k, y) => k === "T" ? Object.keys(DATA.series).reduce((s, c) => s + DATA.series[c][y], 0) : DATA.series[k][y];
+      const Y0 = YEARS[0], Y1 = YEARS[YEARS.length - 1];
+      const X0 = 150, X1 = 570, TOP = 600, BOT = 1260, YMAX = 80000;
+      const X = (y) => X0 + (y - Y0) / (Y1 - Y0) * (X1 - X0);
+      const Y = (v) => BOT - v / YMAX * (BOT - TOP);
+      const chart = document.getElementById("chart");
+      for (let v = 0; v <= YMAX; v += 20000) { mk("line", { x1: X0, x2: 930, y1: Y(v), y2: Y(v), stroke: "#d9dde2", "stroke-width": 2 }, chart); txt(chart, X0 - 14, Y(v) + 8, fmt(v), "end"); }
+      [2009, 2013, 2017, 2021, 2026].forEach((y) => { mk("line", { x1: X(y), x2: X(y), y1: TOP, y2: BOT, stroke: "#e3e6ea", "stroke-width": 2 }, chart); txt(chart, X(y), BOT + 40, y === 2026 ? "'26" : y); });
+      const lines = document.getElementById("lines");
+      SER.slice().reverse().forEach((s) => mk("path", { d: curve(YEARS.map((y) => [X(y), Y(val(s.k, y))])), fill: "none", stroke: s.color, "stroke-width": s.w, "stroke-linecap": "round", "stroke-linejoin": "round" }, lines));
+      const labs = document.getElementById("labs");
+      const L = SER.map((s) => { const d = document.createElement("div"); d.className = "lab"; d.style.color = s.color; labs.appendChild(d); return { s, d }; });
+      const at = (k, p) => { const a = Math.floor(p), b = Math.min(Y1, a + 1), f = p - a; return val(k, a) * (1 - f) + val(k, b) * f; };
+      const place = (p) => {
+        const items = L.map((o) => ({ o, v: at(o.s.k, p), y: Y(at(o.s.k, p)) - 16 })).sort((a, b) => a.y - b.y);
+        for (let i = 1; i < items.length; i++) if (items[i].y - items[i - 1].y < 32) items[i].y = items[i - 1].y + 32;
+        const n = items.length; if (items[n - 1].y > BOT - 20) { items[n - 1].y = BOT - 20; for (let i = n - 2; i >= 0; i--) items[i].y = Math.min(items[i].y, items[i + 1].y - 32); }
+        items.forEach(({ o, v, y }) => { o.d.style.transform = `translate(${X(p) + 16}px, ${y}px)`; o.d.textContent = `${o.s.name}: ${fmt(v)}`; });
+      };
+      const prog = { p: Y0 };
+      const total = (y) => val("T", y);
+      const HITOS = [
+        { y: 2009, t: "Ley 1273 de 2009", d: "Nacen los delitos informáticos en el Código Penal", ax: 170, ay: 860 },
+        { y: 2020, t: "2020 · Cuarentena", d: `De ${fmt(total(2019))} a ${fmt(total(2020))} denuncias en un año`, ax: 170, ay: 640 },
+        { y: Y1, t: "2026 · Récord en 9 meses", d: `${fmt(total(Y1))}, más que cualquier año completo`, ax: 170, ay: 640 }
+      ];
+      const calls = document.getElementById("calls");
+      HITOS.forEach((h, i) => { const c = document.createElement("div"); c.className = "call"; c.id = "h" + i; c.innerHTML = `<b>${h.t}</b>${h.d}`; c.style.left = h.ax + "px"; c.style.top = h.ay + "px"; calls.appendChild(c); });
+
+      // ---------- Parte 2: acercamiento al último trimestre, mismo lenguaje gráfico ----------
+      const M = DATA.mensual, MESES = M.meses;
+      const ZX0 = 150, ZX1 = 600, ZMAX = 10000;
+      const ZX = (i) => ZX0 + i / (MESES.length - 1) * (ZX1 - ZX0);
+      const ZY = (v) => BOT - v / ZMAX * (BOT - TOP);
+      const zgrid = document.getElementById("zgrid");
+      for (let v = 0; v <= ZMAX; v += 2500) { mk("line", { x1: ZX0, x2: 930, y1: ZY(v), y2: ZY(v), stroke: "#d9dde2", "stroke-width": 2 }, zgrid); txt(zgrid, ZX0 - 14, ZY(v) + 8, fmt(v), "end"); }
+      MESES.forEach((m, i) => { mk("line", { x1: ZX(i), x2: ZX(i), y1: TOP, y2: BOT, stroke: "#e3e6ea", "stroke-width": 2 }, zgrid); txt(zgrid, ZX(i), BOT + 40, m); });
+      const zlines = document.getElementById("zlines"), zdots = document.getElementById("zdots");
+      const ZS = [{ y: "2025", color: "#8a96a3", w: 5 }, { y: "2026", color: "#111111", w: 6 }];
+      // Cada tramo por separado: el último tramo de 2026 va punteado porque septiembre es preliminar
+      const seg = (pts, i) => { const p0 = pts[Math.max(0, i - 1)], p1 = pts[i], p2 = pts[i + 1], p3 = pts[Math.min(pts.length - 1, i + 2)];
+        return `M${p1[0]},${p1[1]} C${p1[0] + (p2[0] - p0[0]) / 6},${p1[1] + (p2[1] - p0[1]) / 6} ${p2[0] - (p3[0] - p1[0]) / 6},${p2[1] - (p3[1] - p1[1]) / 6} ${p2[0]},${p2[1]}`; };
+      ZS.forEach((s) => { const pts = M[s.y].map((v, i) => [ZX(i), ZY(v)]);
+        for (let i = 0; i < pts.length - 1; i++) { const dashed = s.y === "2026" && i === pts.length - 2;
+          mk("path", { d: seg(pts, i), fill: "none", stroke: s.color, "stroke-width": s.w, "stroke-linecap": "round", "stroke-dasharray": dashed ? "14 12" : "none" }, zlines); } });
+      const dots = [];
+      ZS.forEach((s) => M[s.y].forEach((v, i) => {
+        const pre = s.y === "2026" && i === MESES.length - 1;
+        dots.push(mk("circle", { cx: ZX(i), cy: ZY(v), r: 9, fill: pre ? "#f3f4f5" : s.color, stroke: s.color, "stroke-width": pre ? 4 : 0, opacity: 0 }, zdots));
+      }));
+      const q25 = M["2025"].reduce((a, b) => a + b, 0), q26 = M["2026"].reduce((a, b) => a + b, 0);
+      const pct = Math.round((q26 - q25) / q25 * 100);
+      document.getElementById("bigsub").textContent = "en el trimestre, frente al mismo periodo de 2025";
+      const z26 = document.getElementById("z26"), z25 = document.getElementById("z25");
+      z26.textContent = `2026: ${fmt(q26)}`; z26.style.color = "#111111"; z26.style.top = "830px";
+      z25.textContent = `2025: ${fmt(q25)}`; z25.style.color = "#8a96a3"; z25.style.top = "866px";
+      const pre = document.getElementById("prelim");
+      pre.style.left = (ZX(MESES.length - 1) - 330) + "px"; pre.style.top = (ZY(M["2026"].at(-1)) + 14) + "px";
+
+      // ---------- Línea de tiempo ----------
+      const tl = gsap.timeline({ paused: true });
+      const IN = "power2.out", OUT = "power2.in", MOVE = "power2.inOut";
+      tl.fromTo("#bar", { height: 0 }, { height: 130, duration: 0.5, ease: IN }, 0.1);
+      tl.fromTo("#title", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.6, ease: IN }, 0.2);
+      tl.fromTo("#sub1", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 0.6);
+      tl.fromTo(".lab", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: IN }, 2.6);
+      tl.call(() => place(Y0), null, 0);
+
+      // Parte 1: 3-37 s, 2 s por año
+      const T0 = 3, PER = 2, TEND = T0 + (Y1 - Y0) * PER;
+      tl.fromTo(prog, { p: Y0 }, { p: Y1, duration: TEND - T0, ease: "none", immediateRender: true, onUpdate: () => place(prog.p) }, T0);
+      tl.fromTo("#plot", { width: X(Y0) + 4 }, { width: X(Y1) + 4, duration: TEND - T0, ease: "none" }, T0);
+      HITOS.forEach((h, i) => { const t = T0 + (h.y - Y0) * PER; tl.fromTo("#h" + i, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4, ease: IN }, Math.max(1.4, t)); });
+      tl.to("#h0", { opacity: 0, duration: 0.4, ease: OUT }, T0 + 9);
+      tl.to("#h1", { opacity: 0, duration: 0.3, ease: OUT }, TEND - 0.5);
+
+      // Transición 39,2-40,4 s: el gráfico anual se retira hacia la izquierda y cambia el subtítulo
+      tl.to("#h2", { opacity: 0, duration: 0.3, ease: OUT }, 39.0);
+      tl.to("#p1", { opacity: 0, x: -60, duration: 0.6, ease: OUT }, 39.3);
+      tl.to("#sub1", { opacity: 0, duration: 0.4, ease: OUT }, 39.3);
+      tl.fromTo("#sub2", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: IN }, 39.8);
+
+      // Parte 2: 40-46,6 s
+      tl.fromTo("#zgrid", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.6, ease: IN }, 39.9);
+      tl.fromTo("#zplot", { width: ZX0 + 4 }, { width: ZX1 + 8, duration: 2.0, ease: MOVE }, 40.6);
+      dots.forEach((d, i) => { const m = i % MESES.length; tl.fromTo(d, { opacity: 0, scale: 0, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 40.6 + m * 1.0 + 0.05); });
+      const bigObj = { v: 0 }, bigEl = document.getElementById("big");
+      tl.fromTo(bigObj, { v: 0 }, { v: pct, duration: 1.0, ease: "expo.out", immediateRender: false, onUpdate: () => { bigEl.textContent = `+${Math.round(bigObj.v)} %`; } }, 42.8);
+      tl.fromTo("#big", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: IN }, 42.8);
+      tl.fromTo("#bigsub", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: IN }, 43.2);
+      tl.fromTo("#z26", { opacity: 0, x: -10 }, { opacity: 1, x: 0, duration: 0.4, ease: IN }, 43.7);
+      tl.fromTo("#z25", { opacity: 0, x: -10 }, { opacity: 1, x: 0, duration: 0.4, ease: IN }, 43.9);
+      tl.fromTo("#prelim", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: IN }, 44.4);
+
+      // Cierre 46,4-50 s: se recoge todo en orden inverso y la barra azul firma
+      tl.to(["#prelim", "#z25", "#z26", "#bigsub", "#big"], { opacity: 0, duration: 0.3, ease: OUT, stagger: 0.06 }, 46.0);
+      tl.to(["#zdots", "#zplot", "#zgrid"], { opacity: 0, duration: 0.4, ease: OUT, stagger: 0.08 }, 46.2);
+      tl.to(["#sub2", "#title", "#mark"], { opacity: 0, duration: 0.4, ease: OUT, stagger: 0.08 }, 46.4);
+      tl.to("#bar", { y: 592, scaleY: 180 / 130, transformOrigin: "50% 0%", duration: 0.8, ease: MOVE }, 46.6);
+      tl.fromTo("#endname", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.6, ease: IN }, 47.2);
+      tl.fromTo("#endline", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: IN }, 47.7);
+
+      // Subtítulos
+      [["#c1", 0.4, 6.8], ["#c2", 7.0, 24.6], ["#c3", 24.8, 31.6], ["#c4", 31.8, 37.0], ["#c5", 37.2, 39.4], ["#c6", 40.6, 45.9]].forEach(([s, a, b]) => {
+        tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, a);
+        tl.to(s, { opacity: 0, duration: 0.15, ease: "none" }, b);
+      });
+      tl.to({}, { duration: 0.01 }, 49.99);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

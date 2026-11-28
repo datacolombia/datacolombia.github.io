@@ -1,0 +1,21 @@
+name: Cancelar publicación
+on:
+  workflow_dispatch:
+    inputs:
+      codigo:
+        description: "Código del episodio (DC-NNN)"
+        required: true
+permissions: { contents: write }
+jobs:
+  cancelar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - env: { BUFFER_API_KEY: "${{ secrets.BUFFER_API_KEY }}" }
+        run: python pipeline/buffer.py cancelar "${{ github.event.inputs.codigo }}"
+      - run: |
+          git config user.name "datacolombia-bot"; git config user.email "actions@users.noreply.github.com"
+          git add episodios; git commit -q -m "Cancelado ${{ github.event.inputs.codigo }}" || exit 0
+          git pull -q --rebase origin main && git push -q origin HEAD:main
