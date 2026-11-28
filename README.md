@@ -79,3 +79,10 @@ python pipeline/producir.py _ejemplo --sin-voz
 - **Carrusel** (`carruseles/CR-NNN/carrusel.json`, ejemplo en `carruseles/_ejemplo/`): `python pipeline/carrusel.py CR-NNN`; el flujo `carrusel.yml` lo captura en 1080×1350, lo sube a Pages y lo programa en Instagram si `publicar` es true.
 - **Texto por red**: `buffer.py` agrega el llamado a la acción de `config.buffer.cta` antes de «Fuente:» y usa la versión corta en Threads.
 - **Temas sensibles**: quedan como borrador en Buffer hasta que el usuario diga «aprueba DC-NNN» (`buffer-aprobar.yml`).
+
+## Narrativa, fuente en pantalla y expediente (desde el 28 nov. 2026)
+
+- Método DQC: pregunta → evidencia → descubrimiento → significado. Preguntas informativas permitidas (también en el título, empezando por «¿»); exclamaciones no.
+- Línea «Fuente: entidad · periodo» automática bajo el encabezado del video (`D.fuente`, desde `fuentes` y `portada.periodo`).
+- Expediente de datos: bloque `expediente` en el guion o carrusel; `pipeline/expediente.py CÓDIGO` genera la página que se publica en `expedientes/` de GitHub Pages, con índice.
+- Estadísticas: `pipeline/estadisticas.py` agrega tiempo medio, guardados, compartidos, vistas frente a la mediana del canal y un cruce por formato.

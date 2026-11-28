@@ -81,7 +81,9 @@
  "qa": {
   "ok": true,
   "errores": [],
-  "avisos": [],
+  "avisos": [
+   "falta el bloque «expediente» con la pregunta, el método y las limitaciones"
+  ],
   "duracion": 22.33,
   "lufs": -16.0,
   "pico_dbfs": -4.2

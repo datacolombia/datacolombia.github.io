@@ -21,6 +21,7 @@
       #mark { position: absolute; left: 0; top: 6px; width: 10px; height: 40px; background: var(--azul); }
       #brand { position: absolute; left: 24px; top: 4px; font-size: 26px; font-weight: 700; line-height: 1.05; }
       #tema { position: absolute; left: 24px; top: 38px; font-size: 22px; font-weight: 400; opacity: 0.75; }
+      #fuente { position: absolute; left: 24px; top: 68px; font-size: 19px; font-weight: 400; opacity: 0.6; white-space: nowrap; }
       .card { position: absolute; inset: 0; opacity: 0; }
       .ov { position: absolute; left: 60px; top: 330px; width: 870px; font-size: 30px; font-weight: 400; }
       .rule { position: absolute; left: 60px; top: 384px; width: 84px; height: 4px; background: var(--azul); }
@@ -56,7 +57,7 @@
     <div id="root" data-composition-id="main" data-start="0" data-duration="__DUR__" data-width="1080" data-height="1920" data-fps="30">
       <div id="sc" class="clip" data-start="0" data-duration="__DUR__" data-track-index="0">
         <div id="bg"></div><div id="bgc"></div>
-        <div id="head"><div id="mark"></div><div id="brand">Datos que cuentan</div><div id="tema"></div></div>
+        <div id="head"><div id="mark"></div><div id="brand">Datos que cuentan</div><div id="tema"></div><div id="fuente"></div></div>
         <div id="cards"></div>
         <div id="gl-wrap"></div><div id="gl-labels"></div>
         <div id="endlogo"><img src="logo-navy.png" alt="Data Colombia" style="width:640px;display:block" /></div>
@@ -75,6 +76,8 @@
       const IN = "power2.out", OUT = "power2.in", MOVE = "power2.inOut";
       const NAVY = "#14284b", MARF = "#f4f6f9", AZUL = "#1f6fe0";
       $("#tema").textContent = D.tema || "";
+      // Fuente y periodo siempre visibles (credibilidad): «Fuente: entidad · periodo»
+      if (D.fuente) { const f = $("#fuente"); f.textContent = D.fuente; let fs = 19; while (f.scrollWidth > 840 && fs > 14) { fs -= 1; f.style.fontSize = fs + "px"; } }
       tl.fromTo("#head", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: IN }, 0.05);
       const cont = $("#cards");
       function reloj(k, c, t0, t1, oscuro) {

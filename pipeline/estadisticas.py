@@ -55,11 +55,21 @@ def analizar():
         filas.append({"canal": p["channelService"], "hora": t.strftime("%H:%M"), "franja": franja(t.hour), "dia": DIAS[t.weekday()],
                       "edad_h": round((ahora - t).total_seconds() / 3600), "vistas": p["m"].get("views") or p["m"].get("impressions") or p["m"].get("reach"),
                       "interaccion": sum(p["m"].get(k, 0) or 0 for k in ("likes", "comments", "shares", "saves", "reposts", "quotes", "reactions")),
+                      "tiempo_medio": p["m"].get("averageTimeWatched"), "guardados": p["m"].get("saves"), "compartidos": (p["m"].get("shares") or 0) + (p["m"].get("reposts") or 0),
                       "fecha": t.strftime("%Y-%m-%d"), "texto": (p.get("text") or "")[:60]})
+    # Rendimiento relativo: vistas frente a la mediana del propio canal (≥ 2 = publicación destacada)
+    for canal in {f["canal"] for f in filas}:
+        vs = [f["vistas"] for f in filas if f["canal"] == canal and f["vistas"] is not None and f["edad_h"] >= 48]
+        med = st.median(vs) if vs else None
+        for f in filas:
+            if f["canal"] == canal:
+                f["x_mediana"] = round(f["vistas"] / med, 2) if med and f["vistas"] is not None else None
     L = [f"# Estadísticas de publicación · {D['descargado']}", "", f"{len(filas)} publicaciones enviadas con Buffer.", "",
-         "| Canal | Fecha | Hora | Franja | Día | Edad (h) | Vistas | Interacciones |", "|---|---|---|---|---|---|---|---|"]
+         "| Canal | Fecha | Hora | Franja | Día | Edad (h) | Vistas | × mediana del canal | Tiempo medio (s) | Guardados | Compartidos | Interacciones |",
+         "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for f in sorted(filas, key=lambda x: (x["canal"], x["fecha"])):
-        L.append(f"| {f['canal']} | {f['fecha']} | {f['hora']} | {f['franja']} | {f['dia']} | {f['edad_h']} | {f['vistas'] if f['vistas'] is not None else '—'} | {f['interaccion']} |")
+        g_ = lambda k: "—" if f.get(k) is None else (f"{f[k]:.1f}" if isinstance(f[k], float) else f[k])
+        L.append(f"| {f['canal']} | {f['fecha']} | {f['hora']} | {f['franja']} | {f['dia']} | {f['edad_h']} | {g_('vistas')} | {g_('x_mediana')} | {g_('tiempo_medio')} | {g_('guardados')} | {g_('compartidos')} | {f['interaccion']} |")
     L += ["", "## Por canal y franja (publicaciones con 48 h o más)", ""]
     rec = {}
     for canal in sorted({f["canal"] for f in filas}):
@@ -77,6 +87,20 @@ def analizar():
         else:
             L.append(f"- Sin datos suficientes: hacen falta al menos {MIN_POR_FRANJA} publicaciones de 48 h en dos franjas o más. Mientras tanto, se rotan las franjas.")
         L.append("")
+    # Por formato (huella del historial): vistas relativas a la mediana del canal
+    try:
+        H = {v["codigo"]: v for v in json.load(open(os.path.join(RAIZ, "estado", "historial.json")))["videos"]}
+        por_fmt = {}
+        for p, f in zip([p for p in D["publicaciones"] if p.get("sentAt")], filas):
+            h = (H.get(p.get("codigo") or "") or {}).get("huella") or {}
+            if h.get("formato") and f.get("x_mediana") is not None:
+                por_fmt.setdefault((f["canal"], h["formato"]), []).append(f["x_mediana"])
+        if por_fmt:
+            L += ["## Por formato (vistas frente a la mediana del canal)", ""]
+            L += [f"- {c} · formato {fm}: {len(v)} publicaciones, mediana ×{st.median(v):.2f}" for (c, fm), v in sorted(por_fmt.items())]
+            L.append("")
+    except Exception as e:  # noqa: BLE001
+        L.append(f"(sin cruce por formato: {e})")
     open(os.path.join(RAIZ, "estado", "estadisticas.md"), "w").write("\n".join(L) + "\n")
     print("\n".join(L))
     return rec

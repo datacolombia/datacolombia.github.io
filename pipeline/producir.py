@@ -132,6 +132,9 @@ def main():
         if not os.path.exists(os.path.join(cuerpo, f)):
             shutil.copy(os.path.join(RAIZ, "kit", "tecnicas25", "tarjetas", f), cuerpo)
     D = json.load(open(os.path.join(cuerpo, "datos.json"))) if os.path.exists(os.path.join(cuerpo, "datos.json")) else {}
+    ents = list(dict.fromkeys(f.get("entidad", "") for f in g.get("fuentes", []) if f.get("entidad")))
+    per = g["portada"].get("periodo", "")
+    D.setdefault("fuente", ("Fuente: " + "; ".join(ents) + (f" · {per}" if per else "")) if ents else "")
     D.update({"T": T, "caps": caps, "DUR": dur, "transicion": g.get("transicion", D.get("transicion", "fundido"))})
     html = open(os.path.join(cuerpo, "index.html")).read()
     if "__DATA__" not in html or "__DUR__" not in html:

@@ -37,8 +37,10 @@ def revisar(video, guion, caps, cfg, sin_voz=False):
     for w in cfg["palabras_vetadas_titulo"]:
         if w in titulo:
             err.append(f"palabra vetada en el título: «{w}»")
-    if "?" in titulo or "!" in titulo:
-        err.append("el título no lleva preguntas ni exclamaciones")
+    if "!" in titulo:
+        err.append("el título no lleva exclamaciones")
+    if "?" in titulo and not titulo.strip().startswith("¿"):
+        err.append("una pregunta en el título debe ser informativa y completa («¿Dónde…?»)")
     for c in caps:
         if len(c[2]) > cfg["video"]["subtitulo_max_caracteres"] + 2:
             err.append(f"subtítulo largo: {c[2]}")
@@ -98,6 +100,10 @@ def revisar_texto(guion):
         err.append("tema sensible sin líneas de atención en el texto")
     if guion.get("sensible") and re.search(r"[\U0001F300-\U0001FAFF]", texto):
         err.append("tema sensible con emojis")
+    if not (guion.get("expediente") or {}).get("pregunta"):
+        avis.append("falta el bloque «expediente» con la pregunta, el método y las limitaciones")
+    if guion.get("fuentes") and not all(f.get("consulta") for f in guion["fuentes"]):
+        avis.append("alguna fuente no indica «consulta» (datos/<nombre>.json): el expediente no podrá mostrar la consulta")
     from buffer import texto_red
     cfg_ = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "config.json")))
     for red in ("instagram", "tiktok"):
