@@ -28,15 +28,17 @@ def get(url, timeout=90, intentos=2):
             time.sleep(8)
 
 
-def catalogo(**kw):
+def catalogo(_max=1000, **kw):
     params = {"domains": DOM, "search_context": DOM, "limit": 100, **kw}
     out, offset = [], 0
     while True:
         params["offset"] = offset
         j = get(CAT + "?" + urllib.parse.urlencode(params))
+        if "results" not in j:
+            print("respuesta inesperada del catálogo:", str(j)[:300])
         out += j.get("results", [])
         offset += 100
-        if offset >= min(j.get("resultSetSize", 0), kw.get("_max", 1000)) or not j.get("results"):
+        if offset >= min(j.get("resultSetSize", 0), _max) or not j.get("results"):
             break
     return out
 
