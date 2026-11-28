@@ -25,6 +25,9 @@ HF = ["npx", "--yes", "hyperframes@0.8.225"]
 
 def capturar(c, out, n, alto, off, pref, destino=None):
     shutil.copytree(os.path.join(RAIZ, "kit", "carrusel"), out)
+    fotos_tmp = os.path.join(RAIZ, "build", c["codigo"] + "_fotos", "fotos")
+    if os.path.isdir(fotos_tmp):
+        shutil.copytree(fotos_tmp, os.path.join(out, "fotos"), dirs_exist_ok=True)
     html = (open(os.path.join(out, "index.tpl.html")).read().replace("__DATA__", json.dumps(c, ensure_ascii=False))
             .replace("__DUR__", str(n)).replace("__ALTO__", str(alto)).replace("__OFF__", str(off)))
     open(os.path.join(out, "index.html"), "w").write(html)
@@ -67,6 +70,16 @@ def main():
         raise SystemExit("Carrusel con errores: " + "; ".join(err))
     out = os.path.join(RAIZ, "build", codigo)
     shutil.rmtree(out, ignore_errors=True)
+    # Fotos propias (opcionales): se copian sin metadatos; si faltan, la diapositiva pasa a ser de texto
+    from fotos import preparar
+    tmp_f = os.path.join(RAIZ, "build", codigo + "_fotos"); shutil.rmtree(tmp_f, ignore_errors=True)
+    for x in d:
+        if x.get("tipo") == "foto":
+            rel = preparar(x.get("foto", ""), tmp_f)
+            if rel:
+                x["foto"] = rel
+            else:
+                x["tipo"] = "texto"; print("aviso: foto no disponible; diapositiva de texto")
     n = len(d)
     slides = capturar(c, out, n, alto=1350, off=0, pref="slide")
     # Versión vertical 9:16 para TikTok (fotos a pantalla completa): mismo contenido, más arriba para no quedar bajo la descripción

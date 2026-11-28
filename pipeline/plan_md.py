@@ -20,6 +20,12 @@ def main(ruta):
               f"- **Hashtags:** {' '.join(d['hashtags'])}",
               f"- **Sección · rasgos:** {d.get('seccion', '')} · apertura {d.get('apertura', '')}, sonido {d.get('sonido', '')}, duración {d.get('duracion', '')}, fondo {d.get('fondo', '')}, transición {d.get('transicion', '')}",
               f"- **Riesgos:** {d['riesgos']}", f"- **Alternativa:** {d['alternativa']}"]
+    fotos = [d for d in p["dias"] if d.get("foto") and d["foto"].get("plazo")]
+    if fotos:
+        L += ["", "## Tareas fotográficas (opcionales)", "", "Las piezas salen igual si no llega la foto. Entrega en `fotos/entrantes/AAAA-MM-DD/` (ver `fotos/README.md`).", "",
+              "| Pieza | Qué fotografiar | Entregar antes de |", "|---|---|---|"]
+        for d in fotos:
+            L.append(f"| {d['dia'].capitalize()} {d['fecha'][8:]}/{d['fecha'][5:7]} · {d['tema']} | {d['foto']['sugerencia']} | {d['foto']['plazo']} |")
     open(ruta[:-5] + ".md", "w").write("\n".join(L) + "\n")
 
 

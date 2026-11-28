@@ -135,6 +135,15 @@ def main():
     ents = list(dict.fromkeys(f.get("entidad", "") for f in g.get("fuentes", []) if f.get("entidad")))
     per = g["portada"].get("periodo", "")
     D.setdefault("fuente", ("Fuente: " + "; ".join(ents) + (f" · {per}" if per else "")) if ents else "")
+    # Fotos propias (opcionales): si una tarjeta pide «foto» y el archivo no está o falla, la tarjeta queda como frase
+    from fotos import preparar
+    for t in D.get("tarjetas", []):
+        if t.get("foto"):
+            rel = preparar(t["foto"], cuerpo) if t["foto"].startswith("fotos/") else (t["foto"] if os.path.exists(os.path.join(cuerpo, t["foto"])) else None)
+            if rel:
+                t["foto"] = rel
+            else:
+                print("aviso: foto no disponible, la tarjeta sale sin foto:", t.pop("foto"))
     D.update({"T": T, "caps": caps, "DUR": dur, "transicion": g.get("transicion", D.get("transicion", "fundido"))})
     html = open(os.path.join(cuerpo, "index.html")).read()
     if "__DATA__" not in html or "__DUR__" not in html:

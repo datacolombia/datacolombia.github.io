@@ -52,12 +52,14 @@
         let h = `<div class="top"><span class="m"></span><span class="b">Datos que cuentan</span><span class="c">${C.codigo_editorial || ""}</span></div>`;
         if (d.tipo === "portada") h += `<div class="ov">${C.seccion_nombre || ""}</div><div class="rule"></div><div class="tit">${res(d.titulo)}</div><div class="desc" style="top:${d.cifra ? 900 : 760}px">${res(d.subtitulo || "")}</div>${d.cifra ? `<div class="big" style="top:640px;font-size:200px;color:#8fb8ff">${d.cifra}</div>` : ""}<div class="flecha">Desliza →</div>`;
         else if (d.tipo === "cifra") h += `<div class="ov">${d.ov || ""}</div><div class="rule"></div><div class="big">${(d.pre || "") + fmt(d.big, d.dec) + (d.suf || "")}</div><div class="desc">${res(d.desc || "")}</div><div class="bars"></div>`;
+        else if (d.tipo === "foto") h += `<div class="txt" style="top:880px;color:#fff">${res(d.texto || "")}</div><div style="position:absolute;left:82px;top:1210px;font-size:22px;color:#cbd5e1">${d.credito || "Foto: Data Colombia"}${d.lugar ? " · " + d.lugar : ""}</div>`;
         else if (d.tipo === "texto" || d.tipo === "metodo") h += `<div class="ov">${d.tipo === "metodo" ? "Cómo leer este dato" : (d.ov || "")}</div><div class="rule"></div><div class="txt">${res(d.texto)}</div>`;
         else if (d.tipo === "fuente") h += `<div class="ov">Fuente</div><div class="rule"></div><div class="txt"><b>${d.entidad}</b><br/>${d.conjunto || ""}<br/><br/>Datos abiertos en www.datos.gov.co<br/>Consulta: ${d.consulta}</div>`;
         else if (d.tipo === "cierre") h += `<img class="logo" src="logo-blanco.png"/><div class="desc" style="top:800px;text-align:center;width:920px;left:80px;font-size:48px">Datos que cuentan.</div>`;
         if (d.tipo === "cierre") h = h.replace(/<div class="top">.*?<\/div><\/div>|<div class="top">[\s\S]*?<\/span><\/div>/, "");
         else h += `<div class="pie"><span>${C.tema || ""}</span><span>${i + 1} / ${N}</span></div>`;
         s.innerHTML = `<div class="in">${h}</div>`; todo.appendChild(s);
+        if (d.tipo === "foto" && d.foto) { s.style.background = `linear-gradient(180deg,rgba(12,30,63,.5) 0%,rgba(12,30,63,0) 25%,rgba(12,30,63,0) 45%,rgba(12,30,63,.92) 82%), url('${d.foto}') center/cover no-repeat`; s.style.color = "#f4f6f9"; }
         const big = s.querySelector(".big"); if (big) { let fs = parseInt(getComputedStyle(big).fontSize); while (big.scrollWidth > 940 && fs > 110) { fs -= 8; big.style.fontSize = fs + "px"; } }
         const tit = s.querySelector(".tit"); if (tit) { let fs = 92; while (tit.scrollHeight > 420 && fs > 60) { fs -= 6; tit.style.fontSize = fs + "px"; }
           // Portada: la cifra y el subtítulo van debajo del título, según su altura real

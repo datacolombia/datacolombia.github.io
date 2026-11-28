@@ -115,5 +115,14 @@
   "textura": "arpegio_lento",
   "timbre": "seno",
   "nombre": "Do mayor · I-IV-vi-V · 58 BPM · arpegio lento · seno"
+ },
+ "_foto": {
+  "tonica": 0,
+  "modo": "mayor",
+  "prog": "I-bVII-IV-I",
+  "bpm": 63,
+  "textura": "arpegio_lento",
+  "timbre": "cristal",
+  "nombre": "Do mayor · I-bVII-IV-I · 63 BPM · arpegio lento · cristal"
  }
 }

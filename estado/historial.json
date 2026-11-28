@@ -242,17 +242,17 @@
      "contenido": "26 de noviembre: TRM de 3.630,89, la más alta desde mayo"
     }
    ],
-   "publicado": null,
-   "estado": "producido",
+   "publicado": true,
+   "estado": "publicado",
    "sensible": false,
    "seccion": null,
    "huella": {
-    "formato": null,
+    "formato": "A",
     "grafica": "linea3d",
     "apertura": "portada",
     "duracion": "media",
     "escenas": "cortes",
-    "fondo": "navy",
+    "fondo": "marfil",
     "camara": "cortes",
     "sonido": "pad"
    }

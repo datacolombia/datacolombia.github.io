@@ -122,7 +122,12 @@
    "pieza": "carrusel",
    "seccion": "sociedad",
    "basado_en": "pieza propia (pedido del usuario el 28 nov.)",
-   "codigo_seccion": "SEG"
+   "codigo_seccion": "SEG",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Sin tiempo para esta pieza.",
+    "plazo": null
+   }
   },
   {
    "fecha": "2026-11-30",
@@ -172,7 +177,12 @@
    "sonido": "piano",
    "duracion": "media",
    "fondo": "navy",
-   "transicion": "barrido"
+   "transicion": "barrido",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Lluvia en la ciudad: cielo cargado o aguacero sobre una calle, paraguas de espaldas, una quebrada o caño con su caudal. Un plano general y un detalle (gotas, charco, alcantarilla).",
+    "plazo": "2026-11-29 22:00"
+   }
   },
   {
    "fecha": "2026-12-01",
@@ -228,7 +238,12 @@
    "sonido": "pad",
    "duracion": "larga",
    "fondo": "marfil",
-   "transicion": "fundido"
+   "transicion": "fundido",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Sin foto: tema de homicidios (sensible).",
+    "plazo": null
+   }
   },
   {
    "fecha": "2026-12-02",
@@ -279,7 +294,12 @@
    "duracion": "corta",
    "fondo": "navy",
    "transicion": "corte",
-   "cambio": "28 nov.: el tema de delitos informáticos pasó al carrusel del domingo 29 por pedido del usuario; para no repetirlo tres días después, el miércoles pasa a economía."
+   "cambio": "28 nov.: el tema de delitos informáticos pasó al carrusel del domingo 29 por pedido del usuario; para no repetirlo tres días después, el miércoles pasa a economía.",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Pagos con tarjeta: datáfono en un comercio de barrio (con permiso del comerciante), mano pagando con tarjeta o celular sin números visibles, calle comercial con compras de diciembre (sin rostros en primer plano).",
+    "plazo": "2026-12-01 22:00"
+   }
   },
   {
    "fecha": "2026-12-03",
@@ -334,7 +354,12 @@
    "sonido": "piano",
    "duracion": "media",
    "fondo": "marfil",
-   "transicion": "fundido"
+   "transicion": "fundido",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Seguridad vial: cruce peatonal o semáforo con motos detenidas (de espaldas), señal de tránsito, casco. Nunca accidentes ni víctimas.",
+    "plazo": "2026-12-02 22:00"
+   }
   },
   {
    "fecha": "2026-12-04",
@@ -384,7 +409,12 @@
    "sonido": "pad",
    "duracion": "larga",
    "fondo": "navy",
-   "transicion": "barrido"
+   "transicion": "barrido",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Solo si estás en Cúcuta: fachada de la Alcaldía, una obra pública en curso o una valla de obra con su número de contrato. Si no, sin foto.",
+    "plazo": "2026-12-03 22:00"
+   }
   },
   {
    "fecha": "2026-12-05",
@@ -434,7 +464,12 @@
    "sonido": "pulso",
    "duracion": "corta",
    "fondo": "marfil",
-   "transicion": "fundido"
+   "transicion": "fundido",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Dispositivos médicos: fachada de droguería, tensiómetro o glucómetro en casa, empaque con el registro sanitario visible (sin destacar marcas).",
+    "plazo": "2026-12-04 22:00"
+   }
   },
   {
    "fecha": "2026-12-06",
@@ -490,7 +525,12 @@
    "alternativa": "Carrusel del video del dólar (DC-013).",
    "pieza": "carrusel",
    "seccion": "por_dentro",
-   "basado_en": "video del viernes 4 de diciembre"
+   "basado_en": "video del viernes 4 de diciembre",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Igual que el viernes: solo con fotos reales de Cúcuta.",
+    "plazo": "2026-12-05 22:00"
+   }
   }
  ],
  "fase": 1
