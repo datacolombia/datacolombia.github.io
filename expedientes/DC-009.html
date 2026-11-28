@@ -31,7 +31,11 @@ footer.sitio{background:var(--prusia);color:var(--tiza)}footer.sitio .in{max-wid
 footer.sitio img.lg{height:54px}footer.sitio img.pt{height:54px;border-radius:4px}footer.sitio p{margin:0;font-size:14px;color:var(--denim)}
 footer.sitio .lm{font-size:18px;color:#fff;font-weight:700}
 .ficha{display:grid;grid-template-columns:1fr 300px;gap:32px;align-items:start}.ficha .portada{width:100%;border-radius:6px;box-shadow:0 12px 30px rgba(12,30,63,.16);border:1px solid var(--denim)}
-@media(max-width:760px){.ficha{grid-template-columns:1fr}.ficha .portada{max-width:260px}.heroe .in{grid-template-columns:1fr}.heroe .marco{justify-self:start;max-width:300px}nav{margin-left:0}.heroe h1{font-size:30px}}</style></head><body><header class='sitio'><div class='barra'><a class='marca' href='index.html#inicio'><img src='assets/logo-navy.png' alt='Data Colombia'></a><span class='lema'>Datos que cuentan</span><nav><a href='index.html#inicio'>Inicio</a><a href='index.html#expedientes' class=activo>Expedientes</a><a href='index.html#videos'>Videos</a><a href='index.html#carruseles'>Carruseles</a></nav></div></header>
+.flecha{position:fixed;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid var(--denim);box-shadow:0 6px 18px rgba(12,30,63,.15);display:flex;align-items:center;justify-content:center;font-size:24px;text-decoration:none;color:var(--prusia);z-index:6}
+.flecha:hover{background:var(--zafiro);color:#fff}.flecha.izq{left:18px}.flecha.der{right:18px}
+.pasos{display:flex;justify-content:space-between;gap:16px;margin-top:2.5em;border-top:1px solid var(--denim);padding-top:1em}.pasos a{text-decoration:none;max-width:48%}.pasos .r{text-align:right;margin-left:auto}
+.pasos small{display:block;color:var(--pizarra);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+@media(max-width:760px){.flecha{top:auto;bottom:16px;transform:none}.ficha{grid-template-columns:1fr}.ficha .portada{max-width:260px}.heroe .in{grid-template-columns:1fr}.heroe .marco{justify-self:start;max-width:300px}nav{margin-left:0}.heroe h1{font-size:30px}}</style></head><body><header class='sitio'><div class='barra'><a class='marca' href='index.html#inicio'><img src='assets/logo-navy.png' alt='Data Colombia'></a><span class='lema'>Datos que cuentan</span><nav><a href='index.html#inicio'>Inicio</a><a href='index.html#expedientes' class=activo>Expedientes</a><a href='index.html#videos'>Videos</a><a href='index.html#carruseles'>Carruseles</a></nav></div></header>
 <main class='lectura'><div class='ficha'><div>
 <div class='cod'>Expediente DC-009 · Video · 2026-11-02</div><h1>Hurto a personas por día</h1>
 <p>Hurto a personas por día de la semana en las cinco ciudades con más casos · Bogotá, Medellín, Cali, Barranquilla y Cartagena</p>
@@ -51,4 +55,22 @@ footer.sitio .lm{font-size:18px;color:#fff;font-weight:700}
 <h2>Limitaciones</h2><ul><li>Son casos denunciados: no todos los robos se denuncian.</li><li>Los meses recientes pueden aumentar cuando se incorporan denuncias tardías.</li></ul>
 <h2>La pieza</h2>
 <p><b>Texto de publicación:</b><br>En agosto de 2026, las cinco ciudades con más hurtos a personas registraron 14.084 casos: Bogotá 9.012, Medellín 2.076, Cali 1.276, Barranquilla 921 y Cartagena 799. En conjunto, los domingos y festivos tuvieron 27 % menos casos que un día hábil (345 frente a 475 por día). Bogotá concentró el 39 % de los casos del país. <br>Fuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 2 nov. 2026.<br>#Colombia #DataColombia #Seguridad</p>
-<p class='cod' style='margin-top:3em'>Expediente actualizado el 2026-11-28. Data Colombia no modifica los registros originales.</p></main><footer class='sitio'><div class='in'><img class='lg' src='assets/logo-blanco.png' alt='Data Colombia'><div><div class='lm'>Datos que cuentan.</div><p>Data Colombia explica Colombia a través de sus datos abiertos. Cada pieza tiene un expediente con sus fuentes oficiales, el método y sus limitaciones.</p></div></div></footer></body></html>
+<p class='cod' style='margin-top:3em'>Expediente actualizado el 2026-11-28. Data Colombia no modifica los registros originales.</p><nav class='pasos' id='pasos'></nav></main><script>
+(async () => {
+  const actual = location.pathname.split('/').pop().replace('.html', '');
+  let L = [];
+  try { L = await (await fetch('fichas.json', {cache: 'no-store'})).json(); } catch (e) { return; }
+  const i = L.findIndex(x => x.codigo === actual);
+  if (i < 0) return;
+  const ant = L[i + 1], sig = L[i - 1];  // la lista va de la más reciente a la más antigua
+  const a = (x, cls, txt) => x ? `<a class="${cls}" href="${x.codigo}.html" title="${x.titulo.replace(/"/g, '&quot;')}">${txt}</a>` : '';
+  document.body.insertAdjacentHTML('beforeend', a(ant, 'flecha izq', '&#8592;') + a(sig, 'flecha der', '&#8594;'));
+  const p = document.getElementById('pasos');
+  if (p) p.innerHTML = (ant ? `<a href="${ant.codigo}.html"><small>&#8592; Anterior</small>${ant.titulo}</a>` : '') +
+                       (sig ? `<a class="r" href="${sig.codigo}.html"><small>Siguiente &#8594;</small>${sig.titulo}</a>` : '');
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft' && ant) location.href = ant.codigo + '.html';
+    if (e.key === 'ArrowRight' && sig) location.href = sig.codigo + '.html';
+  });
+})();
+</script><footer class='sitio'><div class='in'><img class='lg' src='assets/logo-blanco.png' alt='Data Colombia'><div><div class='lm'>Datos que cuentan.</div><p>Data Colombia explica Colombia a través de sus datos abiertos. Cada pieza tiene un expediente con sus fuentes oficiales, el método y sus limitaciones.</p></div></div></footer></body></html>
