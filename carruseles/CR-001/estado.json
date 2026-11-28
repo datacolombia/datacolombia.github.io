@@ -3,15 +3,20 @@
  "buffer": {
   "threads": {
    "id": "6b0b42f3c2c05b6cf4a1455b",
-   "dueAt": "2026-11-28T23:40:00.000Z"
+   "dueAt": "2026-11-28T23:40:00.000Z",
+   "status": "error",
+   "error": "It looks like Buffer has lost the authorization to post to Facebook. No need to worry, though!"
   },
   "tiktok": {
    "id": "6b0b42f464285fb337394b5b",
-   "dueAt": "2026-11-28T23:40:00.000Z"
+   "dueAt": "2026-11-28T23:40:00.000Z",
+   "status": "sent"
   },
   "instagram": {
    "id": "6b0b42f45d4376bde3db3c5c",
-   "dueAt": "2026-11-28T23:40:00.000Z"
+   "dueAt": "2026-11-28T23:40:00.000Z",
+   "status": "error",
+   "error": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
   }
  },
  "imagenes": [
@@ -32,6 +37,7 @@
   "publicado": "2026-11-28T23:56:15+00:00"
  },
  "enlaces_publicados": {
-  "facebook": "https://www.facebook.com/122093721111574620/posts/122093720967574620"
+  "facebook": "https://www.facebook.com/122093721111574620/posts/122093720967574620",
+  "tiktok": "https://tiktok.com/@datacol/video/7713370654568942854"
  }
 }
