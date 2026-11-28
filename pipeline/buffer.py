@@ -151,16 +151,17 @@ def programar_carrusel(codigo, borrador=False, ahora=False):
         borrador = True
     from datetime import datetime, timezone
     due = datetime.fromisoformat(c["publicar_en"]).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
-    posts = {}
+    previos = {k: v for k, v in (est.get("borradores" if borrador else "buffer") or {}).items() if v.get("id")}
+    posts = dict(previos)  # no se vuelve a programar un canal que ya quedó programado
     for ch in canales():
         sv = ch["service"]
-        if sv not in cfg["buffer"].get("canales_carrusel", ["instagram"]):
+        if sv not in cfg["buffer"].get("canales_carrusel", ["instagram"]) or sv in previos:
             continue
         texto = texto_corto(c) if sv == "threads" else texto_red(c, sv, cfg)
         inp = {"text": texto, "channelId": ch["id"], "schedulingType": "automatic", "mode": "customScheduled", "dueAt": due,
                "aiAssisted": True, "assets": [{"image": {"url": u}} for u in (urls_v if sv == "tiktok" else urls)]}
         if sv == "instagram":
-            inp["metadata"] = {"instagram": {"type": "carousel", "shouldShareToFeed": True}}
+            inp["metadata"] = {"instagram": {"type": "post", "shouldShareToFeed": True}}  # varias imágenes en un «post» = carrusel
         elif sv == "tiktok":  # publicación de fotos (hasta 10 por Buffer); título de máximo 90 caracteres
             inp["metadata"] = {"tiktok": {"title": c["diapositivas"][0].get("titulo", c.get("tema", ""))[:90], "isAiGenerated": cfg["buffer"].get("contenido_ia", True)}}
         if ahora:
