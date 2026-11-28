@@ -1,0 +1,16 @@
+name: Recuperar medios publicados
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  medios:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - env: { BUFFER_API_KEY: "${{ secrets.BUFFER_API_KEY }}" }
+        run: python pipeline/recuperar_medios.py
+      - run: |
+          git config user.name "datacolombia-bot"; git config user.email "actions@users.noreply.github.com"
+          git add archivo; git commit -q -m "Medios de publicaciones anteriores" || exit 0
+          git pull -q --rebase origin main && git push -q origin HEAD:main
