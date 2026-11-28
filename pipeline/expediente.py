@@ -72,6 +72,17 @@ def consulta_info(ruta):
             "extraido": d.get("extraido", "")[:16].replace("T", " "), "filas": len(d.get("filas", [])), "meta": d.get("meta", {})}
 
 
+def fecha_pub(codigo, g):
+    """Fecha real de publicación (historial) o, si no se ha publicado, la programada."""
+    try:
+        for v in json.load(open(os.path.join(RAIZ, "estado", "historial.json")))["videos"]:
+            if v.get("codigo") == codigo and v.get("fecha"):
+                return str(v["fecha"])[:10]
+    except Exception:  # noqa: BLE001
+        pass
+    return (g.get("publicar_en") or "")[:10]
+
+
 def construir(codigo, salida):
     g, carpeta, tipo = cargar(codigo)
     ex = g.get("expediente", {})
@@ -132,7 +143,7 @@ def construir(codigo, salida):
         L.append("<p><b>Texto de publicación:</b><br>" + E(g["texto_publicacion"]).replace("\n", "<br>") + "</p>")
     est_p = os.path.join(carpeta, "estado.json")
     est = json.load(open(est_p)) if os.path.exists(est_p) else {}
-    links = {k: v for k, v in (est.get("enlaces") or {}).items() if v}
+    links = {k: v for k, v in (est.get("enlaces_publicados") or est.get("enlaces") or {}).items() if v}
     if links:
         L.append("<ul>" + "".join(f"<li><a href='{E(v)}'>{E(k)}</a></li>" for k, v in links.items()) + "</ul>")
     corr = ex.get("correcciones") or []
@@ -143,7 +154,7 @@ def construir(codigo, salida):
     os.makedirs(os.path.join(salida, "fichas"), exist_ok=True)
     open(os.path.join(salida, f"{codigo}.html"), "w").write("\n".join(L))
     json.dump({"codigo": codigo, "codigo_editorial": cod_ed, "tipo": tipo, "titulo": titulo, "tema": g.get("tema", ""),
-               "pregunta": preg or "", "fecha": (g.get("publicar_en") or "")[:10]}, open(os.path.join(salida, "fichas", f"{codigo}.json"), "w"), ensure_ascii=False)
+               "pregunta": preg or "", "fecha": fecha_pub(codigo, g)}, open(os.path.join(salida, "fichas", f"{codigo}.json"), "w"), ensure_ascii=False)
     indice(salida)
     print(os.path.join(salida, f"{codigo}.html"))
 
