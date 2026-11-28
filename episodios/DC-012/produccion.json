@@ -1,52 +1,52 @@
 {
  "codigo": "DC-012",
- "duracion": 24.63,
+ "duracion": 23.22,
  "T": [
   0.0,
-  6.72,
-  12.65,
-  17.28,
-  21.38
+  6.06,
+  11.24,
+  15.68,
+  19.97
  ],
  "caps": [
   [
    0.25,
-   1.78,
+   1.47,
    "Entre enero y agosto"
   ],
   [
-   1.78,
-   4.29,
+   1.47,
+   4.05,
    "se denunciaron casi 181.000"
   ],
   [
-   4.29,
-   6.55,
+   4.05,
+   5.9,
    "hurtos a personas en Colombia."
   ],
   [
-   6.97,
-   9.59,
+   6.31,
+   8.65,
    "Son 7,2 % menos que en"
   ],
   [
-   9.59,
-   12.48,
+   8.65,
+   11.07,
    "el mismo periodo de 2025."
   ],
   [
-   12.9,
-   17.11,
+   11.49,
+   15.51,
    "Y 31,2 % menos que en 2023."
   ],
   [
-   17.53,
-   19.32,
+   15.93,
+   17.68,
    "Son casos denunciados:"
   ],
   [
-   19.32,
-   21.23,
+   17.68,
+   19.81,
    "no todo robo se denuncia."
   ]
  ],
@@ -56,8 +56,8 @@
   "ok": true,
   "errores": [],
   "avisos": [],
-  "duracion": 24.63,
+  "duracion": 23.22,
   "lufs": -16.0,
-  "pico_dbfs": -3.9
+  "pico_dbfs": -3.4
  }
 }
