@@ -2,8 +2,8 @@
   "publicar": false,
   "nota_publicar": "false = modo prueba: produce el video y las vistas previas pero no programa nada en Buffer. Cambiar a true para publicar.",
   "voz": {
-    "voice_id": "G5fUGgDJhRU7jqXTv65B",
-    "nombre": "Icónica - Confident, Vibrant & Magnetic",
+    "voice_id": "LDiVNBR2CSRy9OaE1TXD",
+    "nombre": "Data Colombia - Narradora (Voice Design, propia; inspirada en Icónica)",
     "model_id": "eleven_multilingual_v2",
     "output_format": "mp3_44100_128",
     "voice_settings": {

@@ -49,7 +49,7 @@ Duración ≤ 30 s, 1080×1920, audio presente, sonoridad −20 a −13 LUFS, su
 
 ## Secretos
 
-`ELEVENLABS_API_KEY`, `BUFFER_API_KEY` (Settings → Secrets and variables → Actions). Voz: «Icónica», `G5fUGgDJhRU7jqXTv65B`, Eleven Multilingual v2.
+`ELEVENLABS_API_KEY`, `BUFFER_API_KEY` (Settings → Secrets and variables → Actions). Voz: «Data Colombia - Narradora» (diseñada con Voice Design, propia de la cuenta), `LDiVNBR2CSRy9OaE1TXD`, Eleven Multilingual v2. En el plan Free no se pueden usar voces de la biblioteca (como «Icónica») por API.
 
 ## Prueba local
 
