@@ -9,7 +9,7 @@ on:
         description: "Código del carrusel (CR-NNN)"
         required: true
 concurrency: { group: producir, cancel-in-progress: false }
-permissions: { contents: write }
+permissions: { contents: write, actions: write }
 jobs:
   carrusel:
     runs-on: ubuntu-24.04
@@ -74,3 +74,7 @@ jobs:
           git add carruseles || true
           git commit -q -m "Carrusel: ${{ steps.eps.outputs.lista }}" || exit 0
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - name: Lanzar el relevo de Facebook
+        if: success()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run facebook.yml -f accion=esperar || true

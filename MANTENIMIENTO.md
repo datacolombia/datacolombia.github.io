@@ -35,7 +35,7 @@ Se invalida si cambias la contraseña de Facebook, si quitas la app o si cambian
 - **Publicación manual de respaldo en Facebook**: Meta Business Suite → Crear reel; en «Publicar en» deja solo la página (quita Instagram si ya salió allí). Anota el enlace en `estado.json` → `enlaces_publicados.facebook` para que el flujo no lo repita.
 
 - **Buffer pierde la autorización de Instagram o Threads** (por ejemplo, después de cambios de seguridad en Meta): *Estado en Buffer* muestra «lost authorization». El editor pulsa *Refresh Connection* en Buffer → Settings → Channels para **cada** canal (Instagram y Threads son conexiones distintas). Luego la publicación fallida se reintenta con *Retry Now* o, si Buffer pide reprogramar, *Editar → Now → Publish Now*.
-- **Los flujos programados no corren** (pasó tras trasladar el repositorio a la organización): deshabilitar y volver a habilitar cada flujo (`gh api -X PUT …/actions/workflows/<archivo>/disable` y luego `/enable`) y comprobar con `actions/runs?event=schedule`.
+- **El cron de GitHub no corre en este repositorio** (no hay ninguna corrida `schedule` registrada, ni antes ni después del traslado). Respaldo: la tarea diaria despacha `datos.yml` si no corrió hoy (y los domingos `descubrir.yml` y `estadisticas.yml`), y Facebook usa el relevo `facebook.yml accion=esperar` (espera la hora de cada pieza, publica y se relanza; lo lanzan producir y carrusel). Para revisar: `gh api "…/actions/runs?event=schedule&per_page=10"` y `…/workflows/facebook.yml/runs`.
 
 ## Fotos propias
 Reglas en `fotos/README.md`. Entrega en `fotos/entrantes/AAAA-MM-DD/` antes de las 22:00 del día anterior; banco reutilizable en `fotos/banco/<sección>/`. Sin crédito de autor: solo «Imagen de referencia».

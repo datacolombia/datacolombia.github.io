@@ -170,6 +170,24 @@ def publicar(codigo, cfg, ahora, forzar=False):
     return True
 
 
+def proxima(cfg, ahora):
+    """Segundos hasta la próxima pieza que Facebook deberá publicar (None si no hay ninguna en las próximas 24 h)."""
+    mejor = None
+    for c in candidatos():
+        d, p = ruta_pieza(c)
+        try:
+            g = json.load(open(p))
+            t = datetime.fromisoformat(g["publicar_en"]) if g.get("publicar_en") else None
+        except Exception:  # noqa: BLE001
+            continue
+        if not t or t <= ahora or t - ahora > timedelta(hours=24):
+            continue
+        ok, _ = puede(c, cfg, t)  # ¿se podría publicar cuando llegue su hora?
+        if ok and (mejor is None or t < mejor):
+            mejor = t
+    return None if mejor is None else int((mejor - ahora).total_seconds())
+
+
 def candidatos():
     out = []
     for base in ("episodios", "carruseles"):
@@ -186,6 +204,10 @@ def main():
     if acc == "comprobar":
         p = pagina()
         print(f"Clave válida para la página «{p.get('name')}» (id {p.get('id')})")
+        return
+    if acc == "proxima":
+        seg = proxima(cfg, ahora)
+        print("ninguna" if seg is None else seg)
         return
     if acc == "publicar":
         publicar(sys.argv[2], cfg, ahora, forzar=True)

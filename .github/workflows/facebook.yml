@@ -1,12 +1,15 @@
 name: Publicar en Facebook
-# Los reels no se pueden programar por la API de Meta: cada 20 minutos se publica lo que ya llegó a su hora.
+# Los reels no se pueden programar por la API de Meta. Dos mecanismos publican cuando llega la hora:
+#  1) el cron (cuando GitHub lo ejecuta; en este repositorio no ha sido confiable);
+#  2) el relevo «esperar»: lo lanzan producir.yml, carrusel.yml y la tarea diaria. Espera hasta la próxima pieza
+#     (máximo ~5,5 h por corrida), publica y se vuelve a lanzar a sí mismo para la siguiente.
 on:
   schedule:
     - cron: "7,27,47 * * * *"
   workflow_dispatch:
     inputs:
       accion:
-        description: "pendientes, comprobar o publicar"
+        description: "pendientes, esperar, comprobar o publicar"
         required: true
         default: "pendientes"
       codigo:
@@ -14,27 +17,44 @@ on:
         required: false
 permissions:
   contents: write
+  actions: write
 concurrency:
-  group: facebook
-  cancel-in-progress: false
+  group: facebook-${{ github.event.inputs.accion == 'esperar' && 'relevo' || github.run_id }}
+  cancel-in-progress: ${{ github.event.inputs.accion == 'esperar' }}
 jobs:
   publicar:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - name: Esperar a la próxima pieza (relevo)
+        if: github.event.inputs.accion == 'esperar'
+        id: espera
+        run: |
+          SEG=$(python pipeline/facebook.py proxima)
+          echo "Próxima pieza para Facebook: $SEG s"
+          if [ "$SEG" = "ninguna" ]; then echo "seguir=no" >> $GITHUB_OUTPUT; exit 0; fi
+          if [ "$SEG" -gt 19800 ]; then sleep 19500; echo "seguir=relevo" >> $GITHUB_OUTPUT; exit 0; fi
+          sleep $((SEG + 90)); echo "seguir=publicar" >> $GITHUB_OUTPUT
       - name: Publicar
+        if: github.event.inputs.accion != 'esperar' || steps.espera.outputs.seguir == 'publicar'
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: |
           if [ -z "$FB_PAGE_TOKEN" ]; then echo "Aún no está el secreto FB_PAGE_TOKEN: no se publica nada."; exit 0; fi
-          ACC="${{ github.event.inputs.accion || 'pendientes' }}"
+          git pull -q origin main || true
+          ACC="${{ github.event.inputs.accion || 'pendientes' }}"; [ "$ACC" = "esperar" ] && ACC=pendientes
           python pipeline/facebook.py $ACC ${{ github.event.inputs.codigo }}
       - name: Guardar estado
         if: always()
         run: |
           git config user.name "datacolombia-bot"; git config user.email "actions@users.noreply.github.com"
           git add episodios carruseles || true
-          git commit -q -m "Facebook: estado de publicación" || exit 0
+          git commit -q -m "Facebook: estado de publicación" || true
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - name: Relanzar el relevo
+        if: always() && github.event.inputs.accion == 'esperar' && steps.espera.outputs.seguir != 'no'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run facebook.yml -f accion=esperar
