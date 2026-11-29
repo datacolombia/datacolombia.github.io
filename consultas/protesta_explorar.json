@@ -1,0 +1,3 @@
+[{"nombre": "protesta_medidas_muestra", "dataset": "728x-tk8r", "params": {"$limit": 3}},
+ {"nombre": "protesta_comportamientos_muestra", "dataset": "3mr9-57sy", "params": {"$limit": 3}},
+ {"nombre": "protesta_fiscalia_muestra", "dataset": "hr73-zqjf", "params": {"$limit": 3}}]
