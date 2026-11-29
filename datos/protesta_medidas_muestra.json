@@ -1,0 +1,41 @@
+{
+ "consulta": {
+  "nombre": "protesta_medidas_muestra",
+  "dataset": "728x-tk8r",
+  "params": {
+   "$limit": 3
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/728x-tk8r.json?%24limit=3",
+ "extraido": "2026-11-29T01:48:46.980041+00:00",
+ "meta": {
+  "id": "728x-tk8r",
+  "nombre": "Medidas correctivas aplicadas por el Código Nacional de Seguridad y Convivencia Ciudadana",
+  "entidad": "Dirección General de la Policía Nacional - DIPON, Bogotá D.C.",
+  "actualizado": "2025-12-03T15:55:41+00:00",
+  "url": "https://www.datos.gov.co/d/728x-tk8r"
+ },
+ "filas": [
+  {
+   "municipio": "BOGOTÁ, D.C.",
+   "articulo": "Art. 27 Comportamientos que ponen en riesgo la vida e integridad",
+   "numeral": "Num. 6 Portar armas, elementos cortantes, punzantes o semejantes, o sustancias peligrosas,  en áreas comunes o lugares abiertos al público. Se exceptúa a quien demuestre que tales elementos o sustancias constituyen una herramienta de su actividad deportiva oficio, profesión o estudio",
+   "literal": "No aplica",
+   "cantidad_de_comparendos": "91766"
+  },
+  {
+   "municipio": "BOGOTÁ, D.C.",
+   "articulo": "Art. 146 Comportamientos contrarios a la convivencia en los sistemas de transporte motorizados o servicio público de transporte masivo de pasajeros",
+   "numeral": "Num. 12 Ingresar y salir de las estaciones o portales por sitios distintos a las puertas designadas para el efecto",
+   "literal": "No aplica",
+   "cantidad_de_comparendos": "52960"
+  },
+  {
+   "municipio": "MEDELLÍN",
+   "articulo": "Art. 27 Comportamientos que ponen en riesgo la vida e integridad",
+   "numeral": "Num. 6 Portar armas, elementos cortantes, punzantes o semejantes, o sustancias peligrosas,  en áreas comunes o lugares abiertos al público. Se exceptúa a quien demuestre que tales elementos o sustancias constituyen una herramienta de su actividad deportiva oficio, profesión o estudio",
+   "literal": "No aplica",
+   "cantidad_de_comparendos": "39928"
+  }
+ ]
+}
