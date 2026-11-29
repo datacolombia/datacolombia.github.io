@@ -22,3 +22,4 @@
 | 2026-11-28 | — | Planificación semanal pausada el 29-nov (descubrimiento del 28-nov y plan W49 vigentes); se reactiva sola el 6-dic a las 14:50 y corre a las 15:47 | — | — | — | 0 |
 | 2026-11-28 | — | Consultas puntuales archivadas (CR-001 publicado; exploración de protestas descartada): ya no se refrescan cada madrugada | — | — | — | 0 |
 | 2026-11-28 | — | PUBLICACIÓN ACTIVADA por el usuario (config.publicar = true): desde el 29-nov los reels y carruseles se programan solos en TikTok, Instagram y Threads (Buffer) y en Facebook (API). Temas sensibles siguen en borrador hasta «aprueba DC-NNN». DC-013 no se publica tarde en Facebook | — | — | activo | 0 |
+| 2026-11-28 | — | Todas las gráficas en 3D: los carruseles dibujan sus barras en 3D; cada reel lleva al menos una gráfica 3D y ninguna barra 2D (revisor del plan); W49 ajustado (mar 1 barras→3D, mié 2 + escena 3D) | — | — | — | 0 |
