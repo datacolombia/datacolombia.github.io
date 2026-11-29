@@ -1,0 +1,25 @@
+{
+ "consulta": {
+  "nombre": "protesta_ley1801_cobertura",
+  "dataset": "3mr9-57sy",
+  "params": {
+   "$select": "count(*) as filas, sum(cantidad) as total",
+   "$limit": 5
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/3mr9-57sy.json?%24select=count%28%2A%29+as+filas%2C+sum%28cantidad%29+as+total&%24limit=5",
+ "extraido": "2026-11-29T02:06:25.827439+00:00",
+ "meta": {
+  "id": "3mr9-57sy",
+  "nombre": "Comportamientos Contrarios a la Convivencia Ley 1801 de 2016 Código Nacional de Seguridad y Convivencia Ciudadana",
+  "entidad": "Coordinador Código Nacional de Seguridad y Convivencia",
+  "actualizado": "2026-08-25T15:12:13+00:00",
+  "url": "https://www.datos.gov.co/d/3mr9-57sy"
+ },
+ "filas": [
+  {
+   "filas": "16712",
+   "total": "897895"
+  }
+ ]
+}

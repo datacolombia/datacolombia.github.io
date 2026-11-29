@@ -1,0 +1,34 @@
+{
+ "consulta": {
+  "nombre": "protesta_ley1801_articulos",
+  "dataset": "3mr9-57sy",
+  "params": {
+   "$select": "articulo, numeral, sum(cantidad) as total",
+   "$where": "upper(articulo) like '%REUNI%' OR upper(numeral) like '%REUNI%' OR upper(numeral) like '%MANIFESTA%' OR upper(numeral) like '%PROTESTA%' OR upper(numeral) like '%MOVILIZA%'",
+   "$group": "articulo, numeral",
+   "$order": "total desc",
+   "$limit": 200
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/3mr9-57sy.json?%24select=articulo%2C+numeral%2C+sum%28cantidad%29+as+total&%24where=upper%28articulo%29+like+%27%25REUNI%25%27+OR+upper%28numeral%29+like+%27%25REUNI%25%27+OR+upper%28numeral%29+like+%27%25MANIFESTA%25%27+OR+upper%28numeral%29+like+%27%25PROTESTA%25%27+OR+upper%28numeral%29+like+%27%25MOVILIZA%25%27&%24group=articulo%2C+numeral&%24order=total+desc&%24limit=200",
+ "extraido": "2026-11-29T02:06:22.114771+00:00",
+ "meta": {
+  "id": "3mr9-57sy",
+  "nombre": "Comportamientos Contrarios a la Convivencia Ley 1801 de 2016 Código Nacional de Seguridad y Convivencia Ciudadana",
+  "entidad": "Coordinador Código Nacional de Seguridad y Convivencia",
+  "actualizado": "2026-08-25T15:12:13+00:00",
+  "url": "https://www.datos.gov.co/d/3mr9-57sy"
+ },
+ "filas": [
+  {
+   "articulo": "Art. 101 Comportamientos que afectan las especies de flora o fauna silvestre",
+   "numeral": "Num. 3 Movilizar maderas sin el respectivo salvoconducto único de movilización o guía de movilización",
+   "total": "14"
+  },
+  {
+   "articulo": "Art. 101 Comportamientos que afectan las especies de flora o fauna silvestre",
+   "numeral": "Num. 4 Presentar el permiso de aprovechamiento, salvoconducto único de movilización, registro de plantación y guía de movilización para transportar maderas con inconsistencias o irregularidades",
+   "total": "6"
+  }
+ ]
+}

@@ -1,0 +1,1444 @@
+{
+ "consulta": {
+  "nombre": "protesta_fiscalia_delitos",
+  "dataset": "hr73-zqjf",
+  "params": {
+   "$select": "delito, a_o_hecho_origen as anio, count(*) as registros",
+   "$where": "upper(delito) like '%VIAS PUBLICAS%' OR upper(delito) like '%ASONADA%' OR upper(delito) like '%PERTURBACI%' OR upper(delito) like '%REUNION%' OR upper(delito) like '%ASOCIACION%'",
+   "$group": "delito, anio",
+   "$order": "anio",
+   "$limit": 2000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/hr73-zqjf.json?%24select=delito%2C+a_o_hecho_origen+as+anio%2C+count%28%2A%29+as+registros&%24where=upper%28delito%29+like+%27%25VIAS+PUBLICAS%25%27+OR+upper%28delito%29+like+%27%25ASONADA%25%27+OR+upper%28delito%29+like+%27%25PERTURBACI%25%27+OR+upper%28delito%29+like+%27%25REUNION%25%27+OR+upper%28delito%29+like+%27%25ASOCIACION%25%27&%24group=delito%2C+anio&%24order=anio&%24limit=2000",
+ "extraido": "2026-11-29T02:05:58.567862+00:00",
+ "meta": {
+  "id": "hr73-zqjf",
+  "nombre": "Víctimas Fiscalía - V3",
+  "entidad": "Fiscalía General de la Nación, Bogotá D.C.",
+  "actualizado": "2026-11-06T22:04:06+00:00",
+  "url": "https://www.datos.gov.co/d/hr73-zqjf"
+ },
+ "filas": [
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2004",
+   "registros": "5"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2005",
+   "registros": "1"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2005",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2005",
+   "registros": "3"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2006",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2006",
+   "registros": "4"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2007",
+   "registros": "2"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2007",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2007",
+   "registros": "7"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2008",
+   "registros": "1"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2008",
+   "registros": "1"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2008",
+   "registros": "2"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Ley 1453 De 2011",
+   "anio": "2008",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2008",
+   "registros": "6"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2009",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2009",
+   "registros": "4"
+  },
+  {
+   "delito": "Abuso De Confianza Calificado. Art. 250 C.P. N 4. Sobre Bienes Pertenecientes A Asociaciones Profesionales, Cívicas, Sindicales, Comunitarias, Juveniles, Benéficas O De Utilidad Común No Gubernamentales.",
+   "anio": "2010",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2010",
+   "registros": "18"
+  },
+  {
+   "delito": "Abuso De Confianza Calificado. Art. 250 C.P. N 4. Sobre Bienes Pertenecientes A Asociaciones Profesionales, Cívicas, Sindicales, Comunitarias, Juveniles, Benéficas O De Utilidad Común No Gubernamentales.",
+   "anio": "2011",
+   "registros": "1"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2011",
+   "registros": "2"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2011",
+   "registros": "19"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2011",
+   "registros": "3"
+  },
+  {
+   "delito": "De Los Delitos Contra La Libertad De Trabajo Y Asociacion",
+   "anio": "2012",
+   "registros": "1"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2012",
+   "registros": "2"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2012",
+   "registros": "1"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2012",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2012",
+   "registros": "19"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2012",
+   "registros": "2"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2013",
+   "registros": "5"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2013",
+   "registros": "4"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2013",
+   "registros": "1"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2013",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2013",
+   "registros": "47"
+  },
+  {
+   "delito": "Perturbacion En Servicio De Transporte Colectivo U Oficial Art. 353 C.P.",
+   "anio": "2013",
+   "registros": "1"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2013",
+   "registros": "2"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2014",
+   "registros": "6"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2014",
+   "registros": "3"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2014",
+   "registros": "3"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2014",
+   "registros": "3"
+  },
+  {
+   "delito": "Lesiones Personales Dolosas Con Perturbación Funcional Transitoria Art. 114 Inc. 1 Del C.P",
+   "anio": "2014",
+   "registros": "2"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2014",
+   "registros": "39"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2014",
+   "registros": "3"
+  },
+  {
+   "delito": "Impedimento O Perturbacion De La Celbración De Audiencias Publicas Art. 454c C.P. Ad. Ley 890/2004 Art. 13",
+   "anio": "2015",
+   "registros": "1"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2015",
+   "registros": "10"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2015",
+   "registros": "1"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2015",
+   "registros": "11"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2015",
+   "registros": "1"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2015",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De Certamen Democratico Art. 386 C.P.",
+   "anio": "2015",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2015",
+   "registros": "58"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2015",
+   "registros": "11"
+  },
+  {
+   "delito": "Abuso De Confianza Calificado. Art. 250 C.P. N 4. Sobre Bienes Pertenecientes A Asociaciones Profesionales, Cívicas, Sindicales, Comunitarias, Juveniles, Benéficas O De Utilidad Común No Gubernamentales.",
+   "anio": "2016",
+   "registros": "7"
+  },
+  {
+   "delito": "Asociacion Para La Comision De Un Delito Contra La Administracion Publica Art. 434 C.P.",
+   "anio": "2016",
+   "registros": "2"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2016",
+   "registros": "15"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2016",
+   "registros": "1"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2016",
+   "registros": "1"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2016",
+   "registros": "11"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2016",
+   "registros": "4"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2016",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2016",
+   "registros": "89"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2016",
+   "registros": "13"
+  },
+  {
+   "delito": "Abuso De Confianza Calificado. Art. 250 C.P. N 4. Sobre Bienes Pertenecientes A Asociaciones Profesionales, Cívicas, Sindicales, Comunitarias, Juveniles, Benéficas O De Utilidad Común No Gubernamentales.",
+   "anio": "2017",
+   "registros": "7"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P.",
+   "anio": "2017",
+   "registros": "28"
+  },
+  {
+   "delito": "De Los Delitos Contra La Libertad De Trabajo Y Asociacion",
+   "anio": "2017",
+   "registros": "2"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2017",
+   "registros": "195"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2017",
+   "registros": "33"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2017",
+   "registros": "30"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2017",
+   "registros": "113"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2017",
+   "registros": "105"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2017",
+   "registros": "2"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2017",
+   "registros": "25"
+  },
+  {
+   "delito": "Lesiones Personales Dolosas Con Perturbación Funcional Transitoria Art. 114 Inc. 1 Del C.P",
+   "anio": "2017",
+   "registros": "3"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Ley 1453 De 2011",
+   "anio": "2017",
+   "registros": "33"
+  },
+  {
+   "delito": "Perturbacion De Actos Oficiales Art. 430 C.P.  Inciso 1",
+   "anio": "2017",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De Certamen Democratico Art. 386 C.P.",
+   "anio": "2017",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2017",
+   "registros": "639"
+  },
+  {
+   "delito": "Perturbacion En Servicio De Transporte Colectivo U Oficial Art. 353 C.P.",
+   "anio": "2017",
+   "registros": "11"
+  },
+  {
+   "delito": "Perturbacion Funcional Transitoria",
+   "anio": "2017",
+   "registros": "3"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2017",
+   "registros": "66"
+  },
+  {
+   "delito": "Abuso De Confianza Calificado. Art. 250 C.P. N 4. Sobre Bienes Pertenecientes A Asociaciones Profesionales, Cívicas, Sindicales, Comunitarias, Juveniles, Benéficas O De Utilidad Común No Gubernamentales.",
+   "anio": "2018",
+   "registros": "3"
+  },
+  {
+   "delito": "Asociacion Para La Comision De Un Delito Contra La Administracion Publica Art. 434 C.P.",
+   "anio": "2018",
+   "registros": "1"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P.",
+   "anio": "2018",
+   "registros": "64"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P. Agravada Art.473 C.P. Cuando El Agente Sea Servidor Publico",
+   "anio": "2018",
+   "registros": "2"
+  },
+  {
+   "delito": "De Los Delitos Contra La Libertad De Trabajo Y Asociacion",
+   "anio": "2018",
+   "registros": "1"
+  },
+  {
+   "delito": "Impedimento O Perturbacion De La Celbración De Audiencias Publicas Art. 454c C.P. Ad. Ley 890/2004 Art. 13",
+   "anio": "2018",
+   "registros": "2"
+  },
+  {
+   "delito": "Impedimento Y Perturbacion De Ceremonia Religiosa. Art. 202 C.P.",
+   "anio": "2018",
+   "registros": "1"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2018",
+   "registros": "399"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2018",
+   "registros": "14"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2018",
+   "registros": "80"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2018",
+   "registros": "235"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2018",
+   "registros": "147"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2018",
+   "registros": "16"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2018",
+   "registros": "47"
+  },
+  {
+   "delito": "Lesiones Personales Dolosas Con Perturbación Funcional Transitoria Art. 114 Inc. 1 Del C.P",
+   "anio": "2018",
+   "registros": "3"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Ley 1453 De 2011",
+   "anio": "2018",
+   "registros": "23"
+  },
+  {
+   "delito": "Perturbacion De Actos Oficiales Art. 430 C.P.  Inciso 1",
+   "anio": "2018",
+   "registros": "3"
+  },
+  {
+   "delito": "Perturbacion De Certamen Democratico Art. 386 C.P.",
+   "anio": "2018",
+   "registros": "5"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2018",
+   "registros": "861"
+  },
+  {
+   "delito": "Perturbacion En Servicio De Transporte Colectivo U Oficial Art. 353 C.P.",
+   "anio": "2018",
+   "registros": "5"
+  },
+  {
+   "delito": "Perturbacion Funcional Transitoria",
+   "anio": "2018",
+   "registros": "5"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2018",
+   "registros": "80"
+  },
+  {
+   "delito": "Abuso De Confianza Calificado. Art. 250 C.P. N 4. Sobre Bienes Pertenecientes A Asociaciones Profesionales, Cívicas, Sindicales, Comunitarias, Juveniles, Benéficas O De Utilidad Común No Gubernamentales.",
+   "anio": "2019",
+   "registros": "5"
+  },
+  {
+   "delito": "Asociacion Para La Comision De Un Delito Contra La Administracion Publica Art. 434 C.P.",
+   "anio": "2019",
+   "registros": "3"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P.",
+   "anio": "2019",
+   "registros": "34"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P. Agravada Art.473 C.P. Cuando El Agente Sea Servidor Publico",
+   "anio": "2019",
+   "registros": "1"
+  },
+  {
+   "delito": "Impedimento O Perturbacion De La Celbración De Audiencias Publicas Art. 454c C.P. Ad. Ley 890/2004 Art. 13",
+   "anio": "2019",
+   "registros": "3"
+  },
+  {
+   "delito": "Impedimento Y Perturbacion De Ceremonia Religiosa. Art. 202 C.P.",
+   "anio": "2019",
+   "registros": "2"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2019",
+   "registros": "309"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2019",
+   "registros": "15"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2019",
+   "registros": "43"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2019",
+   "registros": "255"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2019",
+   "registros": "84"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2019",
+   "registros": "14"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2019",
+   "registros": "43"
+  },
+  {
+   "delito": "Lesiones Personales Dolosas Con Perturbación Funcional Transitoria Art. 114 Inc. 1 Del C.P",
+   "anio": "2019",
+   "registros": "6"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Ley 1453 De 2011",
+   "anio": "2019",
+   "registros": "43"
+  },
+  {
+   "delito": "Perturbacion De Actos Oficiales Art. 430 C.P. Agravado Por Medio De Violencia Inc. 2",
+   "anio": "2019",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De Actos Oficiales Art. 430 C.P.  Inciso 1",
+   "anio": "2019",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De Certamen Democratico Art. 386 C.P.",
+   "anio": "2019",
+   "registros": "22"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2019",
+   "registros": "741"
+  },
+  {
+   "delito": "Perturbacion En Servicio De Transporte Colectivo U Oficial Art. 353 C.P.",
+   "anio": "2019",
+   "registros": "14"
+  },
+  {
+   "delito": "Perturbacion Funcional Transitoria",
+   "anio": "2019",
+   "registros": "5"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2019",
+   "registros": "134"
+  },
+  {
+   "delito": "Abuso De Confianza Calificado. Art. 250 C.P. N 4. Sobre Bienes Pertenecientes A Asociaciones Profesionales, Cívicas, Sindicales, Comunitarias, Juveniles, Benéficas O De Utilidad Común No Gubernamentales.",
+   "anio": "2020",
+   "registros": "1"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P.",
+   "anio": "2020",
+   "registros": "19"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2020",
+   "registros": "121"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2020",
+   "registros": "6"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2020",
+   "registros": "56"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2020",
+   "registros": "61"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2020",
+   "registros": "15"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2020",
+   "registros": "4"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2020",
+   "registros": "25"
+  },
+  {
+   "delito": "Lesiones Personales Dolosas Con Perturbación Funcional Transitoria Art. 114 Inc. 1 Del C.P",
+   "anio": "2020",
+   "registros": "4"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Ley 1453 De 2011",
+   "anio": "2020",
+   "registros": "23"
+  },
+  {
+   "delito": "Perturbacion De Certamen Democratico Art. 386 C.P.",
+   "anio": "2020",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2020",
+   "registros": "333"
+  },
+  {
+   "delito": "Perturbacion En Servicio De Transporte Colectivo U Oficial Art. 353 C.P.",
+   "anio": "2020",
+   "registros": "5"
+  },
+  {
+   "delito": "Perturbacion Funcional Transitoria",
+   "anio": "2020",
+   "registros": "1"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2020",
+   "registros": "43"
+  },
+  {
+   "delito": "Abuso De Confianza Calificado. Art. 250 C.P. N 4. Sobre Bienes Pertenecientes A Asociaciones Profesionales, Cívicas, Sindicales, Comunitarias, Juveniles, Benéficas O De Utilidad Común No Gubernamentales.",
+   "anio": "2021",
+   "registros": "4"
+  },
+  {
+   "delito": "Asociacion Para La Comision De Un Delito Contra La Administracion Publica Art. 434 C.P.",
+   "anio": "2021",
+   "registros": "1"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P.",
+   "anio": "2021",
+   "registros": "48"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P. Agravada Art.473 C.P. Cuando El Agente Sea Servidor Publico",
+   "anio": "2021",
+   "registros": "1"
+  },
+  {
+   "delito": "De Los Delitos Contra La Libertad De Trabajo Y Asociacion",
+   "anio": "2021",
+   "registros": "1"
+  },
+  {
+   "delito": "Impedimento O Perturbacion De La Celbración De Audiencias Publicas Art. 454c C.P. Ad. Ley 890/2004 Art. 13",
+   "anio": "2021",
+   "registros": "2"
+  },
+  {
+   "delito": "Impedimento Y Perturbacion De Ceremonia Religiosa. Art. 202 C.P.",
+   "anio": "2021",
+   "registros": "8"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2021",
+   "registros": "231"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2021",
+   "registros": "10"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2021",
+   "registros": "65"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2021",
+   "registros": "220"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2021",
+   "registros": "125"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2021",
+   "registros": "5"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2021",
+   "registros": "22"
+  },
+  {
+   "delito": "Lesiones Personales Dolosas Con Perturbación Funcional Transitoria Art. 114 Inc. 1 Del C.P",
+   "anio": "2021",
+   "registros": "8"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Agravado Por Mascaras O Elementos Para Ocultar Identidad Art. 353b N. 1 C.P. Adic Ley 2197 De 2022",
+   "anio": "2021",
+   "registros": "2"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Ley 1453 De 2011",
+   "anio": "2021",
+   "registros": "221"
+  },
+  {
+   "delito": "Perturbacion De Certamen Democratico Art. 386 C.P.",
+   "anio": "2021",
+   "registros": "9"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2021",
+   "registros": "853"
+  },
+  {
+   "delito": "Perturbacion En Servicio De Transporte Colectivo U Oficial Art. 353 C.P.",
+   "anio": "2021",
+   "registros": "87"
+  },
+  {
+   "delito": "Perturbacion Funcional Transitoria",
+   "anio": "2021",
+   "registros": "3"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2021",
+   "registros": "73"
+  },
+  {
+   "delito": "Abuso De Confianza Calificado. Art. 250 C.P. N 4. Sobre Bienes Pertenecientes A Asociaciones Profesionales, Cívicas, Sindicales, Comunitarias, Juveniles, Benéficas O De Utilidad Común No Gubernamentales.",
+   "anio": "2022",
+   "registros": "34"
+  },
+  {
+   "delito": "Asociacion Para La Comision De Un Delito Contra La Administracion Publica Art. 434 C.P.",
+   "anio": "2022",
+   "registros": "1"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P.",
+   "anio": "2022",
+   "registros": "35"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P. Agravada Art.473 C.P. Cuando El Agente Sea Servidor Publico",
+   "anio": "2022",
+   "registros": "1"
+  },
+  {
+   "delito": "De Los Delitos Contra La Libertad De Trabajo Y Asociacion",
+   "anio": "2022",
+   "registros": "7"
+  },
+  {
+   "delito": "Impedimento O Perturbacion De La Celbración De Audiencias Publicas Art. 454c C.P. Ad. Ley 890/2004 Art. 13",
+   "anio": "2022",
+   "registros": "8"
+  },
+  {
+   "delito": "Impedimento Y Perturbacion De Ceremonia Religiosa. Art. 202 C.P.",
+   "anio": "2022",
+   "registros": "3"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2022",
+   "registros": "514"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2022",
+   "registros": "28"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2022",
+   "registros": "61"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2022",
+   "registros": "275"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2022",
+   "registros": "313"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2022",
+   "registros": "15"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2022",
+   "registros": "45"
+  },
+  {
+   "delito": "Lesiones Personales Dolosas Con Perturbación Funcional Transitoria Art. 114 Inc. 1 Del C.P",
+   "anio": "2022",
+   "registros": "14"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Agravado Por Empleo De Armas  O Medios De Peligro Comun Art. 353b N. 3 C.P. Adic Ley 2197 De 2022",
+   "anio": "2022",
+   "registros": "9"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Agravado Por Mascaras O Elementos Para Ocultar Identidad Art. 353b N. 1 C.P. Adic Ley 2197 De 2022",
+   "anio": "2022",
+   "registros": "3"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Agravado Por Valerse Del Cargo De Servidor Publico Art. 353b N. 2 C.P. Adic Ley 2197 De 2022",
+   "anio": "2022",
+   "registros": "1"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Ley 1453 De 2011",
+   "anio": "2022",
+   "registros": "186"
+  },
+  {
+   "delito": "Perturbacion De Actos Oficiales Art. 430 C.P.  Inciso 1",
+   "anio": "2022",
+   "registros": "2"
+  },
+  {
+   "delito": "Perturbacion De Certamen Democratico Art. 386 C.P.",
+   "anio": "2022",
+   "registros": "21"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2022",
+   "registros": "1895"
+  },
+  {
+   "delito": "Perturbacion En Servicio De Transporte Colectivo U Oficial Art. 353 C.P.",
+   "anio": "2022",
+   "registros": "62"
+  },
+  {
+   "delito": "Perturbacion Funcional Transitoria",
+   "anio": "2022",
+   "registros": "12"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2022",
+   "registros": "188"
+  },
+  {
+   "delito": "Abuso De Confianza Calificado. Art. 250 C.P. N 4. Sobre Bienes Pertenecientes A Asociaciones Profesionales, Cívicas, Sindicales, Comunitarias, Juveniles, Benéficas O De Utilidad Común No Gubernamentales.",
+   "anio": "2023",
+   "registros": "11"
+  },
+  {
+   "delito": "Asociacion Para La Comision De Un Delito Contra La Administracion Publica Art. 434 C.P.",
+   "anio": "2023",
+   "registros": "2"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P.",
+   "anio": "2023",
+   "registros": "70"
+  },
+  {
+   "delito": "De Los Delitos Contra La Libertad De Trabajo Y Asociacion",
+   "anio": "2023",
+   "registros": "1"
+  },
+  {
+   "delito": "Impedimento O Perturbacion De La Celbración De Audiencias Publicas Art. 454c C.P. Ad. Ley 890/2004 Art. 13",
+   "anio": "2023",
+   "registros": "3"
+  },
+  {
+   "delito": "Impedimento Y Perturbacion De Ceremonia Religiosa. Art. 202 C.P.",
+   "anio": "2023",
+   "registros": "4"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2023",
+   "registros": "602"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2023",
+   "registros": "27"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2023",
+   "registros": "96"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2023",
+   "registros": "243"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2023",
+   "registros": "213"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2023",
+   "registros": "9"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2023",
+   "registros": "24"
+  },
+  {
+   "delito": "Lesiones Personales Dolosas Con Perturbación Funcional Transitoria Art. 114 Inc. 1 Del C.P",
+   "anio": "2023",
+   "registros": "11"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Agravado Por Empleo De Armas  O Medios De Peligro Comun Art. 353b N. 3 C.P. Adic Ley 2197 De 2022",
+   "anio": "2023",
+   "registros": "3"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Agravado Por Mascaras O Elementos Para Ocultar Identidad Art. 353b N. 1 C.P. Adic Ley 2197 De 2022",
+   "anio": "2023",
+   "registros": "1"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Ley 1453 De 2011",
+   "anio": "2023",
+   "registros": "303"
+  },
+  {
+   "delito": "Perturbacion De Actos Oficiales Art. 430 C.P.  Inciso 1",
+   "anio": "2023",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De Certamen Democratico Art. 386 C.P.",
+   "anio": "2023",
+   "registros": "65"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2023",
+   "registros": "2068"
+  },
+  {
+   "delito": "Perturbacion En Servicio De Transporte Colectivo U Oficial Art. 353 C.P.",
+   "anio": "2023",
+   "registros": "26"
+  },
+  {
+   "delito": "Perturbacion Funcional Transitoria",
+   "anio": "2023",
+   "registros": "7"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2023",
+   "registros": "174"
+  },
+  {
+   "delito": "Abuso De Confianza Calificado. Art. 250 C.P. N 4. Sobre Bienes Pertenecientes A Asociaciones Profesionales, Cívicas, Sindicales, Comunitarias, Juveniles, Benéficas O De Utilidad Común No Gubernamentales.",
+   "anio": "2024",
+   "registros": "18"
+  },
+  {
+   "delito": "Asociacion Para La Comision De Un Delito Contra La Administracion Publica Art. 434 C.P.",
+   "anio": "2024",
+   "registros": "2"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P.",
+   "anio": "2024",
+   "registros": "59"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P. Agravada Art.473 C.P. Cuando El Agente Sea Servidor Publico",
+   "anio": "2024",
+   "registros": "9"
+  },
+  {
+   "delito": "De La Rebelion, Sedicion Y Asonada",
+   "anio": "2024",
+   "registros": "2"
+  },
+  {
+   "delito": "Impedimento O Perturbacion De La Celbración De Audiencias Publicas Art. 454c C.P. Ad. Ley 890/2004 Art. 13",
+   "anio": "2024",
+   "registros": "3"
+  },
+  {
+   "delito": "Impedimento Y Perturbacion De Ceremonia Religiosa. Art. 202 C.P.",
+   "anio": "2024",
+   "registros": "2"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2024",
+   "registros": "551"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2024",
+   "registros": "17"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2024",
+   "registros": "97"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2024",
+   "registros": "168"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2024",
+   "registros": "149"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2024",
+   "registros": "11"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2024",
+   "registros": "40"
+  },
+  {
+   "delito": "Lesiones Personales Dolosas Con Perturbación Funcional Transitoria Art. 114 Inc. 1 Del C.P",
+   "anio": "2024",
+   "registros": "27"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Agravado Por Empleo De Armas  O Medios De Peligro Comun Art. 353b N. 3 C.P. Adic Ley 2197 De 2022",
+   "anio": "2024",
+   "registros": "6"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Agravado Por Mascaras O Elementos Para Ocultar Identidad Art. 353b N. 1 C.P. Adic Ley 2197 De 2022",
+   "anio": "2024",
+   "registros": "7"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Agravado Por Valerse Del Cargo De Servidor Publico Art. 353b N. 2 C.P. Adic Ley 2197 De 2022",
+   "anio": "2024",
+   "registros": "1"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Ley 1453 De 2011",
+   "anio": "2024",
+   "registros": "537"
+  },
+  {
+   "delito": "Perturbacion De Actos Oficiales Art. 430 C.P.  Inciso 1",
+   "anio": "2024",
+   "registros": "2"
+  },
+  {
+   "delito": "Perturbacion De Certamen Democratico Art. 386 C.P.",
+   "anio": "2024",
+   "registros": "17"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2024",
+   "registros": "1989"
+  },
+  {
+   "delito": "Perturbacion En Servicio De Transporte Colectivo U Oficial Art. 353 C.P.",
+   "anio": "2024",
+   "registros": "20"
+  },
+  {
+   "delito": "Perturbacion Funcional Transitoria",
+   "anio": "2024",
+   "registros": "1"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2024",
+   "registros": "153"
+  },
+  {
+   "delito": "Abuso De Confianza Calificado. Art. 250 C.P. N 4. Sobre Bienes Pertenecientes A Asociaciones Profesionales, Cívicas, Sindicales, Comunitarias, Juveniles, Benéficas O De Utilidad Común No Gubernamentales.",
+   "anio": "2025",
+   "registros": "6"
+  },
+  {
+   "delito": "Asociacion Para La Comision De Un Delito Contra La Administracion Publica Art. 434 C.P.",
+   "anio": "2025",
+   "registros": "12"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P.",
+   "anio": "2025",
+   "registros": "129"
+  },
+  {
+   "delito": "De Los Delitos Contra La Libertad De Trabajo Y Asociacion",
+   "anio": "2025",
+   "registros": "1"
+  },
+  {
+   "delito": "Impedimento O Perturbacion De La Celbración De Audiencias Publicas Art. 454c C.P. Ad. Ley 890/2004 Art. 13",
+   "anio": "2025",
+   "registros": "7"
+  },
+  {
+   "delito": "Impedimento Y Perturbacion De Ceremonia Religiosa. Art. 202 C.P.",
+   "anio": "2025",
+   "registros": "3"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2025",
+   "registros": "266"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2025",
+   "registros": "25"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2025",
+   "registros": "66"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2025",
+   "registros": "51"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2025",
+   "registros": "156"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2025",
+   "registros": "12"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2025",
+   "registros": "29"
+  },
+  {
+   "delito": "Lesiones Personales Dolosas Con Perturbación Funcional Transitoria Art. 114 Inc. 1 Del C.P",
+   "anio": "2025",
+   "registros": "68"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Agravado Por Empleo De Armas  O Medios De Peligro Comun Art. 353b N. 3 C.P. Adic Ley 2197 De 2022",
+   "anio": "2025",
+   "registros": "10"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Agravado Por Mascaras O Elementos Para Ocultar Identidad Art. 353b N. 1 C.P. Adic Ley 2197 De 2022",
+   "anio": "2025",
+   "registros": "8"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Ley 1453 De 2011",
+   "anio": "2025",
+   "registros": "547"
+  },
+  {
+   "delito": "Perturbacion De Actos Oficiales Art. 430 C.P.  Inciso 1",
+   "anio": "2025",
+   "registros": "7"
+  },
+  {
+   "delito": "Perturbacion De Certamen Democratico Art. 386 C.P.",
+   "anio": "2025",
+   "registros": "12"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2025",
+   "registros": "2039"
+  },
+  {
+   "delito": "Perturbacion En Servicio De Transporte Colectivo U Oficial Art. 353 C.P.",
+   "anio": "2025",
+   "registros": "30"
+  },
+  {
+   "delito": "Perturbacion Funcional Transitoria",
+   "anio": "2025",
+   "registros": "2"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2025",
+   "registros": "185"
+  },
+  {
+   "delito": "Abuso De Confianza Calificado. Art. 250 C.P. N 4. Sobre Bienes Pertenecientes A Asociaciones Profesionales, Cívicas, Sindicales, Comunitarias, Juveniles, Benéficas O De Utilidad Común No Gubernamentales.",
+   "anio": "2026",
+   "registros": "4"
+  },
+  {
+   "delito": "Asociacion Para La Comision De Un Delito Contra La Administracion Publica Art. 434 C.P.",
+   "anio": "2026",
+   "registros": "4"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P.",
+   "anio": "2026",
+   "registros": "43"
+  },
+  {
+   "delito": "Asonada Art. 469 C.P. Agravada Art.473 C.P. Cuando El Agente Sea Servidor Publico",
+   "anio": "2026",
+   "registros": "1"
+  },
+  {
+   "delito": "Impedimento O Perturbacion De La Celbración De Audiencias Publicas Art. 454c C.P. Ad. Ley 890/2004 Art. 13",
+   "anio": "2026",
+   "registros": "6"
+  },
+  {
+   "delito": "Impedimento Y Perturbacion De Ceremonia Religiosa. Art. 202 C.P.",
+   "anio": "2026",
+   "registros": "3"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2026",
+   "registros": "78"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2026",
+   "registros": "6"
+  },
+  {
+   "delito": "Lesiones Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2026",
+   "registros": "44"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Permanente Art.114 Inciso 2",
+   "anio": "2026",
+   "registros": "34"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "2026",
+   "registros": "91"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Permanente Art.115",
+   "anio": "2026",
+   "registros": "9"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Psiquica Transitoria Art.115",
+   "anio": "2026",
+   "registros": "14"
+  },
+  {
+   "delito": "Lesiones Personales Dolosas Con Perturbación Funcional Transitoria Art. 114 Inc. 1 Del C.P",
+   "anio": "2026",
+   "registros": "118"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Agravado Por Empleo De Armas  O Medios De Peligro Comun Art. 353b N. 3 C.P. Adic Ley 2197 De 2022",
+   "anio": "2026",
+   "registros": "8"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Agravado Por Mascaras O Elementos Para Ocultar Identidad Art. 353b N. 1 C.P. Adic Ley 2197 De 2022",
+   "anio": "2026",
+   "registros": "1"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Ley 1453 De 2011",
+   "anio": "2026",
+   "registros": "687"
+  },
+  {
+   "delito": "Perturbacion De Actos Oficiales Art. 430 C.P. Agravado Por Medio De Violencia Inc. 2",
+   "anio": "2026",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De Actos Oficiales Art. 430 C.P.  Inciso 1",
+   "anio": "2026",
+   "registros": "1"
+  },
+  {
+   "delito": "Perturbacion De Certamen Democratico Art. 386 C.P.",
+   "anio": "2026",
+   "registros": "43"
+  },
+  {
+   "delito": "Perturbacion De Instalacion Nuclear O Radioactiva Art. 362 C.P.",
+   "anio": "2026",
+   "registros": "2"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "2026",
+   "registros": "1396"
+  },
+  {
+   "delito": "Perturbacion En Servicio De Transporte Colectivo U Oficial Art. 353 C.P.",
+   "anio": "2026",
+   "registros": "12"
+  },
+  {
+   "delito": "Violacion De Los Derechos De Reunion Y Asociacion. Art. 200 C.P.",
+   "anio": "2026",
+   "registros": "92"
+  },
+  {
+   "delito": "Lesiones Culposas Art. 120 C.P. Con Perturbacion Funcional Transitoria Art.114 Inciso 1",
+   "anio": "Sin Información",
+   "registros": "1"
+  },
+  {
+   "delito": "Obstruccion A Vias Publicas Que Afectan El Orden Publico. Art.353a C.P. Ley 1453 De 2011",
+   "anio": "Sin Información",
+   "registros": "3"
+  },
+  {
+   "delito": "Perturbacion De La Posesion Sobre Inmueble. Art. 264 C.P.",
+   "anio": "Sin Información",
+   "registros": "22"
+  }
+ ]
+}
