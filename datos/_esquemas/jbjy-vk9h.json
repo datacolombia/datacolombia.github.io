@@ -1,0 +1,484 @@
+{
+ "id": "jbjy-vk9h",
+ "nombre": "SECOP II - Contratos Electrónicos",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "actualizado": "2026-11-28T20:18:09+00:00",
+ "url": "https://www.datos.gov.co/d/jbjy-vk9h",
+ "columnas": [
+  {
+   "campo": "nombre_entidad",
+   "nombre": "Nombre Entidad",
+   "tipo": "text"
+  },
+  {
+   "campo": "nit_entidad",
+   "nombre": "Nit Entidad",
+   "tipo": "number"
+  },
+  {
+   "campo": "departamento",
+   "nombre": "Departamento",
+   "tipo": "text"
+  },
+  {
+   "campo": "ciudad",
+   "nombre": "Ciudad",
+   "tipo": "text"
+  },
+  {
+   "campo": "localizaci_n",
+   "nombre": "Localización",
+   "tipo": "text"
+  },
+  {
+   "campo": "orden",
+   "nombre": "Orden",
+   "tipo": "text"
+  },
+  {
+   "campo": "sector",
+   "nombre": "Sector",
+   "tipo": "text"
+  },
+  {
+   "campo": "rama",
+   "nombre": "Rama",
+   "tipo": "text"
+  },
+  {
+   "campo": "entidad_centralizada",
+   "nombre": "Entidad Centralizada",
+   "tipo": "text"
+  },
+  {
+   "campo": "proceso_de_compra",
+   "nombre": "Proceso de Compra",
+   "tipo": "text"
+  },
+  {
+   "campo": "id_contrato",
+   "nombre": "ID Contrato",
+   "tipo": "text"
+  },
+  {
+   "campo": "referencia_del_contrato",
+   "nombre": "Referencia del Contrato",
+   "tipo": "text"
+  },
+  {
+   "campo": "estado_contrato",
+   "nombre": "Estado Contrato",
+   "tipo": "text"
+  },
+  {
+   "campo": "codigo_de_categoria_principal",
+   "nombre": "Codigo de Categoria Principal",
+   "tipo": "text"
+  },
+  {
+   "campo": "descripcion_del_proceso",
+   "nombre": "Descripcion del Proceso",
+   "tipo": "text"
+  },
+  {
+   "campo": "tipo_de_contrato",
+   "nombre": "Tipo de Contrato",
+   "tipo": "text"
+  },
+  {
+   "campo": "modalidad_de_contratacion",
+   "nombre": "Modalidad de Contratacion",
+   "tipo": "text"
+  },
+  {
+   "campo": "justificacion_modalidad_de",
+   "nombre": "Justificacion Modalidad de Contratacion",
+   "tipo": "text"
+  },
+  {
+   "campo": "fecha_de_firma",
+   "nombre": "Fecha de Firma",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "fecha_de_inicio_del_contrato",
+   "nombre": "Fecha de Inicio del Contrato",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "fecha_de_fin_del_contrato",
+   "nombre": "Fecha de Fin del Contrato",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "condiciones_de_entrega",
+   "nombre": "Condiciones de Entrega",
+   "tipo": "text"
+  },
+  {
+   "campo": "tipodocproveedor",
+   "nombre": "TipoDocProveedor",
+   "tipo": "text"
+  },
+  {
+   "campo": "documento_proveedor",
+   "nombre": "Documento Proveedor",
+   "tipo": "text"
+  },
+  {
+   "campo": "proveedor_adjudicado",
+   "nombre": "Proveedor Adjudicado",
+   "tipo": "text"
+  },
+  {
+   "campo": "es_grupo",
+   "nombre": "Es Grupo",
+   "tipo": "text"
+  },
+  {
+   "campo": "es_pyme",
+   "nombre": "Es Pyme",
+   "tipo": "text"
+  },
+  {
+   "campo": "habilita_pago_adelantado",
+   "nombre": "Habilita Pago Adelantado",
+   "tipo": "text"
+  },
+  {
+   "campo": "liquidaci_n",
+   "nombre": "Liquidación",
+   "tipo": "text"
+  },
+  {
+   "campo": "obligaci_n_ambiental",
+   "nombre": "Obligación Ambiental",
+   "tipo": "text"
+  },
+  {
+   "campo": "obligaciones_postconsumo",
+   "nombre": "Obligaciones Postconsumo",
+   "tipo": "text"
+  },
+  {
+   "campo": "reversion",
+   "nombre": "Reversion",
+   "tipo": "text"
+  },
+  {
+   "campo": "origen_de_los_recursos",
+   "nombre": "Origen de los Recursos",
+   "tipo": "text"
+  },
+  {
+   "campo": "destino_gasto",
+   "nombre": "Destino Gasto",
+   "tipo": "text"
+  },
+  {
+   "campo": "valor_del_contrato",
+   "nombre": "Valor del Contrato",
+   "tipo": "number"
+  },
+  {
+   "campo": "valor_de_pago_adelantado",
+   "nombre": "Valor de pago adelantado",
+   "tipo": "number"
+  },
+  {
+   "campo": "valor_facturado",
+   "nombre": "Valor Facturado",
+   "tipo": "number"
+  },
+  {
+   "campo": "valor_pendiente_de_pago",
+   "nombre": "Valor Pendiente de Pago",
+   "tipo": "number"
+  },
+  {
+   "campo": "valor_pagado",
+   "nombre": "Valor Pagado",
+   "tipo": "number"
+  },
+  {
+   "campo": "valor_amortizado",
+   "nombre": "Valor Amortizado",
+   "tipo": "number"
+  },
+  {
+   "campo": "valor_pendiente_de",
+   "nombre": "Valor Pendiente de Amortizacion",
+   "tipo": "number"
+  },
+  {
+   "campo": "valor_pendiente_de_ejecucion",
+   "nombre": "Valor Pendiente de Ejecucion",
+   "tipo": "number"
+  },
+  {
+   "campo": "saldo_cdp",
+   "nombre": "Saldo CDP",
+   "tipo": "number"
+  },
+  {
+   "campo": "saldo_vigencia",
+   "nombre": "Saldo Vigencia",
+   "tipo": "number"
+  },
+  {
+   "campo": "espostconflicto",
+   "nombre": "EsPostConflicto",
+   "tipo": "text"
+  },
+  {
+   "campo": "dias_adicionados",
+   "nombre": "Dias adicionados",
+   "tipo": "number"
+  },
+  {
+   "campo": "puntos_del_acuerdo",
+   "nombre": "Puntos del Acuerdo",
+   "tipo": "text"
+  },
+  {
+   "campo": "pilares_del_acuerdo",
+   "nombre": "Pilares del Acuerdo",
+   "tipo": "text"
+  },
+  {
+   "campo": "urlproceso",
+   "nombre": "URLProceso",
+   "tipo": "url"
+  },
+  {
+   "campo": "nombre_representante_legal",
+   "nombre": "Nombre Representante Legal",
+   "tipo": "text"
+  },
+  {
+   "campo": "nacionalidad_representante_legal",
+   "nombre": "Nacionalidad Representante Legal",
+   "tipo": "text"
+  },
+  {
+   "campo": "domicilio_representante_legal",
+   "nombre": "Domicilio Representante Legal",
+   "tipo": "text"
+  },
+  {
+   "campo": "tipo_de_identificaci_n_representante_legal",
+   "nombre": "Tipo de Identificación Representante Legal",
+   "tipo": "text"
+  },
+  {
+   "campo": "identificaci_n_representante_legal",
+   "nombre": "Identificación Representante Legal",
+   "tipo": "text"
+  },
+  {
+   "campo": "g_nero_representante_legal",
+   "nombre": "Género Representante Legal",
+   "tipo": "text"
+  },
+  {
+   "campo": "presupuesto_general_de_la_nacion_pgn",
+   "nombre": "Presupuesto General de la Nacion – PGN",
+   "tipo": "number"
+  },
+  {
+   "campo": "sistema_general_de_participaciones",
+   "nombre": "Sistema General de Participaciones",
+   "tipo": "number"
+  },
+  {
+   "campo": "sistema_general_de_regal_as",
+   "nombre": "Sistema General de Regalías",
+   "tipo": "number"
+  },
+  {
+   "campo": "recursos_propios_alcald_as_gobernaciones_y_resguardos_ind_genas_",
+   "nombre": "Recursos Propios (Alcaldías y Gobernaciones)",
+   "tipo": "number"
+  },
+  {
+   "campo": "recursos_de_credito",
+   "nombre": "Recursos de Credito",
+   "tipo": "number"
+  },
+  {
+   "campo": "recursos_propios",
+   "nombre": "Otros Recursos (Especie, Privados, Cooperación, Propios Entidades Autónomas)",
+   "tipo": "number"
+  },
+  {
+   "campo": "ultima_actualizacion",
+   "nombre": "Ultima Actualizacion",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "codigo_entidad",
+   "nombre": "Codigo Entidad",
+   "tipo": "number"
+  },
+  {
+   "campo": "codigo_proveedor",
+   "nombre": "Codigo Proveedor",
+   "tipo": "text"
+  },
+  {
+   "campo": "fecha_inicio_liquidacion",
+   "nombre": "Fecha Inicio Liquidacion",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "fecha_fin_liquidacion",
+   "nombre": "Fecha Fin Liquidacion",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "objeto_del_contrato",
+   "nombre": "Objeto del Contrato",
+   "tipo": "text"
+  },
+  {
+   "campo": "duraci_n_del_contrato",
+   "nombre": "Duración del contrato",
+   "tipo": "text"
+  },
+  {
+   "campo": "nombre_del_banco",
+   "nombre": "Nombre del banco",
+   "tipo": "text"
+  },
+  {
+   "campo": "tipo_de_cuenta",
+   "nombre": "Tipo de cuenta",
+   "tipo": "text"
+  },
+  {
+   "campo": "n_mero_de_cuenta",
+   "nombre": "Número de cuenta",
+   "tipo": "text"
+  },
+  {
+   "campo": "el_contrato_puede_ser_prorrogado",
+   "nombre": "El contrato puede ser prorrogado",
+   "tipo": "text"
+  },
+  {
+   "campo": "fecha_de_notificaci_n_de_prorrogaci_n",
+   "nombre": "Fecha de notificación de prorrogación",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "nombre_ordenador_del_gasto",
+   "nombre": "Nombre ordenador del gasto",
+   "tipo": "text"
+  },
+  {
+   "campo": "tipo_de_documento_ordenador_del_gasto",
+   "nombre": "Tipo de documento Ordenador del gasto",
+   "tipo": "text"
+  },
+  {
+   "campo": "n_mero_de_documento_ordenador_del_gasto",
+   "nombre": "Número de documento Ordenador del gasto",
+   "tipo": "text"
+  },
+  {
+   "campo": "nombre_supervisor",
+   "nombre": "Nombre supervisor",
+   "tipo": "text"
+  },
+  {
+   "campo": "tipo_de_documento_supervisor",
+   "nombre": "Tipo de documento supervisor",
+   "tipo": "text"
+  },
+  {
+   "campo": "n_mero_de_documento_supervisor",
+   "nombre": "Número de documento supervisor",
+   "tipo": "text"
+  },
+  {
+   "campo": "nombre_ordenador_de_pago",
+   "nombre": "Nombre Ordenador de Pago",
+   "tipo": "text"
+  },
+  {
+   "campo": "tipo_de_documento_ordenador_de_pago",
+   "nombre": "Tipo de documento Ordenador de Pago",
+   "tipo": "text"
+  },
+  {
+   "campo": "n_mero_de_documento_ordenador_de_pago",
+   "nombre": "Número de documento Ordenador de Pago",
+   "tipo": "text"
+  },
+  {
+   "campo": "documentos_tipo",
+   "nombre": "Documentos Tipo",
+   "tipo": "text"
+  },
+  {
+   "campo": "descripcion_documentos_tipo",
+   "nombre": "Descripcion Documentos Tipo",
+   "tipo": "text"
+  },
+  {
+   "campo": "direcci_n_de_ejecuci_n_del_contrato",
+   "nombre": "Dirección de ejecución del contrato",
+   "tipo": "text"
+  },
+  {
+   "campo": "criterios_de_sostenibilidad_ambiental",
+   "nombre": "Criterios de sostenibilidad ambiental",
+   "tipo": "text"
+  },
+  {
+   "campo": "requisitos_ambientales_en_las_especificaciones_t_cnicas",
+   "nombre": "Requisitos ambientales en las especificaciones técnicas",
+   "tipo": "text"
+  },
+  {
+   "campo": "criterios_ambientales_en_la_evaluaci_n_de_las_ofertas",
+   "nombre": "Criterios ambientales en la evaluación de las ofertas",
+   "tipo": "text"
+  },
+  {
+   "campo": "obligaciones_contractuales_o_poscontractuales_a_nivel_ambiental",
+   "nombre": "Obligaciones contractuales o poscontractuales a nivel ambiental",
+   "tipo": "text"
+  },
+  {
+   "campo": "uso_de_etiquetado_ecol_gico",
+   "nombre": "Uso de etiquetado ecológico",
+   "tipo": "text"
+  },
+  {
+   "campo": "obligaciones_posconsumo",
+   "nombre": "Obligaciones posconsumo",
+   "tipo": "text"
+  },
+  {
+   "campo": "fecha_inicio_obligaciones_posconsumo",
+   "nombre": "Fecha inicio obligaciones posconsumo",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "fecha_fin_obligaciones_posconsumo",
+   "nombre": "Fecha fin obligaciones posconsumo",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "fecha_inicio_reversi_n",
+   "nombre": "Fecha inicio reversión",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "fecha_fin_reversi_n",
+   "nombre": "Fecha fin reversión",
+   "tipo": "calendar_date"
+  }
+ ]
+}

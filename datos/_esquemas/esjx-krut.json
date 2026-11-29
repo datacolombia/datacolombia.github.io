@@ -1,0 +1,294 @@
+{
+ "id": "esjx-krut",
+ "nombre": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "actualizado": "2026-11-28T20:38:40+00:00",
+ "url": "https://www.datos.gov.co/d/esjx-krut",
+ "columnas": [
+  {
+   "campo": "entidad",
+   "nombre": "Entidad",
+   "tipo": "text"
+  },
+  {
+   "campo": "nit_entidad",
+   "nombre": "Nit Entidad",
+   "tipo": "text"
+  },
+  {
+   "campo": "departamento_entidad",
+   "nombre": "Departamento Entidad",
+   "tipo": "text"
+  },
+  {
+   "campo": "ciudad_entidad",
+   "nombre": "Ciudad Entidad",
+   "tipo": "text"
+  },
+  {
+   "campo": "ordenentidad",
+   "nombre": "OrdenEntidad",
+   "tipo": "text"
+  },
+  {
+   "campo": "id_del_proceso",
+   "nombre": "ID del Proceso",
+   "tipo": "text"
+  },
+  {
+   "campo": "referencia_del_proceso",
+   "nombre": "Referencia del Proceso",
+   "tipo": "text"
+  },
+  {
+   "campo": "ppi",
+   "nombre": "PCI",
+   "tipo": "text"
+  },
+  {
+   "campo": "id_del_portafolio",
+   "nombre": "ID del Portafolio",
+   "tipo": "text"
+  },
+  {
+   "campo": "nombre_del_procedimiento",
+   "nombre": "Nombre del Procedimiento",
+   "tipo": "text"
+  },
+  {
+   "campo": "descripci_n_del_procedimiento",
+   "nombre": "Descripción del Procedimiento",
+   "tipo": "text"
+  },
+  {
+   "campo": "fase",
+   "nombre": "Fase",
+   "tipo": "text"
+  },
+  {
+   "campo": "fecha_de_publicacion_del",
+   "nombre": "Fecha de Publicacion del Proceso",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "fecha_de_ultima_publicaci",
+   "nombre": "Fecha de Ultima Publicación",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "fecha_de_publicacion_fase",
+   "nombre": "Fecha de Publicacion (Fase Planeacion Precalificacion)",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "fecha_de_publicacion_fase_1",
+   "nombre": "Fecha de Publicacion (Fase Seleccion Precalificacion)",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "fecha_de_publicacion",
+   "nombre": "Fecha de Publicacion (Manifestacion de Interes)",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "fecha_de_publicacion_fase_2",
+   "nombre": "Fecha de Publicacion (Fase Borrador)",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "fecha_de_publicacion_fase_3",
+   "nombre": "Fecha de Publicacion (Fase Seleccion)",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "precio_base",
+   "nombre": "Precio Base",
+   "tipo": "number"
+  },
+  {
+   "campo": "modalidad_de_contratacion",
+   "nombre": "Modalidad de Contratacion",
+   "tipo": "text"
+  },
+  {
+   "campo": "justificaci_n_modalidad_de",
+   "nombre": "Justificación Modalidad de Contratación",
+   "tipo": "text"
+  },
+  {
+   "campo": "duracion",
+   "nombre": "Duracion",
+   "tipo": "number"
+  },
+  {
+   "campo": "unidad_de_duracion",
+   "nombre": "Unidad de Duracion",
+   "tipo": "text"
+  },
+  {
+   "campo": "fecha_de_recepcion_de",
+   "nombre": "Fecha de Recepcion de Respuestas",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "fecha_de_apertura_de_respuesta",
+   "nombre": "Fecha de Apertura de Respuesta",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "fecha_de_apertura_efectiva",
+   "nombre": "Fecha de Apertura Efectiva",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "ciudad_de_la_unidad_de",
+   "nombre": "Ciudad de la Unidad de Contratación",
+   "tipo": "text"
+  },
+  {
+   "campo": "nombre_de_la_unidad_de",
+   "nombre": "Nombre de la Unidad de Contratación",
+   "tipo": "text"
+  },
+  {
+   "campo": "proveedores_invitados",
+   "nombre": "Proveedores Invitados",
+   "tipo": "number"
+  },
+  {
+   "campo": "proveedores_con_invitacion",
+   "nombre": "Proveedores con Invitacion Directa",
+   "tipo": "number"
+  },
+  {
+   "campo": "visualizaciones_del",
+   "nombre": "Visualizaciones del Procedimiento",
+   "tipo": "number"
+  },
+  {
+   "campo": "proveedores_que_manifestaron",
+   "nombre": "Proveedores que Manifestaron Interes",
+   "tipo": "number"
+  },
+  {
+   "campo": "respuestas_al_procedimiento",
+   "nombre": "Respuestas al Procedimiento",
+   "tipo": "number"
+  },
+  {
+   "campo": "respuestas_externas",
+   "nombre": "Respuestas Externas",
+   "tipo": "number"
+  },
+  {
+   "campo": "conteo_de_respuestas_a_ofertas",
+   "nombre": "Conteo de Respuestas a Ofertas",
+   "tipo": "number"
+  },
+  {
+   "campo": "proveedores_unicos_con",
+   "nombre": "Proveedores Unicos con Respuestas",
+   "tipo": "number"
+  },
+  {
+   "campo": "numero_de_lotes",
+   "nombre": "Numero de Lotes",
+   "tipo": "number"
+  },
+  {
+   "campo": "estado_del_procedimiento",
+   "nombre": "Estado del Procedimiento",
+   "tipo": "text"
+  },
+  {
+   "campo": "id_estado_del_procedimiento",
+   "nombre": "ID Estado del Procedimiento",
+   "tipo": "number"
+  },
+  {
+   "campo": "adjudicado",
+   "nombre": "Adjudicado",
+   "tipo": "text"
+  },
+  {
+   "campo": "id_adjudicacion",
+   "nombre": "ID Adjudicacion",
+   "tipo": "text"
+  },
+  {
+   "campo": "codigoproveedor",
+   "nombre": "CodigoProveedor",
+   "tipo": "text"
+  },
+  {
+   "campo": "departamento_proveedor",
+   "nombre": "Departamento Proveedor",
+   "tipo": "text"
+  },
+  {
+   "campo": "ciudad_proveedor",
+   "nombre": "Ciudad Proveedor",
+   "tipo": "text"
+  },
+  {
+   "campo": "fecha_adjudicacion",
+   "nombre": "Fecha Adjudicacion",
+   "tipo": "calendar_date"
+  },
+  {
+   "campo": "valor_total_adjudicacion",
+   "nombre": "Valor Total Adjudicacion",
+   "tipo": "number"
+  },
+  {
+   "campo": "nombre_del_adjudicador",
+   "nombre": "Nombre del Adjudicador",
+   "tipo": "text"
+  },
+  {
+   "campo": "nombre_del_proveedor",
+   "nombre": "Nombre del Proveedor Adjudicado",
+   "tipo": "text"
+  },
+  {
+   "campo": "nit_del_proveedor_adjudicado",
+   "nombre": "NIT del Proveedor Adjudicado",
+   "tipo": "text"
+  },
+  {
+   "campo": "codigo_principal_de_categoria",
+   "nombre": "Codigo Principal de Categoria",
+   "tipo": "text"
+  },
+  {
+   "campo": "estado_de_apertura_del_proceso",
+   "nombre": "Estado de Apertura del Proceso",
+   "tipo": "text"
+  },
+  {
+   "campo": "tipo_de_contrato",
+   "nombre": "Tipo de Contrato",
+   "tipo": "text"
+  },
+  {
+   "campo": "subtipo_de_contrato",
+   "nombre": "Subtipo de Contrato",
+   "tipo": "text"
+  },
+  {
+   "campo": "categorias_adicionales",
+   "nombre": "Categorias Adicionales",
+   "tipo": "text"
+  },
+  {
+   "campo": "urlproceso",
+   "nombre": "URLProceso",
+   "tipo": "url"
+  },
+  {
+   "campo": "codigo_entidad",
+   "nombre": "Codigo Entidad",
+   "tipo": "number"
+  }
+ ]
+}
