@@ -34,5 +34,8 @@ Se invalida si cambias la contraseña de Facebook, si quitas la app o si cambian
 - **Republicación Instagram → Facebook**: Meta no dejó unir @datosquecuentan a la cuenta de Meta del perfil personal; por eso Facebook va por la API (`facebook.yml`). Si en el futuro se une, no actives las dos cosas a la vez (saldría doble).
 - **Publicación manual de respaldo en Facebook**: Meta Business Suite → Crear reel; en «Publicar en» deja solo la página (quita Instagram si ya salió allí). Anota el enlace en `estado.json` → `enlaces_publicados.facebook` para que el flujo no lo repita.
 
+- **Buffer pierde la autorización de Instagram o Threads** (por ejemplo, después de cambios de seguridad en Meta): *Estado en Buffer* muestra «lost authorization». El editor pulsa *Refresh Connection* en Buffer → Settings → Channels para **cada** canal (Instagram y Threads son conexiones distintas). Luego la publicación fallida se reintenta con *Retry Now* o, si Buffer pide reprogramar, *Editar → Now → Publish Now*.
+- **Los flujos programados no corren** (pasó tras trasladar el repositorio a la organización): deshabilitar y volver a habilitar cada flujo (`gh api -X PUT …/actions/workflows/<archivo>/disable` y luego `/enable`) y comprobar con `actions/runs?event=schedule`.
+
 ## Fotos propias
 Reglas en `fotos/README.md`. Entrega en `fotos/entrantes/AAAA-MM-DD/` antes de las 22:00 del día anterior; banco reutilizable en `fotos/banco/<sección>/`. Sin crédito de autor: solo «Imagen de referencia».
