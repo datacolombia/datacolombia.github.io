@@ -20,3 +20,4 @@
 | 2026-11-28 | CR-001 | Resultado: TikTok enviado 18:41; Facebook publicado por la API (https://www.facebook.com/122093721111574620/posts/122093720967574620); Instagram y Threads con error en Buffer: «Buffer perdió la autorización» (sesión de Meta invalidada). Los cron no corrían desde el traslado del repositorio: se reactivaron los flujos programados | Ministerio de Defensa Nacional | 18:40 | parcial | 0 |
 | 2026-11-28 | CR-001 | Instagram (19:18) y Threads (19:25) publicados tras reconectar los canales en Buffer y reintentar. CR-001 completo en las 4 redes | Ministerio de Defensa Nacional | 19:25 | publicado | 0 |
 | 2026-11-28 | — | Planificación semanal pausada el 29-nov (descubrimiento del 28-nov y plan W49 vigentes); se reactiva sola el 6-dic a las 14:50 y corre a las 15:47 | — | — | — | 0 |
+| 2026-11-28 | — | Consultas puntuales archivadas (CR-001 publicado; exploración de protestas descartada): ya no se refrescan cada madrugada | — | — | — | 0 |
