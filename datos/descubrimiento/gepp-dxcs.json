@@ -2,26 +2,26 @@
  "id": "gepp-dxcs",
  "nombre": "VIOLENCIA INTRAFAMILIAR",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.799,
+ "puntaje": 3.781,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/gepp-dxcs",
  "descripcion": "Se define toda acción en la que se maltrate física o psicológicamente a cualquier miembro del núcleo familiar o, cuando la persona que realice el maltrato esté encargada del cuidado de uno o varios miembros de una familia en su domicilio o residencia. Se mide en víctimas.",
- "dias_desde_actualizacion": 10,
- "vistas_mes": 341,
+ "dias_desde_actualizacion": 11,
+ "vistas_mes": 321,
  "categoria": "Seguridad y Defensa",
  "fechas": [
   "fecha_hecho"
  ],
  "familia": "Seguridad y Defensa",
  "columnas": {
-  "zona": "Text",
-  "cantidad": "Number",
-  "cod_muni": "Text",
-  "municipio": "Text",
-  "departamento": "Text",
   "fecha_hecho": "Calendar date",
-  "cod_depto": "Text"
+  "departamento": "Text",
+  "municipio": "Text",
+  "cod_depto": "Text",
+  "cod_muni": "Text",
+  "cantidad": "Number",
+  "zona": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
@@ -64,38 +64,38 @@
   "top_12_meses": [
    [
     "ANTIOQUIA",
-    6487
+    6477
    ],
    [
     "CUNDINAMARCA",
-    5504
+    5495
    ],
    [
     "VALLE DEL CAUCA",
-    3728
+    3724
    ],
    [
     "SANTANDER",
-    2983
+    2973
    ],
    [
     "BOYACA",
-    2943
+    2936
    ],
    [
     "ATLANTICO",
-    2200
+    2194
    ],
    [
     "TOLIMA",
-    2047
+    2041
    ],
    [
     "HUILA",
-    1783
+    1780
    ]
   ],
   "filas_total": 679674
  },
- "extraido": "2026-11-28T03:33:33.764299+00:00"
+ "extraido": "2026-11-29T18:45:00.897412+00:00"
 }

@@ -1,0 +1,95 @@
+{
+ "id": "r6z2-wg4w",
+ "nombre": "Pueba COVID Mayo 2020",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 5.947799999999999,
+ "en_catalogo": false,
+ "busqueda": "SECOP II Contratos Electrónicos",
+ "url": "https://www.datos.gov.co/d/r6z2-wg4w",
+ "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 92,
+ "categoria": "Gastos Gubernamentales",
+ "fechas": [
+  "fecha_de_firma",
+  "fecha_inicio_liquidacion",
+  "fecha_fin_liquidacion"
+ ],
+ "familia": "SECOP II Contratos Electrónicos",
+ "columnas": {
+  "justificacion_modalidad_de": "Text",
+  "codigo_entidad": "Number",
+  "referencia_del_contrato": "Text",
+  "descripcion_del_proceso": "Text",
+  "fecha_de_firma": "Calendar date",
+  "documento_proveedor": "Text",
+  "proveedor_adjudicado": "Text",
+  "valor_del_contrato": "Number",
+  "fecha_inicio_liquidacion": "Calendar date",
+  "fecha_fin_liquidacion": "Calendar date",
+  "nit_entidad": "Number",
+  "nombre_entidad": "Text",
+  "modalidad_de_contratacion": "Text",
+  "tipo_de_contrato": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_firma",
+  "serie_mensual": {
+   "2024-10": 26,
+   "2024-11": 9,
+   "2024-12": 9,
+   "2025-01": 41,
+   "2025-02": 16,
+   "2025-03": 39,
+   "2025-04": 24,
+   "2025-05": 36,
+   "2025-06": 27,
+   "2025-07": 33,
+   "2025-08": 33,
+   "2025-09": 22,
+   "2025-10": 26,
+   "2025-11": 28,
+   "2025-12": 25,
+   "2026-01": 59,
+   "2026-02": 6,
+   "2026-03": 3,
+   "2026-04": 3,
+   "2026-05": 16,
+   "2026-06": 6,
+   "2026-07": 12,
+   "2026-08": 12,
+   "2026-09": 11,
+   "2026-10": 7,
+   "2026-11": 17
+  },
+  "variacion_interanual_3m": -63.0,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2026-01",
+   "z": 2.75
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -39.3,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "tipo_de_contrato",
+  "top_12_meses": [
+   [
+    "Prestación de servicios",
+    128
+   ],
+   [
+    "Decreto 092 de 2017",
+    47
+   ],
+   [
+    "Compraventa",
+    1
+   ],
+   [
+    "Otro",
+    1
+   ]
+  ],
+  "filas_total": 17130
+ },
+ "extraido": "2026-11-29T18:45:00.897412+00:00"
+}

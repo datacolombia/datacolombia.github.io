@@ -2,35 +2,35 @@
  "id": "4n4q-k399",
  "nombre": "Multas y Sanciones SECOP I",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 9.79455,
+ "puntaje": 9.76695,
  "en_catalogo": false,
  "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
  "url": "https://www.datos.gov.co/d/4n4q-k399",
  "descripcion": "Registro de las Multas y Sanciones generadas en la plataforma SECOP I",
- "dias_desde_actualizacion": 2,
- "vistas_mes": 1575,
+ "dias_desde_actualizacion": 4,
+ "vistas_mes": 1515,
  "categoria": "Estadísticas Nacionales",
  "fechas": [
-  "fecha_de_cargue",
   "fecha_de_publicacion",
+  "fecha_de_cargue",
   "fecha_de_firmeza"
  ],
  "familia": "contratación",
  "columnas": {
-  "nombre_entidad": "Text",
-  "documento_contratista": "Text",
-  "nit_entidad": "Text",
-  "ruta_de_proceso": "Text",
   "orden": "Text",
-  "fecha_de_cargue": "Calendar date",
+  "ruta_de_proceso": "Text",
   "fecha_de_publicacion": "Calendar date",
   "municipio": "Text",
   "numero_de_resolucion": "Text",
-  "nivel": "Text",
+  "nit_entidad": "Text",
   "nombre_contratista": "Text",
+  "nivel": "Text",
+  "fecha_de_cargue": "Calendar date",
+  "valor_sancion": "Number",
   "numero_de_contrato": "Text",
   "fecha_de_firmeza": "Calendar date",
-  "valor_sancion": "Number"
+  "documento_contratista": "Text",
+  "nombre_entidad": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_de_publicacion",
@@ -83,5 +83,5 @@
   ],
   "filas_total": 1718
  },
- "extraido": "2026-11-28T03:33:33.764299+00:00"
+ "extraido": "2026-11-29T18:45:00.897412+00:00"
 }

@@ -2,30 +2,30 @@
  "id": "h2jg-r3zg",
  "nombre": "Tarjetas de crédito y débito",
  "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
- "puntaje": 3.192,
+ "puntaje": 3.183,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/h2jg-r3zg",
  "descripcion": "La información corresponde al número de tarjetas de crédito y débito vigentes a la fecha de corte, vigentes durante el mes, canceladas y bloqueadas, saldo de la cartera por compras y avances por franquicia y las compras y retiros con las tarjetas débito de los establecimientos de crédito.\n\nNotaLa ac",
- "dias_desde_actualizacion": 10,
- "vistas_mes": 1221,
+ "dias_desde_actualizacion": 11,
+ "vistas_mes": 1176,
  "categoria": "Economía y Finanzas",
  "fechas": [
   "fechacorte"
  ],
  "familia": "Economía y Finanzas",
  "columnas": {
-  "codigoentidad": "Number",
   "persona_natural": "Number",
-  "nombre_uca": "Text",
-  "persona_juridica": "Number",
   "fechacorte": "Calendar date",
-  "subcuenta": "Number",
-  "total_tarjetas": "Number",
+  "codigoentidad": "Number",
   "nombreentidad": "Text",
+  "nombre_uca": "Text",
+  "total_tarjetas": "Number",
+  "cod_uca": "Number",
   "descripcion": "Text",
   "tipoentidad": "Number",
-  "cod_uca": "Number"
+  "persona_juridica": "Number",
+  "subcuenta": "Number"
  },
  "perfil": {
   "columna_fecha": "fechacorte",
@@ -100,5 +100,5 @@
   ],
   "filas_total": 187236
  },
- "extraido": "2026-11-28T03:33:33.764299+00:00"
+ "extraido": "2026-11-29T18:45:00.897412+00:00"
 }

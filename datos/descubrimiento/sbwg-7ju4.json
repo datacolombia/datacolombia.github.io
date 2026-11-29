@@ -2,31 +2,31 @@
  "id": "sbwg-7ju4",
  "nombre": "Temperatura Ambiente del Aire",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.374599999999999,
+ "puntaje": 4.364249999999999,
  "en_catalogo": true,
  "busqueda": "calidad del aire",
  "url": "https://www.datos.gov.co/d/sbwg-7ju4",
  "descripcion": "Anteriormente este set de datos se denominaba: \"Datos Hidrometeorológicos Crudos - Red de Estaciones IDEAM\" el cual se actualiza por \"Temperatura Ambiente del Aire\".\nContiene datos de la temperatura ambiente del aire registrada cada hora en diferentes estaciones meteorológicas ubicadas en el territo",
- "dias_desde_actualizacion": 0,
- "vistas_mes": 1377,
+ "dias_desde_actualizacion": 1,
+ "vistas_mes": 1328,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
  ],
  "familia": "calidad del aire",
  "columnas": {
-  "valorobservado": "Number",
-  "municipio": "Text",
-  "codigosensor": "Text",
-  "codigoestacion": "Text",
-  "descripcionsensor": "Text",
-  "fechaobservacion": "Calendar date",
+  "departamento": "Text",
   "longitud": "Number",
   "nombreestacion": "Text",
-  "departamento": "Text",
-  "latitud": "Number",
   "zonahidrografica": "Text",
-  "unidadmedida": "Text"
+  "latitud": "Number",
+  "fechaobservacion": "Calendar date",
+  "unidadmedida": "Text",
+  "descripcionsensor": "Text",
+  "valorobservado": "Number",
+  "codigosensor": "Text",
+  "municipio": "Text",
+  "codigoestacion": "Text"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -56,7 +56,7 @@
    "2026-08": 361480,
    "2026-09": 599281,
    "2026-10": 639066,
-   "2026-11": 450029
+   "2026-11": 471270
   },
   "variacion_interanual_3m": -8.2,
   "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
@@ -64,44 +64,44 @@
    "mes": "2024-12",
    "z": 2.27
   },
-  "ultimo_mes_vs_anio_anterior_pct": -31.0,
-  "ultimo_mes_posible_preliminar": true,
+  "ultimo_mes_vs_anio_anterior_pct": -27.8,
+  "ultimo_mes_posible_preliminar": false,
   "categoria": "departamento",
   "top_12_meses": [
    [
     "ANTIOQUIA",
-    539545
+    537368
    ],
    [
     "CUNDINAMARCA",
-    488591
+    486006
    ],
    [
     "BOYACÁ",
-    360612
+    359179
    ],
    [
     "SANTANDER",
-    305794
+    304397
    ],
    [
     "NARIÑO",
-    280633
+    279567
    ],
    [
     "LA GUAJIRA",
-    250346
+    249301
    ],
    [
     "NORTE DE SANTANDER",
-    236890
+    235932
    ],
    [
     "BOGOTÁ",
-    236458
+    235528
    ]
   ],
-  "filas_total": 94230313
+  "filas_total": 94251554
  },
- "extraido": "2026-11-28T03:33:33.764299+00:00"
+ "extraido": "2026-11-29T18:45:00.897412+00:00"
 }

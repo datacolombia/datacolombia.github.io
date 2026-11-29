@@ -2,13 +2,13 @@
  "id": "mxk5-ce6w",
  "nombre": "Información financiera con fines de supervisión – CUIF por moneda Entidades vigiladas",
  "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
- "puntaje": 3.195,
+ "puntaje": 3.194,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/mxk5-ce6w",
  "descripcion": "Información financiera con fines de supervisión – CUIF por moneda Entidades vigiladas sin cierres en cuentas de ingresos y gastos (cuentas 4 y 5)",
- "dias_desde_actualizacion": 10,
- "vistas_mes": 28018,
+ "dias_desde_actualizacion": 11,
+ "vistas_mes": 27904,
  "categoria": "Hacienda y Crédito Público",
  "fechas": [
   "fecha_corte"
@@ -16,16 +16,16 @@
  "familia": "Hacienda y Crédito Público",
  "columnas": {
   "fecha_corte": "Calendar date",
-  "nombre_entidad": "Text",
-  "tipo_entidad": "Number",
   "nombre_tipo_entidad": "Text",
-  "moneda": "Number",
-  "codigo_entidad": "Number",
+  "cuenta": "Text",
   "signo_valor": "Text",
-  "valor": "Number",
+  "codigo_entidad": "Number",
+  "tipo_entidad": "Number",
+  "nombre_entidad": "Text",
   "nombre_cuenta": "Text",
   "nombre_moneda": "Text",
-  "cuenta": "Text"
+  "valor": "Number",
+  "moneda": "Number"
  },
  "perfil": {
   "columna_fecha": "fecha_corte",
@@ -100,5 +100,5 @@
   ],
   "filas_total": 22517290
  },
- "extraido": "2026-11-28T03:33:33.764299+00:00"
+ "extraido": "2026-11-29T18:45:00.897412+00:00"
 }

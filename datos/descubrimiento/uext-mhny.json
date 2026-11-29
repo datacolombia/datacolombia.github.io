@@ -2,13 +2,13 @@
  "id": "uext-mhny",
  "nombre": "Humedad del Aire",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.1446,
+ "puntaje": 4.117,
  "en_catalogo": false,
  "busqueda": "calidad del aire",
  "url": "https://www.datos.gov.co/d/uext-mhny",
  "descripcion": "Contiene datos de humedad del aire registrada a 2 metros y cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM).",
- "dias_desde_actualizacion": 0,
- "vistas_mes": 653,
+ "dias_desde_actualizacion": 1,
+ "vistas_mes": 598,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
@@ -16,17 +16,17 @@
  "familia": "calidad del aire",
  "columnas": {
   "descripcionsensor": "Text",
-  "nombreestacion": "Text",
   "longitud": "Number",
-  "valorobservado": "Number",
-  "departamento": "Text",
   "codigosensor": "Text",
-  "unidadmedida": "Text",
-  "municipio": "Text",
-  "fechaobservacion": "Calendar date",
   "latitud": "Number",
+  "unidadmedida": "Text",
+  "valorobservado": "Number",
+  "municipio": "Text",
+  "nombreestacion": "Text",
+  "fechaobservacion": "Calendar date",
+  "zonahidrografica": "Text",
   "codigoestacion": "Text",
-  "zonahidrografica": "Text"
+  "departamento": "Text"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -56,7 +56,7 @@
    "2026-08": 364192,
    "2026-09": 597712,
    "2026-10": 649841,
-   "2026-11": 464732
+   "2026-11": 485942
   },
   "variacion_interanual_3m": -6.5,
   "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
@@ -64,44 +64,44 @@
    "mes": "2024-12",
    "z": 2.37
   },
-  "ultimo_mes_vs_anio_anterior_pct": -27.6,
+  "ultimo_mes_vs_anio_anterior_pct": -24.3,
   "ultimo_mes_posible_preliminar": false,
   "categoria": "departamento",
   "top_12_meses": [
    [
     "ANTIOQUIA",
-    533276
+    531132
    ],
    [
     "CUNDINAMARCA",
-    493395
+    490789
    ],
    [
     "BOYACÁ",
-    359673
+    358240
    ],
    [
     "SANTANDER",
-    304836
+    303438
    ],
    [
     "NARIÑO",
-    279581
+    278515
    ],
    [
     "LA GUAJIRA",
-    249500
+    248455
    ],
    [
     "BOGOTÁ",
-    235861
+    234931
    ],
    [
     "NORTE DE SANTANDER",
-    235386
+    234433
    ]
   ],
-  "filas_total": 90690153
+  "filas_total": 90711363
  },
- "extraido": "2026-11-28T03:33:33.764299+00:00"
+ "extraido": "2026-11-29T18:45:00.897412+00:00"
 }

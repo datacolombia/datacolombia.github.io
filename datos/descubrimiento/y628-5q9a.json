@@ -2,27 +2,27 @@
  "id": "y628-5q9a",
  "nombre": "Accidentalidad en Barranquilla victimas",
  "entidad": "Alcaldía Distrital de Barranquilla, Atlántico",
- "puntaje": 3.2981999999999996,
+ "puntaje": 3.2889999999999997,
  "en_catalogo": false,
  "busqueda": "accidentes de tránsito",
  "url": "https://www.datos.gov.co/d/y628-5q9a",
  "descripcion": "Contiene información sobre las victimas reportadas en accidentes ocurridos en el distrito de Barranquilla según los informes policiales de accidentes de tránsito (IPAT). La información de la vigencia actual es preliminar y está sujeta a cambios.",
- "dias_desde_actualizacion": 38,
- "vistas_mes": 372,
+ "dias_desde_actualizacion": 40,
+ "vistas_mes": 358,
  "categoria": "Transporte",
  "fechas": [
   "fecha_accidente"
  ],
  "familia": "accidentes de tránsito",
  "columnas": {
-  "clase_accidente": "Text",
-  "sexo_victima": "Text",
-  "fecha_accidente": "Calendar date",
   "gravedad_accidente": "Text",
+  "cantidad_victimas": "Number",
   "edad_victima": "Number",
-  "direccion_accidente": "Text",
   "condicion_victima": "Text",
-  "cantidad_victimas": "Number"
+  "direccion_accidente": "Text",
+  "clase_accidente": "Text",
+  "fecha_accidente": "Calendar date",
+  "sexo_victima": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_accidente",
@@ -64,11 +64,11 @@
   "top_12_meses": [
    [
     "M",
-    1168
+    1159
    ],
    [
     "F",
-    347
+    346
    ],
    [
     null,
@@ -77,5 +77,5 @@
   ],
   "filas_total": 19666
  },
- "extraido": "2026-11-28T03:33:33.764299+00:00"
+ "extraido": "2026-11-29T18:45:00.897412+00:00"
 }

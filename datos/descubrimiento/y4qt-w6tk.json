@@ -2,39 +2,39 @@
  "id": "y4qt-w6tk",
  "nombre": "REGISTROS SANITARIOS DE DISPOSITIVOS MÉDICOS Y OTRAS TECNOLOGÍAS",
  "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
- "puntaje": 3.917,
+ "puntaje": 3.909,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/y4qt-w6tk",
  "descripcion": "Contiene el listado de los Registros Sanitarios correspondientes a la Dirección de Dispositivos Médicos y otras Tecnologías",
- "dias_desde_actualizacion": 11,
- "vistas_mes": 2093,
+ "dias_desde_actualizacion": 13,
+ "vistas_mes": 2035,
  "categoria": "Salud y Protección Social",
  "fechas": [
   "fecha_vencimiento"
  ],
  "familia": "Salud y Protección Social",
  "columnas": {
-  "expediente": "Number",
-  "prodcuto": "Text",
-  "modalidad": "Text",
-  "nombre_rol": "Text",
-  "grupo": "Text",
-  "estado_registro": "Text",
-  "pais_titular": "Text",
-  "marca": "Text",
-  "pais_rol": "Text",
-  "ciudad_titular": "Text",
+  "ciudad_rol": "Text",
   "presentacion_comercial": "Text",
-  "registro_sanitario": "Text",
-  "fecha_vencimiento": "Calendar date",
-  "titular": "Text",
-  "rol": "Text",
-  "usos": "Text",
   "nivel_riesgo": "Text",
   "vida_util": "Text",
+  "ciudad_titular": "Text",
   "observaciones": "Text",
-  "ciudad_rol": "Text"
+  "fecha_vencimiento": "Calendar date",
+  "rol": "Text",
+  "registro_sanitario": "Text",
+  "prodcuto": "Text",
+  "nombre_rol": "Text",
+  "titular": "Text",
+  "usos": "Text",
+  "expediente": "Number",
+  "modalidad": "Text",
+  "pais_titular": "Text",
+  "grupo": "Text",
+  "estado_registro": "Text",
+  "marca": "Text",
+  "pais_rol": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_vencimiento",
@@ -64,7 +64,7 @@
    "2026-08": 1577,
    "2026-09": 3855,
    "2026-10": 1102,
-   "2026-11": 3897
+   "2026-11": 3907
   },
   "variacion_interanual_3m": 170.2,
   "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
@@ -72,44 +72,44 @@
    "mes": "2026-09",
    "z": 4.17
   },
-  "ultimo_mes_vs_anio_anterior_pct": 313.7,
+  "ultimo_mes_vs_anio_anterior_pct": 314.8,
   "ultimo_mes_posible_preliminar": false,
-  "categoria": "ciudad_titular",
+  "categoria": "ciudad_rol",
   "top_12_meses": [
    [
     "BOGOTA",
-    153042
+    131367
    ],
    [
     null,
-    99792
+    93377
    ],
    [
-    "ITAGUI",
-    12674
-   ],
-   [
-    "CALI",
-    9925
+    "null",
+    19338
    ],
    [
     "MEDELLIN",
-    9315
+    12872
    ],
    [
-    "YUMBO",
-    7536
-   ],
-   [
-    "FUNZA",
-    5568
+    "CALI",
+    11653
    ],
    [
     "COTA",
-    5436
+    10512
+   ],
+   [
+    "BARRANQUILLA",
+    7743
+   ],
+   [
+    "FUNZA",
+    6824
    ]
   ],
   "filas_total": 436472
  },
- "extraido": "2026-11-28T03:33:33.764299+00:00"
+ "extraido": "2026-11-29T18:45:00.897412+00:00"
 }
