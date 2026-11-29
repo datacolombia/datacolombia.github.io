@@ -15,7 +15,7 @@
   "instagram": {
    "id": "6b0b42f45d4376bde3db3c5c",
    "dueAt": "2026-11-28T23:40:00.000Z",
-   "status": "error",
+   "status": "sent",
    "error": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
   }
  },
@@ -38,6 +38,7 @@
  },
  "enlaces_publicados": {
   "facebook": "https://www.facebook.com/122093721111574620/posts/122093720967574620",
-  "tiktok": "https://tiktok.com/@datacol/video/7713370654568942854"
+  "tiktok": "https://tiktok.com/@datacol/video/7713370654568942854",
+  "instagram": "https://www.instagram.com/p/DgThnKPESil/"
  }
 }
