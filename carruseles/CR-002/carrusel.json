@@ -1,0 +1,113 @@
+{
+ "codigo": "CR-002",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-11-29T11:40:00-05:00",
+ "seccion": "cifras",
+ "codigo_seccion": "ECO",
+ "tema": "El dólar en noviembre de 2026",
+ "enfoque": "ultimo_mes",
+ "territorio": "Colombia",
+ "basado_en": "DC-013",
+ "amplia": "DC-013",
+ "sensible": false,
+ "fuentes": [
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "32sa-8pi3",
+   "nombre": "Tasa de cambio representativa del mercado (TRM)",
+   "consulta": "datos/trm_diaria.json"
+  },
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "32sa-8pi3",
+   "nombre": "Tasa de cambio representativa del mercado (TRM), promedio mensual",
+   "consulta": "datos/trm_mensual.json"
+  }
+ ],
+ "texto_publicacion": "En noviembre de 2026 el dólar tuvo en Colombia la mayor diferencia mensual del año: 410 pesos entre su tasa más baja, 3.221,19 el 5 de noviembre, y la más alta, 3.630,89 el 26. El promedio del mes, 3.366 pesos, quedó 11 % por debajo del de noviembre de 2025. La tasa vigente del 28 al 30 bajó a 3.498,46, la mayor caída entre dos tasas seguidas en 2026. Son tasas representativas del mercado según su fecha de vigencia.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 29 nov. 2026.\n#DataColombia #Dólar #DatosAbiertos",
+ "expediente": {
+  "pregunta": "¿Qué tanto se movió el dólar en noviembre de 2026 frente al resto del año?",
+  "metodo": "Tasas representativas del mercado (TRM) diarias publicadas por la Superintendencia Financiera de Colombia desde noviembre de 2025, una fila por tasa con su fecha de vigencia (la tasa de un viernes o un festivo rige varios días). Para cada mes se calculó la diferencia entre la tasa más alta y la más baja, y el promedio simple de las tasas publicadas (cada tasa cuenta una vez). La variación entre tasas seguidas compara cada tasa con la anterior. Noviembre está completo: la tasa vigente del 28 al 30 ya está publicada.",
+  "hallazgos": [
+   "Noviembre de 2026: diferencia de 409,70 pesos entre la tasa más baja (3.221,19, 5 nov.) y la más alta (3.630,89, 26 nov.), la mayor de 2026; le siguen julio (308,41) y septiembre (277,36).",
+   "Promedio de noviembre de 2026: 3.365,58 pesos, 11,0 % menos que en noviembre de 2025 (3.779,76).",
+   "La tasa vigente del 28 al 30 de noviembre (3.498,46) quedó 132,43 pesos por debajo de la anterior: la mayor caída entre dos tasas seguidas en 2026.",
+   "En 2026 la tasa más alta fue 3.797,64 (4 de marzo) y la más baja 3.048,12 (22 de agosto): 749,52 pesos de diferencia."
+  ],
+  "limitaciones": [
+   "La TRM es un promedio de las operaciones del mercado de cada día; no es el precio que paga una persona en una casa de cambio.",
+   "Los promedios mensuales cuentan cada tasa publicada una vez, aunque rija varios días (fines de semana y festivos).",
+   "Los datos describen el movimiento de la tasa; no explican sus causas."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "¿Qué tanto se movió el dólar en noviembre?",
+   "subtitulo": "Entre la tasa más baja y la más alta del mes hubo la mayor diferencia de 2026",
+   "cifra": "410 pesos"
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Diferencia entre la tasa más alta y la más baja de cada mes",
+   "big": 410,
+   "desc": "pesos en [noviembre], la mayor diferencia de 2026",
+   "barras": [
+    ["Jun.", 182],
+    ["Jul.", 308],
+    ["Ago.", 182],
+    ["Sep.", 277],
+    ["Oct.", 165],
+    ["Nov.", 410]
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Noviembre, tasa por tasa",
+   "big": 3631,
+   "pre": "$",
+   "desc": "el [26 de noviembre], la más alta desde mayo; el 5 había estado en 3.221",
+   "barras": [
+    ["5 nov.", 3221],
+    ["13 nov.", 3302],
+    ["20 nov.", 3415],
+    ["26 nov.", 3631],
+    ["28 nov.", 3498]
+   ],
+   "resaltar": 3
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Del 26 al 28 de noviembre",
+   "big": 132,
+   "pre": "−",
+   "desc": "pesos: la tasa bajó a 3.498, [la mayor caída] entre dos tasas seguidas en 2026"
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Noviembre frente a noviembre",
+   "big": 11,
+   "pre": "−",
+   "suf": " %",
+   "desc": "el promedio de 2026 ([3.366 pesos]) frente al de 2025 (3.780)",
+   "barras": [
+    ["Nov. 2025", 3780],
+    ["Nov. 2026", 3366]
+   ]
+  },
+  {
+   "tipo": "metodo",
+   "texto": "La [tasa representativa del mercado] es el promedio de las compras y ventas de dólares de cada día hábil; la de un viernes rige todo el fin de semana. Comparamos las tasas por su [fecha de vigencia] y cada tasa cuenta una vez en el promedio del mes. Es una referencia del mercado, no el precio de una casa de cambio."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Superintendencia Financiera de Colombia",
+   "conjunto": "Tasa de cambio representativa del mercado (TRM)",
+   "consulta": "29 nov. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
