@@ -1,5 +1,5 @@
 {
- "publicar": false,
+ "publicar": true,
  "nota_publicar": "false = modo prueba: produce el video y las vistas previas pero no programa nada en Buffer. Cambiar a true para publicar.",
  "voz": {
   "voice_id": "LDiVNBR2CSRy9OaE1TXD",

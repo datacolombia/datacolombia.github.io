@@ -21,3 +21,4 @@
 | 2026-11-28 | CR-001 | Instagram (19:18) y Threads (19:25) publicados tras reconectar los canales en Buffer y reintentar. CR-001 completo en las 4 redes | Ministerio de Defensa Nacional | 19:25 | publicado | 0 |
 | 2026-11-28 | — | Planificación semanal pausada el 29-nov (descubrimiento del 28-nov y plan W49 vigentes); se reactiva sola el 6-dic a las 14:50 y corre a las 15:47 | — | — | — | 0 |
 | 2026-11-28 | — | Consultas puntuales archivadas (CR-001 publicado; exploración de protestas descartada): ya no se refrescan cada madrugada | — | — | — | 0 |
+| 2026-11-28 | — | PUBLICACIÓN ACTIVADA por el usuario (config.publicar = true): desde el 29-nov los reels y carruseles se programan solos en TikTok, Instagram y Threads (Buffer) y en Facebook (API). Temas sensibles siguen en borrador hasta «aprueba DC-NNN». DC-013 no se publica tarde en Facebook | — | — | activo | 0 |
