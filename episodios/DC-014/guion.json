@@ -10,7 +10,7 @@
  "seccion": "ambiente",
  "codigo_seccion": "AMB",
  "formato": "E",
- "apertura": "cifra",
+ "apertura": "frase",
  "sonido": "piano",
  "duracion": "media",
  "fondo": "navy",
@@ -48,7 +48,7 @@
  "portada": {
   "titulo": [
    "¿Dónde llovió más",
-   "a fin de noviembre?"
+   "la semana pasada?"
   ],
   "tema": "Lluvia por departamento",
   "hallazgo_num": "64,1 mm",
@@ -60,7 +60,7 @@
  },
  "escenas": [
   {
-   "narracion": "¿Dónde llovió más del 23 al 28 de noviembre? En Chocó: 64 milímetros por estación.",
+   "narracion": "Del 23 al 28 de noviembre, en Chocó: 64 milímetros por estación.",
    "min": 5.5
   },
   {
@@ -68,7 +68,7 @@
    "min": 4.0
   },
   {
-   "narracion": "En La Guajira, Atlántico y Cesar casi no llovió.",
+   "narracion": "En La Guajira, Atlántico y César casi no llovió.",
    "min": 3.5
   },
   {

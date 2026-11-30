@@ -4,10 +4,7 @@
  "tarjetas": [
   {
    "ov": "Lluvia · 23 al 28 de noviembre",
-   "big": 64.1,
-   "dec": 1,
-   "suf": " mm",
-   "desc": "en Chocó, promedio por estación",
+   "frase": "¿Dónde llovió más [la semana pasada]?",
    "fondo": "navy",
    "mapa3d": {
     "CHOCO": 64.1,
@@ -58,7 +55,7 @@
   {
    "ov": "Caribe norte",
    "big": null,
-   "frase": "En La Guajira, Atlántico y Cesar llovió [menos de 1 mm] en seis días.",
+   "frase": "La Guajira, Atlántico y Cesar: [menos de 1 mm] en seis días.",
    "fondo": "navy"
   },
   {
