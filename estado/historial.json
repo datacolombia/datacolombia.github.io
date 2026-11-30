@@ -298,10 +298,10 @@
    "huella": {
     "formato": "E",
     "grafica": "mapa3d",
-    "apertura": "cifra",
-    "duracion": "larga",
+    "apertura": "frase",
+    "duracion": "media",
     "escenas": "cortes",
-    "fondo": "marfil",
+    "fondo": "navy",
     "camara": "cortes",
     "sonido": "piano"
    }

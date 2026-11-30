@@ -1,75 +1,65 @@
 {
  "codigo": "DC-014",
- "duracion": 25.53,
+ "duracion": 23.92,
  "T": [
   0.0,
-  7.59,
-  12.05,
-  16.32,
-  22.28
+  6.54,
+  11.02,
+  14.98,
+  20.67
  ],
  "caps": [
   [
    0.25,
-   1.75,
-   "¿Dónde llovió más del"
+   3.88,
+   "Del 23 al 28 de noviembre, en Chocó:"
   ],
   [
-   1.75,
-   3.91,
-   "23 al 28 de noviembre?"
-  ],
-  [
-   3.91,
-   4.73,
-   "En Chocó:"
-  ],
-  [
-   4.73,
-   7.43,
+   3.88,
+   6.38,
    "64 milímetros por estación."
   ],
   [
-   7.87,
-   10.04,
+   6.81,
+   8.87,
    "En el país llovió 30 %"
   ],
   [
-   10.04,
-   11.9,
+   8.87,
+   10.85,
    "más que dos semanas antes."
   ],
   [
-   12.32,
-   14.19,
+   11.32,
+   12.93,
    "En La Guajira, Atlántico"
   ],
   [
-   14.19,
-   16.14,
-   "y Cesar casi no llovió."
+   12.93,
+   14.8,
+   "y César casi no llovió."
   ],
   [
-   16.66,
-   18.64,
+   15.31,
+   17.22,
    "Son estaciones automáticas:"
   ],
   [
-   18.64,
-   20.19,
+   17.22,
+   18.62,
    "donde hay pocas, el"
   ],
   [
-   20.19,
-   22.12,
+   18.62,
+   20.51,
    "dato es menos preciso."
   ]
  ],
  "variante_musical": "Do menor · i-VI-III-VII · 68 BPM · arpegio lento · vidrio",
  "texto_hablado": [
-  "¿Dónde llovió más del veintitrés al veintiocho de noviembre? En Chocó: sesenta y cuatro milímetros por estación.",
+  "Del veintitrés al veintiocho de noviembre, en Chocó: sesenta y cuatro milímetros por estación.",
   "En el país llovió treinta por ciento más que dos semanas antes.",
-  "En La Guajira, Atlántico y Cesar casi no llovió.",
+  "En La Guajira, Atlántico y César casi no llovió.",
   "Son estaciones automáticas: donde hay pocas, el dato es menos preciso."
  ],
  "voz": "LDiVNBR2CSRy9OaE1TXD",
@@ -77,21 +67,21 @@
  "huella": {
   "formato": "E",
   "grafica": "mapa3d",
-  "apertura": "cifra",
-  "duracion": "larga",
+  "apertura": "frase",
+  "duracion": "media",
   "escenas": "cortes",
-  "fondo": "marfil",
+  "fondo": "navy",
   "camara": "cortes",
   "sonido": "piano"
  },
  "miniatura_ms": 700,
- "caracteres_voz": 296,
+ "caracteres_voz": 278,
  "qa": {
   "ok": true,
   "errores": [],
   "avisos": [],
-  "duracion": 25.53,
+  "duracion": 23.92,
   "lufs": -16.0,
-  "pico_dbfs": -2.8
+  "pico_dbfs": -3.5
  }
 }
