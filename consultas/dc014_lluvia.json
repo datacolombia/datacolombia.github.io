@@ -1,0 +1,6 @@
+[
+ {"nombre": "dc014_lluvia_estacion_dia", "dataset": "s54a-sgyg",
+  "params": {"$select": "codigoestacion, codigosensor, departamento, date_trunc_ymd(fechaobservacion) as dia, sum(valorobservado) as mm, count(*) as lecturas",
+             "$where": "fechaobservacion >= '2026-11-09T00:00:00' and fechaobservacion < '2026-11-30T00:00:00'",
+             "$group": "codigoestacion, codigosensor, departamento, dia", "$order": "dia, codigoestacion", "$limit": 60000}}
+]

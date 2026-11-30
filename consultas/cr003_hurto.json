@@ -1,0 +1,6 @@
+[
+ {"nombre": "cr003_hurto_depto_ene_sep", "dataset": "4rxi-8m8d",
+  "params": {"$select": "departamento, date_extract_y(fecha_hecho) as anio, sum(cantidad) as casos", "$where": "fecha_hecho >= '2025-01-01T00:00:00' and fecha_hecho < '2026-10-01T00:00:00' and date_extract_m(fecha_hecho) <= 9", "$group": "departamento, anio", "$order": "anio, casos desc", "$limit": 500}},
+ {"nombre": "cr003_hurto_muni_ene_sep", "dataset": "4rxi-8m8d",
+  "params": {"$select": "departamento, municipio, date_extract_y(fecha_hecho) as anio, sum(cantidad) as casos", "$where": "fecha_hecho >= '2025-01-01T00:00:00' and fecha_hecho < '2026-10-01T00:00:00' and date_extract_m(fecha_hecho) <= 9", "$group": "departamento, municipio, anio", "$order": "casos desc", "$limit": 5000}}
+]
