@@ -1,0 +1,97 @@
+{
+ "codigo": "DC-014",
+ "duracion": 25.53,
+ "T": [
+  0.0,
+  7.59,
+  12.05,
+  16.32,
+  22.28
+ ],
+ "caps": [
+  [
+   0.25,
+   1.75,
+   "¿Dónde llovió más del"
+  ],
+  [
+   1.75,
+   3.91,
+   "23 al 28 de noviembre?"
+  ],
+  [
+   3.91,
+   4.73,
+   "En Chocó:"
+  ],
+  [
+   4.73,
+   7.43,
+   "64 milímetros por estación."
+  ],
+  [
+   7.87,
+   10.04,
+   "En el país llovió 30 %"
+  ],
+  [
+   10.04,
+   11.9,
+   "más que dos semanas antes."
+  ],
+  [
+   12.32,
+   14.19,
+   "En La Guajira, Atlántico"
+  ],
+  [
+   14.19,
+   16.14,
+   "y Cesar casi no llovió."
+  ],
+  [
+   16.66,
+   18.64,
+   "Son estaciones automáticas:"
+  ],
+  [
+   18.64,
+   20.19,
+   "donde hay pocas, el"
+  ],
+  [
+   20.19,
+   22.12,
+   "dato es menos preciso."
+  ]
+ ],
+ "variante_musical": "Do menor · i-VI-III-VII · 68 BPM · arpegio lento · vidrio",
+ "texto_hablado": [
+  "¿Dónde llovió más del veintitrés al veintiocho de noviembre? En Chocó: sesenta y cuatro milímetros por estación.",
+  "En el país llovió treinta por ciento más que dos semanas antes.",
+  "En La Guajira, Atlántico y Cesar casi no llovió.",
+  "Son estaciones automáticas: donde hay pocas, el dato es menos preciso."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-AMB-014",
+ "huella": {
+  "formato": "E",
+  "grafica": "mapa3d",
+  "apertura": "cifra",
+  "duracion": "larga",
+  "escenas": "cortes",
+  "fondo": "marfil",
+  "camara": "cortes",
+  "sonido": "piano"
+ },
+ "miniatura_ms": 700,
+ "caracteres_voz": 296,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 25.53,
+  "lufs": -16.0,
+  "pico_dbfs": -2.8
+ }
+}

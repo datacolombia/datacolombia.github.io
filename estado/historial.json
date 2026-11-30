@@ -256,6 +256,55 @@
     "camara": "cortes",
     "sonido": "pad"
    }
+  },
+  {
+   "codigo": "DC-014",
+   "fecha": "2026-11-30",
+   "tema": "Lluvia por departamento, última semana de noviembre",
+   "datasets": [
+    "s54a-sgyg"
+   ],
+   "enfoque": "territorio_ranking",
+   "territorio": "Colombia (departamentos)",
+   "periodo": "23 al 28 nov. 2026",
+   "hallazgo": "64,1 mm en Chocó, promedio por estación del 23 al 28 de noviembre",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "mapa3d",
+     "contenido": "Mapa 3D: lluvia promedio por estación en cada departamento (al menos 5 estaciones), 23 al 28 nov."
+    },
+    {
+     "escena": 2,
+     "tipo": "comparar",
+     "contenido": "Promedio nacional por estación: 13,1 mm (9 al 14 nov.) frente a 17,0 mm (23 al 28 nov.), +30 %"
+    },
+    {
+     "escena": 3,
+     "tipo": "frase",
+     "contenido": "La Guajira, Atlántico y Cesar: menos de 1 mm"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Límite: estaciones automáticas, cobertura desigual"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "ambiente",
+   "huella": {
+    "formato": "E",
+    "grafica": "mapa3d",
+    "apertura": "cifra",
+    "duracion": "larga",
+    "escenas": "cortes",
+    "fondo": "marfil",
+    "camara": "cortes",
+    "sonido": "piano"
+   }
   }
  ]
 }

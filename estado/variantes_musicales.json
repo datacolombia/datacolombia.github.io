@@ -124,5 +124,14 @@
   "textura": "arpegio_lento",
   "timbre": "cristal",
   "nombre": "Do mayor · I-bVII-IV-I · 63 BPM · arpegio lento · cristal"
+ },
+ "DC-014": {
+  "tonica": 0,
+  "modo": "menor",
+  "prog": "i-VI-III-VII",
+  "bpm": 68,
+  "textura": "arpegio_lento",
+  "timbre": "vidrio",
+  "nombre": "Do menor · i-VI-III-VII · 68 BPM · arpegio lento · vidrio"
  }
 }
