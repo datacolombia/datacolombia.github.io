@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/uav5-b85g.json?%24select=date_extract_dow%28fecha_hecho%29+as+dia%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272025-01-01T00%3A00%3A00%27+and+fecha_hecho+%3C+%272026-10-01T00%3A00%3A00%27&%24group=dia&%24order=dia&%24limit=10",
- "extraido": "2026-11-29T15:36:57.491827+00:00",
+ "extraido": "2026-11-30T08:09:09.860205+00:00",
  "meta": {
   "id": "uav5-b85g",
   "nombre": "HOMICIDIO EN ACCIDENTE DE TRÁNSITO",
