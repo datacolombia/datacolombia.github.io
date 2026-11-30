@@ -1,0 +1,97 @@
+{
+ "codigo": "DC-014",
+ "estado": "listo",
+ "publicar_en": "2026-11-30T12:30:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Lluvia por departamento, última semana de noviembre",
+ "enfoque": "territorio_ranking",
+ "territorio": "Colombia (departamentos)",
+ "seccion": "ambiente",
+ "codigo_seccion": "AMB",
+ "formato": "E",
+ "apertura": "cifra",
+ "sonido": "piano",
+ "duracion": "media",
+ "fondo": "navy",
+ "transicion": "barrido",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "mapa3d",
+   "contenido": "Mapa 3D: lluvia promedio por estación en cada departamento (al menos 5 estaciones), 23 al 28 nov."
+  },
+  {
+   "escena": 2,
+   "tipo": "comparar",
+   "contenido": "Promedio nacional por estación: 13,1 mm (9 al 14 nov.) frente a 17,0 mm (23 al 28 nov.), +30 %"
+  },
+  {
+   "escena": 3,
+   "tipo": "frase",
+   "contenido": "La Guajira, Atlántico y Cesar: menos de 1 mm"
+  },
+  {
+   "escena": 4,
+   "tipo": "frase",
+   "contenido": "Límite: estaciones automáticas, cobertura desigual"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+   "dataset": "s54a-sgyg",
+   "nombre": "Precipitación",
+   "consulta": "datos/dc014_lluvia_estacion_dia.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "¿Dónde llovió más",
+   "a fin de noviembre?"
+  ],
+  "tema": "Lluvia por departamento",
+  "hallazgo_num": "64,1 mm",
+  "hallazgo_txt": "en Chocó, promedio por estación del 23 al 28 de noviembre",
+  "periodo": "23 al 28 nov. 2026",
+  "fecha": "30 nov. 2026",
+  "lectura": "Promedio de lluvia acumulada por estación automática.<br/>Departamentos con al menos 5 estaciones.",
+  "entidades": "Instituto de Hidrología, Meteorología y Estudios Ambientales"
+ },
+ "escenas": [
+  {
+   "narracion": "¿Dónde llovió más del 23 al 28 de noviembre? En Chocó: 64 milímetros por estación.",
+   "min": 5.5
+  },
+  {
+   "narracion": "En el país llovió 30 % más que dos semanas antes.",
+   "min": 4.0
+  },
+  {
+   "narracion": "En La Guajira, Atlántico y Cesar casi no llovió.",
+   "min": 3.5
+  },
+  {
+   "narracion": "Son estaciones automáticas: donde hay pocas, el dato es menos preciso.",
+   "min": 4.0
+  }
+ ],
+ "cierre": 2.0,
+ "texto_publicacion": "Entre el 23 y el 28 de noviembre de 2026, Chocó fue el departamento con más lluvia: 64,1 milímetros en promedio por estación automática, seguido de Putumayo (40,8) y Nariño (25,7). El promedio nacional por estación fue 17,0 milímetros, 30 % más que del 9 al 14 de noviembre. En La Guajira, Atlántico y Cesar no se llegó a 1 milímetro. Se excluyeron días de más de 250 milímetros, estaciones incompletas y sensores sin lluvia en todo el periodo; no hay datos publicados del 15 al 18 de noviembre.\nFuente: Instituto de Hidrología, Meteorología y Estudios Ambientales, datos abiertos en www.datos.gov.co. Consulta: 30 nov. 2026.\n#DataColombia #Lluvias #DatosAbiertos",
+ "expediente": {
+  "pregunta": "¿Dónde llovió más entre el 23 y el 28 de noviembre de 2026 y cómo se compara con dos semanas antes?",
+  "metodo": "Suma diaria de la precipitación registrada por cada estación automática del IDEAM (sensor 0240; 0257 solo si la estación no tiene el 0240). Control de calidad: se descartan las estaciones con algún día de más de 250 mm, con menos del 80 % de las lecturas habituales en algún día de la ventana o con lluvia cero en los 16 días publicados entre el 9 y el 28 de noviembre (posible sensor sin registro). Lluvia acumulada del 23 al 28 de noviembre por estación (383 estaciones) y promedio por departamento entre los que tienen al menos 5 estaciones. La comparación nacional usa las 349 estaciones con datos completos en las dos ventanas de seis días (9 al 14 y 23 al 28 de noviembre), mismos días de la semana. Domingo 29: aún sin datos publicados al momento de la consulta.",
+  "hallazgos": [
+   "Chocó: 64,1 mm en promedio por estación (13 estaciones) del 23 al 28 de noviembre; le siguen Putumayo (40,8 mm, 5 estaciones), Nariño (25,7 mm), Meta (24,5 mm) y Antioquia (23,9 mm).",
+   "Promedio nacional por estación: 17,0 mm del 23 al 28 de noviembre frente a 13,1 mm del 9 al 14 de noviembre (+30 %; 349 estaciones comparables).",
+   "La Guajira (0,04 mm), Atlántico (0,7 mm) y Cesar (1,0 mm, exactamente 0,99) quedaron por debajo de 1 mm en promedio.",
+   "Se excluyeron 69 estaciones que no registraron lluvia en ninguno de los 16 días publicados."
+  ],
+  "limitaciones": [
+   "La base no tiene datos publicados del 15 al 18 de noviembre ni, al consultar, del 29: por eso la comparación es con la misma franja de dos semanas antes y no con la semana inmediatamente anterior.",
+   "Las estaciones automáticas no cubren el territorio de forma pareja: en Chocó una estación supera 100 mm y otra no llega a 1 mm; donde hay pocas estaciones el promedio es menos representativo.",
+   "Arauca, Amazonas, Caquetá y Vichada tienen menos de 5 estaciones con datos completos y quedan fuera del ranking.",
+   "Los datos describen la lluvia medida; no explican sus causas."
+  ]
+ }
+}

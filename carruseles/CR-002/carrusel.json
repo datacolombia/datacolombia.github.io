@@ -1,6 +1,6 @@
 {
  "codigo": "CR-002",
- "estado": "listo",
+ "estado": "publicado",
  "publicar": true,
  "publicar_en": "2026-11-29T11:40:00-05:00",
  "seccion": "cifras",
@@ -54,12 +54,30 @@
    "big": 410,
    "desc": "pesos en [noviembre], la mayor diferencia de 2026",
    "barras": [
-    ["Jun.", 182],
-    ["Jul.", 308],
-    ["Ago.", 182],
-    ["Sep.", 277],
-    ["Oct.", 165],
-    ["Nov.", 410]
+    [
+     "Jun.",
+     182
+    ],
+    [
+     "Jul.",
+     308
+    ],
+    [
+     "Ago.",
+     182
+    ],
+    [
+     "Sep.",
+     277
+    ],
+    [
+     "Oct.",
+     165
+    ],
+    [
+     "Nov.",
+     410
+    ]
    ]
   },
   {
@@ -69,11 +87,26 @@
    "pre": "$",
    "desc": "el [26 de noviembre], la más alta desde mayo; el 5 había estado en 3.221",
    "barras": [
-    ["5 nov.", 3221],
-    ["13 nov.", 3302],
-    ["20 nov.", 3415],
-    ["26 nov.", 3631],
-    ["28 nov.", 3498]
+    [
+     "5 nov.",
+     3221
+    ],
+    [
+     "13 nov.",
+     3302
+    ],
+    [
+     "20 nov.",
+     3415
+    ],
+    [
+     "26 nov.",
+     3631
+    ],
+    [
+     "28 nov.",
+     3498
+    ]
    ],
    "resaltar": 3
   },
@@ -92,8 +125,14 @@
    "suf": " %",
    "desc": "el promedio de 2026 ([3.366 pesos]) frente al de 2025 (3.780)",
    "barras": [
-    ["Nov. 2025", 3780],
-    ["Nov. 2026", 3366]
+    [
+     "Nov. 2025",
+     3780
+    ],
+    [
+     "Nov. 2026",
+     3366
+    ]
    ]
   },
   {

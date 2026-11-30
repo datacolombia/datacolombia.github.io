@@ -258,7 +258,8 @@
     "opcional": true,
     "sugerencia": "Lluvia en la ciudad: cielo cargado o aguacero sobre una calle, paraguas de espaldas, una quebrada o caño con su caudal. Un plano general y un detalle (gotas, charco, alcantarilla).",
     "plazo": "2026-11-29 22:00"
-   }
+   },
+   "cambio": "Producido como DC-014. La base de precipitación no tiene datos del 15 al 18 ni (al consultar) del 29 de noviembre: se compara 23–28 nov. con 9–14 nov. (mismos días de la semana, 349 estaciones comparables, +30 %). Control de calidad adicional: fuera 69 estaciones sin lluvia en los 16 días publicados. Mapa solo con departamentos de al menos 5 estaciones."
   },
   {
    "fecha": "2026-11-30",
@@ -329,7 +330,8 @@
     "opcional": true,
     "sugerencia": "Portada con foto si llega una que corresponda al tema; si no, portada gráfica.",
     "plazo": null
-   }
+   },
+   "cambio": "Producido como CR-003. La base de hurto a personas no tiene columna de modalidad: la diapositiva de modalidad se reemplaza por el peso de Bogotá en la reducción (78 %) y la variación sin Bogotá (−3,3 %); departamentos con mayor aumento (Antioquia +3.077)."
   },
   {
    "fecha": "2026-12-01",

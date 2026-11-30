@@ -1,0 +1,71 @@
+{
+ "tema": "Lluvia por departamento, 23 al 28 de noviembre de 2026",
+ "transicion": "barrido",
+ "tarjetas": [
+  {
+   "ov": "Lluvia · 23 al 28 de noviembre",
+   "big": 64.1,
+   "dec": 1,
+   "suf": " mm",
+   "desc": "en Chocó, promedio por estación",
+   "fondo": "navy",
+   "mapa3d": {
+    "CHOCO": 64.1,
+    "PUTUMAYO": 40.8,
+    "NARIÑO": 25.7,
+    "META": 24.5,
+    "ANTIOQUIA": 23.9,
+    "VALLE DEL CAUCA": 21.7,
+    "TOLIMA": 18.6,
+    "RISARALDA": 16.3,
+    "CASANARE": 15.7,
+    "CAUCA": 14.4,
+    "CALDAS": 13.8,
+    "QUINDÍO": 13.3,
+    "BOYACÁ": 11.9,
+    "HUILA": 11.2,
+    "CORDOBA": 10.7,
+    "BOLIVAR": 9.1,
+    "SANTANDER": 7.2,
+    "CUNDINAMARCA": 7.0,
+    "MAGDALENA": 6.6,
+    "BOGOTÁ": 6.5,
+    "NORTE DE SANTANDER": 3.8,
+    "CESAR": 1.0,
+    "ATLANTICO": 0.7,
+    "LA GUAJIRA": 0.0
+   },
+   "mapa3d_top": 3
+  },
+  {
+   "ov": "Promedio nacional por estación",
+   "comparar": {
+    "a": {
+     "etiqueta": "9 al 14 nov.",
+     "valor": 13.1,
+     "sub": "milímetros"
+    },
+    "b": {
+     "etiqueta": "23 al 28 nov.",
+     "valor": 17.0,
+     "sub": "milímetros"
+    },
+    "delta": "+30 %"
+   },
+   "dec": 1,
+   "fondo": "marfil"
+  },
+  {
+   "ov": "Caribe norte",
+   "big": null,
+   "frase": "En La Guajira, Atlántico y Cesar llovió [menos de 1 mm] en seis días.",
+   "fondo": "navy"
+  },
+  {
+   "ov": "Cómo leer este dato",
+   "big": null,
+   "frase": "Son [estaciones automáticas]: donde hay pocas, el dato es menos preciso.",
+   "fondo": "marfil"
+  }
+ ]
+}

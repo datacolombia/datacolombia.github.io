@@ -1,0 +1,182 @@
+{
+ "codigo": "CR-003",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-11-30T18:40:00-05:00",
+ "seccion": "sociedad",
+ "codigo_seccion": "SEG",
+ "tema": "Hurto a personas en 2026: dónde bajó y dónde subió",
+ "enfoque": "interanual",
+ "territorio": "Colombia",
+ "sensible": false,
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4rxi-8m8d",
+   "nombre": "Hurto a personas",
+   "consulta": "datos/cr003_hurto_depto_ene_sep.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4rxi-8m8d",
+   "nombre": "Hurto a personas, por municipio",
+   "consulta": "datos/cr003_hurto_muni_ene_sep.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4rxi-8m8d",
+   "nombre": "Hurto a personas, por mes",
+   "consulta": "datos/hurto_mensual.json"
+  }
+ ],
+ "texto_publicacion": "Entre enero y septiembre de 2026 se registraron en Colombia 201.943 hurtos a personas, 8,2 % menos que en el mismo periodo de 2025 (220.035). Bogotá concentra el 78 % de esa reducción: 14.171 casos menos (−14,2 %). Sin Bogotá, la baja es de 3,3 %, y Antioquia sumó 3.077 casos más (+12,5 %). Son denuncias registradas por fecha del hecho; los meses recientes pueden aumentar con registros tardíos y algunas ciudades muestran posible subregistro a comienzos de 2026.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 30 nov. 2026.\n#DataColombia #Hurto #DatosAbiertos",
+ "expediente": {
+  "pregunta": "¿Bajó el hurto a personas en 2026 y en qué lugares?",
+  "metodo": "Suma de la columna «cantidad» de la base Hurto a personas del Ministerio de Defensa Nacional (casos denunciados, por fecha del hecho), de enero a septiembre de 2025 y de 2026, por departamento y por municipio. Octubre se excluye por ser preliminar. La participación de Bogotá es su reducción (14.171 casos) dividida entre la reducción nacional (18.092).",
+  "hallazgos": [
+   "Enero a septiembre de 2026: 201.943 casos frente a 220.035 en 2025 (−8,2 %; 18.092 menos).",
+   "Bogotá: 99.673 → 85.502 (−14,2 %; 14.171 menos), el 78 % de la reducción nacional.",
+   "Sin Bogotá: 120.362 → 116.441 (−3,3 %).",
+   "Mayores aumentos: Antioquia +3.077 (+12,5 %; Medellín +14,9 %), Tolima +613, Cauca +509, Risaralda +393, Huila +288.",
+   "Bolívar (−39,6 %), Magdalena (−36,8 %) y Quindío (−64,0 %) tienen caídas grandes que coinciden con un posible subregistro en Cartagena y Armenia; no se interpretan como menos robos."
+  ],
+  "limitaciones": [
+   "Son casos denunciados y registrados: no todo hurto se denuncia.",
+   "Los meses recientes pueden aumentar con registros tardíos (septiembre de 2026 está 16 % por debajo de septiembre de 2025).",
+   "Una verificación propia (2 nov. 2026) encontró señales de subregistro entre fines de 2025 y mayo de 2026 en Cúcuta, Cartagena y Armenia.",
+   "La base no distingue modalidad de hurto; los datos no explican las causas de los cambios."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "¿Bajó el hurto a personas en 2026?",
+   "subtitulo": "De enero a septiembre se registraron 18.092 casos menos que en 2025; casi todos, en Bogotá",
+   "cifra": "−8,2 %"
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Hurtos a personas registrados por mes en 2026",
+   "big": 201943,
+   "desc": "casos de [enero a septiembre]; en 2025 fueron 220.035",
+   "barras": [
+    [
+     "Ene.",
+     26325
+    ],
+    [
+     "Feb.",
+     23294
+    ],
+    [
+     "Mar.",
+     22814
+    ],
+    [
+     "Abr.",
+     20662
+    ],
+    [
+     "May.",
+     22262
+    ],
+    [
+     "Jun.",
+     20490
+    ],
+    [
+     "Jul.",
+     22407
+    ],
+    [
+     "Ago.",
+     22669
+    ],
+    [
+     "Sep.",
+     21020
+    ]
+   ],
+   "resaltar": 0
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Bogotá",
+   "big": 78,
+   "suf": " %",
+   "desc": "de la reducción nacional está en [Bogotá]: 14.171 casos menos (−14,2 %)",
+   "barras": [
+    [
+     "Bogotá 2025",
+     99673
+    ],
+    [
+     "Bogotá 2026",
+     85502
+    ]
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Sin contar Bogotá",
+   "big": 3.3,
+   "dec": 1,
+   "pre": "−",
+   "suf": " %",
+   "desc": "en el resto del país: de 120.362 a [116.441] casos",
+   "barras": [
+    [
+     "2025",
+     120362
+    ],
+    [
+     "2026",
+     116441
+    ]
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Donde más aumentó frente a 2025",
+   "big": 3077,
+   "pre": "+",
+   "desc": "casos en [Antioquia] (+12,5 %); en Medellín, +14,9 %",
+   "barras": [
+    [
+     "Antioquia",
+     3077
+    ],
+    [
+     "Tolima",
+     613
+    ],
+    [
+     "Cauca",
+     509
+    ],
+    [
+     "Risaralda",
+     393
+    ],
+    [
+     "Huila",
+     288
+    ]
+   ],
+   "resaltar": 0
+  },
+  {
+   "tipo": "metodo",
+   "texto": "Son [denuncias registradas] por fecha del hecho: no todo hurto se denuncia y los meses recientes pueden crecer con registros tardíos. En Cartagena, Armenia y Cúcuta hay señales de [subregistro] a comienzos de 2026: sus caídas no se leen como menos robos."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Ministerio de Defensa Nacional",
+   "conjunto": "Hurto a personas",
+   "consulta": "30 nov. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
