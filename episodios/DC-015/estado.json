@@ -17,5 +17,15 @@
    "canal": "datosquecuentan"
   }
  },
- "video_url": "https://datacolombia.github.io/videos/DC-015.mp4"
+ "video_url": "https://datacolombia.github.io/videos/DC-015.mp4",
+ "facebook": {
+  "id": "1527511462771146",
+  "tipo": "reel",
+  "url": "https://www.facebook.com/reel/1527511462771146/",
+  "estado_video": "ready",
+  "publicado": "2026-12-02T17:32:02+00:00"
+ },
+ "enlaces_publicados": {
+  "facebook": "https://www.facebook.com/reel/1527511462771146/"
+ }
 }
