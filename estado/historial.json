@@ -305,6 +305,55 @@
     "camara": "cortes",
     "sonido": "piano"
    }
+  },
+  {
+   "codigo": "DC-015",
+   "fecha": "2026-12-02",
+   "tema": "Pagos con tarjeta y retiros en efectivo, septiembre de 2026",
+   "datasets": [
+    "h2jg-r3zg"
+   ],
+   "enfoque": "ultimo_mes",
+   "territorio": "Colombia",
+   "periodo": "Septiembre de 2026",
+   "hallazgo": "7 de 10 compras con tarjeta fueron con débito",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "barras3d",
+     "contenido": "Barras 3D: compras con crédito, compras con débito y retiros en efectivo, septiembre de 2026 (billones de pesos)"
+    },
+    {
+     "escena": 2,
+     "tipo": "pictograma",
+     "contenido": "7 de cada 10 compras con tarjeta fueron con débito"
+    },
+    {
+     "escena": 3,
+     "tipo": "comparar",
+     "contenido": "Compra promedio: débito 83.128 pesos frente a crédito 175.398 pesos"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "En plata, el efectivo pesa casi tanto como las tarjetas"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "cifras",
+   "huella": {
+    "formato": "F",
+    "grafica": "barras3d",
+    "apertura": "portada",
+    "duracion": "larga",
+    "escenas": "cortes",
+    "fondo": "marfil",
+    "camara": "cortes",
+    "sonido": "pulso"
+   }
   }
  ]
 }

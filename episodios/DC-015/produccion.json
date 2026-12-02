@@ -1,0 +1,97 @@
+{
+ "codigo": "DC-015",
+ "duracion": 26.75,
+ "T": [
+  0.0,
+  6.0,
+  12.5,
+  19.0,
+  23.5
+ ],
+ "caps": [
+  [
+   0.25,
+   1.81,
+   "¿Pagamos con tarjeta o"
+  ],
+  [
+   1.81,
+   3.5,
+   "seguimos sacando efectivo?"
+  ],
+  [
+   6.33,
+   8.25,
+   "En septiembre se retiraron 21"
+  ],
+  [
+   8.25,
+   9.79,
+   "billones en efectivo, casi lo"
+  ],
+  [
+   9.79,
+   11.5,
+   "mismo que se pagó con tarjeta."
+  ],
+  [
+   12.83,
+   13.88,
+   "Siete de cada diez"
+  ],
+  [
+   13.88,
+   15.69,
+   "compras fueron con débito;"
+  ],
+  [
+   15.69,
+   17.0,
+   "con crédito, el promedio"
+  ],
+  [
+   17.0,
+   18.07,
+   "fue más del doble."
+  ],
+  [
+   19.33,
+   21.06,
+   "En plata, el efectivo pesa"
+  ],
+  [
+   21.06,
+   23.26,
+   "casi tanto como las tarjetas."
+  ]
+ ],
+ "variante_musical": "Do menor · i-iv-i-V+ · 73 BPM · arpegio lento · seno",
+ "texto_hablado": [
+  "¿Pagamos con tarjeta o seguimos sacando efectivo?",
+  "En septiembre se retiraron veintiún billones en efectivo, casi lo mismo que se pagó con tarjeta.",
+  "Siete de cada diez compras fueron con débito; con crédito, el promedio fue más del doble.",
+  "En plata, el efectivo pesa casi tanto como las tarjetas."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-ECO-015",
+ "huella": {
+  "formato": "F",
+  "grafica": "barras3d",
+  "apertura": "portada",
+  "duracion": "larga",
+  "escenas": "cortes",
+  "fondo": "marfil",
+  "camara": "cortes",
+  "sonido": "pulso"
+ },
+ "miniatura_ms": 700,
+ "caracteres_voz": 293,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 26.75,
+  "lufs": -16.0,
+  "pico_dbfs": -3.1
+ }
+}
