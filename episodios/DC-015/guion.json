@@ -1,0 +1,106 @@
+{
+ "codigo": "DC-015",
+ "estado": "listo",
+ "publicar_en": "2026-12-02T12:30:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Pagos con tarjeta y retiros en efectivo, septiembre de 2026",
+ "enfoque": "ultimo_mes",
+ "territorio": "Colombia",
+ "seccion": "cifras",
+ "codigo_seccion": "ECO",
+ "formato": "F",
+ "apertura": "portada",
+ "sonido": "pulso",
+ "duracion": "larga",
+ "fondo": "marfil",
+ "transicion": "fundido",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "barras3d",
+   "contenido": "Barras 3D: compras con crédito, compras con débito y retiros en efectivo, septiembre de 2026 (billones de pesos)"
+  },
+  {
+   "escena": 2,
+   "tipo": "pictograma",
+   "contenido": "7 de cada 10 compras con tarjeta fueron con débito"
+  },
+  {
+   "escena": 3,
+   "tipo": "comparar",
+   "contenido": "Compra promedio: débito 83.128 pesos frente a crédito 175.398 pesos"
+  },
+  {
+   "escena": 4,
+   "tipo": "frase",
+   "contenido": "En plata, el efectivo pesa casi tanto como las tarjetas"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "h2jg-r3zg",
+   "nombre": "Tarjetas de crédito y débito",
+   "consulta": "datos/dc015_tarjetas_recientes.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "¿Tarjeta o",
+   "efectivo?"
+  ],
+  "tema": "Pagos con tarjeta",
+  "hallazgo_num": "7 de 10",
+  "hallazgo_txt": "compras con tarjeta fueron con débito",
+  "periodo": "Septiembre de 2026",
+  "fecha": "2 dic. 2026",
+  "lectura": "Último mes publicado. Sin transferencias.",
+  "entidades": "Superintendencia Financiera de Colombia",
+  "foto": "fotos/entrantes/2026-12-02/tarjetas_01.jpg",
+  "foto_lugar": ""
+ },
+ "escenas": [
+  {
+   "narracion": "¿Pagamos con tarjeta o seguimos sacando efectivo?",
+   "min": 6.0
+  },
+  {
+   "narracion": "En septiembre se retiraron 21 billones en efectivo, casi lo mismo que se pagó con tarjeta.",
+   "min": 6.5
+  },
+  {
+   "narracion": "Siete de cada diez compras fueron con débito; con crédito, el promedio fue más del doble.",
+   "min": 6.5
+  },
+  {
+   "narracion": "En plata, el efectivo pesa casi tanto como las tarjetas.",
+   "min": 4.5
+  }
+ ],
+ "cierre": 2.0,
+ "hashtags": [
+  "#DataColombia",
+  "#Finanzas",
+  "#DatosAbiertos"
+ ],
+ "texto_publicacion": "En septiembre de 2026 se retiraron 21,26 billones de pesos en efectivo con tarjetas débito, casi lo mismo que se pagó en compras con tarjeta en el país: 11,46 billones con débito y 10,47 billones con crédito. Siete de cada diez compras se hicieron con débito (137,9 millones), pero la compra promedio con crédito fue de 175.398 pesos, más del doble que con débito (83.128 pesos). Son reportes de los establecimientos de crédito que emiten tarjetas; no incluyen transferencias.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 2 dic. 2026.\n#DataColombia #Finanzas #DatosAbiertos",
+ "expediente": {
+  "pregunta": "¿Cómo usaron los colombianos las tarjetas de crédito y débito en septiembre de 2026, el último mes publicado, y cuánto efectivo se retiró?",
+  "metodo": "Suma, para el corte del 30 de septiembre de 2026, de lo que reportan a la Superintendencia Financiera los establecimientos de crédito que emiten tarjetas (tipos de entidad 1, 4 y 32). Se usan los rubros «Número/Monto de transacciones por compras con tarjetas débito», «Número/Monto de transacciones por retiros con tarjetas débito» y «Número de transacciones por compras a nivel nacional con tarjeta de crédito» con «Monto de las transacciones por compras con tarjeta de crédito a nivel nacional». No se suman los reportes de las administradoras de sistemas de pago de bajo valor (tipo 118), que cuentan las mismas operaciones desde la red y duplicarían las cifras. Compra promedio = monto / número de transacciones.",
+  "hallazgos": [
+   "Retiros en efectivo con tarjeta débito: 21,26 billones de pesos en 28,9 millones de operaciones.",
+   "Compras con tarjeta en el país: 11,46 billones con débito (137,9 millones de compras) y 10,47 billones con crédito (59,7 millones); en total 21,93 billones. Los retiros equivalen al 97 % de ese total.",
+   "El 69,8 % de las compras con tarjeta fueron con débito.",
+   "Compra promedio: 175.398 pesos con crédito y 83.128 pesos con débito (2,1 veces).",
+   "Además, las compras en el exterior con tarjeta de crédito sumaron 2,13 billones de pesos (9,95 millones de compras); no entran en la comparación nacional.",
+   "Tarjetas vigentes al 30 de septiembre: 56,3 millones débito y 16,5 millones crédito."
+  ],
+  "limitaciones": [
+   "Septiembre es el último mes publicado al consultar (la base se actualizó el 17 de noviembre de 2026).",
+   "Las compras con tarjeta débito no se separan entre nacionales y en el exterior en esta base.",
+   "No incluye transferencias, pagos con códigos QR sin tarjeta ni pagos en efectivo hechos con dinero que no salió de un retiro con tarjeta.",
+   "Los reportes de las redes de pago (tipo 118) dan cifras distintas porque cuentan desde otro punto de la operación; aquí se usa solo lo que reportan los emisores."
+  ]
+ }
+}

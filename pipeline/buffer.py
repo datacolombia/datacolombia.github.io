@@ -42,28 +42,49 @@ def url_lista(url, intentos=30):
     return False
 
 
-def texto_red(g, red, cfg):
-    """Texto por red: el mismo hecho y la misma fuente; cambia la invitación final (Plan de crecimiento)."""
+def expediente_url(codigo):
+    return f"https://datacolombia.github.io/{codigo}.html" if codigo and not codigo.startswith(("_", "P-")) else ""
+
+
+def con_expediente(t, codigo):
+    """Agrega, debajo de la línea «Fuente:», el enlace al expediente de datos de la pieza (desde el 2 dic. 2026, en todas las redes)."""
+    exp = expediente_url(codigo)
+    if not exp or exp in t:
+        return t
+    linea = f"Expediente con datos y método: {exp}"
+    lineas = t.split("\n")
+    for i, l in enumerate(lineas):
+        if l.startswith("Fuente:"):
+            lineas.insert(i + 1, linea)
+            return "\n".join(lineas)
+    return t.rstrip() + "\n" + linea
+
+
+def texto_red(g, red, cfg, codigo=None):
+    """Texto por red: el mismo hecho y la misma fuente; cambia la invitación final (Plan de crecimiento). Siempre con el enlace al expediente."""
+    codigo = codigo or g.get("codigo")
     t = g["texto_publicacion"]
     if red == "threads":
-        return texto_corto(g)
+        return texto_corto(g, codigo=codigo)
     cta = (cfg.get("buffer", {}).get("cta") or {}).get(red)
     if cta and "Fuente:" in t:
         a, b = t.split("Fuente:", 1)
         t = a.rstrip() + "\n" + cta + "\nFuente:" + b
-    return t
+    return con_expediente(t, codigo)
 
 
-def texto_corto(g, limite=500):
-    """Versión para Threads (máximo 500 caracteres): lead + línea de fuente + hashtags, o g["texto_threads"] si existe."""
+def texto_corto(g, limite=500, codigo=None):
+    """Versión para Threads (máximo 500 caracteres): lead + línea de fuente + enlace al expediente + hashtags, o g["texto_threads"] si existe."""
+    codigo = codigo or g.get("codigo")
+    exp = expediente_url(codigo)
     if g.get("texto_threads"):
-        return g["texto_threads"]
-    t = g["texto_publicacion"]
+        return con_expediente(g["texto_threads"], codigo) if len(g["texto_threads"]) + len(exp) + 40 <= limite else g["texto_threads"]
+    t = con_expediente(g["texto_publicacion"], codigo)
     if len(t) <= limite:
         return t
     import re
     cuerpo, _, resto = t.partition("Fuente:")
-    fuente = ("Fuente:" + resto.split("\n")[0]).strip()
+    fuente = ("Fuente:" + resto.split("\n")[0]).strip() + (f"\nExpediente: {exp}" if exp else "")
     tags = " ".join(re.findall(r"#[\wÁÉÍÓÚÑáéíóúñü]+", t))
     frases = re.split(r"(?<=[.!?])\s+", cuerpo.strip())
     out = frases[0]
@@ -112,7 +133,7 @@ def programar(codigo, borrador=False, ahora=False, solo=None):
             prod_p = os.path.join(ep, "produccion.json")
             mini = json.load(open(prod_p)).get("miniatura_ms") if os.path.exists(prod_p) else None
             video["metadata"] = {"thumbnailOffset": mini or cfg["buffer"]["miniatura_ms"]}
-        inp = {"text": texto_red(g, s, cfg), "channelId": c["id"], "schedulingType": "automatic", "mode": "customScheduled",
+        inp = {"text": texto_red(g, s, cfg, codigo), "channelId": c["id"], "schedulingType": "automatic", "mode": "customScheduled",
                "dueAt": due, "aiAssisted": True, "assets": [{"video": video}]}
         if ahora:  # publicación inmediata pedida por el usuario
             inp["mode"] = "shareNow"; inp.pop("dueAt")
@@ -161,7 +182,7 @@ def programar_carrusel(codigo, borrador=False, ahora=False):
         sv = ch["service"]
         if sv not in cfg["buffer"].get("canales_carrusel", ["instagram"]) or sv in previos:
             continue
-        texto = texto_corto(c) if sv == "threads" else texto_red(c, sv, cfg)
+        texto = texto_corto(c, codigo=codigo) if sv == "threads" else texto_red(c, sv, cfg, codigo)
         inp = {"text": texto, "channelId": ch["id"], "schedulingType": "automatic", "mode": "customScheduled", "dueAt": due,
                "aiAssisted": True, "assets": [{"image": {"url": u}} for u in (urls_v if sv == "tiktok" else urls)]}
         if sv == "instagram":

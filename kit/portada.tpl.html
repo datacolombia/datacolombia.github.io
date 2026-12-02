@@ -79,7 +79,7 @@
       $("#per").textContent = D.periodo || ""; $("#fec").textContent = D.fecha || ""; $("#ent").textContent = D.entidades || "";
       $("#hnum").textContent = D.hallazgo_num || ""; $("#hcap").innerHTML = D.hallazgo_txt || "";
       // Título: hasta 2 líneas; se achica hasta que quepa
-      const ti = $("#title"); let tf = 140; while ((ti.scrollHeight > 290 || ti.scrollWidth > 922) && tf > 80) { tf -= 4; ti.style.fontSize = tf + "px"; }
+      const ti = $("#title"); let tf = 176; ti.style.fontSize = tf + "px"; while ((ti.scrollHeight > 300 || ti.scrollWidth > 922) && tf > 80) { tf -= 4; ti.style.fontSize = tf + "px"; }
       const G1 = 190 + ti.scrollHeight + 18;  // el visual empieza justo debajo del título
       // Elemento gráfico: foto propia o gráfica principal del reel (si no hay ninguna, la silueta de Colombia)
       const V = D.visual || {}, vis = $("#visual");

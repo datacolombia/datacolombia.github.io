@@ -1,0 +1,64 @@
+{
+ "tema": "Pagos con tarjeta y retiros en efectivo, septiembre de 2026",
+ "transicion": "fundido",
+ "tarjetas": [
+  {
+   "ov": "Septiembre de 2026 · billones de pesos",
+   "big": 21.3,
+   "dec": 1,
+   "suf": " billones",
+   "desc": "retirados en efectivo con tarjeta débito",
+   "fondo": "marfil",
+   "barras3d": [
+    [
+     "Compras crédito",
+     10.5
+    ],
+    [
+     "Compras débito",
+     11.5
+    ],
+    [
+     "Retiros efectivo",
+     21.3
+    ]
+   ],
+   "dec_barras": 1
+  },
+  {
+   "ov": "Compras con tarjeta · septiembre",
+   "big": 69.8,
+   "dec": 1,
+   "suf": " %",
+   "desc": "fueron con débito: 7 de cada 10",
+   "fondo": "navy",
+   "pictograma": {
+    "total": 10,
+    "resaltados": 7
+   }
+  },
+  {
+   "ov": "Valor promedio de cada compra",
+   "comparar": {
+    "a": {
+     "etiqueta": "Débito",
+     "valor": 83128,
+     "sub": "pesos"
+    },
+    "b": {
+     "etiqueta": "Crédito",
+     "valor": 175398,
+     "sub": "pesos"
+    },
+    "delta": "2,1 veces"
+   },
+   "fondo": "marfil"
+  },
+  {
+   "ov": "Cómo leer este dato",
+   "big": null,
+   "frase": "En plata, el efectivo [pesa casi tanto] como las tarjetas.",
+   "fondo": "marfil"
+  }
+ ]
+}
