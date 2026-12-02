@@ -1,0 +1,2730 @@
+{
+ "consulta": {
+  "nombre": "dc015_tarjetas_entidades",
+  "dataset": "h2jg-r3zg",
+  "params": {
+   "$select": "fechacorte, nombreentidad, descripcion, sum(total_tarjetas) as valor",
+   "$where": "fechacorte >= '2026-09-01T00:00:00' AND (descripcion like 'Número de transacciones por compras%' OR descripcion like 'Monto de transacciones por compras%' OR descripcion like 'Número total de tarjetas%')",
+   "$group": "fechacorte, nombreentidad, descripcion",
+   "$order": "fechacorte",
+   "$limit": 20000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/h2jg-r3zg.json?%24select=fechacorte%2C+nombreentidad%2C+descripcion%2C+sum%28total_tarjetas%29+as+valor&%24where=fechacorte+%3E%3D+%272026-09-01T00%3A00%3A00%27+AND+%28descripcion+like+%27N%C3%BAmero+de+transacciones+por+compras%25%27+OR+descripcion+like+%27Monto+de+transacciones+por+compras%25%27+OR+descripcion+like+%27N%C3%BAmero+total+de+tarjetas%25%27%29&%24group=fechacorte%2C+nombreentidad%2C+descripcion&%24order=fechacorte&%24limit=20000",
+ "extraido": "2026-12-02T14:03:19.198149+00:00",
+ "meta": {
+  "id": "h2jg-r3zg",
+  "nombre": "Tarjetas de crédito y débito",
+  "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
+  "actualizado": "2026-11-17T21:40:47+00:00",
+  "url": "https://www.datos.gov.co/d/h2jg-r3zg"
+ },
+ "filas": [
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCAR TECNOLOGÍA CO S.A. COMPAÑÍA DE FINANCIAMIENTO",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "116078516"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCAR TECNOLOGÍA CO S.A. COMPAÑÍA DE FINANCIAMIENTO",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "395"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCAR TECNOLOGÍA CO S.A. COMPAÑÍA DE FINANCIAMIENTO",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "2115"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCAR TECNOLOGÍA CO S.A. COMPAÑÍA DE FINANCIAMIENTO",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "496"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCAR TECNOLOGÍA CO S.A. COMPAÑÍA DE FINANCIAMIENTO",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "311218"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCAR TECNOLOGÍA CO S.A. COMPAÑÍA DE FINANCIAMIENTO",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "311218"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCAR TECNOLOGÍA CO S.A. COMPAÑÍA DE FINANCIAMIENTO",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "3641"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "47391836779"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "71059"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "308491"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "722"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "14373"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "17328"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "3333665"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "4644189"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "21505"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "344"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "211981"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "18993"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "336370"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "2826"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "821199716217.88"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "3267094"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "9465779"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "490598"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "70762"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "255492"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "12179"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "4230607"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "51414"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "19680"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "6920"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "83081"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "1214843"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A. BBVA COLOMBIA",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "43278"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "437785958369"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "542147"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "4349101"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "68689"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "118090"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "35946"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "2776707"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "2777453"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "33035"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "5684"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "240039"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "26"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "40263"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "245338"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO CAJA SOCIAL S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "8150"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COMERCIAL AV VILLAS S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "169246348398"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COMERCIAL AV VILLAS S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "766417"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COMERCIAL AV VILLAS S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "2178659"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COMERCIAL AV VILLAS S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "133067"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COMERCIAL AV VILLAS S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "285888"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COMERCIAL AV VILLAS S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "18271"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COMERCIAL AV VILLAS S.A.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "2829766"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COMERCIAL AV VILLAS S.A.",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "3709"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COMERCIAL AV VILLAS S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "3088727"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COMERCIAL AV VILLAS S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "35368"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COMERCIAL AV VILLAS S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "6185"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COMERCIAL AV VILLAS S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "103809"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COMERCIAL AV VILLAS S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "417663"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COMERCIAL AV VILLAS S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "8116"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOMEVA S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "42874506387"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOMEVA S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "99246"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOMEVA S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "488935"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOMEVA S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "13830"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOMEVA S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "4669"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOMEVA S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "1764"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOMEVA S.A.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "133351"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOMEVA S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "416785"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOMEVA S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "1818"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOMEVA S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "1148"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOMEVA S.A.",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "42901"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOMEVA S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "8649"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOMEVA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "43711"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOMEVA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "478"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOPERATIVO COOPCENTRAL S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "27302751130"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOPERATIVO COOPCENTRAL S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "5456"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOPERATIVO COOPCENTRAL S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "218797"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOPERATIVO COOPCENTRAL S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "6496"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOPERATIVO COOPCENTRAL S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "12367"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOPERATIVO COOPCENTRAL S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "10698"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOPERATIVO COOPCENTRAL S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "658883"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOPERATIVO COOPCENTRAL S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "15946"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOPERATIVO COOPCENTRAL S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "78"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOPERATIVO COOPCENTRAL S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "132"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOPERATIVO COOPCENTRAL S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "1665"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO COOPERATIVO COOPCENTRAL S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "50"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "1549606620696"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "11476925"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "19222365"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "1837236"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "138575"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "21649"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "6463018"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "91638"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "8078246"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "150603"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "19982"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "1643357"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "11492"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "285600"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "1811666"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DAVIVIENDA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "53915"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "591802842945"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "4796330"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "6604246"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "737113"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "110126"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "32078"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "2716639"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "26545"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "2708659"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "82097"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "29006"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "1035641"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "257637"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "1361590"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE BOGOTA S. A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "84972"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE LAS MICROFINANZAS BANCAMIA S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "893289084.05"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE LAS MICROFINANZAS BANCAMIA S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "12222"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE LAS MICROFINANZAS BANCAMIA S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "18"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE LAS MICROFINANZAS BANCAMIA S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "2675"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE LAS MICROFINANZAS BANCAMIA S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "123"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE OCCIDENTE S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "57606255081.06"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE OCCIDENTE S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "1525625"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE OCCIDENTE S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "516609"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE OCCIDENTE S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "281104"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE OCCIDENTE S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "1232"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE OCCIDENTE S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "943"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE OCCIDENTE S.A.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "194084"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE OCCIDENTE S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "194084"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE OCCIDENTE S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "5123"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE OCCIDENTE S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "11458"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE OCCIDENTE S.A.",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "427724"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE OCCIDENTE S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "31536"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE OCCIDENTE S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "430073"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO DE OCCIDENTE S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "5735"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FALABELLA S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "253109077332"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FALABELLA S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "4362192"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FALABELLA S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "1851100"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FALABELLA S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "535284"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FALABELLA S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "3574"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FALABELLA S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "3700"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FALABELLA S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "559135"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FALABELLA S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "21665"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FALABELLA S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "14185"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FALABELLA S.A.",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "454"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FALABELLA S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "98702"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FALABELLA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "1925238"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FALABELLA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "26561"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FINANDINA S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "5659314992"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FINANDINA S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "91767"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FINANDINA S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "13047"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FINANDINA S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "1654"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FINANDINA S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "32"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FINANDINA S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "135"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FINANDINA S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "88576"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FINANDINA S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "8974"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FINANDINA S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "4550"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FINANDINA S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "3010"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FINANDINA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "64890"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO FINANDINA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "2600"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO GNB SUDAMERIS S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "31396172371.07"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO GNB SUDAMERIS S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "90012"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO GNB SUDAMERIS S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "326553"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO GNB SUDAMERIS S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "15551"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO GNB SUDAMERIS S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "138"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO GNB SUDAMERIS S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "2175"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO GNB SUDAMERIS S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "115330"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO GNB SUDAMERIS S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "1215"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO GNB SUDAMERIS S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "121"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO GNB SUDAMERIS S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "659"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO GNB SUDAMERIS S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "13426"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO GNB SUDAMERIS S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "74"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCOLOMBIA S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "5925450717743.62"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCOLOMBIA S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "13493528"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCOLOMBIA S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "63874653"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCOLOMBIA S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "3320405"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCOLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "2790435"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCOLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "478164"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCOLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "15749808"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCOLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "15749808"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCOLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "242029"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCOLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "54571"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCOLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "3393864"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCOLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "1002701"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCOLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "2507045"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCOLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "69358"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO MUNDO MUJER S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "2748175998"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO MUNDO MUJER S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "34610"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO MUNDO MUJER S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO MUNDO MUJER S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "150"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO MUNDO MUJER S.A.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "25797"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO MUNDO MUJER S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "25797"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO MUNDO MUJER S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "337"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO POPULAR S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "145769565898.64"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO POPULAR S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "269805"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO POPULAR S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "1300746"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO POPULAR S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "36351"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO POPULAR S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "1659"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO POPULAR S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "147223"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO POPULAR S.A.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "857471"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO POPULAR S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "893040"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO POPULAR S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "11862"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO POPULAR S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "4505"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO POPULAR S.A.",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "163200"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO POPULAR S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "9115"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO POPULAR S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "163200"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO POPULAR S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "3453"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO PROCREDIT COLOMBIA S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "8808"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO PROCREDIT COLOMBIA S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "169"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO PROCREDIT COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO PROCREDIT COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "3"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO PROCREDIT COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "2216"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO PROCREDIT COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "2216"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO PROCREDIT COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "78510"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO PROCREDIT COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "2491"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO PROCREDIT COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "12919"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO PROCREDIT COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "2508"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO PROCREDIT COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "12919"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO PROCREDIT COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO SERFINANZA S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "1677312414.38"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO SERFINANZA S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "460956"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO SERFINANZA S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "17730"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO SERFINANZA S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "34328"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO SERFINANZA S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "357"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO SERFINANZA S.A.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "15418"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO SERFINANZA S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "15418"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO SERFINANZA S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "296"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO SERFINANZA S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "4607"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO SERFINANZA S.A.",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "529563"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO SERFINANZA S.A.",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "4135"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO SERFINANZA S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "5070.57"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO SERFINANZA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "715270"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO SERFINANZA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "8372"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO UNIÓN S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "6887026923"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO UNIÓN S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "2010"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO UNIÓN S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "68620"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO UNIÓN S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "120"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO UNIÓN S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "191"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO UNIÓN S.A.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "106821"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO UNIÓN S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "107110"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO UNIÓN S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "3216"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO UNIÓN S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "28"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO UNIÓN S.A.",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "6986"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO UNIÓN S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "5650"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO UNIÓN S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "2843"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO UNIÓN S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "5"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO W S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "10913"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO W S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "1198"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO W S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "314"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO W S.A.",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "15948"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "BANCO W S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "15948"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"BOLD C.F.\", \"BOLD CF S.A.\", O \"BOLD. CF\"",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "38019850581.05"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"BOLD C.F.\", \"BOLD CF S.A.\", O \"BOLD. CF\"",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "338579"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"BOLD C.F.\", \"BOLD CF S.A.\", O \"BOLD. CF\"",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "2246"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"BOLD C.F.\", \"BOLD CF S.A.\", O \"BOLD. CF\"",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "1588"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"BOLD C.F.\", \"BOLD CF S.A.\", O \"BOLD. CF\"",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "104740"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"BOLD C.F.\", \"BOLD CF S.A.\", O \"BOLD. CF\"",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "58653"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"BOLD C.F.\", \"BOLD CF S.A.\", O \"BOLD. CF\"",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "163393"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"BOLD C.F.\", \"BOLD CF S.A.\", O \"BOLD. CF\"",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "45158"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CITIBANK - COLOMBIA S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "89753"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CITIBANK - COLOMBIA S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "17596"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CITIBANK - COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "4364"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CITIBANK - COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "20084"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CITIBANK - COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "324"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CITIBANK - COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "20270"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CITIBANK - COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "1259"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "614073866.5"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "2520"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "7885"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "460"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "589"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "3"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "2159"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "3084"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "24"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "1714"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "1420"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "9755"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "1984"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "9274"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COLTEFINANCIERA S.A C.F",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "8"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CONFIAR COOPERATIVA FINANCIERA",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "4250544407"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CONFIAR COOPERATIVA FINANCIERA",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "11779"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CONFIAR COOPERATIVA FINANCIERA",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "39247"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CONFIAR COOPERATIVA FINANCIERA",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "2270"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CONFIAR COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "57758"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CONFIAR COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "175372"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CONFIAR COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "76929"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CONFIAR COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "7633"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CONFIAR COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "1236"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CONFIAR COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "5272"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CONFIAR COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "15546"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CONFIAR COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "141"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COOPERATIVA FINANCIERA DE ANTIOQUIA CFA",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "827649972.65"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COOPERATIVA FINANCIERA DE ANTIOQUIA CFA",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "6415"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COOPERATIVA FINANCIERA DE ANTIOQUIA CFA",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COOPERATIVA FINANCIERA DE ANTIOQUIA CFA",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "228"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COOPERATIVA FINANCIERA DE ANTIOQUIA CFA",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COOPERATIVA FINANCIERA DE ANTIOQUIA CFA",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "20070"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COOPERATIVA FINANCIERA DE ANTIOQUIA CFA",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "1427"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COTRAFA FINANCIERA",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "694400780"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COTRAFA FINANCIERA",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "7394"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COTRAFA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "114"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COTRAFA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "91"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COTRAFA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "11424"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COTRAFA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "11424"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "COTRAFA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "572"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CREDIBANCO S.A. PUDIENDO SIN PERDER SU NATURALEZA UTILIZAR LA SIGLA CREDIBANCO",
+   "descripcion": "Monto de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "4307813467401"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CREDIBANCO S.A. PUDIENDO SIN PERDER SU NATURALEZA UTILIZAR LA SIGLA CREDIBANCO",
+   "descripcion": "Monto de transacciones por compras a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "valor": "575126879442"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CREDIBANCO S.A. PUDIENDO SIN PERDER SU NATURALEZA UTILIZAR LA SIGLA CREDIBANCO",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "1849041710839"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CREDIBANCO S.A. PUDIENDO SIN PERDER SU NATURALEZA UTILIZAR LA SIGLA CREDIBANCO",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito de entidades extranjeras",
+   "valor": "73804822487"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CREDIBANCO S.A. PUDIENDO SIN PERDER SU NATURALEZA UTILIZAR LA SIGLA CREDIBANCO",
+   "descripcion": "Monto de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "692692759807"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CREDIBANCO S.A. PUDIENDO SIN PERDER SU NATURALEZA UTILIZAR LA SIGLA CREDIBANCO",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "valor": "2468561"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CREDIBANCO S.A. PUDIENDO SIN PERDER SU NATURALEZA UTILIZAR LA SIGLA CREDIBANCO",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito de entidades nacionales",
+   "valor": "27357332"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CREDIBANCO S.A. PUDIENDO SIN PERDER SU NATURALEZA UTILIZAR LA SIGLA CREDIBANCO",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "21520684"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CREDIBANCO S.A. PUDIENDO SIN PERDER SU NATURALEZA UTILIZAR LA SIGLA CREDIBANCO",
+   "descripcion": "Número de transacciones por compras con tarjetas débito de entidades extranjeras",
+   "valor": "408994"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "CREDIBANCO S.A. PUDIENDO SIN PERDER SU NATURALEZA UTILIZAR LA SIGLA CREDIBANCO",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito de entidades nacionales",
+   "valor": "2867675"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "FINANCIERA JURISCOOP C.F.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "3734162583"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "FINANCIERA JURISCOOP C.F.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "12810"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "FINANCIERA JURISCOOP C.F.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "28067"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "FINANCIERA JURISCOOP C.F.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "1790"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "FINANCIERA JURISCOOP C.F.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "217"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "FINANCIERA JURISCOOP C.F.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "201"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "FINANCIERA JURISCOOP C.F.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "15585"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "FINANCIERA JURISCOOP C.F.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "15585"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "FINANCIERA JURISCOOP C.F.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "267"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "FINANCIERA JURISCOOP C.F.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "73"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "FINANCIERA JURISCOOP C.F.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "185"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "FINANCIERA JURISCOOP C.F.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "7279"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "FINANCIERA JURISCOOP C.F.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "36"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "ITAU CORPBANCA COLOMBIA S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "3232133937.99"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "ITAU CORPBANCA COLOMBIA S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "33524"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "ITAU CORPBANCA COLOMBIA S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "12024"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "ITAU CORPBANCA COLOMBIA S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "9669"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "ITAU CORPBANCA COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "91"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "ITAU CORPBANCA COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "3954"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "ITAU CORPBANCA COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "3954"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "ITAU CORPBANCA COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "3867"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "ITAU CORPBANCA COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "313"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "ITAU CORPBANCA COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "3867"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "ITAU CORPBANCA COLOMBIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "187"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "4894527299"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "14891"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "20529"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "1041"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "640"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "356"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "74451"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "74844"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "3"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "18052"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "146"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "11639"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "11786"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "526"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "23425"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "JFK COOPERATIVA FINANCIERA",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "3867"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "LULO BANK",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "35115380028.69"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "LULO BANK",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "211135"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "LULO BANK",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "646310"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "LULO BANK",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "28313"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "LULO BANK",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "149945"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "LULO BANK",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "2708"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "LULO BANK",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "61358"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "LULO BANK",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "286052"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "LULO BANK",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "4259"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "LULO BANK",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "140"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "LULO BANK",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "31878"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "LULO BANK",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "4555"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "LULO BANK",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "31878"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "LULO BANK",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "2254"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "MASTERCARD COLOMBIA ADMINISTRADORA S.A.",
+   "descripcion": "Monto de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "4307435330583"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "MASTERCARD COLOMBIA ADMINISTRADORA S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "6856111662248"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "MASTERCARD COLOMBIA ADMINISTRADORA S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito de entidades nacionales",
+   "valor": "27677240"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "MASTERCARD COLOMBIA ADMINISTRADORA S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "81514540"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NEQUI S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "616333043647"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NEQUI S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "15556520"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NEQUI S.A.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "240856"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NEQUI S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "124786"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NEQUI S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "5903387"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NEQUI S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "330130"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NU O NU FINANCIERA",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "418484995486.27"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NU O NU FINANCIERA",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "10304244"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NU O NU FINANCIERA",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "7589947"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NU O NU FINANCIERA",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "1615380"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NU O NU FINANCIERA",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "33967"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NU O NU FINANCIERA",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "11521"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NU O NU FINANCIERA",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "3770842"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NU O NU FINANCIERA",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "3770842"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NU O NU FINANCIERA",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "179481"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NU O NU FINANCIERA",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "16437"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NU O NU FINANCIERA",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "2408717"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NU O NU FINANCIERA",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "301404"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NU O NU FINANCIERA",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "2408717"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "NU O NU FINANCIERA",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "199781"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "PLATA, PLATA CF.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "394442816.79"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "PLATA, PLATA CF.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "7117"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "PLATA, PLATA CF.",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "270"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "PLATA, PLATA CF.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "1124"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "PLATA, PLATA CF.",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "11726"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "PLATA, PLATA CF.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "11726"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "PLATA, PLATA CF.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "12337"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"RAPPIPAY\"",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "13751196571.87"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"RAPPIPAY\"",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "246884"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"RAPPIPAY\"",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "valor": "12909"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"RAPPIPAY\"",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "345"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"RAPPIPAY\"",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "102069"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"RAPPIPAY\"",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "546772"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"RAPPIPAY\"",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "648841"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "\"RAPPIPAY\"",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "27863"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "REDEBAN S.A.",
+   "descripcion": "Monto de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "3719194719198"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "REDEBAN S.A.",
+   "descripcion": "Monto de transacciones por compras a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "valor": "478958938026"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "REDEBAN S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "8052896180712"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "REDEBAN S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito de entidades extranjeras",
+   "valor": "15499813500"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "REDEBAN S.A.",
+   "descripcion": "Monto de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "715245920102"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "REDEBAN S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "valor": "1588150"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "REDEBAN S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito de entidades nacionales",
+   "valor": "17807066"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "REDEBAN S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "89861250"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "REDEBAN S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito de entidades extranjeras",
+   "valor": "887281"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "REDEBAN S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito de entidades nacionales",
+   "valor": "3101239"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "SCOTIABANK COLPATRIA S.A.",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "200302580761.63"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "SCOTIABANK COLPATRIA S.A.",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "6179780"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "SCOTIABANK COLPATRIA S.A.",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "2490561"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "SCOTIABANK COLPATRIA S.A.",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "635169"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "SCOTIABANK COLPATRIA S.A.",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "valor": "542"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "SCOTIABANK COLPATRIA S.A.",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "valor": "643902"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "SCOTIABANK COLPATRIA S.A.",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "valor": "13942"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "SCOTIABANK COLPATRIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "23590"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "SCOTIABANK COLPATRIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "valor": "437"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "SCOTIABANK COLPATRIA S.A.",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "124260"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "SCOTIABANK COLPATRIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "1559908"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "SCOTIABANK COLPATRIA S.A.",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "18713"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "TUYA S.A C.F",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "1490112"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "TUYA S.A C.F",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "valor": "126285"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "TUYA S.A C.F",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "valor": "31427"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "TUYA S.A C.F",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "valor": "1153274"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "TUYA S.A C.F",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "valor": "204050"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "TUYA S.A C.F",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "valor": "1153559"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "TUYA S.A C.F",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "valor": "20956"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "VISA COLOMBIA SUPPORT SERVICES SOCIEDAD ANONIMA",
+   "descripcion": "Monto de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "valor": "2688944369227"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "VISA COLOMBIA SUPPORT SERVICES SOCIEDAD ANONIMA",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "1274471766831"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "VISA COLOMBIA SUPPORT SERVICES SOCIEDAD ANONIMA",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito de entidades nacionales",
+   "valor": "18006601"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "VISA COLOMBIA SUPPORT SERVICES SOCIEDAD ANONIMA",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "21849765"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "VISIONAMOS SISTEMA DE PAGO COOPERATIVO",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "valor": "27302751130"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "nombreentidad": "VISIONAMOS SISTEMA DE PAGO COOPERATIVO",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "valor": "218797"
+  }
+ ]
+}

@@ -1,0 +1,6088 @@
+{
+ "consulta": {
+  "nombre": "dc015_tarjetas_recientes",
+  "dataset": "h2jg-r3zg",
+  "params": {
+   "$select": "fechacorte, descripcion, tipoentidad, nombre_uca, sum(total_tarjetas) as valor, count(*) as filas",
+   "$where": "fechacorte >= '2026-07-01T00:00:00'",
+   "$group": "fechacorte, descripcion, tipoentidad, nombre_uca",
+   "$order": "fechacorte, descripcion",
+   "$limit": 20000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/h2jg-r3zg.json?%24select=fechacorte%2C+descripcion%2C+tipoentidad%2C+nombre_uca%2C+sum%28total_tarjetas%29+as+valor%2C+count%28%2A%29+as+filas&%24where=fechacorte+%3E%3D+%272026-07-01T00%3A00%3A00%27&%24group=fechacorte%2C+descripcion%2C+tipoentidad%2C+nombre_uca&%24order=fechacorte%2C+descripcion&%24limit=20000",
+ "extraido": "2026-12-02T14:03:18.771493+00:00",
+ "meta": {
+  "id": "h2jg-r3zg",
+  "nombre": "Tarjetas de crédito y débito",
+  "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
+  "actualizado": "2026-11-17T21:40:47+00:00",
+  "url": "https://www.datos.gov.co/d/h2jg-r3zg"
+ },
+ "filas": [
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Electrón",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "1199985115.83",
+   "filas": "11"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Maestro",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "12187323724.29",
+   "filas": "8"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "25839404658.27",
+   "filas": "13"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "1899719326.45",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta de Crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "52421768484.72",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta de Crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "61261237956.49",
+   "filas": "15"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta de Crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "281769095",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "74747134286.08",
+   "filas": "10"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "3135743801.76",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Ingresos Comisión de Adquirencia por Tarjeta Débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "121820400025.31",
+   "filas": "13"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Ingresos Comisión de Adquirencia por Tarjeta Débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "10774340416.74",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Ingresos Comisión de Adquirencia por Tarjeta de Crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "74503131277.09",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Ingresos Comisión de Adquirencia por Tarjeta de Crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "71143182320.67",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "51722530229.51",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "33321622611.43",
+   "filas": "15"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "31193888",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "17832809842.25",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "16552914",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Electrón",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "14801581396.14",
+   "filas": "8"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Maestro",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "8933235445",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "17891020365.18",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "232306756.7",
+   "filas": "3"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "67886614509.02",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "5205193681.97",
+   "filas": "3"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "169376537336.17",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1000487312276.10",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "34395947893",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "925168705501.61",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "69820206896",
+   "filas": "3"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "940922090",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "175257410492",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "866043301",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1779074015",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "428429528.25",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "3167296609.50",
+   "filas": "13"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "18969523",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2565096706.42",
+   "filas": "13"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "693671",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1241076142.90",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "306780999760.4",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "5035235502049.94",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "74798367060",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3414821264610.79",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "60927387857",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "2948253258",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1419164118099.49",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "933092068",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1354886267",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1997505001",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "101361236333.59",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1172002757555.30",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "6774844294",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "757572315150.32",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "613546272",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "188890946258.08",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "102373620",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "319666403",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "1375556631.22",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "17607470391.76",
+   "filas": "15"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "103215749",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "13150813915.48",
+   "filas": "15"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "1184799803.93",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3727649585.13",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "10649158.57",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "8961088946.53",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "117580623248.46",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "2580288684",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "97425596867.76",
+   "filas": "15"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "7009744215.64",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "26420134559.73",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "203346002.38",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "31705601364.17",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "321053184669.80",
+   "filas": "18"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "6298784263",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "253839345779.86",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "12900678862.14",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "222751957.59",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "87201515760.37",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "338251284.99",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "52272455",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "321120128",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "2466197711.27",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "8988639118.49",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "176540678",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "12371147915.08",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "644431032.19",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "7883444.76",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "6178850497.09",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "9145686.92",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1398806",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "4297393",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1078564584273",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por avances a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "43458452900",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "4334699609",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "15000045420256.63",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1343400514250",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "12182309108484.64",
+   "filas": "21"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "460868292798.58",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "10820654244.09",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "19948248700681.12",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "121685821854",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1513165882184",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "24655670677917.51",
+   "filas": "21"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "69614520097.40",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "52343217048.13",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "16581084715258",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "107230236000",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de participantes",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "154",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "186444",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1074316",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "24521",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "973537",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "8284",
+   "filas": "3"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1522",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "449515",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1645",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "5244",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1282970",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por avances a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "52345",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "501",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "3991",
+   "filas": "13"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "39",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3251",
+   "filas": "13"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2110",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito de entidades nacionales",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "5388",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "1552421",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "27850400",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "195835",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "17256554",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "194941",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "14110",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "10719568",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "1468",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "7471",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "11861",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "4948793",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito de entidades nacionales",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "88667488",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "136244382",
+   "filas": "21"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "7228880",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "72658",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "224484250",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1582960",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "462053",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "4862133",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "23301",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3319617",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "2502",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1622692",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "652",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2031",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito de entidades nacionales",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "6400215",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "32851179",
+   "filas": "21"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "383872",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "48968",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "26931306",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito  de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "110883",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "3718634",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "46813",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "99710",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "845934",
+   "filas": "21"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "12195",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "55053",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "35253311",
+   "filas": "15"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "3943794",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "66145",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "126364",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "512032",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "55540",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "51413475",
+   "filas": "22"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "4456115",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "226893",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "1075589",
+   "filas": "21"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "166440",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "29574",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "16306",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "126682",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "1432",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "100462",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "6763",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "113",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "38679",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "1936",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "31",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "193",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "646476",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "3899913",
+   "filas": "11"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2941561",
+   "filas": "12"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "128",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3241957",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "7333",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1365",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "4292",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "914",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "15752",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "10499",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "7404",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "84240",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "694775",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "42024",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "552040",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "57193",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "387",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "449170",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "2506",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "262",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "5222",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "584159",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "5927678",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "126642",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "5778682",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "600832",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "8628",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3242295",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "7993",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "14737",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "16874",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "10412",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "137174",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "1331",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "116801",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "387",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "48",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "177760",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "1",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "4736",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "105",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "2105462769037.82",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "21360551898319.95",
+   "filas": "18"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "381258744246",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "16569921472870.39",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "873476621703.22",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "35527958281.27",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "5401849107281.74",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "20785295715.26",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "4008858485",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "17132190771",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Electrón",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "6398932748.83",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Maestro",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "8875459169",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "32552859349.51",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta de Crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "152796405554.92",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "89793945306",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "4017287972432.5",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "44357230664863.63",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "1408542528127",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "36262299616303.48",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "2232573593618.79",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "52801601979.27",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "11174352633635.51",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "24988662609.88",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "13411291931",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-07-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "65736466148",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Electrón",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "961359159.58",
+   "filas": "11"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Maestro",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "11208620761.16",
+   "filas": "8"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "24709749508.76",
+   "filas": "13"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "1317843917.44",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta de Crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "49988459992.60",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta de Crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "58085116954.88",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta de Crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "285258709",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "69998286883.91",
+   "filas": "10"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "4108787387.1",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Ingresos Comisión de Adquirencia por Tarjeta Débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "115246897727.28",
+   "filas": "13"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Ingresos Comisión de Adquirencia por Tarjeta Débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "11378983273.55",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Ingresos Comisión de Adquirencia por Tarjeta de Crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "69891964345.83",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Ingresos Comisión de Adquirencia por Tarjeta de Crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "67519514702.78",
+   "filas": "12"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "49983020446.90",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "30008046487.83",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "33012622",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "17693365212.24",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "28602266",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Electrón",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "11479314266.64",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Maestro",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "8330624167",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "17638237878.44",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "218199445.66",
+   "filas": "3"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "83037282",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "64268241561.92",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "5176944126.96",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "168024223178.54",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1022914458286.71",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "33051475710",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "920339444667.06",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "60152858192",
+   "filas": "3"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "946804150",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "184616344898",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1435536324",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2057231019",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "448265680.72",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "2738749731.09",
+   "filas": "12"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "32039599",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2209855735.66",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1267833024.68",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "302891411087",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "4916788029223.13",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "76059222658",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3340015901340.67",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "61187595140",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "3280826037",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1414339959804.43",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "1444979278",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "2304188509",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1850824929",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "91620545188.48",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1009865495298.54",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "5331956357",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "687140327176.03",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "852487217",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "180130550533.91",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "140164107",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "284436548",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "1769581041.45",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "16741461793.08",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "85193064",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "13300956189.01",
+   "filas": "15"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "1227828861.36",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3136303628.00",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "8745467.75",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "10440605392.41",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "117886927201.14",
+   "filas": "15"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "2194793444",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "105383569920.27",
+   "filas": "15"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "7078110141.97",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "24622996072.66",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "166361069.21",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "34345881295.19",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "336691682184.60",
+   "filas": "18"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "6431327250",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "269983865814.91",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "14155322829.38",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "323641210.36",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "93027540983.64",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "308007317.29",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "86887819",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "335020370",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "2568140013.73",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "9114198820.88",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "169609394",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "12902828136.15",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "593642885.22",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "9886765.59",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "6694040689.16",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "8369547.52",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "2656942",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "5018214",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1090290302401",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por avances a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "41905504900",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "3722755511",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "14693774423759",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1292977190698",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "11583457274016.42",
+   "filas": "21"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "472811921358.98",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "11190710937.8",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "19168493543877",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "115845794516",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1307776248476",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "21897154401805.62",
+   "filas": "21"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "69789582422.69",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "51281796328.66",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "17039251380454",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "103156099800",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de participantes",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "155",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "191302",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1146591",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "25794",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1023213",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "8681",
+   "filas": "3"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1605",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "475283",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "2529",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "6084",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1365500",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por avances a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "50799",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "460",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "3650",
+   "filas": "12"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "41",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2930",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2274",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito de entidades nacionales",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "4860",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "1578975",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "28536197",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "197832",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "17624180",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "188291",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "16079",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "11355413",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "2237",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "12531",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "12597",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "5143845",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito de entidades nacionales",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "91359467",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "132751952",
+   "filas": "21"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "7799126",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "76764",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "220784171",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1682899",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "433901",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "4476317",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "20927",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3078625",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "2934",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1633224",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1009",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2104",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito de entidades nacionales",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "5868149",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "30048943",
+   "filas": "21"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "383988",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "49566",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "24975140",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito  de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "108170",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "3894481",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "49130",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "56590",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "1160026",
+   "filas": "22"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "12888",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "6770",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "35096470",
+   "filas": "15"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "4089269",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "76750",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "131830",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "540283",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "65871",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "51004258",
+   "filas": "22"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "4630469",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "236053",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "982769",
+   "filas": "20"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "157336",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "26621",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "16334",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "180660",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "1148",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "206646",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "5399",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "107",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "36914",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "1611",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "81",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "375",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "643333",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "3916079",
+   "filas": "11"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2927902",
+   "filas": "12"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1433",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3373980",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "9824",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1775",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "4270",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "982",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "15786",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "9989",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "9942",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "86262",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "729480",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "43042",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "578045",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "56780",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "370",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "473324",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "2420",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "464",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "5313",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "579526",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "5966725",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "125584",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "5775979",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "587399",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "8586",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3374311",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "7569",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "19766",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "16557",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "10191",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "134312",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "1447",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "115613",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "340",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "23",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "158129",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "1",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "5312",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "95",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "2135154116076.08",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "21663895114520.87",
+   "filas": "18"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "384004093023",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "16792039618879.75",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "871591474204.91",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "35825637707.44",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "5611703676684.18",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "18805985507.93",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "6346753597",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "17292499482",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Electrón",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "6252037042",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Maestro",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "8175047875",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "31205706155",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta de Crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "148547334026",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "84606903529",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "4043103544797.2",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "45337925873196.76",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "1403369981094",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "36508161467870.30",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "2206566237015.27",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "53737603291.54",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "11467684239166.50",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "21637018762.45",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "17339837019",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-08-31T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "66073856496",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Electrón",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "870831468.69",
+   "filas": "11"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Maestro",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "10724676192.32",
+   "filas": "8"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "21581279922.77",
+   "filas": "13"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "1265173252.55",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta de Crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "49171425754.72",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta de Crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "55768339440.81",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta de Crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "275782332",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "64533776497.77",
+   "filas": "10"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Gastos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "4101919373.12",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Ingresos Comisión de Adquirencia por Tarjeta Débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "104881165663.96",
+   "filas": "13"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Ingresos Comisión de Adquirencia por Tarjeta Débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "11820113461.64",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Ingresos Comisión de Adquirencia por Tarjeta de Crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "68081322228.95",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Ingresos Comisión de Adquirencia por Tarjeta de Crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "64184746512.48",
+   "filas": "12"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "50069460728.50",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "31760008811.83",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "27160446",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "18139081831.56",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "INGRESOS POR TARIFA INTERBANCARIA DE INT",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "32431199",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Electrón",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "10843986192",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Maestro",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "7261484160",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "9452897762",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "7613732594.64",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "177567187",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "60815741955.67",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Ingresos por Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "5281344644.05",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "174616960832.53",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1149183616327.00",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "35471831715",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1028653195511.62",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "65048993832",
+   "filas": "3"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "908819000",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "199168917813",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1402353431",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2019936179",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "379316210.97",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "2720341409.27",
+   "filas": "12"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "22568114",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2481057048.56",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1183512963.04",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1212896",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "304939167314",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "5029583031505.58",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "84779228449",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3563331928445.58",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "54215742537",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "2719484463",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1425058985478.58",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "554371698",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "2564690978",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras con tarjeta de crédito a nivel nacional",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1880506508",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "100155653564.75",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1092195832612.03",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "5105217791",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "740735350422.54",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "566001285",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "192309376491.91",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "150072239",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de las transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "322397640",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "327577572.73",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "18007822696.72",
+   "filas": "15"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "95273487",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "18584246533.51",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "965926487.18",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "4217217170.36",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "11553914.07",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, conceptos diferentes a capital",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "133766103",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "10956142954.31",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "123945211169.44",
+   "filas": "15"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "2470764035",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "118536990413.20",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "6106236382.66",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "25622040599.44",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "203318796.71",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los castigos de cartera por tarjeta de crédito, únicamente capital.",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "578194597",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "33059559063.99",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "338477853041.08",
+   "filas": "18"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "6319456414",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "268739565461.01",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "12833224091.87",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "386962934.44",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "98701504666.26",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "268991851.74",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "121331491",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses corrientes por compras y avances con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "341008668",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "2714992498.7",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "9469928827.51",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "171952125",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "13433430952.91",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "497460207.92",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "9552933.58",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "6497237201.13",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "7940376.81",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "2869818",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de los intereses de mora por compras y avances  con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "5197279",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1203622868502",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por avances a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "30701454300",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "3943751246",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "15023387886409",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1054085817468",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "10357057583488.01",
+   "filas": "21"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "1091447844068.48",
+   "filas": "8"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "10667122458.65",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "18059824071760",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras con tarjetas débito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "89304635987",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1407938679909",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "21137323603591.53",
+   "filas": "21"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "67005409906.96",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "53475362888.22",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "16382663278232",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Monto de transacciones por retiros con tarjetas débito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "86665375900",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de participantes",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "156",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "200419",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1267206",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "27310",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1124286",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "9180",
+   "filas": "3"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1510",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "517097",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "3079",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "6071",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1477850",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por avances a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "37430",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "402",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "3703",
+   "filas": "12"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "33",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2951",
+   "filas": "14"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2103",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de  transacciones por avances en el exterior con tarjeta de crédito de entidades nacionales",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "4738",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "1531983",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "28417228",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "203764",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "17524894",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "176613",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "14489",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "11794356",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "841",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "14891",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "11779",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "4056711",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras a nivel nacional con tarjeta de crédito de entidades nacionales",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "90848239",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "114001158",
+   "filas": "21"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "23775394",
+   "filas": "8"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "73585",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "214965036",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras con tarjetas débito de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "1296275",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "430238",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "4577751",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "21169",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3175504",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "2250",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1741665",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1041",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "2270",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por compras en el exterior con tarjeta de crédito de entidades nacionales",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "5968914",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "28456513",
+   "filas": "21"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "370921",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "50669",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "23557046",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número de transacciones por retiros con tarjetas débito  de entidades extranjeras",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "87953",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "3701871",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "293169",
+   "filas": "8"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito bloqueadas temporalmente",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "58513",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "1029626",
+   "filas": "22"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "140064",
+   "filas": "8"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito canceladas",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "176047",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "35270073",
+   "filas": "15"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "4318339",
+   "filas": "7"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "85875",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "136288",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "605425",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "74845",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "45366940",
+   "filas": "22"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "10828076",
+   "filas": "8"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito  vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "108426",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "704827",
+   "filas": "20"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "tipoentidad": "4",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "598901",
+   "filas": "8"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas débito vigentes durante el mes",
+   "tipoentidad": "32",
+   "nombre_uca": "TARJETA DEBITO",
+   "valor": "27684",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "11311",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "109357",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "1402",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "79997",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "4964",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "136",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "47864",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "1651",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "146",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito canceladas",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1236",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "737096",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "3978529",
+   "filas": "11"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3064327",
+   "filas": "12"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "1420",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3561991",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que cuentan con la tecnología \"contactless\" vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "11639",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "2067",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "4277",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "1001",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "16119",
+   "filas": "5"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "9755",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito que no tienen chip de seguridad vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "11786",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "258838",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "922131",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "37113",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "812334.57",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "56151",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "387",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "505454",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "1782",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "526",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de créditos bloqueadas  temporalmente",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "5272",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "500876",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "5962060",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "125004",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "5739588",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "572093",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "8580",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "3562276",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "7973",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "23425",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes  a la fecha de corte",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "15546",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "11033",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "164441",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "1455",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "162860",
+   "filas": "16"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "568",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "43",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "220737",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "1",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "3867",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Número total de tarjetas de crédito vigentes durante el mes",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "141",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "2189174093795.69",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "22121826252137.48",
+   "filas": "18"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "389311614606",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "17293791764178.65",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "864549852023.32",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "36053265897.05",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "5889473670487.98",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "16689412744.20",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "8363977558",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Saldo de la cartera por tarjeta de crédito",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "17049604481",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Electrón",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "5764234940",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Maestro",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "7492981865",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta Débito Visa",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "28802841385",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta de Crédito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "150303896523",
+   "filas": "4"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Tarifa Interbancaria de Intercambio - TII por Tarjeta Master Débito",
+   "tipoentidad": "118",
+   "nombre_uca": "ADMINISTRADORAS DE SISTEMAS DE PAGO DE BAJO VALOR",
+   "valor": "80182741318",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "AMERICAN EXPRESS",
+   "valor": "4029621319423.82",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "45047174897983.34",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "DINERS",
+   "valor": "1393092220317",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "MASTERCARD",
+   "valor": "38100033989643.15",
+   "filas": "17"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "1",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "2187312096459.18",
+   "filas": "6"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "4",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "52564427083.19",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "4",
+   "nombre_uca": "MASTERCARD",
+   "valor": "11707632417818.08",
+   "filas": "2"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "4",
+   "nombre_uca": "OTRAS TARJETAS DE CREDITO",
+   "valor": "22465695837.24",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "32",
+   "nombre_uca": "CREDIBANCO-VISA",
+   "valor": "19338085330",
+   "filas": "1"
+  },
+  {
+   "fechacorte": "2026-09-30T00:00:00.000",
+   "descripcion": "Total cupo de crédito no utilizado por todos los tarjetahabientes",
+   "tipoentidad": "32",
+   "nombre_uca": "MASTERCARD",
+   "valor": "59198648302",
+   "filas": "1"
+  }
+ ]
+}
