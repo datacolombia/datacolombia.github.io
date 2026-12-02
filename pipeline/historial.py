@@ -206,8 +206,12 @@ def cierre(fecha):
 
 
 def revisar_periodo(d):
+    """Enfoque amplio solo en la ventana de cierre, salvo que la base no tenga datos recientes ("datos_recientes": false,
+    con "ultimo_dato": fecha del dato más reciente): entonces va el año corrido con una comparación rápida con el año anterior."""
     if str(d["fecha"])[:10] < "2026-12-02" or d.get("omitido") or d.get("hecho"):
         return []
+    if d.get("datos_recientes") is False:
+        return [] if d.get("ultimo_dato") else [f"{d['fecha']}: con \"datos_recientes\": false indica \"ultimo_dato\" (fecha del dato más reciente de la base)"]
     if d.get("enfoque") in AMPLIOS and not cierre(d["fecha"]):
         return [f"{d['fecha']}: enfoque «{d['enfoque']}» es un abordaje amplio; fuera de la ventana de cierre (días 1 a 7 del mes) usa el periodo más reciente (ultima_semana, ultimo_mes, dia_semana, territorio_ranking, modalidad…)"]
     return []
@@ -219,14 +223,21 @@ def una_diaria():
     return h.get("una_pieza_diaria")
 
 
+DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+
+
 def pieza_del_dia(fecha):
-    """«video» o «carrusel» según la alternancia (días pares desde la fecha ancla = pieza del ancla). None antes del cambio."""
+    """«video» o «carrusel» según el patrón semanal de config/horarios.json (una_pieza_diaria.semana). None antes del cambio."""
     r = una_diaria()
     if not r or str(fecha)[:10] < r["desde"]:
         return None
-    par = (_fecha(fecha) - _fecha(r["ancla"]["fecha"])).days % 2 == 0
-    otra = "carrusel" if r["ancla"]["pieza"] == "video" else "video"
-    return r["ancla"]["pieza"] if par else otra
+    return r["semana"][DIAS[_fecha(fecha).weekday()]]
+
+
+def hora_del_dia(fecha):
+    r = una_diaria() or {}
+    p = pieza_del_dia(fecha)
+    return ((r.get("horas") or {}).get(p) or {}).get(DIAS[_fecha(fecha).weekday()]) if p else None
 
 
 def revisar_una_diaria(dias):
@@ -242,7 +253,10 @@ def revisar_una_diaria(dias):
         esperado = pieza_del_dia(f)
         for d in ds:
             if d.get("pieza", "video") != esperado:
-                e.append(f"{f}: toca {esperado} (alternancia reel/carrusel) y el plan trae {d.get('pieza', 'video')}")
+                e.append(f"{f}: toca {esperado} (patrón semanal de config/horarios.json) y el plan trae {d.get('pieza', 'video')}")
+            hh = hora_del_dia(f)
+            if hh and d.get("hora") != hh and not (d.get("sensible") and d.get("hora") == "12:40"):
+                e.append(f"{f}: la hora debe ser {hh} (franja de mayor tráfico para {esperado} ese día) y el plan trae {d.get('hora')}")
             if d.get("pieza") == "carrusel" and d.get("sensible"):
                 e.append(f"{f}: el carrusel no puede ser de un tema sensible")
             if d.get("pieza") == "carrusel" and d.get("enfoque") not in ENFOQUES:
@@ -345,7 +359,7 @@ def main():
             e += revisar_periodo(d)
     elif acc == "pieza":
         c = cierre(sys.argv[2])
-        print((pieza_del_dia(sys.argv[2]) or "régimen anterior (reel + carrusel)") + (f" · ventana de cierre del {c}: puede ser un balance amplio" if c else " · periodo reciente (última semana o último mes publicado)")); return
+        print((pieza_del_dia(sys.argv[2]) or "régimen anterior (reel + carrusel)") + (f" a las {hora_del_dia(sys.argv[2])}" if hora_del_dia(sys.argv[2]) else "") + (f" · ventana de cierre del {c}: puede ser un balance amplio" if c else " · periodo reciente (última semana o último mes publicado)")); return
     elif acc == "registrar":
         registrar(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "producido"); return
     for x in e:

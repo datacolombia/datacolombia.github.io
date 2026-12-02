@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=1080, height=__ALTO__" />
     <script src="gsap.min.js"></script>
     <script src="three.min.js"></script>
+    <script src="deptos.js"></script>
     <style>
       @font-face { font-family: "Inter"; font-weight: 300; src: local("Inter Light"), local("Inter-Light"); }
       @font-face { font-family: "Inter"; font-weight: 400; src: local("Inter Regular"), local("Inter-Regular"); }
@@ -45,7 +46,7 @@
       <div id="todo" class="clip" data-start="0" data-duration="__DUR__" data-track-index="0"></div>
     </div>
     <script>
-      // Carrusel de Instagram (4:5). Diapositiva i = segundo [i, i+1). Tipos: portada, cifra (con barras opcionales), texto, metodo, fuente, cierre.
+      // Carrusel de Instagram (4:5). Diapositiva i = segundo [i, i+1). Tipos: portada, cifra (con barras, linea3d, mapa3d o histograma3d opcionales), grafica (texto corto + gráfica 3D grande), foto, texto, metodo, fuente, cierre.
       const C = __DATA__;
       const lin = (c) => c.clone().convertSRGBToLinear();
       function barras3d(s, d, oscuro) {
@@ -75,6 +76,64 @@
           const [x2, y2] = proy(b.m.position.x, 0, ancho / 2 + 0.15);
           capa.insertAdjacentHTML("beforeend", `<div class="x3" style="left:${x2}px;top:${y2 + 6}px">${b.lb}</div>`); });
       }
+      // ---------- Otras gráficas 3D (estado final, una toma): linea3d, mapa3d, histograma3d ----------
+      // En una diapositiva «cifra» (o «grafica», sin cifra grande): "linea3d": [[etiqueta, valor], ...] · "mapa3d": {"ANTIOQUIA": 120, ...} · "histograma3d": {"filas", "columnas", "valores"}
+      const norm3 = (t) => String(t).toUpperCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[.,]/g, "").replace(/\s+/g, " ").trim()
+        .replace(/^BOGOTA( DC| D C)?$/, "BOGOTA").replace(/^VALLE$/, "VALLE DEL CAUCA").replace(/^GUAJIRA$/, "LA GUAJIRA");
+      const mezcla = (a, b, k) => new THREE.Color(a).lerp(new THREE.Color(b), Math.max(0, Math.min(1, k)));
+      const escala = (k, o) => k < 0.5 ? mezcla(o ? "#3a4d70" : "#c9d1dc", "#5b8fd9", k * 2) : mezcla("#5b8fd9", o ? "#8fb8ff" : "#14284b", (k - 0.5) * 2);
+      function escena3d(s, oscuro, top, alto) {
+        const W = 1080, H = alto, cv = document.createElement("canvas"); cv.className = "gl3"; cv.style.top = top + "px"; cv.style.height = H + "px"; cv.width = W; cv.height = H; s.querySelector(".in").appendChild(cv);
+        const R = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, preserveDrawingBuffer: true });
+        R.setPixelRatio(1); R.setSize(W, H, false); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.outputEncoding = THREE.sRGBEncoding; R.localClippingEnabled = true;
+        const S = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, W / H, 0.1, 400);
+        S.add(new THREE.HemisphereLight(0xffffff, oscuro ? 0x14284b : 0xb8c2d0, oscuro ? 0.5 : 0.55));
+        const L = new THREE.DirectionalLight(0xffffff, oscuro ? 0.85 : 0.7); L.position.set(-6, 12, 8); L.castShadow = true;
+        L.shadow.mapSize.set(2048, 2048); Object.assign(L.shadow.camera, { left: -16, right: 16, top: 16, bottom: -16, far: 60 }); L.shadow.radius = 6; S.add(L);
+        const piso = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.ShadowMaterial({ opacity: oscuro ? 0.35 : 0.14 })); piso.rotation.x = -Math.PI / 2; piso.receiveShadow = true; S.add(piso);
+        const mirar = (az, el, d, m) => { az *= Math.PI / 180; el *= Math.PI / 180; cam.position.set(m[0] + Math.sin(az) * Math.cos(el) * d, m[1] + Math.sin(el) * d, m[2] + Math.cos(az) * Math.cos(el) * d); cam.lookAt(...m); cam.updateMatrixWorld(); };
+        const proy = (x, y, z) => { const q = new THREE.Vector3(x, y, z).project(cam); return [(q.x + 1) / 2 * W, top + (1 - q.y) / 2 * H]; };
+        const capa = s.querySelector(".in"), col = oscuro ? "#f4f6f9" : "#14284b";
+        const et = (txt, cls, x, y, color, extra) => capa.insertAdjacentHTML("beforeend", `<div class="${cls}" style="left:${x}px;top:${y}px;color:${color || "inherit"};${extra || ""}">${txt}</div>`);
+        return { R, S, cam, mirar, proy, et, col, oscuro };
+      }
+      function linea3dC(s, d, oscuro, top, alto) {
+        const E = escena3d(s, oscuro, top, alto), pts = d.linea3d, n = pts.length, mx = Math.max(...pts.map((p) => p[1])), mn0 = Math.min(...pts.map((p) => p[1])), mn = d.linea3d_desde_cero ? 0 : mn0 - (mx - mn0) * 0.35;
+        const Wd = 10, HMAX = 3.2, X = (j) => -Wd / 2 + Wd * j / (n - 1), Y = (v) => 0.15 + (v - mn) / (mx - mn || 1) * HMAX;
+        const sh = new THREE.Shape(); sh.moveTo(X(0), 0); pts.forEach((p, j) => sh.lineTo(X(j), Y(p[1]))); sh.lineTo(X(n - 1), 0); sh.lineTo(X(0), 0);
+        const geo = new THREE.ExtrudeGeometry(sh, { depth: 0.5, bevelEnabled: false }); geo.translate(0, 0, -0.25);
+        const area = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: lin(new THREE.Color(oscuro ? "#3a6fc7" : "#9db8e6")), roughness: 0.55 })); area.castShadow = true; E.S.add(area);
+        E.S.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((p, j) => new THREE.Vector3(X(j), Y(p[1]), 0.26)), false, "centripetal"), 200, 0.06, 8, false), new THREE.MeshStandardMaterial({ color: lin(new THREE.Color("#1f6fe0")), roughness: 0.4 })));
+        E.mirar(-6, 12, 13.4 * alto / 620, [0, 1.5, 0]); E.R.render(E.S, E.cam);  // distancia según el alto del lienzo: la línea cabe a lo ancho
+        const marcas = (d.linea3d_marcas || [0, n - 1, pts.findIndex((p) => p[1] === mx)]).filter((v, j, a) => a.indexOf(v) === j);
+        marcas.forEach((j) => { const [x, y] = E.proy(X(j), Y(pts[j][1]) + 0.2, 0.25); E.et(fmt(pts[j][1], d.dec_linea || 0), "l3", x, y, j === n - 1 ? (oscuro ? "#8fb8ff" : "#1f6fe0") : E.col);
+          const [x2, y2] = E.proy(X(j), 0, 0.5); E.et(pts[j][0], "x3", x2, y2 + 8); });
+      }
+      function mapa3dC(s, d, oscuro, top, alto) {
+        const E = escena3d(s, oscuro, top, alto), vals = {}; Object.entries(d.mapa3d).forEach(([k, v]) => { vals[norm3(k)] = v; });
+        const mx = Math.max(...Object.values(vals)), HMAX = 2.6;
+        Object.entries(window.DEPTOS).forEach(([k, dd]) => { const v = vals[k], kk = v === undefined ? 0 : v / mx;
+          const mat = new THREE.MeshStandardMaterial({ color: lin(v === undefined ? new THREE.Color(oscuro ? "#2b3c5c" : "#e3e8ef") : escala(kk, oscuro)), roughness: 0.65 });
+          dd.poligonos.forEach((pg) => { const sh = new THREE.Shape(pg.ext.map(([x, y]) => new THREE.Vector2(x, y))); pg.holes.forEach((h) => sh.holes.push(new THREE.Path(h.map(([x, y]) => new THREE.Vector2(x, y)))));
+            const m = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: 1, bevelEnabled: false }), mat); m.rotation.x = -Math.PI / 2; m.scale.z = 0.06 + kk * HMAX; m.castShadow = true; m.receiveShadow = true; E.S.add(m); }); });
+        E.mirar(8, 58, 36 * alto / 770, [-2.2, 0, 1.4]); E.R.render(E.S, E.cam);  // mapa corrido a la derecha: la leyenda queda a la izquierda
+        const tops = Object.entries(vals).sort((a, b) => b[1] - a[1]).slice(0, d.mapa3d_top || 3).filter(([k]) => window.DEPTOS[k]);
+        const circ = "display:inline-block;width:34px;height:34px;border-radius:17px;background:#1f6fe0;color:#fff;text-align:center;line-height:34px;font-size:22px;transform:translate(-50%,-50%)";
+        tops.forEach(([k, v], j) => { const dd = window.DEPTOS[k]; const [x, y] = E.proy(dd.centro[0], 0.06 + v / mx * HMAX + 0.25, -dd.centro[1]); E.et(String(j + 1), "", x, y, "#fff", "position:absolute;" + circ); });
+        const nom = (k) => (window.DEPTOS[k].nombre || k).replace(/, DC$/, "").toLowerCase().replace(/(^|\s|\.)\S/g, (m) => m.toUpperCase()).replace(/ (Del|De|La|Y) /g, (m) => m.toLowerCase());
+        s.querySelector(".in").insertAdjacentHTML("beforeend", `<div style="position:absolute;left:80px;top:${top + alto - 140}px;font-size:26px;line-height:1.45;max-width:420px">${tops.map(([k, v], j) => `<div><b style="display:inline-block;width:34px;height:34px;border-radius:17px;background:#1f6fe0;color:#fff;text-align:center;line-height:34px;font-size:22px;margin-right:12px">${j + 1}</b>${nom(k)} · <b>${fmt(v, d.dec || 0)}</b></div>`).join("")}</div>`);
+      }
+      function histograma3dC(s, d, oscuro, top, alto) {
+        const E = escena3d(s, oscuro, top, alto), Hd = d.histograma3d, F = Hd.filas.length, C = Hd.columnas.length;
+        const mx = Math.max(...Hd.valores.flat()), HMAX = 3.0, sz = Math.min(9.5 / C, 6.5 / F), g = sz * 0.82, geo = new THREE.BoxGeometry(g, 1, g); geo.translate(0, 0.5, 0); const B = [];
+        Hd.valores.forEach((fila, r) => fila.forEach((v, q) => { const kk = v / mx; const m = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: lin(escala(kk, oscuro)), roughness: 0.6 }));
+          m.position.set((q - (C - 1) / 2) * sz, 0, (r - (F - 1) / 2) * sz); m.scale.y = 0.05 + kk * HMAX; m.castShadow = true; m.receiveShadow = true; E.S.add(m); B.push({ m, r, q, v }); }));
+        const foco = d.histograma3d_foco, maxB = foco ? B.find((b) => b.r === foco[0] && b.q === foco[1]) : B.reduce((a, b) => (b.v > a.v ? b : a));
+        E.mirar(-24, 32, 18.5, [0, 0.9, 0]); E.R.render(E.S, E.cam);
+        Hd.filas.forEach((f, r) => { const [x, y] = E.proy(-(C / 2) * sz - 0.3, 0, (r - (F - 1) / 2) * sz); E.et(f, "x3", x - 20, y - 14); });
+        const paso = Math.ceil(C / 8); Hd.columnas.forEach((f, q) => { if (q % paso) return; const [x, y] = E.proy((q - (C - 1) / 2) * sz, 0, (F / 2) * sz + 0.3); E.et(f, "x3", x, y + 4); });
+        const [x, y] = E.proy(maxB.m.position.x, maxB.m.scale.y + 0.15, maxB.m.position.z); E.et(fmt(maxB.v, d.dec || 0), "l3", x, y, oscuro ? "#8fb8ff" : "#1f6fe0");
+      }
       const fmt = (v, d) => Number(v).toLocaleString("es-CO", { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 });
       const res = (t) => String(t || "").replace(/\[(.+?)\]/g, "<b>$1</b>");
       const tl = gsap.timeline({ paused: true }), todo = document.getElementById("todo"), N = C.diapositivas.length;
@@ -84,6 +143,7 @@
         let h = `<div class="top"><span class="m"></span><span class="b">Datos que cuentan</span><span class="c">${C.codigo_editorial || ""}</span></div>`;
         if (d.tipo === "portada") h += `<div class="ov">${C.seccion_nombre || ""}</div><div class="rule"></div><div class="tit">${res(d.titulo)}</div><div class="desc" style="top:${d.cifra ? 900 : 760}px">${res(d.subtitulo || "")}</div>${d.cifra ? `<div class="big" style="top:640px;font-size:200px;color:#8fb8ff">${d.cifra}</div>` : ""}<div class="flecha">Desliza →</div>`;
         else if (d.tipo === "cifra") h += `<div class="ov">${d.ov || ""}</div><div class="rule"></div><div class="big">${(d.pre || "") + fmt(d.big, d.dec) + (d.suf || "")}</div><div class="desc">${res(d.desc || "")}</div><div class="bars"></div>`;
+        else if (d.tipo === "grafica") h += `<div class="ov">${d.ov || ""}</div><div class="rule"></div><div class="txt" style="top:330px;font-size:44px">${res(d.texto || "")}</div>`;
         else if (d.tipo === "foto") h += `<div class="txt" style="top:880px;color:#fff">${res(d.texto || "")}</div><div style="position:absolute;left:82px;top:1210px;font-size:22px;color:#cbd5e1">Imagen de referencia</div>`;
         else if (d.tipo === "texto" || d.tipo === "metodo") h += `<div class="ov">${d.tipo === "metodo" ? "Cómo leer este dato" : (d.ov || "")}</div><div class="rule"></div><div class="txt">${res(d.texto)}</div>`;
         else if (d.tipo === "fuente") h += `<div class="ov">Fuente</div><div class="rule"></div><div class="txt"><b>${d.entidad}</b><br/>${d.conjunto || ""}<br/><br/>Datos abiertos en www.datos.gov.co<br/>Consulta: ${d.consulta}</div>`;
@@ -111,6 +171,12 @@
             let y = 1175;
             if (ds) { y -= ds.offsetHeight; ds.style.top = y + "px"; y -= 20; }
             if (cf) { y -= cf.offsetHeight; cf.style.top = y + "px"; } } }
+        // Línea, mapa e histograma 3D (diapositivas «cifra» o «grafica»): debajo del texto, o en casi toda la diapositiva en «grafica»
+        if (window.THREE && (d.linea3d || d.mapa3d || d.histograma3d)) {
+          const top3 = d.tipo === "grafica" ? 480 : 640, alto3 = d.tipo === "grafica" ? 740 : 600;
+          try { if (d.mapa3d) mapa3dC(s, d, oscuro, top3, alto3); else if (d.histograma3d) histograma3dC(s, d, oscuro, top3, alto3); else linea3dC(s, d, oscuro, top3, alto3); }
+          catch (e) { console.log("gráfica 3D falló:", e); }
+        }
         // Barras en 3D (por defecto; "barras2d": true vuelve a las planas). Se dibujan una vez, en su estado final.
         if (d.barras && d.barras.length && !d.barras2d && window.THREE) {
           try { barras3d(s, d, oscuro); d._hecho3d = true; } catch (e) { console.log("3D falló, barras planas:", e); }

@@ -64,6 +64,15 @@ def main():
         err.append("la primera diapositiva debe ser la portada")
     if not any(x["tipo"] == "fuente" for x in d):
         err.append("falta la diapositiva de fuente")
+    # Desde el 2 dic. 2026 (pedido del usuario): al menos 3 fotos (portada + diapositivas «foto») y 2 gráficas 3D distintas
+    tipos3d = {t for x in d for t in ("linea3d", "mapa3d", "histograma3d") if x.get(t)}
+    if any(x.get("barras") and not x.get("barras2d") for x in d):
+        tipos3d.add("barras3d")
+    if len(tipos3d) < 2:
+        err.append(f"el carrusel necesita 2 gráficas 3D distintas (tiene: {', '.join(sorted(tipos3d)) or 'ninguna'}); usa barras, linea3d, mapa3d o histograma3d")
+    n_fotos = sum(1 for x in d if x.get("foto") and x.get("tipo") in ("portada", "foto"))
+    if n_fotos < 3 and not c.get("excepcion_fotos"):
+        err.append(f"el carrusel lleva {n_fotos} fotos (mínimo 3: portada y diapositivas «foto»); si no llegaron, usa el banco o explica en \"excepcion_fotos\"")
     e2, a2 = qa.revisar_texto({**c, "portada": {"titulo": [d[0].get("titulo", "")]}})
     err += e2
     if err:
@@ -78,10 +87,12 @@ def main():
             rel = preparar(x.get("foto", ""), tmp_f)
             if rel:
                 x["foto"] = rel
-            elif x["tipo"] == "portada":
+            elif x["tipo"] == "portada":  # el mínimo de fotos ya se revisó: una foto declarada que no existe es un error
+                raise SystemExit(f"la foto de portada no existe: {x.get('foto')}")
+            elif False:
                 x.pop("foto", None); print("aviso: foto de portada no disponible; portada sin foto")
             else:
-                x["tipo"] = "texto"; print("aviso: foto no disponible; diapositiva de texto")
+                raise SystemExit(f"la foto no existe: {x.get('foto')} (súbela a fotos/entrantes/<fecha>/ o cambia la diapositiva)")
     n = len(d)
     slides = capturar(c, out, n, alto=1350, off=0, pref="slide")
     # Versión vertical 9:16 para TikTok (fotos a pantalla completa): mismo contenido, más arriba para no quedar bajo la descripción

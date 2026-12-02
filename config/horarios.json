@@ -1,6 +1,6 @@
 {
- "nota": "Prueba de franjas horarias (aprobada el 28 nov. 2026, desde la semana 50). Desde el 3 dic. 2026 se publica UNA pieza al día (reel un día, carrusel el siguiente): 7 piezas por semana repartidas entre las tres franjas para medir vistas a las 48 h por canal (pipeline/estadisticas.py). Se recomienda una franja cuando tenga al menos 5 publicaciones de 48 h por canal; el usuario aprueba el cambio definitivo.",
- "desde_semana": "2026-W50",
+ "nota": "Desde el 3 dic. 2026: una publicación al día con patrón fijo por día de la semana (pedido del usuario): lunes reel, martes carrusel, miércoles reel, jueves carrusel, viernes reel, sábado carrusel y domingo carrusel (3 reels y 4 carruseles). Horas en las franjas de mayor tráfico (ver «horas»): se revisan cada mes con estado/estadisticas.md; un cambio de hora lo aprueba el usuario.",
+ "desde_semana": "2026-W49",
  "franjas": {
   "mañana": [
    "07:40",
@@ -16,20 +16,39 @@
   ]
  },
  "reglas": [
-  "Cada semana: 7 piezas (una por día), 2 o 3 por franja, sin repetir franja más de 2 días seguidos.",
-  "Rota respecto a la semana anterior: el mismo día de la semana no repite franja dos semanas seguidas.",
-  "Temas sensibles: solo reels, franja de mediodía (12:40), de lunes a viernes.",
+  "Cada pieza sale a la hora de «una_pieza_diaria.horas» según su tipo y día; la tarea no rota franjas.",
+  "Temas sensibles: solo reels, a las 12:40, de lunes a viernes.",
   "Las horas evitan :00 y :30 (minutos de más congestión en los programadores).",
-  "La tarea diaria termina antes de las 06:00, así que la franja de la mañana deja al menos 1 h 40 min para revisar y cancelar."
+  "La tarea diaria termina antes de las 06:00: la franja de las 07:40 deja al menos 1 h 40 min para revisar y cancelar.",
+  "Cada mes, con al menos 5 publicaciones de 48 h por canal y franja, se propone al usuario ajustar las horas."
  ],
  "una_pieza_diaria": {
   "desde": "2026-12-03",
-  "ancla": {
-   "fecha": "2026-12-03",
-   "pieza": "video"
+  "semana": {
+   "lunes": "video",
+   "martes": "carrusel",
+   "miércoles": "video",
+   "jueves": "carrusel",
+   "viernes": "video",
+   "sábado": "carrusel",
+   "domingo": "carrusel"
   },
-  "regla": "Una sola publicación al día, alternando: reel un día, carrusel el siguiente (3 dic. reel, 4 dic. carrusel, 5 dic. reel…). La pieza de cada fecha la da `python pipeline/historial.py pieza AAAA-MM-DD` (días pares desde el ancla = reel). Como la semana tiene 7 días, el lunes alterna entre reel y carrusel de una semana a otra.",
+  "horas": {
+   "video": {
+    "lunes": "12:40",
+    "miércoles": "12:40",
+    "viernes": "12:40"
+   },
+   "carrusel": {
+    "martes": "07:40",
+    "jueves": "07:40",
+    "sábado": "10:40",
+    "domingo": "10:40"
+   }
+  },
+  "por_que": "Reels al mediodía: en los datos propios de TikTok el mediodía tiene la mediana más alta (267 vistas a 48 h, 3 publicaciones) y los estudios generales ubican el pico entre las 11:00 y las 18:00 entre semana. Carruseles entre semana a las 07:40: en Instagram las publicaciones de la mañana y la madrugada tuvieron más vistas (pocos datos aún) y la referencia para Colombia ubica el pico de Instagram entre las 7 y las 9. Fines de semana a las 10:40: la actividad empieza más tarde. Datos propios aún escasos (estado/estadisticas.md, 29 nov. 2026): se revisa cada mes.",
   "conjuntos": "La pieza de un día no usa el mismo conjunto de datos que la del día anterior (pipeline/historial.py lo revisa). Un carrusel puede ampliar un reel de hace 2 días o más.",
-  "anterior": "Del 28 nov. al 2 dic. 2026 se publicaban un reel (lunes a sábado) y un carrusel cada día."
+  "carrusel_minimos": "Cada carrusel lleva al menos 3 fotos (portada y diapositivas «foto») y 2 gráficas 3D distintas (barras, linea3d, mapa3d o histograma3d); pipeline/carrusel.py lo exige.",
+  "anterior": "Del 28 nov. al 2 dic. 2026 se publicaban un reel y un carrusel diarios."
  }
 }
