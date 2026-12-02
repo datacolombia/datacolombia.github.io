@@ -167,6 +167,7 @@ def main():
             if not g.get(k):
                 raise SystemExit(f"Falta «{k}» en guion.json (ver README: contrato)")
         e_h, a_h = HI.revisar(g, HI.cargar()["videos"])
+        e_h += HI.revisar_periodo({**g, "fecha": g["publicar_en"][:10], "hecho": None})
         for x in a_h:
             print("AVISO historial:", x)
         if e_h:

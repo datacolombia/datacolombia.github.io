@@ -19,7 +19,8 @@ RUTA = os.path.join(RAIZ, "estado", "historial.json")
 ENFOQUES = {
     "interanual": "mismo periodo frente al año anterior",
     "serie_historica": "evolución de varios años",
-    "ultimo_mes": "último mes cerrado frente a meses previos",
+    "ultima_semana": "última semana cerrada (o los días más recientes publicados)",
+    "ultimo_mes": "último mes publicado",
     "dia_semana": "distribución por día de la semana u hora",
     "territorio_ranking": "ranking de departamentos, municipios o ciudades",
     "territorio_serie": "evolución de un territorio concreto",
@@ -189,6 +190,29 @@ def revisar_carruseles(dias):
     return e
 
 
+# Periodos (desde el 2 dic. 2026): por defecto, lo más reciente (última semana o último mes publicado).
+# Los enfoques amplios solo en la ventana de cierre: días 1 a 7 de cada mes (balance del mes; del trimestre si el mes
+# que cerró es marzo, junio, septiembre o diciembre; del año en enero).
+AMPLIOS = {"serie_historica", "interanual", "territorio_serie"}
+
+
+def cierre(fecha):
+    """None fuera de la ventana de cierre; si no, «mes», «trimestre» o «año» (lo que se cerró)."""
+    f = _fecha(fecha)
+    if f.day > 7:
+        return None
+    mes_cerrado = 12 if f.month == 1 else f.month - 1
+    return "año" if f.month == 1 else ("trimestre" if mes_cerrado in (3, 6, 9, 12) else "mes")
+
+
+def revisar_periodo(d):
+    if str(d["fecha"])[:10] < "2026-12-02" or d.get("omitido") or d.get("hecho"):
+        return []
+    if d.get("enfoque") in AMPLIOS and not cierre(d["fecha"]):
+        return [f"{d['fecha']}: enfoque «{d['enfoque']}» es un abordaje amplio; fuera de la ventana de cierre (días 1 a 7 del mes) usa el periodo más reciente (ultima_semana, ultimo_mes, dia_semana, territorio_ranking, modalidad…)"]
+    return []
+
+
 def una_diaria():
     """Regla de publicación desde config/horarios.json: una sola pieza al día, alternando reel y carrusel."""
     h = json.load(open(os.path.join(RAIZ, "config", "horarios.json")))
@@ -317,8 +341,11 @@ def main():
             previos.append({**d, "codigo": d.get("codigo", "plan-" + d["fecha"]), "datasets": datasets_de(d), "publicado": True, "huella": huella_de(d)})
         e += revisar_carruseles([d for d in plan["dias"] if not pieza_del_dia(d["fecha"])])  # régimen anterior (reel + carrusel diario)
         e += revisar_una_diaria(plan["dias"])
+        for d in plan["dias"]:
+            e += revisar_periodo(d)
     elif acc == "pieza":
-        print(pieza_del_dia(sys.argv[2]) or "régimen anterior (reel + carrusel)"); return
+        c = cierre(sys.argv[2])
+        print((pieza_del_dia(sys.argv[2]) or "régimen anterior (reel + carrusel)") + (f" · ventana de cierre del {c}: puede ser un balance amplio" if c else " · periodo reciente (última semana o último mes publicado)")); return
     elif acc == "registrar":
         registrar(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "producido"); return
     for x in e:

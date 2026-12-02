@@ -473,9 +473,9 @@
    "fecha": "2026-12-02",
    "dia": "miércoles",
    "hora": "12:30",
-   "formato": "G",
-   "tema": "Pagos con tarjeta de crédito y débito en 2026",
-   "enfoque": "interanual",
+   "formato": "F",
+   "tema": "Pagos con tarjeta y retiros en efectivo, septiembre de 2026",
+   "enfoque": "ultimo_mes",
    "territorio": "Colombia",
    "fuentes": [
     {
@@ -484,23 +484,28 @@
     }
    ],
    "pregunta": "¿Cuánto se usan las tarjetas de crédito y débito en 2026 frente a 2025, en plena temporada de compras?",
-   "hallazgo_preliminar": "Por consultar: número y valor de transacciones con tarjeta de crédito y débito por mes (2024–2026). La base mezcla rubros contables (tarifas, comisiones, número de tarjetas): hay que filtrar la descripción correcta.",
-   "estado_datos": "por verificar (base de la Superintendencia Financiera con corte mensual; revisar qué cuenta cada «descripcion»)",
+   "hallazgo_preliminar": "Septiembre de 2026 (último mes publicado): retiros en efectivo con débito 21,26 billones, casi lo mismo que las compras con tarjeta (11,46 débito + 10,47 crédito); 7 de cada 10 compras con débito; compra promedio 175.398 pesos con crédito y 83.128 con débito.",
+   "estado_datos": "verificado (corte 30 sep. 2026, reportes de emisores)",
    "graficas": [
     {
      "escena": 1,
-     "tipo": "item",
-     "contenido": "Dato 1: tarjetas de crédito vigentes y su variación"
+     "tipo": "barras3d",
+     "contenido": "Barras 3D: compras con crédito, compras con débito y retiros en efectivo, septiembre de 2026 (billones de pesos)"
     },
     {
      "escena": 2,
-     "tipo": "item",
-     "contenido": "Dato 2: tarjetas débito frente a crédito"
+     "tipo": "pictograma",
+     "contenido": "7 de cada 10 compras con tarjeta fueron con débito"
     },
     {
      "escena": 3,
-     "tipo": "item",
-     "contenido": "Dato 3: mes con más uso o mayor crecimiento"
+     "tipo": "comparar",
+     "contenido": "Compra promedio: débito 83.128 pesos frente a crédito 175.398 pesos"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "En plata, el efectivo pesa casi tanto como las tarjetas"
     }
    ],
    "sensible": false,
@@ -515,16 +520,16 @@
    "seccion": "cifras",
    "apertura": "portada",
    "sonido": "pulso",
-   "duracion": "corta",
-   "fondo": "navy",
-   "transicion": "corte",
-   "cambio": "28 nov.: el tema de delitos informáticos pasó al carrusel del domingo 29 por pedido del usuario; para no repetirlo tres días después, el miércoles pasa a economía.",
+   "duracion": "larga",
+   "fondo": "marfil",
+   "transicion": "fundido",
+   "cambio": "Producido el 2 dic. a pedido del usuario: solo el último mes publicado, gráfica 3D en vez de tarjetas numeradas (formato F en vez de G) y foto del usuario en la portada.",
    "foto": {
     "opcional": true,
     "sugerencia": "Pagos con tarjeta: datáfono en un comercio de barrio (con permiso del comerciante), mano pagando con tarjeta o celular sin números visibles, calle comercial con compras de diciembre (sin rostros en primer plano).",
     "plazo": "2026-12-01 22:00"
    },
-   "omitido": "No se produjo: la tarea diaria estuvo pausada."
+   "hecho": "DC-015"
   },
   {
    "fecha": "2026-12-02",
@@ -675,7 +680,7 @@
    "fecha": "2026-12-03",
    "dia": "jueves",
    "hora": "18:30",
-   "formato": "F",
+   "formato": "H",
    "tema": "Muertes en accidentes de tránsito",
    "enfoque": "interanual",
    "territorio": "Colombia",
@@ -691,21 +696,16 @@
    "graficas": [
     {
      "escena": 1,
-     "tipo": "barras3d",
-     "contenido": "Barras 3D: muertes en vías, enero–septiembre 2022–2026"
+     "tipo": "histograma3d",
+     "contenido": "Histograma 3D: muertes en vías por mes (filas: años 2024–2026; columnas: meses), foco en el último mes publicado"
     },
     {
      "escena": 2,
      "tipo": "frecuencia",
-     "contenido": "Escala humana: una muerte cada X minutos"
+     "contenido": "Escala humana: una muerte cada X minutos en el último mes publicado"
     },
     {
      "escena": 3,
-     "tipo": "pictograma",
-     "contenido": "De cada 10 muertes, cuántas fueron de motociclistas"
-    },
-    {
-     "escena": 4,
      "tipo": "frase",
      "contenido": "Lectura: fecha del hecho; meses recientes pueden crecer"
     }
@@ -721,16 +721,16 @@
    "pieza": "video",
    "seccion": "sociedad",
    "apertura": "cifra",
-   "sonido": "pulso",
-   "duracion": "larga",
-   "fondo": "marfil",
+   "sonido": "piano",
+   "duracion": "media",
+   "fondo": "navy",
    "transicion": "fundido",
    "foto": {
     "opcional": true,
     "sugerencia": "Seguridad vial: cruce peatonal o semáforo con motos detenidas (de espaldas), señal de tránsito, casco. Nunca accidentes ni víctimas.",
     "plazo": "2026-12-02 22:00"
    },
-   "cambio": "Sonido pulso y duración larga (26–30 s) para no repetir la huella de los videos anteriores (DC-014 y P-001)."
+   "cambio": "Formato H con histograma 3D (el reel anterior, DC-015, ya fue F con barras 3D). Está en la ventana de cierre de noviembre: puede ser balance amplio, con foco en el último mes publicado."
   },
   {
    "fecha": "2026-12-04",
@@ -802,7 +802,80 @@
     "sugerencia": "Portada: datáfono (ya recibido; fotos/banco/cifras/datafono_01.jpg). Otra toma distinta si es posible.",
     "plazo": "2026-12-03 22:00"
    },
-   "cambio": "Queda como la única pieza del viernes 4 (una pieza al día)."
+   "cambio": "Queda como la única pieza del viernes 4 (una pieza al día).",
+   "omitido": "Reemplazado por el carrusel de tasas de interés: pagos con tarjeta salió en DC-015 (2 dic.)."
+  },
+  {
+   "fecha": "2026-12-04",
+   "dia": "viernes",
+   "hora": "18:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "cifras",
+   "codigo_seccion": "ECO",
+   "tema": "Carrusel: tasas de interés por tipo de crédito",
+   "enfoque": "modalidad",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Superintendencia Financiera de Colombia",
+     "dataset": "qzsc-9esp"
+    }
+   ],
+   "pregunta": "¿Cuánto cuesta hoy un crédito de consumo, de vivienda o una tarjeta?",
+   "hallazgo_preliminar": "Por consultar: tasas del último mes publicado por tipo de crédito (consumo, tarjeta, vivienda, microcrédito).",
+   "estado_datos": "por verificar (leer esquema y descripción)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Tasa más alta y más baja"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "Tasas por tipo de crédito"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "Cambio frente al año anterior"
+    },
+    {
+     "escena": 4,
+     "tipo": "texto",
+     "contenido": "Qué significa para un crédito de ejemplo"
+    },
+    {
+     "escena": 5,
+     "tipo": "metodo",
+     "contenido": "Tasa efectiva anual promedio ponderada"
+    },
+    {
+     "escena": 6,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 7,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Crédito",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "La base solo trae los últimos meses; confirmar el periodo de comparación.",
+   "alternativa": "Carrusel de precios máximos de medicamentos (nauz-qkjw).",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Portada con foto si llega una que corresponda al tema; si no, portada gráfica.",
+    "plazo": "2026-12-03 22:00"
+   },
+   "cambio": "Reemplaza el carrusel de pagos con tarjeta: ese tema salió en el reel DC-015 del 2 dic."
   },
   {
    "fecha": "2026-12-05",
@@ -875,23 +948,23 @@
     }
    ],
    "pregunta": "¿Cómo contrata la Alcaldía de Cúcuta y qué pasó con la Ley de Garantías?",
-   "hallazgo_preliminar": "2026: 7.610 procesos publicados, 93,9 % por contratación directa (89,4 % en 2025). En enero se publicaron 4.320 (57 % del año); de febrero a junio, unos 40 por mes, en el periodo de la Ley de Garantías.",
+   "hallazgo_preliminar": "2026: 7.610 procesos publicados, 93,9 % por contratación directa (89,4 % en 2025). En enero se publicaron 4.320 (57 % del año); de febrero a junio, unos 40 por mes, en el periodo de la Ley de Garantías. Desde el 2 dic.: enfocar en noviembre y las últimas semanas (periodo reciente); el contexto del año solo como referencia.",
    "estado_datos": "por verificar: confirmar fechas de la Ley de Garantías 2026 en fuente oficial y revisar el valor (precio base de la contratación directa pasa de 209.500 millones de pesos en 2025 a 1,49 billones en 2026: posible error de registro, no usar sin revisar)",
    "graficas": [
     {
      "escena": 1,
-     "tipo": "histograma3d",
-     "contenido": "Histograma 3D modalidad × mes de 2026 (valor de contratos)"
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: procesos publicados por la Alcaldía de Cúcuta por semana, últimas 12 semanas"
     },
     {
      "escena": 2,
      "tipo": "cifra",
-     "contenido": "Valor total contratado en 2026"
+     "contenido": "Procesos y valor publicados en noviembre (último mes cerrado)"
     },
     {
      "escena": 3,
      "tipo": "cifra",
-     "contenido": "Participación de la contratación directa (%)"
+     "contenido": "Participación de la contratación directa en noviembre (%)"
     }
    ],
    "sensible": false,
@@ -907,14 +980,14 @@
    "apertura": "frase",
    "sonido": "pad",
    "duracion": "larga",
-   "fondo": "navy",
+   "fondo": "marfil",
    "transicion": "barrido",
    "foto": {
     "opcional": true,
     "sugerencia": "Solo si estás en Cúcuta: fachada de la Alcaldía, una obra pública en curso o una valla de obra con su número de contrato. Si no, sin foto.",
     "plazo": "2026-12-03 22:00"
    },
-   "cambio": "Pasa del viernes 4 al sábado 5: desde el 3 dic. se publica una pieza al día (reel 3 y 5, carrusel 4 y 6)."
+   "cambio": "Pasa del viernes 4 al sábado 5: desde el 3 dic. se publica una pieza al día (reel 3 y 5, carrusel 4 y 6). Gráfica principal línea 3D (el reel del jueves usa histograma 3D) y foco en el periodo reciente."
   },
   {
    "fecha": "2026-12-06",

@@ -43,7 +43,7 @@
       .mitad .et { position: absolute; left: 60px; top: 70px; font-size: 32px; font-weight: 400; opacity: .85; }
       .mitad .val { position: absolute; left: 52px; top: 120px; font-size: 190px; font-weight: 700; letter-spacing: -0.04em; line-height: 1; white-space: nowrap; }
       .mitad .sub { position: absolute; left: 62px; top: 330px; font-size: 38px; font-weight: 400; }
-      .delta { position: absolute; right: 60px; top: 875px; padding: 14px 26px; border-radius: 40px; background: #1f6fe0; color: #fff; font-size: 52px; font-weight: 700; }
+      .delta { position: absolute; right: 60px; top: 826px; padding: 14px 26px; border-radius: 40px; background: #1f6fe0; color: #fff; font-size: 52px; font-weight: 700; }
       .picto { position: absolute; left: 60px; top: 720px; width: 960px; height: 620px; }
       .item-n { position: absolute; left: 60px; top: 420px; width: 150px; height: 150px; border-radius: 75px; background: #1f6fe0; color: #fff; font-size: 92px; font-weight: 700; text-align: center; line-height: 150px; }
       .item-t { position: absolute; left: 60px; top: 620px; width: 930px; font-size: 92px; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; }
@@ -228,7 +228,8 @@
           const m = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: lin(new THREE.Color(last ? "#1f6fe0" : (E.oscuro ? "#3a4d70" : "#9aa6b8"))), roughness: 0.6 }));
           m.position.x = (j - (n - 1) / 2) * paso; m.castShadow = true; m.scale.y = 1e-4; E.S.add(m);
           return { m, h: v / mx * HMAX, p: { v: 0 }, lv: E.etiqueta(fmt(v, c.dec_barras || 0), "l3", last ? (E.oscuro ? "#8fb8ff" : "#1f6fe0") : E.col), lx: E.etiqueta(lb, "x3", E.sub) }; });
-        const draw = (k) => { orbita(E.cam, k, -30, -8, 26, 16, 13.2, 11.6, [0, 1.45, 0]);
+        const zoom = n <= 3 ? 0.74 : (n === 4 ? 0.86 : 1);  // con pocas barras la cámara se acerca: la gráfica ocupa el cuadro
+        const draw = (k) => { orbita(E.cam, k, -30, -8, 26, 16, 13.2 * zoom, 11.6 * zoom, [0, 1.45, 0]);
           B.forEach((b) => { b.m.scale.y = Math.max(1e-4, b.h * b.p.v); }); E.R.render(E.S, E.cam);
           B.forEach((b) => { const [x, y] = E.proy(b.m.position.x, b.h * b.p.v + 0.12, 0); Object.assign(b.lv.style, { left: x + "px", top: y + "px", opacity: b.p.v > 0.95 ? 1 : 0 });
             const [x2, y2] = E.proy(b.m.position.x, 0, 0.75); Object.assign(b.lx.style, { left: x2 + "px", top: (y2 + 8) + "px", opacity: 1 }); }); };

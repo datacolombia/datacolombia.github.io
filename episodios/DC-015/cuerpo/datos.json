@@ -7,19 +7,19 @@
    "big": 21.3,
    "dec": 1,
    "suf": " billones",
-   "desc": "retirados en efectivo con tarjeta débito",
+   "desc": "retirados en efectivo; compras con crédito y débito: 21,9",
    "fondo": "marfil",
    "barras3d": [
     [
-     "Compras crédito",
+     "Crédito",
      10.5
     ],
     [
-     "Compras débito",
+     "Débito",
      11.5
     ],
     [
-     "Retiros efectivo",
+     "Efectivo",
      21.3
     ]
    ],
