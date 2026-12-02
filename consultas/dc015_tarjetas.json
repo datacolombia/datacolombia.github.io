@@ -1,0 +1,6 @@
+[
+ {"nombre": "dc015_tarjetas_recientes", "dataset": "h2jg-r3zg",
+  "params": {"$select": "fechacorte, descripcion, tipoentidad, nombre_uca, sum(total_tarjetas) as valor, count(*) as filas", "$where": "fechacorte >= '2026-07-01T00:00:00'", "$group": "fechacorte, descripcion, tipoentidad, nombre_uca", "$order": "fechacorte, descripcion", "$limit": 20000}},
+ {"nombre": "dc015_tarjetas_entidades", "dataset": "h2jg-r3zg",
+  "params": {"$select": "fechacorte, nombreentidad, descripcion, sum(total_tarjetas) as valor", "$where": "fechacorte >= '2026-09-01T00:00:00' AND (descripcion like 'Número de transacciones por compras%' OR descripcion like 'Monto de transacciones por compras%' OR descripcion like 'Número total de tarjetas%')", "$group": "fechacorte, nombreentidad, descripcion", "$order": "fechacorte", "$limit": 20000}}
+]
