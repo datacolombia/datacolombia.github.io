@@ -42,6 +42,98 @@ def escribir(p, x):
         w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
 
 
+# ---------- Portada: etiqueta con foto propia o con la gráfica principal del reel ----------
+# Gráficas que pueden ir en la portada, en orden de preferencia, con la franja vertical (y, alto) que ocupan en la tarjeta 1080×1920
+GRAF_PORTADA = [("mapa3d", 610, 820), ("histograma3d", 610, 820), ("linea3d", 760, 670), ("barras3d", 760, 670),
+                ("barras", 930, 470), ("pictograma", 700, 660), ("frecuencia", 790, 460)]
+FONDO_PORTADA = (242, 244, 248)  # #f2f4f8, el fondo de la etiqueta
+
+
+def elegir_grafica(g, tarjetas):
+    """Índice de la tarjeta cuya gráfica va en la portada: portada.grafica (índice o tipo) o la más vistosa del reel."""
+    pedida = (g.get("portada") or {}).get("grafica")
+    if isinstance(pedida, int) and 0 <= pedida < len(tarjetas):
+        return pedida
+    tipos = [pedida] if isinstance(pedida, str) else []
+    tipos += [t for t, _, _ in GRAF_PORTADA if t not in tipos]
+    for t in tipos:
+        for i, c in enumerate(tarjetas):
+            if c.get(t) and not c.get("foto"):
+                return i
+    return None
+
+
+def recortar_al_contenido(src, dst, ancho, alto, margen=28):
+    """Recorta el PNG (ancho×alto) a la caja del contenido que no es fondo, con un margen (solo ffmpeg y numpy)."""
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", src, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+    a = np.frombuffer(raw, np.uint8)[: ancho * alto * 3].reshape(alto, ancho, 3).astype(int)
+    m = np.abs(a - np.array(FONDO_PORTADA)).sum(2) > 36
+    ys, xs = np.where(m)
+    if not len(ys):
+        return False
+    x0, x1 = max(0, xs.min() - margen), min(ancho, xs.max() + margen)
+    y0, y1 = max(0, ys.min() - margen), min(alto, ys.max() + margen)
+    sh(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"crop={x1 - x0}:{y1 - y0}:{x0}:{y0}", dst])
+    return True
+
+
+def grafica_portada(g, D, ep, out, port, env):
+    """Cuadro final de la gráfica principal, sin textos ni subtítulos, recortado para la portada. Devuelve la ruta relativa o None."""
+    i = elegir_grafica(g, D.get("tarjetas", []))
+    if i is None:
+        return None
+    c = {k: v for k, v in D["tarjetas"][i].items() if k not in ("fondo", "foto")}  # siempre sobre fondo claro
+    tipo = next(t for t, _, _ in GRAF_PORTADA if c.get(t))
+    y, alto = next((yy, hh) for t, yy, hh in GRAF_PORTADA if t == tipo)
+    gd = os.path.join(out, "portada_grafica")
+    shutil.rmtree(gd, ignore_errors=True); shutil.copytree(os.path.join(out, "cuerpo"), gd)
+    D2 = {**D, "tarjetas": [c], "T": [0, 5.0], "caps": [], "DUR": 5.5, "fuente": "", "transicion": "fundido"}
+    ocultar = "#cards" if tipo.endswith("3d") else ".ov,.rule,.big,.desc,.frase"
+    css = (f"<style>#head,#caps,#endlogo,#endline{{display:none!important}}{ocultar}{{visibility:hidden!important}}"
+           f"#bg{{background:#f2f4f8!important}}#bgc{{display:none!important}}</style></head>")
+    html = open(os.path.join(ep, "cuerpo", "index.html")).read().replace("</head>", css, 1)
+    open(os.path.join(gd, "index.html"), "w").write(html.replace("__DATA__", json.dumps(D2, ensure_ascii=False)).replace("__DUR__", "5.5"))
+    snap = os.path.join(out, "snap_grafica")
+    sh(HF + ["snapshot", "-o", snap, "--no-end", "--at", "4.3"], cwd=gd, env=env)
+    png = os.path.join(snap, sorted(f for f in os.listdir(snap) if f.endswith(".png"))[0])
+    franja = os.path.join(out, "grafica_franja.png")
+    sh(["ffmpeg", "-y", "-loglevel", "error", "-i", png, "-vf", f"scale=1080:1920,crop=1080:{alto}:0:{y}", franja])
+    dst = os.path.join(port, "grafica.png")
+    if not recortar_al_contenido(franja, dst, 1080, alto):
+        return None
+    return "grafica.png"
+
+
+def portada_html(g, D, ep, out, port, cod_ed, num, env):
+    """Escribe port/index.html con la etiqueta. Visual: foto propia (portada.foto) o la gráfica principal del reel."""
+    sil = json.load(open(os.path.join(RAIZ, "kit", "assets", "colombia_silueta.json")))
+    p = dict(g["portada"]); p["codigo"] = cod_ed
+    p = {k: (v.replace(" %", " %") if isinstance(v, str) else v) for k, v in p.items()}
+    p["sil"] = sil; p["barnum"] = f"7 702026 {num}{int(num):03d} 4"
+    visual = None
+    foto = p.get("foto")
+    if foto and g.get("sensible"):
+        print("aviso: tema sensible, la portada no lleva foto:", foto); foto = None
+    if foto:
+        from fotos import preparar
+        rel = preparar(foto, port) if str(foto).startswith("fotos/") else None
+        if rel:
+            visual = {"tipo": "foto", "src": rel, "lugar": p.get("foto_lugar") or p.get("lugar", "")}
+        else:
+            print("aviso: foto de portada no disponible, va la gráfica principal:", foto)
+    if not visual:
+        try:
+            rel = grafica_portada(g, D, ep, out, port, env)
+        except (SystemExit, Exception) as e:  # la portada nunca detiene la producción: si falla la captura, va la silueta
+            print("aviso: no se pudo capturar la gráfica para la portada:", e); rel = None
+        if rel:
+            visual = {"tipo": "grafica", "src": rel}
+    p["visual"] = visual
+    tpl = open(os.path.join(RAIZ, "kit", "portada.tpl.html")).read().replace("__DATA__", json.dumps(p, ensure_ascii=False))
+    open(os.path.join(port, "index.html"), "w").write(tpl)
+    return visual
+
+
 def main():
     codigo = sys.argv[1]
     sin_voz = "--sin-voz" in sys.argv
@@ -56,6 +148,10 @@ def main():
     if serie:  # p. ej. «Lo que los datos no cuentan»: 45 s y 550 caracteres hablados
         cv["duracion_maxima"] = serie["duracion_maxima"]; cfg["voz"]["max_caracteres_hablados"] = serie["max_caracteres_hablados"]
     apertura = g.get("apertura", "portada")
+    if cv.get("portada_siempre", True):  # desde el 2 dic. 2026 todos los reels abren con la portada (es la miniatura en los perfiles)
+        if apertura != "portada":
+            print(f"aviso: apertura «{apertura}» reemplazada por la portada (config.video.portada_siempre)")
+        apertura = "portada"
     if apertura == "movimiento":  # sin portada: el video empieza ya en movimiento
         cv["portada"] = 0.0; cv["fundido"] = 0.0
     inicio = cv["portada"] - cv["fundido"]           # segundo del video final en que empieza el cuerpo
@@ -166,12 +262,7 @@ def main():
     elif apertura == "portada":
         port = os.path.join(out, "portada")
         shutil.copytree(os.path.join(RAIZ, "kit", "portada"), port)
-        sil = json.load(open(os.path.join(RAIZ, "kit", "assets", "colombia_silueta.json")))
-        p = dict(g["portada"]); p["codigo"] = cod_ed
-        p = {k: (v.replace(" %", "\u00a0%") if isinstance(v, str) else v) for k, v in p.items()}
-        p["sil"] = sil; p["barnum"] = f"7 702026 {num}{int(num):03d} 4"
-        tpl = open(os.path.join(RAIZ, "kit", "portada.tpl.html")).read().replace("__DATA__", json.dumps(p, ensure_ascii=False))
-        open(os.path.join(port, "index.html"), "w").write(tpl)
+        portada_html(g, D, ep, out, port, cod_ed, num, env)
     if apertura != "movimiento":
         sh(HF + ["snapshot", "-o", os.path.join(out, "snap_portada"), "--no-end", "--at", "1.4" if apertura != "portada" else "1.5"], cwd=port, env=env)
         png = sorted(f for f in os.listdir(os.path.join(out, "snap_portada")) if f.endswith(".png"))[0]

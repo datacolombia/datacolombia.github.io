@@ -5,35 +5,40 @@
     <meta name="viewport" content="width=1080, height=1920" />
     <script src="gsap.min.js"></script>
     <style>
+      /* Portada del reel (desde el 2 dic. 2026): etiqueta con menos texto y un elemento gráfico.
+         Visual = foto propia (si el usuario la entregó y el tema no es sensible) o la gráfica principal del reel. */
       @font-face { font-family: "Anton"; src: url("anton-latin-400-normal.woff2") format("woff2"); }
       @font-face { font-family: "Anton"; src: url("anton-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
       @font-face { font-family: "JBMono"; font-weight: 500; src: url("jetbrains-mono-latin-500-normal.woff2") format("woff2"); }
-      @font-face { font-family: "Inter"; font-weight: 400; src: local("Inter Regular"), local("Inter-Regular"); }
-      :root { --navy: #14284b; --slate: #55657a; --coral: #e0664f; --line: #14284b; }
+      :root { --navy: #14284b; --line: #14284b; --bg: #f2f4f8; }
       * { margin: 0; padding: 0; box-sizing: border-box; }
       html, body { width: 1080px; height: 1920px; overflow: hidden; }
-      #root { position: relative; width: 100%; height: 100%; background: #f2f4f8; color: var(--navy); font-family: "JBMono", monospace; overflow: hidden; }
+      #root { position: relative; width: 100%; height: 100%; background: var(--bg); color: var(--navy); font-family: "JBMono", monospace; overflow: hidden; }
       .clip { position: absolute; inset: 0; }
       .mono { font-family: "JBMono", monospace; text-transform: uppercase; letter-spacing: 0.02em; }
-      .lab { font-size: 19px; color: var(--navy); letter-spacing: 0.04em; }
-      #frame { position: absolute; left: 50px; top: 130px; width: 980px; height: 1410px; border: 3px solid var(--line); }
+      .lab { font-size: 19px; letter-spacing: 0.04em; opacity: 0.85; }
+      #frame { position: absolute; left: 50px; top: 130px; width: 980px; height: 1410px; border: 3px solid var(--line); overflow: hidden; }
       .h { position: absolute; left: 0; width: 974px; height: 0; border-top: 3px solid var(--line); }
       .v { position: absolute; top: 0; width: 0; border-left: 3px solid var(--line); }
       #brandbox { position: absolute; left: 26px; top: 26px; width: 330px; height: 110px; background: var(--navy); display: flex; align-items: center; justify-content: center; }
       #brandbox img { width: 250px; }
-      #tag { position: absolute; left: 392px; top: 40px; font-size: 24px; line-height: 1.4; }
-      #dc { position: absolute; right: 26px; top: 40px; width: 84px; height: 84px; border: 3px solid var(--line); display: flex; align-items: center; justify-content: center; font-size: 34px; font-weight: 500; }
-      #title { position: absolute; left: 26px; top: 214px; width: 930px; font-family: "Anton", sans-serif; font-size: 158px; line-height: 0.98; letter-spacing: 0.005em; text-transform: uppercase; }
+      #cTema { position: absolute; left: 392px; top: 34px; width: 330px; }
+      #tema { font-size: 23px; line-height: 1.35; margin-top: 8px; }
+      #cCod { position: absolute; left: 744px; top: 34px; width: 210px; }
+      #cod { font-size: 32px; margin-top: 8px; white-space: nowrap; }
+      #title { position: absolute; left: 26px; top: 190px; width: 922px; font-family: "Anton", sans-serif; font-size: 140px; line-height: 0.98; letter-spacing: 0.005em; text-transform: uppercase; }
+      #visual { position: absolute; left: 0; width: 974px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+      #visual img.graf { max-width: 934px; max-height: 100%; object-fit: contain; display: block; }
+      #visual img.foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      #vcap { position: absolute; left: 22px; bottom: 18px; background: rgba(242,244,248,0.92); padding: 6px 12px; font-size: 18px; }
+      #vsil { opacity: 0.18; }
       .cell { position: absolute; }
-      .val { font-size: 54px; margin-top: 8px; }
-      .txt { font-size: 27px; line-height: 1.35; margin-top: 10px; }
-      #hnum { font-family: "Anton", sans-serif; font-size: 112px; white-space: nowrap; line-height: 1; margin-top: 12px; }
-      #hcap { font-size: 24px; line-height: 1.35; margin-top: 12px; }
-      #hcap u { text-decoration: none; border-bottom: 3px solid var(--navy); }
-      #stamp { position: absolute; padding: 12px 14px; font-size: 22px !important; border: 3px dashed var(--stamp); color: var(--stamp); font-size: 25px; line-height: 1.3; text-align: center; border-radius: 8px; }
-      #bars { position: absolute; left: 26px; top: 22px; display: flex; align-items: flex-end; gap: 0; height: 110px; }
+      .txt { font-size: 22px; line-height: 1.35; margin-top: 6px; }
+      #hnum { font-family: "Anton", sans-serif; font-size: 104px; white-space: nowrap; line-height: 1; margin-top: 10px; }
+      #hcap { font-size: 22px; line-height: 1.35; margin-top: 10px; }
+      #bars { position: absolute; left: 26px; top: 22px; display: flex; align-items: flex-end; height: 92px; }
       #bars i { display: block; height: 100%; background: var(--navy); }
-      #bnum { position: absolute; left: 26px; top: 140px; font-size: 18px; letter-spacing: 0.1em; white-space: nowrap; }
+      #bnum { position: absolute; left: 26px; top: 122px; font-size: 18px; letter-spacing: 0.1em; white-space: nowrap; }
       #madein { position: absolute; display: flex; align-items: center; gap: 18px; }
       #darkbox { position: absolute; background: var(--navy); color: #fff; font-size: 24px; line-height: 1.4; padding: 18px 22px; display: flex; align-items: center; }
     </style>
@@ -43,21 +48,20 @@
       <div id="cover" class="clip" data-start="0" data-duration="3" data-track-index="0">
         <div id="frame">
           <div id="brandbox"><img src="logo-blanco.png" alt="Data Colombia" /></div>
-          <div id="dc" class="mono">DC</div>
+          <div id="cTema"><div class="mono lab">Tema</div><div class="mono" id="tema"></div></div>
+          <div id="cCod"><div class="mono lab">Código</div><div class="mono" id="cod"></div></div>
           <div class="h" style="top:162px"></div>
           <div id="title"></div>
-          <div class="h" id="g0"></div>
-          <div class="v" id="vg"></div>
-          <div class="cell" id="cCod"><div class="mono lab">Código</div><div class="mono val" id="cod"></div></div>
-          <div class="cell" id="cTema"><div class="mono lab">Tema</div><div class="mono txt" id="tema"></div></div>
-          <div class="h" id="g1"></div>
-          <div class="cell" id="cPer"><div class="mono lab">Periodo de observación</div><div class="mono txt" id="per"></div>
-            <div class="mono lab" style="margin-top:26px">Fecha de consulta</div><div class="mono txt" id="fec"></div>
-            <div class="mono lab" style="margin-top:26px">Entidades</div><div class="mono txt" id="ent"></div></div>
-          <div class="v" id="vh"></div>
-          <div class="cell" id="cHall"><div class="mono lab">Hallazgo</div><div id="hnum"></div><div class="mono" id="hcap"></div></div>
-          <div class="cell" id="cLect"><div class="mono lab">Lectura</div><div class="mono txt" id="lec"></div></div>
+          <div id="visual"></div>
           <div class="h" id="g2"></div>
+          <div class="cell" id="cPer"><div class="mono lab">Periodo</div><div class="mono txt" id="per"></div>
+            <div class="mono lab" style="margin-top:14px">Consulta</div><div class="mono txt" id="fec"></div>
+            <div class="mono lab" style="margin-top:14px">Fuente</div><div class="mono txt" id="ent"></div></div>
+          <div class="v" id="v1"></div>
+          <div class="cell" id="cHall"><div class="mono lab">Hallazgo</div><div id="hnum"></div><div class="mono" id="hcap"></div></div>
+          <div class="v" id="v2"></div>
+          <div class="cell" id="cLect"><div class="mono lab">Lectura</div><div class="mono txt" id="lec"></div></div>
+          <div class="h" id="g3"></div>
           <div class="cell" id="cBar"><div id="bars"></div><div id="bnum" class="mono"></div></div>
           <div class="v" id="vf1"></div>
           <div id="madein"><svg id="sil"></svg><div class="mono" style="font-size:21px;line-height:1.4">Producido<br />en Colombia</div></div>
@@ -69,33 +73,51 @@
       const D = __DATA__;
       const $ = (s) => document.querySelector(s);
       const set = (s, st) => Object.assign($(s).style, st);
-      $("#title").innerHTML = D.titulo.join("<br />");
-      $("#cod").textContent = D.codigo; $("#tema").textContent = D.tema; $("#per").textContent = D.periodo;
-      $("#fec").textContent = D.fecha; $("#ent").textContent = D.entidades; if (D.entidades.length > 40) { $("#ent").style.fontSize = "21px"; } $("#hnum").textContent = D.hallazgo_num;
-      $("#hcap").innerHTML = D.hallazgo_txt; $("#lec").innerHTML = D.lectura;
-      // Rejilla (alturas fijas, como la etiqueta de referencia)
-      const G0 = 560, G1 = 760, G2 = 1220, VX = 380;
-      set("#g0", { top: G0 + "px" }); set("#g1", { top: G1 + "px", left: "0px", width: "974px" }); set("#g2", { top: G2 + "px" });
-      set("#vg", { left: VX + "px", top: G0 + "px", height: (G2 - G0) + "px" });
-      set("#cCod", { left: "26px", top: (G0 + 24) + "px", width: (VX - 50) + "px" });
-      set("#cTema", { left: (VX + 26) + "px", top: (G0 + 24) + "px", width: (974 - VX - 52) + "px" });
-      set("#cPer", { left: "26px", top: (G1 + 24) + "px", width: (VX - 50) + "px" });
-      const VH = VX + 330; set("#vh", { left: VH + "px", top: G1 + "px", height: (G2 - G1) + "px" });
-      set("#cHall", { left: (VX + 26) + "px", top: (G1 + 24) + "px", width: "286px" });
-      set("#cLect", { left: (VH + 24) + "px", top: (G1 + 24) + "px", width: (974 - VH - 48) + "px" });
-      // Código de barras decorativo, determinista a partir del código del reel
+      const W = 974, VX = 360, G2 = 1000, G3 = 1252, B = 1404;
+      $("#tema").textContent = D.tema || ""; $("#cod").textContent = D.codigo;
+      $("#title").innerHTML = (D.titulo || []).join("<br />");
+      $("#per").textContent = D.periodo || ""; $("#fec").textContent = D.fecha || ""; $("#ent").textContent = D.entidades || "";
+      $("#hnum").textContent = D.hallazgo_num || ""; $("#hcap").innerHTML = D.hallazgo_txt || "";
+      // Título: hasta 2 líneas; se achica hasta que quepa
+      const ti = $("#title"); let tf = 140; while ((ti.scrollHeight > 290 || ti.scrollWidth > 922) && tf > 80) { tf -= 4; ti.style.fontSize = tf + "px"; }
+      const G1 = 190 + ti.scrollHeight + 18;  // el visual empieza justo debajo del título
+      // Elemento gráfico: foto propia o gráfica principal del reel (si no hay ninguna, la silueta de Colombia)
+      const V = D.visual || {}, vis = $("#visual");
+      set("#visual", { top: G1 + "px", height: (G2 - G1) + "px" });
+      if (V.tipo === "foto") {
+        vis.innerHTML = `<img class="foto" src="${V.src}" alt="" /><div id="vcap" class="mono">Imagen de referencia${V.lugar ? " · " + V.lugar : ""}</div>`;
+      } else if (V.tipo === "grafica") {
+        vis.innerHTML = `<img class="graf" src="${V.src}" alt="" />`;
+      } else {
+        const h = (G2 - G1) * 0.86, w = h * D.sil.w / D.sil.h;
+        vis.innerHTML = `<svg id="vsil" width="${w}" height="${h}" viewBox="0 0 ${D.sil.w} ${D.sil.h}"><path d="${D.sil.d}" fill="#14284b" stroke="none"/></svg>`;
+      }
+      // Fila de datos: periodo / hallazgo / lectura (la lectura es opcional; sin ella, el hallazgo ocupa el resto)
+      const conLect = !!(D.lectura && D.lectura.trim());
+      if (conLect) $("#lec").innerHTML = D.lectura;
+      set("#g2", { top: G2 + "px" }); set("#g3", { top: G3 + "px" });
+      set("#v1", { left: VX + "px", top: G2 + "px", height: (G3 - G2) + "px" });
+      set("#cPer", { left: "26px", top: (G2 + 22) + "px", width: (VX - 46) + "px" });
+      const VH = conLect ? VX + 340 : W;
+      set("#cHall", { left: (VX + 24) + "px", top: (G2 + 22) + "px", width: (VH - VX - 48) + "px" });
+      if (conLect) { set("#v2", { left: VH + "px", top: G2 + "px", height: (G3 - G2) + "px" }); set("#cLect", { left: (VH + 24) + "px", top: (G2 + 22) + "px", width: (W - VH - 46) + "px" }); }
+      else { $("#v2").remove(); $("#cLect").remove(); }
+      const hn = $("#hnum"), hw = VH - VX - 48; let fs = 104; while (hn.scrollWidth > hw && fs > 56) { fs -= 4; hn.style.fontSize = fs + "px"; }
+      // Textos de la fila: se achican si no caben en la altura
+      [["#cPer", 22], ["#cHall", 22], ["#cLect", 22]].forEach(([s]) => { const c = $(s); if (!c) return; let f = 22; while (c.scrollHeight > G3 - G2 - 30 && f > 16) { f -= 1; c.querySelectorAll(".txt, #hcap").forEach((e) => (e.style.fontSize = f + "px")); } });
+      const cc = $("#cod"); let cf = 32; while (cc.scrollWidth > 210 && cf > 20) { cf -= 2; cc.style.fontSize = cf + "px"; }
+      const ct = $("#tema"); let tz = 23; while (ct.scrollHeight > 96 && tz > 16) { tz -= 1; ct.style.fontSize = tz + "px"; }
+      // Pie: código de barras decorativo (determinista), «Producido en Colombia» y «Datos que cuentan.»
       const bars = $("#bars"); let seed = D.codigo.split("").reduce((a, c) => a * 31 + c.charCodeAt(0), 7) % 9973;
       for (let i = 0; i < 36; i++) { seed = (seed * 1103515245 + 12345) % 2147483648; const w = 2 + (seed >> 16) % 4; const b = document.createElement("i"); b.style.width = w + "px"; b.style.marginRight = (2 + (seed >> 8) % 3) + "px"; bars.appendChild(b); }
       $("#bnum").textContent = D.barnum;
-      set("#cBar", { left: "0px", top: G2 + "px" });
-      set("#vf1", { left: "330px", top: G2 + "px", height: (1404 - G2) + "px" });
-      const sil = $("#sil"); sil.setAttribute("width", D.sil.w); sil.setAttribute("height", D.sil.h * 0.8); sil.setAttribute("viewBox", `0 0 ${D.sil.w} ${D.sil.h}`);
+      set("#cBar", { left: "0px", top: G3 + "px" });
+      set("#vf1", { left: "330px", top: G3 + "px", height: (B - G3) + "px" });
+      const sil = $("#sil"); sil.setAttribute("width", D.sil.w * 0.85); sil.setAttribute("height", D.sil.h * 0.7); sil.setAttribute("viewBox", `0 0 ${D.sil.w} ${D.sil.h}`);
       sil.innerHTML = `<path d="${D.sil.d}" fill="none" stroke="#14284b" stroke-width="2.5" stroke-linejoin="round"/>`;
-      set("#madein", { left: "356px", top: (G2 + 34) + "px" });
-      set("#darkbox", { left: "674px", top: (G2 + 26) + "px", width: "274px", height: "134px" });
+      set("#madein", { left: "356px", top: (G3 + 28) + "px" });
+      set("#darkbox", { left: "674px", top: (G3 + 20) + "px", width: "274px", height: "112px" });
       const tl = gsap.timeline({ paused: true });
-      const ti = $("#title"); let tf = 158; while ((ti.scrollHeight > 330 || ti.scrollWidth > 930) && tf > 90) { tf -= 4; ti.style.fontSize = tf + "px"; }
-      const hn = $("#hnum"); let fs = 112; while (hn.scrollWidth > 286 && fs > 60) { fs -= 4; hn.style.fontSize = fs + "px"; }
       tl.to({}, { duration: 0.01 }, 2.99);
       window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
     </script>

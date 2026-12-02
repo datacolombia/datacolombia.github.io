@@ -25,7 +25,8 @@
   "cierre": 2.0,
   "entrada_voz": 0.25,
   "pausa_entre_escenas": 0.25,
-  "subtitulo_max_caracteres": 36
+  "subtitulo_max_caracteres": 36,
+  "portada_siempre": true
  },
  "audio": {
   "voz_lufs": -16.0,

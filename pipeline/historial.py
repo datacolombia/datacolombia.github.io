@@ -9,6 +9,7 @@ Reglas (ventanas en días, contadas desde la fecha de publicación prevista):
 Uso:
   python pipeline/historial.py revisar DC-014          # revisa un episodio contra el historial
   python pipeline/historial.py plan plan/2026-W49.json  # revisa un plan semanal completo
+  python pipeline/historial.py pieza 2026-12-03         # qué pieza toca ese día (video o carrusel)
   python pipeline/historial.py registrar DC-014 [estado]
 """
 import datetime as dt, json, os, re, sys
@@ -42,7 +43,8 @@ FORMATOS = {
     "H": "Patrón en el calendario: histograma 3D con foco",
 }
 FASE2 = {"B", "C", "D"}
-RASGOS = ["formato", "grafica", "apertura", "duracion", "escenas", "fondo", "camara", "sonido"]
+# Desde el 2 dic. 2026 todos los reels abren con la portada (config.video.portada_siempre): la apertura ya no es un rasgo que varíe.
+RASGOS = ["formato", "grafica", "duracion", "escenas", "fondo", "camara", "sonido"]
 APERTURAS = {"portada", "cifra", "frase", "movimiento"}
 SONIDOS = {"pad", "pulso", "piano"}
 
@@ -82,9 +84,9 @@ def revisar_huella(item, previos):
     if item.get("urgente"):
         return err
     h = huella_de(item)
-    for k in ("formato", "apertura", "sonido"):
+    for k in ("formato", "sonido"):
         if not h.get(k):
-            err.append(f"falta el rasgo «{k}» (formato, apertura y sonido van en el guion/plan)")
+            err.append(f"falta el rasgo «{k}» (formato y sonido van en el guion/plan)")
     if h.get("formato") and h["formato"] not in FORMATOS:
         err.append(f"formato «{h['formato']}» no existe (A–H)")
     if h.get("apertura") and h["apertura"] not in APERTURAS:
@@ -96,15 +98,15 @@ def revisar_huella(item, previos):
         return err
     if h.get("formato") in [p.get("formato") for p in prev[:2]]:
         err.append(f"el formato {h['formato']} repite uno de los 2 videos anteriores")
-    for k in ("grafica", "apertura", "fondo"):
+    for k in ("grafica", "fondo"):
         if h.get(k) and h.get(k) == prev[0].get(k):
             err.append(f"«{k}» = {h[k]} igual que el video anterior")
     dif = lambda a, b: sum(1 for k in RASGOS if a.get(k) != b.get(k))
-    if dif(h, prev[0]) < 5:
-        err.append(f"difiere en {dif(h, prev[0])} de 8 rasgos del video anterior (mínimo 5)")
+    if dif(h, prev[0]) < 4:
+        err.append(f"difiere en {dif(h, prev[0])} de {len(RASGOS)} rasgos del video anterior (mínimo 4)")
     for p in prev[1:3]:
         if dif(h, p) < 3:
-            err.append(f"difiere en {dif(h, p)} de 8 rasgos de un video reciente (mínimo 3)")
+            err.append(f"difiere en {dif(h, p)} de {len(RASGOS)} rasgos de un video reciente (mínimo 3)")
     return err
 
 
@@ -187,6 +189,56 @@ def revisar_carruseles(dias):
     return e
 
 
+def una_diaria():
+    """Regla de publicación desde config/horarios.json: una sola pieza al día, alternando reel y carrusel."""
+    h = json.load(open(os.path.join(RAIZ, "config", "horarios.json")))
+    return h.get("una_pieza_diaria")
+
+
+def pieza_del_dia(fecha):
+    """«video» o «carrusel» según la alternancia (días pares desde la fecha ancla = pieza del ancla). None antes del cambio."""
+    r = una_diaria()
+    if not r or str(fecha)[:10] < r["desde"]:
+        return None
+    par = (_fecha(fecha) - _fecha(r["ancla"]["fecha"])).days % 2 == 0
+    otra = "carrusel" if r["ancla"]["pieza"] == "video" else "video"
+    return r["ancla"]["pieza"] if par else otra
+
+
+def revisar_una_diaria(dias):
+    """Desde el 3 dic. 2026: una pieza por día (reel un día, carrusel el siguiente) y nunca el mismo conjunto dos días seguidos."""
+    e = []
+    nuevos = [d for d in dias if pieza_del_dia(d["fecha"]) and not d.get("omitido")]
+    por_fecha = {}
+    for d in nuevos:
+        por_fecha.setdefault(d["fecha"], []).append(d)
+    for f, ds in sorted(por_fecha.items()):
+        if len(ds) > 1:
+            e.append(f"{f}: {len(ds)} piezas el mismo día (se publica una sola pieza al día)")
+        esperado = pieza_del_dia(f)
+        for d in ds:
+            if d.get("pieza", "video") != esperado:
+                e.append(f"{f}: toca {esperado} (alternancia reel/carrusel) y el plan trae {d.get('pieza', 'video')}")
+            if d.get("pieza") == "carrusel" and d.get("sensible"):
+                e.append(f"{f}: el carrusel no puede ser de un tema sensible")
+            if d.get("pieza") == "carrusel" and d.get("enfoque") not in ENFOQUES:
+                e.append(f"{f}: enfoque «{d.get('enfoque')}» no válido")
+    todos = sorted([d for d in dias if not d.get("omitido")], key=lambda d: d["fecha"])
+    for a in todos:
+        for b in todos:
+            if pieza_del_dia(b["fecha"]) and (_fecha(b["fecha"]) - _fecha(a["fecha"])).days == 1:
+                comunes = set(datasets_de(a)) & set(datasets_de(b))
+                if comunes:
+                    e.append(f"{b['fecha']}: usa {', '.join(comunes)}, el mismo conjunto de la pieza del día anterior")
+    car = [d for d in nuevos if d.get("pieza") == "carrusel"]
+    for i, a in enumerate(car):
+        for b in car[i + 1:]:
+            comunes = set(datasets_de(a)) & set(datasets_de(b))
+            if comunes and abs((_fecha(a["fecha"]) - _fecha(b["fecha"])).days) < VENTANAS["dataset"]:
+                e.append(f"{b['fecha']}: otro carrusel usó {', '.join(comunes)} el {a['fecha']} (mínimo {VENTANAS['dataset']} días entre carruseles del mismo conjunto)")
+    return e
+
+
 def entrada(g, estado):
     p = g.get("portada", {})
     return {"codigo": g["codigo"], "fecha": g["publicar_en"][:10], "tema": g.get("tema") or p.get("tema"), "datasets": datasets_de(g),
@@ -221,6 +273,7 @@ def main():
     elif acc == "plan":
         plan = json.load(open(sys.argv[2]))
         e, a, previos = [], [], list(h["videos"])
+        plan["dias"] = [d for d in plan["dias"] if not d.get("omitido")]  # días que no se produjeron (p. ej. tarea pausada)
         vid = [d for d in plan["dias"] if d.get("pieza", "video") == "video"]
         principal = [d["graficas"][0]["tipo"] for d in vid]
         todas = [g["tipo"] for d in vid for g in d["graficas"]]
@@ -244,7 +297,7 @@ def main():
         if fmts.count("A") > 1:
             e.append("el formato A (cifra protagonista) más de una vez en la semana")
         durs = [x.get("duracion") for x in hs]
-        if "corta" not in durs or "larga" not in durs:
+        if len(videos) >= 3 and ("corta" not in durs or "larga" not in durs):
             e.append("la semana necesita al menos un video corto (15–18 s) y uno largo (26–30 s)")
         fase2 = plan.get("fase", 1) >= 2
         if fase2 and ("plano" not in [x.get("escenas") for x in hs] or "cortes" not in [x.get("escenas") for x in hs]):
@@ -262,7 +315,10 @@ def main():
             ee += revisar_huella(d, publicados_antes(d["fecha"], previos))
             e += [f"{d['fecha']}: {x}" for x in ee]; a += [f"{d['fecha']}: {x}" for x in aa]
             previos.append({**d, "codigo": d.get("codigo", "plan-" + d["fecha"]), "datasets": datasets_de(d), "publicado": True, "huella": huella_de(d)})
-        e += revisar_carruseles(plan["dias"])
+        e += revisar_carruseles([d for d in plan["dias"] if not pieza_del_dia(d["fecha"])])  # régimen anterior (reel + carrusel diario)
+        e += revisar_una_diaria(plan["dias"])
+    elif acc == "pieza":
+        print(pieza_del_dia(sys.argv[2]) or "régimen anterior (reel + carrusel)"); return
     elif acc == "registrar":
         registrar(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "producido"); return
     for x in e:

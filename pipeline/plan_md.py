@@ -10,17 +10,17 @@ def main(ruta):
     L = [f"# Plan de la semana {p['semana']} · {p['desde']} a {p['hasta']}", "", p.get("nota", ""), "",
          "| Fecha | Hora | Pieza y formato | Tema | Enfoque | Gráfica principal | Estado de los datos |", "|---|---|---|---|---|---|---|"]
     for d in p["dias"]:
-        L.append(f"| {d['dia'].capitalize()} {d['fecha'][8:]}/{d['fecha'][5:7]} | {d['hora']} | {("Carrusel" if d.get("pieza") == "carrusel" else "Video " + d.get("formato", "") + " · " + FORMATOS.get(d.get("formato"), ""))}{" (hecho: " + d["hecho"] + ")" if d.get("hecho") else ""} | {d['tema']} | {d['enfoque']} | "
+        L.append(f"| {d['dia'].capitalize()} {d['fecha'][8:]}/{d['fecha'][5:7]} | {d['hora']} | {("Carrusel" if d.get("pieza") == "carrusel" else "Video " + d.get("formato", "") + " · " + FORMATOS.get(d.get("formato"), ""))}{" (hecho: " + d["hecho"] + ")" if d.get("hecho") else ""}{" (no va: " + d["omitido"] + ")" if d.get("omitido") else ""} | {("~~" + d['tema'] + "~~") if d.get("omitido") else d['tema']} | {d['enfoque']} | "
                  f"{TIPOS.get(d['graficas'][0]['tipo'], d['graficas'][0]['tipo'])} | {d['estado_datos'].split(':')[0]} |")
-    for d in p["dias"]:
+    for d in [x for x in p["dias"] if not x.get("omitido")]:
         L += ["", f"## {d['dia'].capitalize()} {d['fecha']} · {d['hora']} · {d['tema']}", "",
               f"- **Pregunta de análisis:** {d['pregunta']}",
               f"- **Hallazgo preliminar:** {d['hallazgo_preliminar']}",
               f"- **Gráficas:** " + " → ".join(f"{g['escena']}. {TIPOS.get(g['tipo'], g['tipo'])}: {g['contenido']}" for g in d["graficas"]),
               f"- **Hashtags:** {' '.join(d['hashtags'])}",
-              f"- **Sección · rasgos:** {d.get('seccion', '')} · apertura {d.get('apertura', '')}, sonido {d.get('sonido', '')}, duración {d.get('duracion', '')}, fondo {d.get('fondo', '')}, transición {d.get('transicion', '')}",
-              f"- **Riesgos:** {d['riesgos']}", f"- **Alternativa:** {d['alternativa']}"]
-    fotos = [d for d in p["dias"] if d.get("foto") and d["foto"].get("plazo")]
+              f"- **Sección · rasgos:** {d.get('seccion', '')} · sonido {d.get('sonido', '')}, duración {d.get('duracion', '')}, fondo {d.get('fondo', '')}, transición {d.get('transicion', '')}",
+              f"- **Riesgos:** {d['riesgos']}", f"- **Alternativa:** {d['alternativa']}"] + ([f"- **Cambio:** {d['cambio']}"] if d.get("cambio") else [])
+    fotos = [d for d in p["dias"] if d.get("foto") and d["foto"].get("plazo") and not d.get("omitido") and not d.get("hecho")]
     if fotos:
         L += ["", "## Tareas fotográficas (opcionales)", "", "Las piezas salen igual si no llega la foto. Entrega en `fotos/entrantes/AAAA-MM-DD/` (ver `fotos/README.md`).", "",
               "| Pieza | Qué fotografiar | Entregar antes de |", "|---|---|---|"]

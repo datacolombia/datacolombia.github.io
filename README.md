@@ -33,7 +33,9 @@ Flujo automático de **Data Colombia · Datos que cuentan**: datos abiertos de d
   "graficas": [{"escena": 1, "tipo": "cifra", "contenido": "..."}],
   "fuentes": [{"entidad": "Ministerio de Defensa Nacional", "dataset": "4rxi-8m8d", "consulta": "datos/hurto_mensual.json"}],
   "portada": {"titulo": ["Línea 1", "Línea 2"], "tema": "...", "hallazgo_num": "+40,2 %", "hallazgo_txt": "...",
-              "periodo": "...", "fecha": "27 nov. 2026", "lectura": "...<br/>...", "entidades": "Nombre oficial"},
+              "periodo": "...", "fecha": "27 nov. 2026", "lectura": "... (opcional, ≤ 60 caracteres)", "entidades": "Nombre oficial",
+              "foto": "fotos/entrantes/2026-12-03/vias_01.jpg", "foto_lugar": "Bogotá",   // opcional: foto propia en la portada
+              "grafica": 0},                    // opcional: tarjeta (índice o tipo) cuya gráfica va en la portada si no hay foto
   "escenas": [{"narracion": "Frase que dice la voz.", "min": 3.5}],   // una escena = una tarjeta/plano
   "cierre": 2.0,
   "voz_grabada": "voz/grabacion.mp3",      // opcional: usa una grabación entregada en vez de ElevenLabs
@@ -72,7 +74,7 @@ python pipeline/producir.py _ejemplo --sin-voz
 
 ## Formatos, secciones y carrusel (desde el 28 nov. 2026)
 
-- **Huella del video** (en `guion.json` y en el plan): `formato` (A, E, F, G, H; B, C y D en fase 2), `apertura` (portada, cifra, frase, movimiento), `sonido` (pad, pulso, piano), `duracion` (corta, media, larga), `fondo` (marfil, navy), `transicion` (fundido, corte, barrido). `pipeline/historial.py` la compara con los videos anteriores y bloquea la monotonía.
+- **Huella del video** (en `guion.json` y en el plan): `formato` (A, E, F, G, H; B, C y D en fase 2), `apertura` (desde el 2 dic. 2026 siempre «portada»: `config.video.portada_siempre`), `sonido` (pad, pulso, piano), `duracion` (corta, media, larga), `fondo` (marfil, navy), `transicion` (fundido, corte, barrido). `pipeline/historial.py` la compara con los videos anteriores y bloquea la monotonía.
 - **Secciones** (`config/secciones.json`): `seccion` y, opcional, `codigo_seccion`; el código editorial `DC-<SECCIÓN>-<NNN>` aparece en la portada y en `produccion.json`. `"serie": "no-cuentan"` permite 45 s y 550 caracteres.
 - **Tarjetas nuevas**: `comparar`, `item`, `pictograma`, `frecuencia`, `histograma3d_foco` (ver `episodios/_formatos/`).
 - **Calendario**: 6 videos (lunes a sábado) y 1 carrusel (domingo). Redes: @datosquecuentan; marca: Data Colombia.

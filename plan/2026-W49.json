@@ -3,7 +3,7 @@
  "desde": "2026-11-28",
  "hasta": "2026-12-06",
  "generado": "2026-11-27T23:40:00-05:00",
- "nota": "Plan con datos consultados el 27 nov. 2026, actualizado el 28 nov. con los formatos de la fase 1, las secciones editoriales y el nuevo calendario (6 videos de lunes a sábado y, desde el 28 nov., un carrusel diario en la franja opuesta al reel). Las cifras «por verificar» se confirman el día de producción.",
+ "nota": "Plan con datos consultados el 27 nov. 2026, actualizado el 28 nov. con los formatos de la fase 1, las secciones editoriales y el nuevo calendario (6 videos de lunes a sábado y, desde el 28 nov., un carrusel diario en la franja opuesta al reel). Las cifras «por verificar» se confirman el día de producción. Desde el 3 dic. 2026 se publica una sola pieza al día, alternando reel y carrusel (3 reel, 4 carrusel, 5 reel, 6 carrusel); los días 1 y 2 no se produjeron porque la tarea diaria estuvo pausada.",
  "dias": [
   {
    "fecha": "2026-11-28",
@@ -259,7 +259,8 @@
     "sugerencia": "Lluvia en la ciudad: cielo cargado o aguacero sobre una calle, paraguas de espaldas, una quebrada o caño con su caudal. Un plano general y un detalle (gotas, charco, alcantarilla).",
     "plazo": "2026-11-29 22:00"
    },
-   "cambio": "Producido como DC-014. La base de precipitación no tiene datos del 15 al 18 ni (al consultar) del 29 de noviembre: se compara 23–28 nov. con 9–14 nov. (mismos días de la semana, 349 estaciones comparables, +30 %). Control de calidad adicional: fuera 69 estaciones sin lluvia en los 16 días publicados. Mapa solo con departamentos de al menos 5 estaciones."
+   "cambio": "Producido como DC-014. La base de precipitación no tiene datos del 15 al 18 ni (al consultar) del 29 de noviembre: se compara 23–28 nov. con 9–14 nov. (mismos días de la semana, 349 estaciones comparables, +30 %). Control de calidad adicional: fuera 69 estaciones sin lluvia en los 16 días publicados. Mapa solo con departamentos de al menos 5 estaciones.",
+   "hecho": "DC-014"
   },
   {
    "fecha": "2026-11-30",
@@ -331,68 +332,8 @@
     "sugerencia": "Portada con foto si llega una que corresponda al tema; si no, portada gráfica.",
     "plazo": null
    },
-   "cambio": "Producido como CR-003. La base de hurto a personas no tiene columna de modalidad: la diapositiva de modalidad se reemplaza por el peso de Bogotá en la reducción (78 %) y la variación sin Bogotá (−3,3 %); departamentos con mayor aumento (Antioquia +3.077)."
-  },
-  {
-   "fecha": "2026-12-01",
-   "dia": "martes",
-   "hora": "18:30",
-   "formato": "H",
-   "tema": "Homicidios por tipo de arma",
-   "enfoque": "modalidad",
-   "territorio": "Colombia",
-   "fuentes": [
-    {
-     "entidad": "Ministerio de Defensa Nacional",
-     "dataset": "m8fd-ahd9"
-    }
-   ],
-   "pregunta": "¿Con qué armas se cometen los homicidios en 2026 y qué cambió?",
-   "hallazgo_preliminar": "Ene.–sep. 2026: 10.484 homicidios (10.469 en 2025, estable). 78,5 % con arma de fuego, 16,3 % con arma blanca; 27 con dron o explosivo lanzado desde dron (19 en 2025).",
-   "estado_datos": "verificado ene.–sep. (octubre preliminar, se excluye)",
-   "graficas": [
-    {
-     "escena": 1,
-     "tipo": "histograma3d",
-     "contenido": "Histograma 3D arma × año (2018–2026), con foco en arma de fuego en 2026"
-    },
-    {
-     "escena": 2,
-     "tipo": "cifra",
-     "contenido": "Participación del arma de fuego en 2026 (%)"
-    },
-    {
-     "escena": 3,
-     "tipo": "barras",
-     "contenido": "Arma blanca y otras armas, mismo periodo de años anteriores"
-    },
-    {
-     "escena": 4,
-     "tipo": "frase",
-     "contenido": "Lectura: misma ventana enero–octubre en todos los años"
-    }
-   ],
-   "sensible": false,
-   "hashtags": [
-    "#DataColombia",
-    "#Homicidios",
-    "#DatosAbiertos"
-   ],
-   "riesgos": "La categoría «dron» existe solo desde 2025: no comparar con años anteriores sin decirlo.",
-   "alternativa": "Homicidios por zona urbana/rural.",
-   "pieza": "video",
-   "seccion": "sociedad",
-   "codigo_seccion": "SEG",
-   "apertura": "frase",
-   "sonido": "pad",
-   "duracion": "larga",
-   "fondo": "marfil",
-   "transicion": "fundido",
-   "foto": {
-    "opcional": true,
-    "sugerencia": "Sin foto: tema de homicidios (sensible).",
-    "plazo": null
-   }
+   "cambio": "Producido como CR-003. La base de hurto a personas no tiene columna de modalidad: la diapositiva de modalidad se reemplaza por el peso de Bogotá en la reducción (78 %) y la variación sin Bogotá (−3,3 %); departamentos con mayor aumento (Antioquia +3.077).",
+   "hecho": "CR-003"
   },
   {
    "fecha": "2026-12-01",
@@ -463,7 +404,70 @@
     "opcional": true,
     "sugerencia": "Portada con foto si llega una que corresponda al tema; si no, portada gráfica.",
     "plazo": null
-   }
+   },
+   "omitido": "No se produjo: la tarea diaria estuvo pausada."
+  },
+  {
+   "fecha": "2026-12-01",
+   "dia": "martes",
+   "hora": "18:30",
+   "formato": "H",
+   "tema": "Homicidios por tipo de arma",
+   "enfoque": "modalidad",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "m8fd-ahd9"
+    }
+   ],
+   "pregunta": "¿Con qué armas se cometen los homicidios en 2026 y qué cambió?",
+   "hallazgo_preliminar": "Ene.–sep. 2026: 10.484 homicidios (10.469 en 2025, estable). 78,5 % con arma de fuego, 16,3 % con arma blanca; 27 con dron o explosivo lanzado desde dron (19 en 2025).",
+   "estado_datos": "verificado ene.–sep. (octubre preliminar, se excluye)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "histograma3d",
+     "contenido": "Histograma 3D arma × año (2018–2026), con foco en arma de fuego en 2026"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "Participación del arma de fuego en 2026 (%)"
+    },
+    {
+     "escena": 3,
+     "tipo": "barras",
+     "contenido": "Arma blanca y otras armas, mismo periodo de años anteriores"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Lectura: misma ventana enero–octubre en todos los años"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Homicidios",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "La categoría «dron» existe solo desde 2025: no comparar con años anteriores sin decirlo.",
+   "alternativa": "Homicidios por zona urbana/rural.",
+   "pieza": "video",
+   "seccion": "sociedad",
+   "codigo_seccion": "SEG",
+   "apertura": "frase",
+   "sonido": "pad",
+   "duracion": "larga",
+   "fondo": "marfil",
+   "transicion": "fundido",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Sin foto: tema de homicidios (sensible).",
+    "plazo": null
+   },
+   "omitido": "No se produjo: la tarea diaria estuvo pausada."
   },
   {
    "fecha": "2026-12-02",
@@ -519,7 +523,8 @@
     "opcional": true,
     "sugerencia": "Pagos con tarjeta: datáfono en un comercio de barrio (con permiso del comerciante), mano pagando con tarjeta o celular sin números visibles, calle comercial con compras de diciembre (sin rostros en primer plano).",
     "plazo": "2026-12-01 22:00"
-   }
+   },
+   "omitido": "No se produjo: la tarea diaria estuvo pausada."
   },
   {
    "fecha": "2026-12-02",
@@ -590,67 +595,8 @@
     "opcional": true,
     "sugerencia": "Portada con foto si llega una que corresponda al tema; si no, portada gráfica.",
     "plazo": null
-   }
-  },
-  {
-   "fecha": "2026-12-03",
-   "dia": "jueves",
-   "hora": "18:30",
-   "formato": "F",
-   "tema": "Muertes en accidentes de tránsito",
-   "enfoque": "interanual",
-   "territorio": "Colombia",
-   "fuentes": [
-    {
-     "entidad": "Ministerio de Defensa Nacional",
-     "dataset": "uav5-b85g"
-    }
-   ],
-   "pregunta": "¿Aumentaron las muertes en vías en 2026?",
-   "hallazgo_preliminar": "Ene.–sep. 2026: 6.855 frente a 5.526 en 2025 (+24 %), después de cuatro años estables (5.300–5.500). El domingo concentra 1,9 veces lo del miércoles.",
-   "estado_datos": "por verificar: salto atípico; contrastar con la Agencia Nacional de Seguridad Vial y Medicina Legal antes de titular",
-   "graficas": [
-    {
-     "escena": 1,
-     "tipo": "barras3d",
-     "contenido": "Barras 3D: muertes en vías, enero–septiembre 2022–2026"
-    },
-    {
-     "escena": 2,
-     "tipo": "frecuencia",
-     "contenido": "Escala humana: una muerte cada X minutos"
-    },
-    {
-     "escena": 3,
-     "tipo": "pictograma",
-     "contenido": "De cada 10 muertes, cuántas fueron de motociclistas"
-    },
-    {
-     "escena": 4,
-     "tipo": "frase",
-     "contenido": "Lectura: fecha del hecho; meses recientes pueden crecer"
-    }
-   ],
-   "sensible": false,
-   "hashtags": [
-    "#DataColombia",
-    "#SeguridadVial",
-    "#DatosAbiertos"
-   ],
-   "riesgos": "Si el salto no se confirma con una fuente oficial, el video se hace solo con el día de la semana (enfoque dia_semana).",
-   "alternativa": "Muertes en vías por día de la semana, 2025–2026.",
-   "pieza": "video",
-   "seccion": "sociedad",
-   "apertura": "cifra",
-   "sonido": "piano",
-   "duracion": "media",
-   "fondo": "marfil",
-   "transicion": "fundido",
-   "foto": {
-    "opcional": true,
-    "sugerencia": "Seguridad vial: cruce peatonal o semáforo con motos detenidas (de espaldas), señal de tránsito, casco. Nunca accidentes ni víctimas.",
-    "plazo": "2026-12-02 22:00"
-   }
+   },
+   "omitido": "No se produjo: la tarea diaria estuvo pausada."
   },
   {
    "fecha": "2026-12-03",
@@ -722,62 +668,69 @@
     "sugerencia": "Portada: aguacero o cielo cargado (ver tarea del lunes 30).",
     "plazo": "2026-12-02 22:00"
    },
-   "amplia": "reel del 30 nov."
+   "amplia": "reel del 30 nov.",
+   "omitido": "Desde el 3 dic. se publica una pieza al día (el 3 toca reel)."
   },
   {
-   "fecha": "2026-12-04",
-   "dia": "viernes",
-   "hora": "12:30",
-   "formato": "A",
-   "tema": "Contratación de la Alcaldía de Cúcuta",
-   "enfoque": "contratacion",
-   "territorio": "Cúcuta",
+   "fecha": "2026-12-03",
+   "dia": "jueves",
+   "hora": "18:30",
+   "formato": "F",
+   "tema": "Muertes en accidentes de tránsito",
+   "enfoque": "interanual",
+   "territorio": "Colombia",
    "fuentes": [
     {
-     "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
-     "dataset": "esjx-krut"
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "uav5-b85g"
     }
    ],
-   "pregunta": "¿Cómo contrata la Alcaldía de Cúcuta y qué pasó con la Ley de Garantías?",
-   "hallazgo_preliminar": "2026: 7.610 procesos publicados, 93,9 % por contratación directa (89,4 % en 2025). En enero se publicaron 4.320 (57 % del año); de febrero a junio, unos 40 por mes, en el periodo de la Ley de Garantías.",
-   "estado_datos": "por verificar: confirmar fechas de la Ley de Garantías 2026 en fuente oficial y revisar el valor (precio base de la contratación directa pasa de 209.500 millones de pesos en 2025 a 1,49 billones en 2026: posible error de registro, no usar sin revisar)",
+   "pregunta": "¿Aumentaron las muertes en vías en 2026?",
+   "hallazgo_preliminar": "Ene.–sep. 2026: 6.855 frente a 5.526 en 2025 (+24 %), después de cuatro años estables (5.300–5.500). El domingo concentra 1,9 veces lo del miércoles.",
+   "estado_datos": "por verificar: salto atípico; contrastar con la Agencia Nacional de Seguridad Vial y Medicina Legal antes de titular",
    "graficas": [
     {
      "escena": 1,
-     "tipo": "histograma3d",
-     "contenido": "Histograma 3D modalidad × mes de 2026 (valor de contratos)"
+     "tipo": "barras3d",
+     "contenido": "Barras 3D: muertes en vías, enero–septiembre 2022–2026"
     },
     {
      "escena": 2,
-     "tipo": "cifra",
-     "contenido": "Valor total contratado en 2026"
+     "tipo": "frecuencia",
+     "contenido": "Escala humana: una muerte cada X minutos"
     },
     {
      "escena": 3,
-     "tipo": "cifra",
-     "contenido": "Participación de la contratación directa (%)"
+     "tipo": "pictograma",
+     "contenido": "De cada 10 muertes, cuántas fueron de motociclistas"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Lectura: fecha del hecho; meses recientes pueden crecer"
     }
    ],
    "sensible": false,
    "hashtags": [
     "#DataColombia",
-    "#ContrataciónPública",
-    "#Cúcuta"
+    "#SeguridadVial",
+    "#DatosAbiertos"
    ],
-   "riesgos": "Tema con lectura política: lenguaje descriptivo, sin juicios; la Ley de Garantías se cita desde fuente oficial (Función Pública / Senado).",
-   "alternativa": "Procesos por modalidad 2024–2026 sin el componente electoral.",
+   "riesgos": "Si el salto no se confirma con una fuente oficial, el video se hace solo con el día de la semana (enfoque dia_semana).",
+   "alternativa": "Muertes en vías por día de la semana, 2025–2026.",
    "pieza": "video",
-   "seccion": "por_dentro",
-   "apertura": "frase",
-   "sonido": "pad",
+   "seccion": "sociedad",
+   "apertura": "cifra",
+   "sonido": "pulso",
    "duracion": "larga",
-   "fondo": "navy",
-   "transicion": "barrido",
+   "fondo": "marfil",
+   "transicion": "fundido",
    "foto": {
     "opcional": true,
-    "sugerencia": "Solo si estás en Cúcuta: fachada de la Alcaldía, una obra pública en curso o una valla de obra con su número de contrato. Si no, sin foto.",
-    "plazo": "2026-12-03 22:00"
-   }
+    "sugerencia": "Seguridad vial: cruce peatonal o semáforo con motos detenidas (de espaldas), señal de tránsito, casco. Nunca accidentes ni víctimas.",
+    "plazo": "2026-12-02 22:00"
+   },
+   "cambio": "Sonido pulso y duración larga (26–30 s) para no repetir la huella de los videos anteriores (DC-014 y P-001)."
   },
   {
    "fecha": "2026-12-04",
@@ -797,7 +750,7 @@
     }
    ],
    "pregunta": "¿Cómo pagamos con tarjeta: crédito o débito, y cuánto?",
-   "hallazgo_preliminar": "Por consultar (amplía el reel del miércoles 2 con cifras nuevas).",
+   "hallazgo_preliminar": "Por consultar (tema propio: el reel del 2 dic. no se produjo).",
    "estado_datos": "por verificar",
    "graficas": [
     {
@@ -849,7 +802,7 @@
     "sugerencia": "Portada: datáfono (ya recibido; fotos/banco/cifras/datafono_01.jpg). Otra toma distinta si es posible.",
     "plazo": "2026-12-03 22:00"
    },
-   "amplia": "reel del 2 dic."
+   "cambio": "Queda como la única pieza del viernes 4 (una pieza al día)."
   },
   {
    "fecha": "2026-12-05",
@@ -904,12 +857,69 @@
     "opcional": true,
     "sugerencia": "Dispositivos médicos: fachada de droguería, tensiómetro o glucómetro en casa, empaque con el registro sanitario visible (sin destacar marcas).",
     "plazo": "2026-12-04 22:00"
-   }
+   },
+   "omitido": "Pasa a la semana 50: desde el 3 dic. se publica una pieza al día."
   },
   {
    "fecha": "2026-12-05",
    "dia": "sábado",
-   "hora": "19:40",
+   "hora": "12:30",
+   "formato": "A",
+   "tema": "Contratación de la Alcaldía de Cúcuta",
+   "enfoque": "contratacion",
+   "territorio": "Cúcuta",
+   "fuentes": [
+    {
+     "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+     "dataset": "esjx-krut"
+    }
+   ],
+   "pregunta": "¿Cómo contrata la Alcaldía de Cúcuta y qué pasó con la Ley de Garantías?",
+   "hallazgo_preliminar": "2026: 7.610 procesos publicados, 93,9 % por contratación directa (89,4 % en 2025). En enero se publicaron 4.320 (57 % del año); de febrero a junio, unos 40 por mes, en el periodo de la Ley de Garantías.",
+   "estado_datos": "por verificar: confirmar fechas de la Ley de Garantías 2026 en fuente oficial y revisar el valor (precio base de la contratación directa pasa de 209.500 millones de pesos en 2025 a 1,49 billones en 2026: posible error de registro, no usar sin revisar)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "histograma3d",
+     "contenido": "Histograma 3D modalidad × mes de 2026 (valor de contratos)"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "Valor total contratado en 2026"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "Participación de la contratación directa (%)"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#ContrataciónPública",
+    "#Cúcuta"
+   ],
+   "riesgos": "Tema con lectura política: lenguaje descriptivo, sin juicios; la Ley de Garantías se cita desde fuente oficial (Función Pública / Senado).",
+   "alternativa": "Procesos por modalidad 2024–2026 sin el componente electoral.",
+   "pieza": "video",
+   "seccion": "por_dentro",
+   "apertura": "frase",
+   "sonido": "pad",
+   "duracion": "larga",
+   "fondo": "navy",
+   "transicion": "barrido",
+   "foto": {
+    "opcional": true,
+    "sugerencia": "Solo si estás en Cúcuta: fachada de la Alcaldía, una obra pública en curso o una valla de obra con su número de contrato. Si no, sin foto.",
+    "plazo": "2026-12-03 22:00"
+   },
+   "cambio": "Pasa del viernes 4 al sábado 5: desde el 3 dic. se publica una pieza al día (reel 3 y 5, carrusel 4 y 6)."
+  },
+  {
+   "fecha": "2026-12-06",
+   "dia": "domingo",
+   "hora": "11:40",
    "pieza": "carrusel",
    "formato": "carrusel",
    "seccion": "por_dentro",
@@ -974,9 +984,10 @@
    "foto": {
     "opcional": true,
     "sugerencia": "Portada: tráfico nocturno (ya recibida; fotos/entrantes/2026-12-03/vias_01.jpg).",
-    "plazo": "2026-12-04 22:00"
+    "plazo": "2026-12-05 22:00"
    },
-   "amplia": "reel del 3 dic."
+   "amplia": "reel del 3 dic.",
+   "cambio": "Pasa del sábado 5 (19:40) al domingo 6 (11:40): una pieza al día."
   },
   {
    "fecha": "2026-12-06",
@@ -1037,7 +1048,8 @@
     "opcional": true,
     "sugerencia": "Igual que el viernes: solo con fotos reales de Cúcuta.",
     "plazo": "2026-12-05 22:00"
-   }
+   },
+   "omitido": "Sale el carrusel de las vías (el sábado 5 va el reel de Cúcuta con el mismo conjunto)."
   }
  ],
  "fase": 1
