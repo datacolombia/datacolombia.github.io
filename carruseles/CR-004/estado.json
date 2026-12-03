@@ -1,14 +1,28 @@
 {
- "estado": "cancelado",
- "buffer": {},
+ "estado": "programado",
+ "buffer": {
+  "threads": {
+   "id": "6b11884b0e91d24230d97a8b",
+   "dueAt": "2026-12-03T15:40:00.000Z"
+  },
+  "tiktok": {
+   "id": "6b11884c0e91d24230d97ae5",
+   "dueAt": "2026-12-03T15:40:00.000Z"
+  },
+  "instagram": {
+   "id": "6b11884cb513ce20872d2eec",
+   "dueAt": "2026-12-03T15:40:00.000Z"
+  }
+ },
  "imagenes": [
-  "https://datacolombia.github.io/carruseles/CR-004/slide_01.jpg?v=07fa6891ed",
-  "https://datacolombia.github.io/carruseles/CR-004/slide_02.jpg?v=07fa6891ed",
-  "https://datacolombia.github.io/carruseles/CR-004/slide_03.jpg?v=07fa6891ed",
-  "https://datacolombia.github.io/carruseles/CR-004/slide_04.jpg?v=07fa6891ed",
-  "https://datacolombia.github.io/carruseles/CR-004/slide_05.jpg?v=07fa6891ed",
-  "https://datacolombia.github.io/carruseles/CR-004/slide_06.jpg?v=07fa6891ed",
-  "https://datacolombia.github.io/carruseles/CR-004/slide_07.jpg?v=07fa6891ed",
-  "https://datacolombia.github.io/carruseles/CR-004/slide_08.jpg?v=07fa6891ed"
+  "https://datacolombia.github.io/carruseles/CR-004/slide_01.jpg?v=ef97f90356",
+  "https://datacolombia.github.io/carruseles/CR-004/slide_02.jpg?v=ef97f90356",
+  "https://datacolombia.github.io/carruseles/CR-004/slide_03.jpg?v=ef97f90356",
+  "https://datacolombia.github.io/carruseles/CR-004/slide_04.jpg?v=ef97f90356",
+  "https://datacolombia.github.io/carruseles/CR-004/slide_05.jpg?v=ef97f90356",
+  "https://datacolombia.github.io/carruseles/CR-004/slide_06.jpg?v=ef97f90356",
+  "https://datacolombia.github.io/carruseles/CR-004/slide_07.jpg?v=ef97f90356",
+  "https://datacolombia.github.io/carruseles/CR-004/slide_08.jpg?v=ef97f90356",
+  "https://datacolombia.github.io/carruseles/CR-004/slide_09.jpg?v=ef97f90356"
  ]
 }
