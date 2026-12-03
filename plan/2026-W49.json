@@ -683,7 +683,8 @@
     ],
     "plazo": "2026-12-02 22:00"
    },
-   "cambio": "Carrusel del jueves (patrón semanal): tasas de interés, última semana; 3 fotos y 2 gráficas 3D."
+   "cambio": "Carrusel del jueves (patrón semanal): tasas de interés, última semana; 3 fotos y 2 gráficas 3D. Producido como CR-004: la base semanal llega hasta el corte del 20 nov. (última semana publicada); se agregó la comparación con la misma semana de 2025 (base histórica w9zh-vetq). Solo 2 fotos del tema: excepción anotada.",
+   "producido": "CR-004"
   },
   {
    "fecha": "2026-12-03",
