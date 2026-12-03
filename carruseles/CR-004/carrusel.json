@@ -1,0 +1,116 @@
+{
+ "codigo": "CR-004",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-03T07:40:00-05:00",
+ "seccion": "cifras",
+ "codigo_seccion": "ECO",
+ "tema": "Tasas de interés de los créditos de consumo: semana con corte al 20 de noviembre de 2026",
+ "enfoque": "ultima_semana",
+ "territorio": "Colombia",
+ "sensible": false,
+ "fuentes": [
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "qzsc-9esp",
+   "nombre": "Tasas de interés activas por tipo de crédito – Últimos dos meses",
+   "consulta": "datos/cr004_tasas_semana_producto.json"
+  },
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "qzsc-9esp",
+   "nombre": "Tasas de interés activas por tipo de crédito – Últimos dos meses, por tipo de crédito",
+   "consulta": "datos/cr004_tasas_semana_tipo.json"
+  },
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "w9zh-vetq",
+   "nombre": "Tasas de interés activas por tipo de crédito – Histórico, por tipo de crédito",
+   "consulta": "datos/cr004_tasas_hist_tipo.json"
+  },
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "w9zh-vetq",
+   "nombre": "Tasas de interés activas por tipo de crédito – Histórico, consumo por producto (oct.–nov. 2025)",
+   "consulta": "datos/cr004_tasas_hist_producto.json"
+  }
+ ],
+ "excepcion_fotos": "Solo hay 2 fotos que corresponden al tema (tarjetas y datáfono, entregadas el 2 dic.); la foto del 3 dic. es de tránsito y el banco no tiene otra de crédito.",
+ "texto_publicacion": "En la semana con corte al 20 de noviembre de 2026, los créditos de consumo se otorgaron en Colombia a una tasa efectiva anual promedio de 20,3 %, frente a 17,9 % en la misma semana de 2025. Con tarjeta de crédito, quien gana hasta dos salarios mínimos pagó 21,7 %, y quien gana más, 17,9 %: una diferencia de 3,8 puntos que hace un año era de 1,8. Son tasas pactadas en los créditos nuevos, promediadas según el monto desembolsado.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 3 dic. 2026.\n#DataColombia #Crédito #DatosAbiertos",
+ "expediente": {
+  "pregunta": "¿Cuánto cobran los bancos esta semana por cada tipo de crédito de consumo y cómo ha cambiado en un año?",
+  "metodo": "Cada fila de la base reporta, para una entidad, un producto y un segmento, el monto desembolsado en la semana y su tasa efectiva anual promedio. Calculamos la tasa de cada producto como el promedio ponderado por el monto: suma de (tasa × monto) dividida entre la suma del monto. La última semana publicada tiene corte al 20 de noviembre de 2026; la comparación es con la semana con corte al 21 de noviembre de 2025 (base histórica). La serie mensual suma las semanas de cada mes (noviembre de 2026 tiene tres semanas). Vivienda: solo créditos de adquisición en pesos no VIS (los créditos en UVR se pactan como tasa más la inflación y no son comparables).",
+  "hallazgos": [
+   "Consumo, semana al 20 nov. 2026: 20,26 % efectivo anual; semana al 21 nov. 2025: 17,86 % (+2,4 puntos).",
+   "Por producto (semana al 20 nov. 2026): bajo monto 47,38 %; crédito rotativo 27,01 %; libre inversión 22,31 %; vehículo 20,09 %; tarjeta de crédito de personas 18,77 %; libranza 18,63 %; vivienda no VIS en pesos 15,27 %.",
+   "Tarjeta de crédito para ingresos hasta 2 salarios mínimos: 21,68 %; para ingresos superiores: 17,90 % (3,8 puntos de diferencia). La diferencia fue de 3,6 a 3,9 puntos en las seis semanas desde el 16 de octubre.",
+   "Un año antes (semana al 21 nov. 2025): 17,77 % frente a 15,95 % (1,8 puntos).",
+   "Promedio mensual del consumo: 17,50 % en noviembre de 2025, 17,47 % en enero de 2026, 19,10 % en abril, 20,63 % en agosto y 20,46 % en noviembre de 2026 (tres semanas)."
+  ],
+  "limitaciones": [
+   "Son tasas pactadas en los créditos desembolsados esa semana, no el costo de las deudas que ya existían.",
+   "El promedio por tipo depende de la mezcla de productos y entidades de cada semana; una semana puede moverse por unos pocos desembolsos grandes.",
+   "La base de los últimos dos meses se actualiza cada semana y la semana más reciente puede corregirse.",
+   "Los datos no explican por qué subieron las tasas."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "¿Cuánto cuesta hoy un crédito de consumo?",
+   "subtitulo": "Tasa efectiva anual promedio, semana al 20 de noviembre; un año antes era 17,9 %",
+   "cifra": "20,3 %",
+   "foto": "fotos/entrantes/2026-12-02/tarjetas_01.jpg",
+   "lugar": "Colombia"
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Tasa por producto · semana al 20 nov.",
+   "big": 47.4,
+   "dec": 1,
+   "suf": " %",
+   "desc": "cobran los [créditos de bajo monto]; la vivienda en pesos, 15,3 %",
+   "barras": [["Bajo monto", 47.4], ["Rotativo", 27.0], ["Libre inv.", 22.3], ["Tarjeta", 18.8], ["Libranza", 18.6], ["Vivienda", 15.3]],
+   "dec_barras": 1,
+   "resaltar": 0
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Tarjeta de crédito · semana al 20 nov.",
+   "big": 3.8,
+   "dec": 1,
+   "suf": " puntos",
+   "desc": "más paga quien gana [hasta dos salarios mínimos]: 21,7 % frente a 17,9 %",
+   "barras": [["Hasta 2 salarios", 21.7], ["Más de 2", 17.9]],
+   "dec_barras": 1,
+   "resaltar": 0
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Consumo · tasa promedio por mes",
+   "texto": "En un año pasó de [17,5 %] a [20,5 %]",
+   "linea3d": [["Nov. 25", 17.5], ["Dic.", 17.13], ["Ene.", 17.47], ["Feb.", 17.92], ["Mar.", 18.05], ["Abr.", 19.1], ["May.", 19.45], ["Jun.", 19.71], ["Jul.", 20.05], ["Ago.", 20.63], ["Sep.", 20.29], ["Oct.", 20.23], ["Nov. 26", 20.46]],
+   "linea3d_marcas": [0, 9, 12],
+   "dec_linea": 1
+  },
+  {
+   "tipo": "foto",
+   "foto": "fotos/entrantes/2026-12-02/datafono_01.jpg",
+   "texto": "Hace un año, la brecha en la tarjeta era de [1,8 puntos]: 17,8 % frente a 15,9 %",
+   "lugar": "Colombia"
+  },
+  {
+   "tipo": "metodo",
+   "texto": "La [tasa efectiva anual] es el costo de un año de crédito con los intereses acumulados. Es la tasa pactada en los créditos nuevos de la semana, promediada según el monto desembolsado. No es lo que pagan las deudas antiguas."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Superintendencia Financiera de Colombia",
+   "conjunto": "Tasas de interés activas por tipo de crédito (últimos dos meses e histórico)",
+   "consulta": "3 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
