@@ -1,0 +1,486 @@
+{
+ "consulta": {
+  "nombre": "cr004_tasas_hist_producto",
+  "dataset": "w9zh-vetq",
+  "params": {
+   "$select": "fecha_corte, producto_de_cr_dito, sum(montos_desembolsados) as monto, sum(tasa_efectiva_promedio * montos_desembolsados) as tasa_x_monto",
+   "$where": "tipo_de_cr_dito = 'Consumo' AND fecha_corte >= '2025-10-15T00:00:00' AND fecha_corte <= '2025-11-30T00:00:00'",
+   "$group": "fecha_corte, producto_de_cr_dito",
+   "$order": "fecha_corte",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/w9zh-vetq.json?%24select=fecha_corte%2C+producto_de_cr_dito%2C+sum%28montos_desembolsados%29+as+monto%2C+sum%28tasa_efectiva_promedio+%2A+montos_desembolsados%29+as+tasa_x_monto&%24where=tipo_de_cr_dito+%3D+%27Consumo%27+AND+fecha_corte+%3E%3D+%272025-10-15T00%3A00%3A00%27+AND+fecha_corte+%3C%3D+%272025-11-30T00%3A00%3A00%27&%24group=fecha_corte%2C+producto_de_cr_dito&%24order=fecha_corte&%24limit=5000",
+ "extraido": "2026-12-03T07:59:34.229021+00:00",
+ "meta": {
+  "id": "w9zh-vetq",
+  "nombre": "Tasas de interés activas por tipo de crédito – Histórico",
+  "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
+  "actualizado": "2026-10-30T16:50:04+00:00",
+  "url": "https://www.datos.gov.co/d/w9zh-vetq"
+ },
+ "filas": [
+  {
+   "fecha_corte": "2025-10-17T00:00:00.000",
+   "producto_de_cr_dito": "Consumo empleados",
+   "monto": "8417188613.11",
+   "tasa_x_monto": "104768823870.2464009169723560"
+  },
+  {
+   "fecha_corte": "2025-10-17T00:00:00.000",
+   "producto_de_cr_dito": "Consumo otros",
+   "monto": "7233783685",
+   "tasa_x_monto": "100056239057.9100004453100000"
+  },
+  {
+   "fecha_corte": "2025-10-17T00:00:00.000",
+   "producto_de_cr_dito": "Crédito rotativo",
+   "monto": "136206134016.06",
+   "tasa_x_monto": "3186064793469.17574839159005622"
+  },
+  {
+   "fecha_corte": "2025-10-17T00:00:00.000",
+   "producto_de_cr_dito": "Créditos de consumo de bajo monto",
+   "monto": "82676813197",
+   "tasa_x_monto": "3724508850243.770071540265188"
+  },
+  {
+   "fecha_corte": "2025-10-17T00:00:00.000",
+   "producto_de_cr_dito": "Créditos educativos diferentes a libranza",
+   "monto": "2700000",
+   "tasa_x_monto": "62883000.00"
+  },
+  {
+   "fecha_corte": "2025-10-17T00:00:00.000",
+   "producto_de_cr_dito": "Libranza otros",
+   "monto": "600493102352.12",
+   "tasa_x_monto": "9866354225145.50461791272929161"
+  },
+  {
+   "fecha_corte": "2025-10-17T00:00:00.000",
+   "producto_de_cr_dito": "Libre inversión",
+   "monto": "890483109965.42",
+   "tasa_x_monto": "17904434651367.80728213380156545"
+  },
+  {
+   "fecha_corte": "2025-10-17T00:00:00.000",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona natural",
+   "monto": "60991498275.58",
+   "tasa_x_monto": "1482674092314.73882562426687903"
+  },
+  {
+   "fecha_corte": "2025-10-17T00:00:00.000",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos hasta 2 SMMLV",
+   "monto": "450490121407.00",
+   "tasa_x_monto": "7737778573425.178544082805150796"
+  },
+  {
+   "fecha_corte": "2025-10-17T00:00:00.000",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos superiores a 2 SMMLV",
+   "monto": "2150052319905.79",
+   "tasa_x_monto": "33292503981155.3823753279854830516"
+  },
+  {
+   "fecha_corte": "2025-10-17T00:00:00.000",
+   "producto_de_cr_dito": "Vehículo",
+   "monto": "147371768652.95",
+   "tasa_x_monto": "2671390236779.373631424318634"
+  },
+  {
+   "fecha_corte": "2025-10-24T00:00:00.000",
+   "producto_de_cr_dito": "Consumo empleados",
+   "monto": "10087298204.63",
+   "tasa_x_monto": "105888425410.8114"
+  },
+  {
+   "fecha_corte": "2025-10-24T00:00:00.000",
+   "producto_de_cr_dito": "Consumo otros",
+   "monto": "10048835929",
+   "tasa_x_monto": "113160784980.44"
+  },
+  {
+   "fecha_corte": "2025-10-24T00:00:00.000",
+   "producto_de_cr_dito": "Crédito rotativo",
+   "monto": "133057900274.44",
+   "tasa_x_monto": "3091284755224.0564"
+  },
+  {
+   "fecha_corte": "2025-10-24T00:00:00.000",
+   "producto_de_cr_dito": "Créditos de consumo de bajo monto",
+   "monto": "43908129393",
+   "tasa_x_monto": "1944144025218.32"
+  },
+  {
+   "fecha_corte": "2025-10-24T00:00:00.000",
+   "producto_de_cr_dito": "Créditos educativos diferentes a libranza",
+   "monto": "11082267",
+   "tasa_x_monto": "269409910.77"
+  },
+  {
+   "fecha_corte": "2025-10-24T00:00:00.000",
+   "producto_de_cr_dito": "Libranza otros",
+   "monto": "817657370774.26",
+   "tasa_x_monto": "13430764702066.8062"
+  },
+  {
+   "fecha_corte": "2025-10-24T00:00:00.000",
+   "producto_de_cr_dito": "Libre inversión",
+   "monto": "944866737679.57",
+   "tasa_x_monto": "18739531972649.0590"
+  },
+  {
+   "fecha_corte": "2025-10-24T00:00:00.000",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona natural",
+   "monto": "56645001551.21",
+   "tasa_x_monto": "1377061831218.6822"
+  },
+  {
+   "fecha_corte": "2025-10-24T00:00:00.000",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos hasta 2 SMMLV",
+   "monto": "442376814647.34",
+   "tasa_x_monto": "7645617021495.3527"
+  },
+  {
+   "fecha_corte": "2025-10-24T00:00:00.000",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos superiores a 2 SMMLV",
+   "monto": "2179169189613.24",
+   "tasa_x_monto": "33811956996268.9423"
+  },
+  {
+   "fecha_corte": "2025-10-24T00:00:00.000",
+   "producto_de_cr_dito": "Vehículo",
+   "monto": "212802615657.93",
+   "tasa_x_monto": "3847911475001.2567"
+  },
+  {
+   "fecha_corte": "2025-10-31T00:00:00.000",
+   "producto_de_cr_dito": "Consumo empleados",
+   "monto": "10993243323.32",
+   "tasa_x_monto": "119317916956.7443003362307999"
+  },
+  {
+   "fecha_corte": "2025-10-31T00:00:00.000",
+   "producto_de_cr_dito": "Consumo otros",
+   "monto": "8626729563",
+   "tasa_x_monto": "120605233504.1500013568613720"
+  },
+  {
+   "fecha_corte": "2025-10-31T00:00:00.000",
+   "producto_de_cr_dito": "Crédito rotativo",
+   "monto": "140662721891.09",
+   "tasa_x_monto": "3256738378563.16536016842779442"
+  },
+  {
+   "fecha_corte": "2025-10-31T00:00:00.000",
+   "producto_de_cr_dito": "Créditos de consumo de bajo monto",
+   "monto": "39293045861",
+   "tasa_x_monto": "1787940821909.540029756428237"
+  },
+  {
+   "fecha_corte": "2025-10-31T00:00:00.000",
+   "producto_de_cr_dito": "Créditos educativos diferentes a libranza",
+   "monto": "32378811",
+   "tasa_x_monto": "762298928.910000044757622"
+  },
+  {
+   "fecha_corte": "2025-10-31T00:00:00.000",
+   "producto_de_cr_dito": "Libranza otros",
+   "monto": "1304967138713.19",
+   "tasa_x_monto": "21426560590574.02277517457794681"
+  },
+  {
+   "fecha_corte": "2025-10-31T00:00:00.000",
+   "producto_de_cr_dito": "Libre inversión",
+   "monto": "1062970636240.97",
+   "tasa_x_monto": "20828495571206.75022179501563634"
+  },
+  {
+   "fecha_corte": "2025-10-31T00:00:00.000",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona natural",
+   "monto": "60805438629.22",
+   "tasa_x_monto": "1477522395672.99842411591660180"
+  },
+  {
+   "fecha_corte": "2025-10-31T00:00:00.000",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos hasta 2 SMMLV",
+   "monto": "423558593894.97",
+   "tasa_x_monto": "7252569553122.107021890388255559"
+  },
+  {
+   "fecha_corte": "2025-10-31T00:00:00.000",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos superiores a 2 SMMLV",
+   "monto": "2113643019668.02",
+   "tasa_x_monto": "32223170936985.1429816624870498547"
+  },
+  {
+   "fecha_corte": "2025-10-31T00:00:00.000",
+   "producto_de_cr_dito": "Vehículo",
+   "monto": "443998729239.62",
+   "tasa_x_monto": "8142242411729.98631188461323972"
+  },
+  {
+   "fecha_corte": "2025-11-07T00:00:00.000",
+   "producto_de_cr_dito": "Consumo empleados",
+   "monto": "6457978501.86",
+   "tasa_x_monto": "69879867492.827501287476234"
+  },
+  {
+   "fecha_corte": "2025-11-07T00:00:00.000",
+   "producto_de_cr_dito": "Consumo otros",
+   "monto": "9716570292",
+   "tasa_x_monto": "108706908577.7200004574765000"
+  },
+  {
+   "fecha_corte": "2025-11-07T00:00:00.000",
+   "producto_de_cr_dito": "Crédito rotativo",
+   "monto": "136231611925.61",
+   "tasa_x_monto": "3240985239054.25355860318297400"
+  },
+  {
+   "fecha_corte": "2025-11-07T00:00:00.000",
+   "producto_de_cr_dito": "Créditos de consumo de bajo monto",
+   "monto": "40366236489",
+   "tasa_x_monto": "1825010933640.580035445498213"
+  },
+  {
+   "fecha_corte": "2025-11-07T00:00:00.000",
+   "producto_de_cr_dito": "Créditos educativos diferentes a libranza",
+   "monto": "37799882",
+   "tasa_x_monto": "805164391.46"
+  },
+  {
+   "fecha_corte": "2025-11-07T00:00:00.000",
+   "producto_de_cr_dito": "Libranza otros",
+   "monto": "470298700673.43",
+   "tasa_x_monto": "7737027196702.54629582553685626"
+  },
+  {
+   "fecha_corte": "2025-11-07T00:00:00.000",
+   "producto_de_cr_dito": "Libre inversión",
+   "monto": "745945490742.88",
+   "tasa_x_monto": "15317670388935.42798324418313706"
+  },
+  {
+   "fecha_corte": "2025-11-07T00:00:00.000",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona natural",
+   "monto": "61185184590.20",
+   "tasa_x_monto": "1523720593248.05911924114926900"
+  },
+  {
+   "fecha_corte": "2025-11-07T00:00:00.000",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos hasta 2 SMMLV",
+   "monto": "471329484351.96",
+   "tasa_x_monto": "8191903463760.9814998097127452099"
+  },
+  {
+   "fecha_corte": "2025-11-07T00:00:00.000",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos superiores a 2 SMMLV",
+   "monto": "2186598108101.00",
+   "tasa_x_monto": "33621979745756.3457411568791439937"
+  },
+  {
+   "fecha_corte": "2025-11-07T00:00:00.000",
+   "producto_de_cr_dito": "Vehículo",
+   "monto": "130783647081.89",
+   "tasa_x_monto": "2380629999195.89383496371338172"
+  },
+  {
+   "fecha_corte": "2025-11-14T00:00:00.000",
+   "producto_de_cr_dito": "Consumo empleados",
+   "monto": "8398605656.49",
+   "tasa_x_monto": "89612074683.903700879475608"
+  },
+  {
+   "fecha_corte": "2025-11-14T00:00:00.000",
+   "producto_de_cr_dito": "Consumo otros",
+   "monto": "7558557734.37",
+   "tasa_x_monto": "109562516588.3765005868220000"
+  },
+  {
+   "fecha_corte": "2025-11-14T00:00:00.000",
+   "producto_de_cr_dito": "Crédito rotativo",
+   "monto": "149894022508.13",
+   "tasa_x_monto": "3543698698987.19935628215296370"
+  },
+  {
+   "fecha_corte": "2025-11-14T00:00:00.000",
+   "producto_de_cr_dito": "Créditos de consumo de bajo monto",
+   "monto": "48588245937",
+   "tasa_x_monto": "2213606161864.490039406503116"
+  },
+  {
+   "fecha_corte": "2025-11-14T00:00:00.000",
+   "producto_de_cr_dito": "Créditos educativos diferentes a libranza",
+   "monto": "111870408.33",
+   "tasa_x_monto": "2642917456.248600058526300"
+  },
+  {
+   "fecha_corte": "2025-11-14T00:00:00.000",
+   "producto_de_cr_dito": "Libranza otros",
+   "monto": "690080579695.57",
+   "tasa_x_monto": "11346533771532.97393657753013598"
+  },
+  {
+   "fecha_corte": "2025-11-14T00:00:00.000",
+   "producto_de_cr_dito": "Libre inversión",
+   "monto": "934755904288.26",
+   "tasa_x_monto": "18874220039671.83023273067375848"
+  },
+  {
+   "fecha_corte": "2025-11-14T00:00:00.000",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona natural",
+   "monto": "61168491845.64",
+   "tasa_x_monto": "1523641071692.448537623091587489"
+  },
+  {
+   "fecha_corte": "2025-11-14T00:00:00.000",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos hasta 2 SMMLV",
+   "monto": "459522510018.05",
+   "tasa_x_monto": "8140276580485.2718504160028981704"
+  },
+  {
+   "fecha_corte": "2025-11-14T00:00:00.000",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos superiores a 2 SMMLV",
+   "monto": "2269923422440.74",
+   "tasa_x_monto": "35721536926058.6807276897795161080"
+  },
+  {
+   "fecha_corte": "2025-11-14T00:00:00.000",
+   "producto_de_cr_dito": "Vehículo",
+   "monto": "189911896525.50",
+   "tasa_x_monto": "3443033955855.67214162796622926"
+  },
+  {
+   "fecha_corte": "2025-11-21T00:00:00.000",
+   "producto_de_cr_dito": "Consumo empleados",
+   "monto": "6494258880.63",
+   "tasa_x_monto": "73123442672.6917"
+  },
+  {
+   "fecha_corte": "2025-11-21T00:00:00.000",
+   "producto_de_cr_dito": "Consumo otros",
+   "monto": "5878378407.62",
+   "tasa_x_monto": "90135788001.2523"
+  },
+  {
+   "fecha_corte": "2025-11-21T00:00:00.000",
+   "producto_de_cr_dito": "Crédito rotativo",
+   "monto": "145279665861.42",
+   "tasa_x_monto": "3424018698523.1555"
+  },
+  {
+   "fecha_corte": "2025-11-21T00:00:00.000",
+   "producto_de_cr_dito": "Créditos de consumo de bajo monto",
+   "monto": "47995976232.29",
+   "tasa_x_monto": "2131887416088.6048"
+  },
+  {
+   "fecha_corte": "2025-11-21T00:00:00.000",
+   "producto_de_cr_dito": "Créditos educativos diferentes a libranza",
+   "monto": "39593268",
+   "tasa_x_monto": "881345957.20"
+  },
+  {
+   "fecha_corte": "2025-11-21T00:00:00.000",
+   "producto_de_cr_dito": "Libranza otros",
+   "monto": "625931040979.36",
+   "tasa_x_monto": "10616140410804.2832"
+  },
+  {
+   "fecha_corte": "2025-11-21T00:00:00.000",
+   "producto_de_cr_dito": "Libre inversión",
+   "monto": "888646569763.07",
+   "tasa_x_monto": "18098112003845.7863"
+  },
+  {
+   "fecha_corte": "2025-11-21T00:00:00.000",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona natural",
+   "monto": "60721226000.06",
+   "tasa_x_monto": "1512508961391.9235"
+  },
+  {
+   "fecha_corte": "2025-11-21T00:00:00.000",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos hasta 2 SMMLV",
+   "monto": "478208416854.54",
+   "tasa_x_monto": "8499559100959.5007"
+  },
+  {
+   "fecha_corte": "2025-11-21T00:00:00.000",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos superiores a 2 SMMLV",
+   "monto": "2200203778724.34",
+   "tasa_x_monto": "35095406230308.6784"
+  },
+  {
+   "fecha_corte": "2025-11-21T00:00:00.000",
+   "producto_de_cr_dito": "Vehículo",
+   "monto": "165663746391.25",
+   "tasa_x_monto": "3057658110893.7802"
+  },
+  {
+   "fecha_corte": "2025-11-28T00:00:00.000",
+   "producto_de_cr_dito": "Consumo empleados",
+   "monto": "10777464562.42",
+   "tasa_x_monto": "118136932152.1793002239658140"
+  },
+  {
+   "fecha_corte": "2025-11-28T00:00:00.000",
+   "producto_de_cr_dito": "Consumo otros",
+   "monto": "8358707572.26",
+   "tasa_x_monto": "110068648140.68210074362047996"
+  },
+  {
+   "fecha_corte": "2025-11-28T00:00:00.000",
+   "producto_de_cr_dito": "Crédito rotativo",
+   "monto": "148613010060.22",
+   "tasa_x_monto": "3481300643877.68105460050731740"
+  },
+  {
+   "fecha_corte": "2025-11-28T00:00:00.000",
+   "producto_de_cr_dito": "Créditos de consumo de bajo monto",
+   "monto": "38688981243.04",
+   "tasa_x_monto": "1730902280887.254033165660301"
+  },
+  {
+   "fecha_corte": "2025-11-28T00:00:00.000",
+   "producto_de_cr_dito": "Créditos educativos diferentes a libranza",
+   "monto": "90542430.92",
+   "tasa_x_monto": "1740622032.8764"
+  },
+  {
+   "fecha_corte": "2025-11-28T00:00:00.000",
+   "producto_de_cr_dito": "Libranza otros",
+   "monto": "1205832313503.51",
+   "tasa_x_monto": "19889816716285.48023491970128867"
+  },
+  {
+   "fecha_corte": "2025-11-28T00:00:00.000",
+   "producto_de_cr_dito": "Libre inversión",
+   "monto": "1140506814163.48",
+   "tasa_x_monto": "22626973626877.53449106673513986"
+  },
+  {
+   "fecha_corte": "2025-11-28T00:00:00.000",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona natural",
+   "monto": "62350336504.26",
+   "tasa_x_monto": "1553442903728.36153662937103495"
+  },
+  {
+   "fecha_corte": "2025-11-28T00:00:00.000",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos hasta 2 SMMLV",
+   "monto": "547465414938.38",
+   "tasa_x_monto": "9485500331861.0473693879307247264"
+  },
+  {
+   "fecha_corte": "2025-11-28T00:00:00.000",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos superiores a 2 SMMLV",
+   "monto": "2656518041743.16",
+   "tasa_x_monto": "40744301870161.9621341910870423565"
+  },
+  {
+   "fecha_corte": "2025-11-28T00:00:00.000",
+   "producto_de_cr_dito": "Vehículo",
+   "monto": "505032987280.28",
+   "tasa_x_monto": "9141410819251.34768394861610602"
+  }
+ ]
+}
