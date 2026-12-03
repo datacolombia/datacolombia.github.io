@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/esjx-krut.json?%24select=modalidad_de_contratacion%2C+date_extract_y%28fecha_de_publicacion_del%29+as+anio%2C+count%28%2A%29+as+procesos%2C+sum%28precio_base%29+as+valor&%24where=fecha_de_publicacion_del+%3E%3D+%272024-01-01T00%3A00%3A00%27&%24group=modalidad_de_contratacion%2C+anio&%24order=anio%2C+procesos+desc&%24limit=200",
- "extraido": "2026-12-02T02:37:45.314236+00:00",
+ "extraido": "2026-12-03T07:27:37.872367+00:00",
  "meta": {
   "id": "esjx-krut",
   "nombre": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-11-30T06:57:03+00:00",
+  "actualizado": "2026-12-03T01:42:22+00:00",
   "url": "https://www.datos.gov.co/d/esjx-krut"
  },
  "filas": [
@@ -155,8 +155,8 @@
   {
    "modalidad_de_contratacion": "Contratación directa",
    "anio": "2026",
-   "procesos": "7206",
-   "valor": "1495421911652"
+   "procesos": "7215",
+   "valor": "1495450411652"
   },
   {
    "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
@@ -165,16 +165,16 @@
    "valor": "0"
   },
   {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "anio": "2026",
+   "procesos": "99",
+   "valor": "12143641362"
+  },
+  {
    "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
    "anio": "2026",
    "procesos": "98",
    "valor": "76566076755"
-  },
-  {
-   "modalidad_de_contratacion": "Mínima cuantía",
-   "anio": "2026",
-   "procesos": "97",
-   "valor": "11883641362"
   },
   {
    "modalidad_de_contratacion": "Contratación régimen especial",
