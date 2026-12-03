@@ -1,0 +1,1199 @@
+{
+ "consulta": {
+  "nombre": "cr004_tasas_semana_tipo",
+  "dataset": "qzsc-9esp",
+  "params": {
+   "$select": "fecha_corte, tipo_de_cr_dito, sum(montos_desembolsados) as monto, sum(numero_de_creditos) as creditos, sum(tasa_efectiva_promedio * montos_desembolsados) as tasa_x_monto, count(*) as filas",
+   "$group": "fecha_corte, tipo_de_cr_dito",
+   "$order": "fecha_corte, tipo_de_cr_dito",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/qzsc-9esp.json?%24select=fecha_corte%2C+tipo_de_cr_dito%2C+sum%28montos_desembolsados%29+as+monto%2C+sum%28numero_de_creditos%29+as+creditos%2C+sum%28tasa_efectiva_promedio+%2A+montos_desembolsados%29+as+tasa_x_monto%2C+count%28%2A%29+as+filas&%24group=fecha_corte%2C+tipo_de_cr_dito&%24order=fecha_corte%2C+tipo_de_cr_dito&%24limit=5000",
+ "extraido": "2026-12-03T07:55:17.875476+00:00",
+ "meta": {
+  "id": "qzsc-9esp",
+  "nombre": "Tasas de interés activas por tipo de crédito – Últimos dos meses",
+  "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
+  "actualizado": "2026-11-27T16:28:19+00:00",
+  "url": "https://www.datos.gov.co/d/qzsc-9esp"
+ },
+ "filas": [
+  {
+   "fecha_corte": "2026-07-03T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "60297096705",
+   "creditos": "253",
+   "tasa_x_monto": "860818953196.16",
+   "filas": "85"
+  },
+  {
+   "fecha_corte": "2026-07-03T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "6666935466298.01",
+   "creditos": "473611",
+   "tasa_x_monto": "125989925013539.3443",
+   "filas": "81811"
+  },
+  {
+   "fecha_corte": "2026-07-03T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "1385897655140.16",
+   "creditos": "3185",
+   "tasa_x_monto": "19536308337356.8625",
+   "filas": "890"
+  },
+  {
+   "fecha_corte": "2026-07-03T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "236295628288.55",
+   "creditos": "1504",
+   "tasa_x_monto": "3101275863519.1520",
+   "filas": "95"
+  },
+  {
+   "fecha_corte": "2026-07-03T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "4855224065338.19",
+   "creditos": "15060812",
+   "tasa_x_monto": "95426686860610.9005",
+   "filas": "749952"
+  },
+  {
+   "fecha_corte": "2026-07-03T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "335583391829.01",
+   "creditos": "29815",
+   "tasa_x_monto": "12088934167104.3966",
+   "filas": "28012"
+  },
+  {
+   "fecha_corte": "2026-07-03T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "477678432804.94",
+   "creditos": "2905",
+   "tasa_x_monto": "6367041644638.5481",
+   "filas": "2238"
+  },
+  {
+   "fecha_corte": "2026-07-10T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "17272763665",
+   "creditos": "568",
+   "tasa_x_monto": "245579501890.52",
+   "filas": "89"
+  },
+  {
+   "fecha_corte": "2026-07-10T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "6267962896031.53",
+   "creditos": "504739",
+   "tasa_x_monto": "105989381676384.2382",
+   "filas": "80761"
+  },
+  {
+   "fecha_corte": "2026-07-10T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "1506773718492.05",
+   "creditos": "3770",
+   "tasa_x_monto": "21300864706802.4186",
+   "filas": "811"
+  },
+  {
+   "fecha_corte": "2026-07-10T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "83183611004",
+   "creditos": "1214",
+   "tasa_x_monto": "980529635931.62",
+   "filas": "81"
+  },
+  {
+   "fecha_corte": "2026-07-10T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "4672344570815.00",
+   "creditos": "14599072",
+   "tasa_x_monto": "92878748693263.1502",
+   "filas": "734745"
+  },
+  {
+   "fecha_corte": "2026-07-10T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "379835629118.80",
+   "creditos": "34528",
+   "tasa_x_monto": "14206129308203.5011",
+   "filas": "32449"
+  },
+  {
+   "fecha_corte": "2026-07-10T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "456113670300.44",
+   "creditos": "2737",
+   "tasa_x_monto": "6098320768326.6991",
+   "filas": "2006"
+  },
+  {
+   "fecha_corte": "2026-07-17T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "5028413226",
+   "creditos": "350",
+   "tasa_x_monto": "73180097741.11",
+   "filas": "77"
+  },
+  {
+   "fecha_corte": "2026-07-17T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "6823283694094.24",
+   "creditos": "481151",
+   "tasa_x_monto": "115144087315802.2562",
+   "filas": "80169"
+  },
+  {
+   "fecha_corte": "2026-07-17T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "1886134415960.20",
+   "creditos": "4456",
+   "tasa_x_monto": "27176986742640.8103",
+   "filas": "897"
+  },
+  {
+   "fecha_corte": "2026-07-17T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "266997942846.01",
+   "creditos": "2515",
+   "tasa_x_monto": "3524955949646.8883",
+   "filas": "96"
+  },
+  {
+   "fecha_corte": "2026-07-17T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "4612203564143.00",
+   "creditos": "15108917",
+   "tasa_x_monto": "93255145709339.0855",
+   "filas": "750745"
+  },
+  {
+   "fecha_corte": "2026-07-17T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "330619831091.78",
+   "creditos": "30649",
+   "tasa_x_monto": "13054607805618.4148",
+   "filas": "28784"
+  },
+  {
+   "fecha_corte": "2026-07-17T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "447210152655.04",
+   "creditos": "2677",
+   "tasa_x_monto": "5953322215710.9483",
+   "filas": "2022"
+  },
+  {
+   "fecha_corte": "2026-07-24T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "8849906461",
+   "creditos": "289",
+   "tasa_x_monto": "116222499139.53",
+   "filas": "85"
+  },
+  {
+   "fecha_corte": "2026-07-24T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "6493015009734.85",
+   "creditos": "486819",
+   "tasa_x_monto": "112120249161052.4242",
+   "filas": "79236"
+  },
+  {
+   "fecha_corte": "2026-07-24T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "2325830674928.87",
+   "creditos": "3842",
+   "tasa_x_monto": "33908392107001.9175",
+   "filas": "838"
+  },
+  {
+   "fecha_corte": "2026-07-24T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "117801742692.99",
+   "creditos": "1209",
+   "tasa_x_monto": "1620424085157.8586",
+   "filas": "79"
+  },
+  {
+   "fecha_corte": "2026-07-24T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "4691924178941.48",
+   "creditos": "15181562",
+   "tasa_x_monto": "95074664334692.7719",
+   "filas": "759167"
+  },
+  {
+   "fecha_corte": "2026-07-24T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "359320102709.40",
+   "creditos": "31533",
+   "tasa_x_monto": "13116312510312.6399",
+   "filas": "29605"
+  },
+  {
+   "fecha_corte": "2026-07-24T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "512911499640.59",
+   "creditos": "3029",
+   "tasa_x_monto": "6811226449328.5254",
+   "filas": "2185"
+  },
+  {
+   "fecha_corte": "2026-07-31T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "48479137961",
+   "creditos": "349",
+   "tasa_x_monto": "638859411681.51",
+   "filas": "110"
+  },
+  {
+   "fecha_corte": "2026-07-31T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "8729806477299.43",
+   "creditos": "547471",
+   "tasa_x_monto": "148808008577360.4894",
+   "filas": "84161"
+  },
+  {
+   "fecha_corte": "2026-07-31T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "3379254893247.47",
+   "creditos": "4799",
+   "tasa_x_monto": "48393424985774.7206",
+   "filas": "1118"
+  },
+  {
+   "fecha_corte": "2026-07-31T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "322242840648.91",
+   "creditos": "2136",
+   "tasa_x_monto": "4395420336297.7787",
+   "filas": "127"
+  },
+  {
+   "fecha_corte": "2026-07-31T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "5906683661504.80",
+   "creditos": "15235488",
+   "tasa_x_monto": "119280541533354.6563",
+   "filas": "777045"
+  },
+  {
+   "fecha_corte": "2026-07-31T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "548153293658.73",
+   "creditos": "47115",
+   "tasa_x_monto": "19811585437537.0435",
+   "filas": "44114"
+  },
+  {
+   "fecha_corte": "2026-07-31T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "929318451903.32",
+   "creditos": "5415",
+   "tasa_x_monto": "12357111161093.9949",
+   "filas": "3512"
+  },
+  {
+   "fecha_corte": "2026-08-07T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "10553540696",
+   "creditos": "285",
+   "tasa_x_monto": "150196114806.45",
+   "filas": "69"
+  },
+  {
+   "fecha_corte": "2026-08-07T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "5662562008611.93",
+   "creditos": "478166",
+   "tasa_x_monto": "107400117160035.8560",
+   "filas": "79010"
+  },
+  {
+   "fecha_corte": "2026-08-07T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "1353875027434.51",
+   "creditos": "2275",
+   "tasa_x_monto": "18778278507548.4136",
+   "filas": "659"
+  },
+  {
+   "fecha_corte": "2026-08-07T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "92980383633.25",
+   "creditos": "666",
+   "tasa_x_monto": "1346478162970.5172",
+   "filas": "85"
+  },
+  {
+   "fecha_corte": "2026-08-07T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "4769464177760.64",
+   "creditos": "15008649",
+   "tasa_x_monto": "100935391374744.8139",
+   "filas": "749469"
+  },
+  {
+   "fecha_corte": "2026-08-07T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "275253619169.97",
+   "creditos": "25965",
+   "tasa_x_monto": "9848966643363.6951",
+   "filas": "24336"
+  },
+  {
+   "fecha_corte": "2026-08-07T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "302219259666.97",
+   "creditos": "1886",
+   "tasa_x_monto": "4056994986708.3445",
+   "filas": "1436"
+  },
+  {
+   "fecha_corte": "2026-08-14T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "46429638958",
+   "creditos": "451",
+   "tasa_x_monto": "612237805246.66",
+   "filas": "96"
+  },
+  {
+   "fecha_corte": "2026-08-14T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "6627078542732.60",
+   "creditos": "555121",
+   "tasa_x_monto": "113486480853579.1260",
+   "filas": "83580"
+  },
+  {
+   "fecha_corte": "2026-08-14T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "1782906420024.56",
+   "creditos": "3859",
+   "tasa_x_monto": "24911127078020.3379",
+   "filas": "862"
+  },
+  {
+   "fecha_corte": "2026-08-14T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "219676185962.50",
+   "creditos": "2563",
+   "tasa_x_monto": "2918089672664.4293",
+   "filas": "112"
+  },
+  {
+   "fecha_corte": "2026-08-14T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "5008036664243.45",
+   "creditos": "16331235",
+   "tasa_x_monto": "103065998141906.8523",
+   "filas": "754892"
+  },
+  {
+   "fecha_corte": "2026-08-14T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "384633210548.95",
+   "creditos": "34784",
+   "tasa_x_monto": "14174383969510.5651",
+   "filas": "32592"
+  },
+  {
+   "fecha_corte": "2026-08-14T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "380153761802.77",
+   "creditos": "2349",
+   "tasa_x_monto": "5100439197590.9567",
+   "filas": "1688"
+  },
+  {
+   "fecha_corte": "2026-08-21T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "12037260463",
+   "creditos": "386",
+   "tasa_x_monto": "183226912715.12",
+   "filas": "71"
+  },
+  {
+   "fecha_corte": "2026-08-21T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "6908708052783.41",
+   "creditos": "486357",
+   "tasa_x_monto": "117158203110508.3238",
+   "filas": "78892"
+  },
+  {
+   "fecha_corte": "2026-08-21T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "1418582611853.24",
+   "creditos": "3389",
+   "tasa_x_monto": "19563755858666.5306",
+   "filas": "789"
+  },
+  {
+   "fecha_corte": "2026-08-21T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "141119298692.05",
+   "creditos": "1365",
+   "tasa_x_monto": "1866651563721.4567",
+   "filas": "94"
+  },
+  {
+   "fecha_corte": "2026-08-21T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "4681867288381.64",
+   "creditos": "15344726",
+   "tasa_x_monto": "96682971530677.4429",
+   "filas": "751832"
+  },
+  {
+   "fecha_corte": "2026-08-21T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "341153471137.96",
+   "creditos": "30848",
+   "tasa_x_monto": "12845284380471.1083",
+   "filas": "28865"
+  },
+  {
+   "fecha_corte": "2026-08-21T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "378209553407.55",
+   "creditos": "2311",
+   "tasa_x_monto": "5088688100208.6682",
+   "filas": "1600"
+  },
+  {
+   "fecha_corte": "2026-08-28T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "47929665055",
+   "creditos": "346",
+   "tasa_x_monto": "660962446131.74",
+   "filas": "96"
+  },
+  {
+   "fecha_corte": "2026-08-28T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "8663900432528.33",
+   "creditos": "562593",
+   "tasa_x_monto": "153174975304082.8925",
+   "filas": "83054"
+  },
+  {
+   "fecha_corte": "2026-08-28T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "2703807021251.14",
+   "creditos": "3898",
+   "tasa_x_monto": "38368999910593.5627",
+   "filas": "1043"
+  },
+  {
+   "fecha_corte": "2026-08-28T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "262099184063.19",
+   "creditos": "2258",
+   "tasa_x_monto": "3480022072510.7369",
+   "filas": "112"
+  },
+  {
+   "fecha_corte": "2026-08-28T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "5472610746350.15",
+   "creditos": "15723619",
+   "tasa_x_monto": "110610434700478.9457",
+   "filas": "773567"
+  },
+  {
+   "fecha_corte": "2026-08-28T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "466746280238.07",
+   "creditos": "40422",
+   "tasa_x_monto": "17069806140464.1098",
+   "filas": "37947"
+  },
+  {
+   "fecha_corte": "2026-08-28T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "722282324940.66",
+   "creditos": "4258",
+   "tasa_x_monto": "9660535327093.0130",
+   "filas": "2739"
+  },
+  {
+   "fecha_corte": "2026-09-04T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "13207030948",
+   "creditos": "297",
+   "tasa_x_monto": "190505626974.30",
+   "filas": "68"
+  },
+  {
+   "fecha_corte": "2026-09-04T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "7864337001660.87",
+   "creditos": "563118",
+   "tasa_x_monto": "145289682676319.3979",
+   "filas": "86945"
+  },
+  {
+   "fecha_corte": "2026-09-04T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "2339986271779.22",
+   "creditos": "3775",
+   "tasa_x_monto": "31709242738406.5964",
+   "filas": "838"
+  },
+  {
+   "fecha_corte": "2026-09-04T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "158562092865.43",
+   "creditos": "1592",
+   "tasa_x_monto": "2141443935784.1545",
+   "filas": "102"
+  },
+  {
+   "fecha_corte": "2026-09-04T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "5629232269706.52",
+   "creditos": "15824287",
+   "tasa_x_monto": "114263910841969.2919",
+   "filas": "789784"
+  },
+  {
+   "fecha_corte": "2026-09-04T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "429882932526.10",
+   "creditos": "38471",
+   "tasa_x_monto": "14875220881920.9598",
+   "filas": "35923"
+  },
+  {
+   "fecha_corte": "2026-09-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "566763268484.57",
+   "creditos": "3313",
+   "tasa_x_monto": "7601810880730.8452",
+   "filas": "2431"
+  },
+  {
+   "fecha_corte": "2026-09-11T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "18203314121",
+   "creditos": "468",
+   "tasa_x_monto": "265492038817.50",
+   "filas": "100"
+  },
+  {
+   "fecha_corte": "2026-09-11T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "8132420783140.46",
+   "creditos": "566370",
+   "tasa_x_monto": "130627070345751.0368",
+   "filas": "84396"
+  },
+  {
+   "fecha_corte": "2026-09-11T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "1759975965868.11",
+   "creditos": "3412",
+   "tasa_x_monto": "24071801580112.4624",
+   "filas": "822"
+  },
+  {
+   "fecha_corte": "2026-09-11T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "183227318300.76",
+   "creditos": "1506",
+   "tasa_x_monto": "2477356394196.7794",
+   "filas": "85"
+  },
+  {
+   "fecha_corte": "2026-09-11T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "5281519432227.70",
+   "creditos": "16107640",
+   "tasa_x_monto": "107394393782495.3937",
+   "filas": "783482"
+  },
+  {
+   "fecha_corte": "2026-09-11T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "418732161298.15",
+   "creditos": "37766",
+   "tasa_x_monto": "14920839888156.3570",
+   "filas": "35169"
+  },
+  {
+   "fecha_corte": "2026-09-11T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "456035460791.76",
+   "creditos": "2710",
+   "tasa_x_monto": "6134010654656.2331",
+   "filas": "1931"
+  },
+  {
+   "fecha_corte": "2026-09-18T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "17198361134",
+   "creditos": "353",
+   "tasa_x_monto": "252111284717.91",
+   "filas": "88"
+  },
+  {
+   "fecha_corte": "2026-09-18T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "8821452486676.16",
+   "creditos": "571545",
+   "tasa_x_monto": "149834573454296.8127",
+   "filas": "86207"
+  },
+  {
+   "fecha_corte": "2026-09-18T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "1994738667107.52",
+   "creditos": "3945",
+   "tasa_x_monto": "28751809296224.0935",
+   "filas": "868"
+  },
+  {
+   "fecha_corte": "2026-09-18T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "189206755265.02",
+   "creditos": "2267",
+   "tasa_x_monto": "2488126629596.7244",
+   "filas": "115"
+  },
+  {
+   "fecha_corte": "2026-09-18T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "5624738688762.48",
+   "creditos": "16684746",
+   "tasa_x_monto": "114788508933363.0703",
+   "filas": "811231"
+  },
+  {
+   "fecha_corte": "2026-09-18T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "408178010466.97",
+   "creditos": "38208",
+   "tasa_x_monto": "15275035850515.7932",
+   "filas": "35471"
+  },
+  {
+   "fecha_corte": "2026-09-18T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "542463659359.31",
+   "creditos": "3272",
+   "tasa_x_monto": "7232731482633.0922",
+   "filas": "2263"
+  },
+  {
+   "fecha_corte": "2026-09-25T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "22286494417",
+   "creditos": "299",
+   "tasa_x_monto": "326165852653.54",
+   "filas": "81"
+  },
+  {
+   "fecha_corte": "2026-09-25T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "8945789291865.73",
+   "creditos": "589899",
+   "tasa_x_monto": "156056575148113.8950",
+   "filas": "84216"
+  },
+  {
+   "fecha_corte": "2026-09-25T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "2367014457552.02",
+   "creditos": "3534",
+   "tasa_x_monto": "34077227454508.0326",
+   "filas": "873"
+  },
+  {
+   "fecha_corte": "2026-09-25T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "223430759680.07",
+   "creditos": "2138",
+   "tasa_x_monto": "2919431137299.3463",
+   "filas": "106"
+  },
+  {
+   "fecha_corte": "2026-09-25T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "5664507253937.79",
+   "creditos": "16908619",
+   "tasa_x_monto": "113897107258294.6131",
+   "filas": "814877"
+  },
+  {
+   "fecha_corte": "2026-09-25T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "438738947560.37",
+   "creditos": "39015",
+   "tasa_x_monto": "15936342485638.8883",
+   "filas": "36252"
+  },
+  {
+   "fecha_corte": "2026-09-25T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "576338382090.75",
+   "creditos": "3472",
+   "tasa_x_monto": "7813153680444.8628",
+   "filas": "2453"
+  },
+  {
+   "fecha_corte": "2026-10-02T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "32031733458",
+   "creditos": "276",
+   "tasa_x_monto": "470252262121.48",
+   "filas": "101"
+  },
+  {
+   "fecha_corte": "2026-10-02T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "9246170276984.94",
+   "creditos": "577564",
+   "tasa_x_monto": "149923108281820.0993",
+   "filas": "87844"
+  },
+  {
+   "fecha_corte": "2026-10-02T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "2604103294308.51",
+   "creditos": "4020",
+   "tasa_x_monto": "34927451090810.0189",
+   "filas": "1027"
+  },
+  {
+   "fecha_corte": "2026-10-02T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "408783335082",
+   "creditos": "3196",
+   "tasa_x_monto": "5212903293042.11",
+   "filas": "123"
+  },
+  {
+   "fecha_corte": "2026-10-02T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "6112117530395.75",
+   "creditos": "16582647",
+   "tasa_x_monto": "123123291193240.9868",
+   "filas": "818457"
+  },
+  {
+   "fecha_corte": "2026-10-02T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "475035999328.17",
+   "creditos": "41507",
+   "tasa_x_monto": "16945600552774.0399",
+   "filas": "38470"
+  },
+  {
+   "fecha_corte": "2026-10-02T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "822056018391.60",
+   "creditos": "4902",
+   "tasa_x_monto": "10910199951265.4213",
+   "filas": "3309"
+  },
+  {
+   "fecha_corte": "2026-10-09T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "17342886280",
+   "creditos": "278",
+   "tasa_x_monto": "243210364326.65",
+   "filas": "57"
+  },
+  {
+   "fecha_corte": "2026-10-09T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "6660391055683.15",
+   "creditos": "558877",
+   "tasa_x_monto": "114462709024469.9012",
+   "filas": "84048"
+  },
+  {
+   "fecha_corte": "2026-10-09T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "1871984197016.11",
+   "creditos": "3535",
+   "tasa_x_monto": "27444078641133.1568",
+   "filas": "786"
+  },
+  {
+   "fecha_corte": "2026-10-09T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "147685841959.04",
+   "creditos": "1425",
+   "tasa_x_monto": "2059330323873.2276",
+   "filas": "103"
+  },
+  {
+   "fecha_corte": "2026-10-09T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "5426487102589.36",
+   "creditos": "16698141",
+   "tasa_x_monto": "109866444033076.4740",
+   "filas": "813100"
+  },
+  {
+   "fecha_corte": "2026-10-09T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "397680653210.15",
+   "creditos": "37548",
+   "tasa_x_monto": "15134402418350.5737",
+   "filas": "35130"
+  },
+  {
+   "fecha_corte": "2026-10-09T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "420757556236.00",
+   "creditos": "2610",
+   "tasa_x_monto": "5574093655068.1751",
+   "filas": "1936"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "26445699490",
+   "creditos": "604",
+   "tasa_x_monto": "380095419302.69",
+   "filas": "78"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "6319637713708.63",
+   "creditos": "523263",
+   "tasa_x_monto": "107208481573372.1430",
+   "filas": "81171"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "1427877284763.33",
+   "creditos": "3964",
+   "tasa_x_monto": "20911998760884.0817",
+   "filas": "728"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "224296692311.00",
+   "creditos": "2920",
+   "tasa_x_monto": "3025400670851.9399",
+   "filas": "99"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "5032510693372.31",
+   "creditos": "16676641",
+   "tasa_x_monto": "102636524481367.3576",
+   "filas": "817336"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "366943128692.14",
+   "creditos": "34303",
+   "tasa_x_monto": "14004138645634.9309",
+   "filas": "31975"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "424654434203.94",
+   "creditos": "2555",
+   "tasa_x_monto": "5688206084737.6368",
+   "filas": "1735"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "73570188447",
+   "creditos": "209",
+   "tasa_x_monto": "1023542096067.47",
+   "filas": "65"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "8819761171664.43",
+   "creditos": "580213",
+   "tasa_x_monto": "144021654141233.8016",
+   "filas": "85265"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "1692509528946.01",
+   "creditos": "3675",
+   "tasa_x_monto": "24324969869529.5420",
+   "filas": "791"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "290506271156.04",
+   "creditos": "2282",
+   "tasa_x_monto": "4016731830429.3413",
+   "filas": "124"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "5784863993002.26",
+   "creditos": "16901200",
+   "tasa_x_monto": "117839705751290.7340",
+   "filas": "853263"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "446947840120.35",
+   "creditos": "41580",
+   "tasa_x_monto": "17199146346929.2596",
+   "filas": "38615"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "565460369327.73",
+   "creditos": "3470",
+   "tasa_x_monto": "7554473190009.0971",
+   "filas": "2311"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "29700234425",
+   "creditos": "233",
+   "tasa_x_monto": "434023143089.70",
+   "filas": "86"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "8624140841263.10",
+   "creditos": "600971",
+   "tasa_x_monto": "145462644262383.3587",
+   "filas": "85623"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "2938367462337.89",
+   "creditos": "4533",
+   "tasa_x_monto": "42679138493522.4550",
+   "filas": "979"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "420609462869.76",
+   "creditos": "3563",
+   "tasa_x_monto": "5671210925252.7019",
+   "filas": "122"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "6212327466992.17",
+   "creditos": "16969469",
+   "tasa_x_monto": "124424108890979.7900",
+   "filas": "810770"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "546653104697.23",
+   "creditos": "47018",
+   "tasa_x_monto": "19833304283960.4316",
+   "filas": "43826"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "974611110550.63",
+   "creditos": "5626",
+   "tasa_x_monto": "13041686289748.5938",
+   "filas": "3453"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "12979538435",
+   "creditos": "282",
+   "tasa_x_monto": "184788652039.68",
+   "filas": "57"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "5011122946590.12",
+   "creditos": "529045",
+   "tasa_x_monto": "90991424094233.6601",
+   "filas": "81913"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "1025597823313.40",
+   "creditos": "3580",
+   "tasa_x_monto": "14742568479584.1337",
+   "filas": "680"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "100335311679.85",
+   "creditos": "864",
+   "tasa_x_monto": "1412270661733.7365",
+   "filas": "84"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "5028369443244.52",
+   "creditos": "16913363",
+   "tasa_x_monto": "101575242750376.8429",
+   "filas": "803917"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "336390771876.98",
+   "creditos": "31250",
+   "tasa_x_monto": "12616720579346.0854",
+   "filas": "28946"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "329196787720.86",
+   "creditos": "1997",
+   "tasa_x_monto": "4334539383436.4304",
+   "filas": "1528"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "15495697527",
+   "creditos": "649",
+   "tasa_x_monto": "232285943352.80",
+   "filas": "88"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "7564676130858.13",
+   "creditos": "591215",
+   "tasa_x_monto": "125429851001052.9616",
+   "filas": "85142"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "1908117550251.58",
+   "creditos": "3399",
+   "tasa_x_monto": "26727745931292.0133",
+   "filas": "834"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "342552104046.27",
+   "creditos": "3884",
+   "tasa_x_monto": "4619554264697.6060",
+   "filas": "120"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "5455282455543.01",
+   "creditos": "17431982",
+   "tasa_x_monto": "114024194065591.1051",
+   "filas": "824321"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "450432264555.47",
+   "creditos": "42559",
+   "tasa_x_monto": "17678058189679.9925",
+   "filas": "39685"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "519160826860.85",
+   "creditos": "3189",
+   "tasa_x_monto": "6792890564366.4765",
+   "filas": "2084"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "monto": "8331464158",
+   "creditos": "298",
+   "tasa_x_monto": "123476563741.79",
+   "filas": "86"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "monto": "7356733232646.06",
+   "creditos": "562646",
+   "tasa_x_monto": "123742161752236.3435",
+   "filas": "83232"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "monto": "1658306533123.90",
+   "creditos": "4082",
+   "tasa_x_monto": "23416995451919.4775",
+   "filas": "775"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "monto": "198943648590.09",
+   "creditos": "1939",
+   "tasa_x_monto": "2678954993599.2671",
+   "filas": "100"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "monto": "5422221913560.83",
+   "creditos": "17743350",
+   "tasa_x_monto": "109842154343284.2943",
+   "filas": "828694"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "monto": "391885709692.79",
+   "creditos": "36745",
+   "tasa_x_monto": "15000414924170.5922",
+   "filas": "33903"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "monto": "500785836863.42",
+   "creditos": "2976",
+   "tasa_x_monto": "6541927080386.4039",
+   "filas": "2071"
+  }
+ ]
+}

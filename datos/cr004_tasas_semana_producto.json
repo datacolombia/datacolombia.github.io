@@ -1,0 +1,3096 @@
+{
+ "consulta": {
+  "nombre": "cr004_tasas_semana_producto",
+  "dataset": "qzsc-9esp",
+  "params": {
+   "$select": "fecha_corte, tipo_de_cr_dito, producto_de_cr_dito, sum(montos_desembolsados) as monto, sum(numero_de_creditos) as creditos, sum(tasa_efectiva_promedio * montos_desembolsados) as tasa_x_monto",
+   "$where": "fecha_corte >= '2026-10-15T00:00:00'",
+   "$group": "fecha_corte, tipo_de_cr_dito, producto_de_cr_dito",
+   "$order": "fecha_corte",
+   "$limit": 20000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/qzsc-9esp.json?%24select=fecha_corte%2C+tipo_de_cr_dito%2C+producto_de_cr_dito%2C+sum%28montos_desembolsados%29+as+monto%2C+sum%28numero_de_creditos%29+as+creditos%2C+sum%28tasa_efectiva_promedio+%2A+montos_desembolsados%29+as+tasa_x_monto&%24where=fecha_corte+%3E%3D+%272026-10-15T00%3A00%3A00%27&%24group=fecha_corte%2C+tipo_de_cr_dito%2C+producto_de_cr_dito&%24order=fecha_corte&%24limit=20000",
+ "extraido": "2026-12-03T07:55:27.399849+00:00",
+ "meta": {
+  "id": "qzsc-9esp",
+  "nombre": "Tasas de interés activas por tipo de crédito – Últimos dos meses",
+  "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
+  "actualizado": "2026-11-27T16:28:19+00:00",
+  "url": "https://www.datos.gov.co/d/qzsc-9esp"
+ },
+ "filas": [
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "producto_de_cr_dito": "Comerciales especiales directos por la banca de segundo piso",
+   "monto": "22436666959",
+   "creditos": "21",
+   "tasa_x_monto": "320602859754.26"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "producto_de_cr_dito": "Comerciales especiales establecidos mediante leyes",
+   "monto": "4009032531",
+   "creditos": "583",
+   "tasa_x_monto": "59492559548.43"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Comerciales con recursos provenientes de redescuento",
+   "monto": "99794464523",
+   "creditos": "210",
+   "tasa_x_monto": "1537498837621.01"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "monto": "27090075321",
+   "creditos": "15",
+   "tasa_x_monto": "402411749072.59"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "monto": "18833500044",
+   "creditos": "15",
+   "tasa_x_monto": "151922811220.63"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos)",
+   "monto": "30983423353",
+   "creditos": "26",
+   "tasa_x_monto": "444985853772.12"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en uvr)",
+   "monto": "69444359342",
+   "creditos": "23",
+   "tasa_x_monto": "540313179604.40"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción - financiación de proyectos viales en pesos",
+   "monto": "530570000",
+   "creditos": "6",
+   "tasa_x_monto": "11448076800.00"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción - financiación de proyectos viales en UVR",
+   "monto": "338750000000",
+   "creditos": "2",
+   "tasa_x_monto": "1949125000000.00"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Empresarial en pesos",
+   "monto": "1667665128425.19",
+   "creditos": "9078",
+   "tasa_x_monto": "27328660401528.0996"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Factoring",
+   "monto": "1331117237354.27",
+   "creditos": "36970",
+   "tasa_x_monto": "19869598288164.4692"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Financiero e institucional",
+   "monto": "43765820000",
+   "creditos": "14",
+   "tasa_x_monto": "621053045000.00"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Financiero e institucional para colocaciones con recursos de redescuento",
+   "monto": "133070274219",
+   "creditos": "5823",
+   "tasa_x_monto": "1278832691202.85"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación inmuebles diferente de habitacional",
+   "monto": "42151441191",
+   "creditos": "19",
+   "tasa_x_monto": "725532285733.07"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación maquinaria y equipo",
+   "monto": "23746401579",
+   "creditos": "47",
+   "tasa_x_monto": "401074653069.82"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación vehículos",
+   "monto": "40487444848",
+   "creditos": "99",
+   "tasa_x_monto": "672101546618.26"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - otros",
+   "monto": "20615708189",
+   "creditos": "51",
+   "tasa_x_monto": "291116916338.61"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Oficial o Gobierno",
+   "monto": "78872266764",
+   "creditos": "50",
+   "tasa_x_monto": "1061317213643.37"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Otros Comercial",
+   "monto": "26480175989",
+   "creditos": "246",
+   "tasa_x_monto": "516764662202.22"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Otros Construcción (Colocacion en pesos)",
+   "monto": "1561729999",
+   "creditos": "5",
+   "tasa_x_monto": "26114237285.59"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona jurídica o persona natural",
+   "monto": "2081709736952.91",
+   "creditos": "18325",
+   "tasa_x_monto": "46855149477802.7335"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Tarjeta de crédito empresarial",
+   "monto": "242967955615.26",
+   "creditos": "452239",
+   "tasa_x_monto": "2523460646692.3007"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "monto": "2200000000",
+   "creditos": "2",
+   "tasa_x_monto": "32350000000.00"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "monto": "45990264960",
+   "creditos": "26",
+   "tasa_x_monto": "333423754976.00"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "monto": "33871653144",
+   "creditos": "26",
+   "tasa_x_monto": "230390509248.48"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción - financiación de proyectos viales",
+   "monto": "40923485224",
+   "creditos": "4",
+   "tasa_x_monto": "750945953860.40"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Corporativo",
+   "monto": "1237631280724.33",
+   "creditos": "3902",
+   "tasa_x_monto": "18535949035522.7417"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Otros Construcción",
+   "monto": "62768600711",
+   "creditos": "1",
+   "tasa_x_monto": "995510007276.46"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Otros Construcción (Colocacion en UVR)",
+   "monto": "4492000000",
+   "creditos": "3",
+   "tasa_x_monto": "33429500000.00"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "producto_de_cr_dito": "Empresarial - Tesoreria",
+   "monto": "223946692311.00",
+   "creditos": "2919",
+   "tasa_x_monto": "3017865170851.9399"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "producto_de_cr_dito": "Otros Comercial",
+   "monto": "350000000",
+   "creditos": "1",
+   "tasa_x_monto": "7535500000.00"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Consumo empleados",
+   "monto": "6102441035.02",
+   "creditos": "1052",
+   "tasa_x_monto": "78577702886.2584"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Consumo otros",
+   "monto": "6146016310.24",
+   "creditos": "1531",
+   "tasa_x_monto": "92471575028.7644"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Crédito rotativo",
+   "monto": "151363707884.75",
+   "creditos": "93305",
+   "tasa_x_monto": "4125382175140.6341"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Créditos de consumo de bajo monto",
+   "monto": "99141409182.62",
+   "creditos": "82053",
+   "tasa_x_monto": "4759613001466.0708"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Créditos educativos diferentes a libranza",
+   "monto": "18090999",
+   "creditos": "2",
+   "tasa_x_monto": "412199888.25"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Libranza otros",
+   "monto": "520389917512.70",
+   "creditos": "12745",
+   "tasa_x_monto": "9467582352170.9826"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Libre inversión",
+   "monto": "917405720836.52",
+   "creditos": "52016",
+   "tasa_x_monto": "20605593048175.1719"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona natural",
+   "monto": "52451691425.47",
+   "creditos": "49932",
+   "tasa_x_monto": "1496060347362.2238"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos hasta 2 SMMLV",
+   "monto": "677462156410.50",
+   "creditos": "4945867",
+   "tasa_x_monto": "14669570350352.9061"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos superiores a 2 SMMLV",
+   "monto": "2423436432109.43",
+   "creditos": "11435747",
+   "tasa_x_monto": "43562695434544.1696"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Vehículo",
+   "monto": "178593109666.06",
+   "creditos": "2391",
+   "tasa_x_monto": "3778566294351.9259"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo rural (con recursos de redescuento)",
+   "monto": "6053663920",
+   "creditos": "920",
+   "tasa_x_monto": "112564641703.60"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo rural (sin recursos de redescuento)",
+   "monto": "14860675222.80",
+   "creditos": "3569",
+   "tasa_x_monto": "832947085656.9381"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo urbano  (con recursos de redescuento)",
+   "monto": "4945899020",
+   "creditos": "741",
+   "tasa_x_monto": "93961555515.80"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo urbano (sin recursos de redescuento)",
+   "monto": "64583250828.53",
+   "creditos": "18071",
+   "tasa_x_monto": "4024626215076.7070"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo de mayor monto (con recursos de redescuento)",
+   "monto": "19759181164",
+   "creditos": "343",
+   "tasa_x_monto": "368316511158.76"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo de mayor monto (sin recursos de redescuento)",
+   "monto": "85702221777.77",
+   "creditos": "1335",
+   "tasa_x_monto": "2635281024038.7215"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo rural  (con recursos de redescuento)",
+   "monto": "32210038547",
+   "creditos": "1460",
+   "tasa_x_monto": "580802346895.36"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo rural (sin recursos de redescuento)",
+   "monto": "23613870012.58",
+   "creditos": "1366",
+   "tasa_x_monto": "694098346929.601"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo urbano  (con recursos de redescuento)",
+   "monto": "24382745656",
+   "creditos": "1113",
+   "tasa_x_monto": "455249982672.69"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo urbano (sin recursos de redescuento)",
+   "monto": "90831582543.46",
+   "creditos": "5385",
+   "tasa_x_monto": "4206290935986.7533"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda no vis (colocación en pesos)",
+   "monto": "150492188180.52",
+   "creditos": "646",
+   "tasa_x_monto": "2322256865074.744"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda no vis (colocación en uvr)",
+   "monto": "17178905328.57",
+   "creditos": "65",
+   "tasa_x_monto": "159702764861.002"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda vis (colocación en pesos)",
+   "monto": "124958297310.89",
+   "creditos": "1108",
+   "tasa_x_monto": "1805417823055.6670"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda vis (colocación en uvr)",
+   "monto": "64898601207.56",
+   "creditos": "488",
+   "tasa_x_monto": "494977902938.6204"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional no vis (colocación en pesos)",
+   "monto": "38650169540.27",
+   "creditos": "106",
+   "tasa_x_monto": "577707176179.2444"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional no vis (colocación en uvr)",
+   "monto": "1963463582",
+   "creditos": "6",
+   "tasa_x_monto": "17867518596.2"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional vis (colocación en pesos)",
+   "monto": "3899635320",
+   "creditos": "26",
+   "tasa_x_monto": "55117280322.00"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional vis (colocación en uvr)",
+   "monto": "1084090700",
+   "creditos": "7",
+   "tasa_x_monto": "8500383970.00"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual no vis (colocación en pesos)",
+   "monto": "10830050758",
+   "creditos": "43",
+   "tasa_x_monto": "166061795142.80"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual no vis (colocación en uvr)",
+   "monto": "117600000",
+   "creditos": "1",
+   "tasa_x_monto": "1058400000.0"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual vis (colocación en pesos)",
+   "monto": "1162048845.13",
+   "creditos": "22",
+   "tasa_x_monto": "17724671877.489"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual vis (colocación en uvr)",
+   "monto": "156649170",
+   "creditos": "3",
+   "tasa_x_monto": "1424080199.4"
+  },
+  {
+   "fecha_corte": "2026-10-16T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Vivienda empleados",
+   "monto": "9262734261",
+   "creditos": "34",
+   "tasa_x_monto": "60389422520.47"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "producto_de_cr_dito": "Comerciales especiales directos por la banca de segundo piso",
+   "monto": "70881254662",
+   "creditos": "7",
+   "tasa_x_monto": "983238113762.94"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "producto_de_cr_dito": "Comerciales especiales establecidos mediante leyes",
+   "monto": "2688933785",
+   "creditos": "202",
+   "tasa_x_monto": "40303982304.53"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Comerciales con recursos provenientes de redescuento",
+   "monto": "111085543549",
+   "creditos": "269",
+   "tasa_x_monto": "1715048338895.71"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "monto": "40358699039",
+   "creditos": "30",
+   "tasa_x_monto": "577306758484.03"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "monto": "42316906270",
+   "creditos": "23",
+   "tasa_x_monto": "344787424575.35"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos)",
+   "monto": "45630749689",
+   "creditos": "29",
+   "tasa_x_monto": "648714398683.24"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en uvr)",
+   "monto": "52393084797",
+   "creditos": "33",
+   "tasa_x_monto": "402634289761.91"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción - financiación de proyectos viales en pesos",
+   "monto": "771900000",
+   "creditos": "3",
+   "tasa_x_monto": "15988536000.00"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Empresarial en pesos",
+   "monto": "1905713473392.17",
+   "creditos": "8989",
+   "tasa_x_monto": "30923362757250.5861"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Empresarial en UVR",
+   "monto": "225781472",
+   "creditos": "1",
+   "tasa_x_monto": "2641643222.4"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Factoring",
+   "monto": "1324019016425.88",
+   "creditos": "33650",
+   "tasa_x_monto": "19620852140290.3270"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Financiero e institucional",
+   "monto": "913446234000",
+   "creditos": "18",
+   "tasa_x_monto": "12960164974000.00"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Financiero e institucional para colocaciones con recursos de redescuento",
+   "monto": "234222724142",
+   "creditos": "6612",
+   "tasa_x_monto": "2367871656510.56"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación inmuebles diferente de habitacional",
+   "monto": "26887298223",
+   "creditos": "28",
+   "tasa_x_monto": "496025524250.88"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación maquinaria y equipo",
+   "monto": "34728383655",
+   "creditos": "60",
+   "tasa_x_monto": "564809486812.47"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación vehículos",
+   "monto": "37971321443.93",
+   "creditos": "117",
+   "tasa_x_monto": "657378441319.4971"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - otros",
+   "monto": "27751830450",
+   "creditos": "59",
+   "tasa_x_monto": "377884591319.42"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Oficial o Gobierno",
+   "monto": "1433402926490.87",
+   "creditos": "55",
+   "tasa_x_monto": "19323201163759.577"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Otros Comercial",
+   "monto": "40835657882.92",
+   "creditos": "307",
+   "tasa_x_monto": "723833657802.0668"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Otros Construcción (Colocacion en pesos)",
+   "monto": "3622096000",
+   "creditos": "9",
+   "tasa_x_monto": "70374522970.00"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona jurídica o persona natural",
+   "monto": "2230017932052.03",
+   "creditos": "20459",
+   "tasa_x_monto": "49354376402779.5029"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Tarjeta de crédito empresarial",
+   "monto": "314359612690.63",
+   "creditos": "509462",
+   "tasa_x_monto": "2874397432546.2747"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "monto": "2000000000",
+   "creditos": "1",
+   "tasa_x_monto": "29900000000.00"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "monto": "51997433664",
+   "creditos": "30",
+   "tasa_x_monto": "382959615896.00"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "monto": "48731905403.6",
+   "creditos": "38",
+   "tasa_x_monto": "336476296585.840"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Corporativo",
+   "monto": "1576287987938.41",
+   "creditos": "3602",
+   "tasa_x_monto": "23348980111269.3020"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Otros Construcción",
+   "monto": "13432201940",
+   "creditos": "3",
+   "tasa_x_monto": "226203845778.40"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Otros Construcción (Colocacion en UVR)",
+   "monto": "60000000",
+   "creditos": "1",
+   "tasa_x_monto": "450000000.0"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "producto_de_cr_dito": "Empresarial - Tesoreria",
+   "monto": "290506271156.04",
+   "creditos": "2282",
+   "tasa_x_monto": "4016731830429.3413"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Consumo empleados",
+   "monto": "8146904324.49",
+   "creditos": "1359",
+   "tasa_x_monto": "102306496944.5071"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Consumo otros",
+   "monto": "7935809136.97",
+   "creditos": "1984",
+   "tasa_x_monto": "132040542997.6279"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Crédito rotativo",
+   "monto": "160957225201.34",
+   "creditos": "97791",
+   "tasa_x_monto": "4388411483071.8480"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Créditos de consumo de bajo monto",
+   "monto": "101041940237.62",
+   "creditos": "72599",
+   "tasa_x_monto": "5036728429971.9347"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Créditos educativos diferentes a libranza",
+   "monto": "154491009.23",
+   "creditos": "5",
+   "tasa_x_monto": "3723084912.8479"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Libranza otros",
+   "monto": "781115859248.68",
+   "creditos": "17576",
+   "tasa_x_monto": "14282511308773.3555"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Libre inversión",
+   "monto": "1042473258073.50",
+   "creditos": "57438",
+   "tasa_x_monto": "23162667213974.1660"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona natural",
+   "monto": "57843999591.86",
+   "creditos": "54837",
+   "tasa_x_monto": "1649943074514.0885"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos hasta 2 SMMLV",
+   "monto": "719158367998.65",
+   "creditos": "5112896",
+   "tasa_x_monto": "15702736344180.4689"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos superiores a 2 SMMLV",
+   "monto": "2640428232153.43",
+   "creditos": "11481254",
+   "tasa_x_monto": "47787217754545.9385"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Vehículo",
+   "monto": "265607906026.49",
+   "creditos": "3461",
+   "tasa_x_monto": "5591420017403.9510"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo rural (con recursos de redescuento)",
+   "monto": "6740000020",
+   "creditos": "1026",
+   "tasa_x_monto": "126323330135.60"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo rural (sin recursos de redescuento)",
+   "monto": "17197443495.23",
+   "creditos": "4267",
+   "tasa_x_monto": "964031132370.9358"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo urbano  (con recursos de redescuento)",
+   "monto": "5650358467",
+   "creditos": "858",
+   "tasa_x_monto": "105114917538.92"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo urbano (sin recursos de redescuento)",
+   "monto": "79808919940.76",
+   "creditos": "22143",
+   "tasa_x_monto": "5002180024282.1433"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo de mayor monto (con recursos de redescuento)",
+   "monto": "22082790673",
+   "creditos": "377",
+   "tasa_x_monto": "402910015885.06"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo de mayor monto (sin recursos de redescuento)",
+   "monto": "109770927819.52",
+   "creditos": "1678",
+   "tasa_x_monto": "3356176478157.1262"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo rural  (con recursos de redescuento)",
+   "monto": "37034973332",
+   "creditos": "1654",
+   "tasa_x_monto": "656294874546.00"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo rural (sin recursos de redescuento)",
+   "monto": "28709387688.88",
+   "creditos": "1623",
+   "tasa_x_monto": "844411913428.8058"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo urbano  (con recursos de redescuento)",
+   "monto": "25973464346",
+   "creditos": "1171",
+   "tasa_x_monto": "487954236277.86"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo urbano (sin recursos de redescuento)",
+   "monto": "113979574337.96",
+   "creditos": "6783",
+   "tasa_x_monto": "5253749424306.8085"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda no vis (colocación en pesos)",
+   "monto": "205570134768.94",
+   "creditos": "881",
+   "tasa_x_monto": "3177198953978.7794"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda no vis (colocación en uvr)",
+   "monto": "20876505714.19",
+   "creditos": "86",
+   "tasa_x_monto": "194343655590.660"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda vis (colocación en pesos)",
+   "monto": "166948084495.59",
+   "creditos": "1476",
+   "tasa_x_monto": "2394872904328.0151"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda vis (colocación en uvr)",
+   "monto": "86112850356.92",
+   "creditos": "697",
+   "tasa_x_monto": "652440118574.8898"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional no vis (colocación en pesos)",
+   "monto": "50664931771",
+   "creditos": "131",
+   "tasa_x_monto": "759307462110.72"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional no vis (colocación en uvr)",
+   "monto": "2725736144",
+   "creditos": "5",
+   "tasa_x_monto": "21847444648.40"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional vis (colocación en pesos)",
+   "monto": "6206078208",
+   "creditos": "41",
+   "tasa_x_monto": "86965891244.92"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional vis (colocación en uvr)",
+   "monto": "806297600",
+   "creditos": "6",
+   "tasa_x_monto": "6410065920.00"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual no vis (colocación en pesos)",
+   "monto": "8036644737",
+   "creditos": "45",
+   "tasa_x_monto": "123874268276.20"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual no vis (colocación en uvr)",
+   "monto": "714724411",
+   "creditos": "4",
+   "tasa_x_monto": "6870224017.8"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual vis (colocación en pesos)",
+   "monto": "1710264531",
+   "creditos": "27",
+   "tasa_x_monto": "26022916839.30"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual vis (colocación en uvr)",
+   "monto": "193548163",
+   "creditos": "4",
+   "tasa_x_monto": "1840643099.6"
+  },
+  {
+   "fecha_corte": "2026-10-23T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Vivienda empleados",
+   "monto": "14894568427.09",
+   "creditos": "67",
+   "tasa_x_monto": "102478641379.8128"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "producto_de_cr_dito": "Comerciales especiales directos por la banca de segundo piso",
+   "monto": "25915000000",
+   "creditos": "11",
+   "tasa_x_monto": "374265010000.00"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "producto_de_cr_dito": "Comerciales especiales establecidos mediante leyes",
+   "monto": "3785234425",
+   "creditos": "222",
+   "tasa_x_monto": "59758133089.70"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Comerciales con recursos provenientes de redescuento",
+   "monto": "286136091226",
+   "creditos": "422",
+   "tasa_x_monto": "4250720873908.99"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "monto": "66438184541",
+   "creditos": "39",
+   "tasa_x_monto": "981953812473.52"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "monto": "60523212851",
+   "creditos": "20",
+   "tasa_x_monto": "447141610036.94"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos)",
+   "monto": "31827581267",
+   "creditos": "29",
+   "tasa_x_monto": "472923356904.76"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en uvr)",
+   "monto": "60783584380",
+   "creditos": "29",
+   "tasa_x_monto": "487951502012.30"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción - financiación de proyectos viales en pesos",
+   "monto": "477205000",
+   "creditos": "7",
+   "tasa_x_monto": "9600955500.00"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Empresarial en pesos",
+   "monto": "2916140214547.31",
+   "creditos": "10044",
+   "tasa_x_monto": "46122356039608.0725"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Empresarial en UVR",
+   "monto": "4855199600",
+   "creditos": "4",
+   "tasa_x_monto": "39234835320.00"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Factoring",
+   "monto": "1839065897156.31",
+   "creditos": "37933",
+   "tasa_x_monto": "27762663873158.3855"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Financiero e institucional",
+   "monto": "94344170452",
+   "creditos": "37",
+   "tasa_x_monto": "1460093127782.86"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Financiero e institucional para colocaciones con recursos de redescuento",
+   "monto": "289725906315",
+   "creditos": "8954",
+   "tasa_x_monto": "2883116333733.71"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación inmuebles diferente de habitacional",
+   "monto": "155133520615",
+   "creditos": "71",
+   "tasa_x_monto": "2513274955058.71"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación maquinaria y equipo",
+   "monto": "124627464589.76",
+   "creditos": "117",
+   "tasa_x_monto": "1949583874292.8852"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación vehículos",
+   "monto": "83081409233.46",
+   "creditos": "219",
+   "tasa_x_monto": "1397350991003.6562"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - otros",
+   "monto": "105422572581",
+   "creditos": "116",
+   "tasa_x_monto": "1615317037883.27"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Oficial o Gobierno",
+   "monto": "137476245289.42",
+   "creditos": "122",
+   "tasa_x_monto": "2071573927996.0610"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Otros Comercial",
+   "monto": "57518048230.37",
+   "creditos": "488",
+   "tasa_x_monto": "1114382262237.8194"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Otros Construcción (Colocacion en pesos)",
+   "monto": "6618707000",
+   "creditos": "9",
+   "tasa_x_monto": "122946737450.00"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona jurídica o persona natural",
+   "monto": "2003635628797.61",
+   "creditos": "18150",
+   "tasa_x_monto": "46977714572201.6670"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Tarjeta de crédito empresarial",
+   "monto": "300309997590.86",
+   "creditos": "524161",
+   "tasa_x_monto": "2782743583819.7519"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "monto": "45467139399",
+   "creditos": "31",
+   "tasa_x_monto": "327047662842.25"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos)",
+   "monto": "200000000",
+   "creditos": "1",
+   "tasa_x_monto": "2990000000.00"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "monto": "47290107154",
+   "creditos": "28",
+   "tasa_x_monto": "333009390713.28"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Corporativo",
+   "monto": "2544910215784.89",
+   "creditos": "4471",
+   "tasa_x_monto": "37671391439966.9250"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Otros Construcción",
+   "monto": "300000000000",
+   "creditos": "1",
+   "tasa_x_monto": "4341000000000.00"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Otros Construcción (Colocacion en UVR)",
+   "monto": "500000000",
+   "creditos": "1",
+   "tasa_x_monto": "3700000000.0"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "producto_de_cr_dito": "Empresarial - Tesoreria",
+   "monto": "420259462869.76",
+   "creditos": "3562",
+   "tasa_x_monto": "5663650925252.7019"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "producto_de_cr_dito": "Otros Comercial",
+   "monto": "350000000",
+   "creditos": "1",
+   "tasa_x_monto": "7560000000.0"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Consumo empleados",
+   "monto": "8820060344.27",
+   "creditos": "1256",
+   "tasa_x_monto": "111320919389.3275"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Consumo otros",
+   "monto": "9515936277.69",
+   "creditos": "1953",
+   "tasa_x_monto": "144735234724.3467"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Crédito rotativo",
+   "monto": "158858413427.83",
+   "creditos": "89586",
+   "tasa_x_monto": "4242486830128.8949"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Créditos de consumo de bajo monto",
+   "monto": "95290254474.05",
+   "creditos": "67651",
+   "tasa_x_monto": "4783709755834.2608"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Créditos educativos diferentes a libranza",
+   "monto": "49860571.61",
+   "creditos": "4",
+   "tasa_x_monto": "1134859209.9153"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Libranza otros",
+   "monto": "1060499283268.85",
+   "creditos": "21632",
+   "tasa_x_monto": "19255163822231.0877"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Libre inversión",
+   "monto": "1174185445958.68",
+   "creditos": "59413",
+   "tasa_x_monto": "25610894203032.5065"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona natural",
+   "monto": "51674717059.63",
+   "creditos": "54417",
+   "tasa_x_monto": "1473854205930.1191"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos hasta 2 SMMLV",
+   "monto": "668641829127.07",
+   "creditos": "4970769",
+   "tasa_x_monto": "14366171874722.5480"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos superiores a 2 SMMLV",
+   "monto": "2467388484335.82",
+   "creditos": "11696009",
+   "tasa_x_monto": "43482991007529.2521"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Vehículo",
+   "monto": "517403182146.67",
+   "creditos": "6779",
+   "tasa_x_monto": "10951646178247.5314"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo rural (con recursos de redescuento)",
+   "monto": "9777814100",
+   "creditos": "1465",
+   "tasa_x_monto": "180795529432.00"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo rural (sin recursos de redescuento)",
+   "monto": "18636549019.57",
+   "creditos": "4754",
+   "tasa_x_monto": "1031900426320.6599"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo urbano  (con recursos de redescuento)",
+   "monto": "7863991690",
+   "creditos": "1180",
+   "tasa_x_monto": "147674837224.70"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo urbano (sin recursos de redescuento)",
+   "monto": "85019482252.03",
+   "creditos": "24022",
+   "tasa_x_monto": "5281516839328.6277"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo de mayor monto (con recursos de redescuento)",
+   "monto": "33185159921.21",
+   "creditos": "542",
+   "tasa_x_monto": "629708521283.0928"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo de mayor monto (sin recursos de redescuento)",
+   "monto": "149837496835.81",
+   "creditos": "2172",
+   "tasa_x_monto": "4468707943005.3304"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo rural  (con recursos de redescuento)",
+   "monto": "49930160239",
+   "creditos": "2289",
+   "tasa_x_monto": "893514567315.60"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo rural (sin recursos de redescuento)",
+   "monto": "31746577165.55",
+   "creditos": "1764",
+   "tasa_x_monto": "930151645490.097"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo urbano  (con recursos de redescuento)",
+   "monto": "40481834156",
+   "creditos": "1852",
+   "tasa_x_monto": "751071406263.71"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo urbano (sin recursos de redescuento)",
+   "monto": "120174039318.06",
+   "creditos": "6978",
+   "tasa_x_monto": "5518262568296.6138"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda no vis (colocación en pesos)",
+   "monto": "359855574540.06",
+   "creditos": "1476",
+   "tasa_x_monto": "5509280034147.7773"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda no vis (colocación en uvr)",
+   "monto": "38572646570.78",
+   "creditos": "146",
+   "tasa_x_monto": "338909054034.886"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda vis (colocación en pesos)",
+   "monto": "265929767321.18",
+   "creditos": "2304",
+   "tasa_x_monto": "3784101762973.0213"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda vis (colocación en uvr)",
+   "monto": "143514323968.78",
+   "creditos": "1154",
+   "tasa_x_monto": "1090479951022.7322"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional no vis (colocación en pesos)",
+   "monto": "108438534032",
+   "creditos": "274",
+   "tasa_x_monto": "1603584732055.88"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional no vis (colocación en uvr)",
+   "monto": "1920392000",
+   "creditos": "4",
+   "tasa_x_monto": "10120475200.00"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional vis (colocación en pesos)",
+   "monto": "9069797292",
+   "creditos": "56",
+   "tasa_x_monto": "126014461104.60"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional vis (colocación en uvr)",
+   "monto": "584962500",
+   "creditos": "4",
+   "tasa_x_monto": "4540287500.00"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual no vis (colocación en pesos)",
+   "monto": "27942153440",
+   "creditos": "85",
+   "tasa_x_monto": "418641552392.76"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual no vis (colocación en uvr)",
+   "monto": "628938899",
+   "creditos": "4",
+   "tasa_x_monto": "6422027914.0"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual vis (colocación en pesos)",
+   "monto": "2224226973",
+   "creditos": "36",
+   "tasa_x_monto": "33580030369.9"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual vis (colocación en uvr)",
+   "monto": "144506699",
+   "creditos": "4",
+   "tasa_x_monto": "1075027230.8"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Libranza adquisición de vivienda diferente de vis (colocación en pesos)",
+   "monto": "155407200",
+   "creditos": "1",
+   "tasa_x_monto": "2408811600.0"
+  },
+  {
+   "fecha_corte": "2026-10-30T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Vivienda empleados",
+   "monto": "15629879114.83",
+   "creditos": "78",
+   "tasa_x_monto": "112528082202.237"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "producto_de_cr_dito": "Comerciales especiales directos por la banca de segundo piso",
+   "monto": "9401482843",
+   "creditos": "2",
+   "tasa_x_monto": "129424552203.98"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "producto_de_cr_dito": "Comerciales especiales establecidos mediante leyes",
+   "monto": "3578055592",
+   "creditos": "280",
+   "tasa_x_monto": "55364099835.70"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Comerciales con recursos provenientes de redescuento",
+   "monto": "73579021587",
+   "creditos": "206",
+   "tasa_x_monto": "1202578556772.69"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "monto": "33933828029",
+   "creditos": "21",
+   "tasa_x_monto": "508108043383.16"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "monto": "14721803213",
+   "creditos": "10",
+   "tasa_x_monto": "109104894844.43"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos)",
+   "monto": "13987729765",
+   "creditos": "11",
+   "tasa_x_monto": "205616830179.95"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en uvr)",
+   "monto": "20031000000",
+   "creditos": "13",
+   "tasa_x_monto": "149965400000.00"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción - financiación de proyectos viales en pesos",
+   "monto": "416500000",
+   "creditos": "4",
+   "tasa_x_monto": "8892800000.00"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Empresarial en pesos",
+   "monto": "1214695346423.99",
+   "creditos": "8106",
+   "tasa_x_monto": "20155457619258.8942"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Empresarial en UVR",
+   "monto": "4460000000",
+   "creditos": "4",
+   "tasa_x_monto": "34609000000.00"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Factoring",
+   "monto": "1073375515783.46",
+   "creditos": "24396",
+   "tasa_x_monto": "15830071859524.9419"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Financiero e institucional",
+   "monto": "56036318977",
+   "creditos": "26",
+   "tasa_x_monto": "760655864399.25"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Financiero e institucional para colocaciones con recursos de redescuento",
+   "monto": "129366660862",
+   "creditos": "5484",
+   "tasa_x_monto": "1257492902556.55"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación inmuebles diferente de habitacional",
+   "monto": "44868420704",
+   "creditos": "24",
+   "tasa_x_monto": "735900820472.73"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación maquinaria y equipo",
+   "monto": "14079606435",
+   "creditos": "28",
+   "tasa_x_monto": "218260290613.03"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación vehículos",
+   "monto": "25542684150.67",
+   "creditos": "84",
+   "tasa_x_monto": "450731763907.3003"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - otros",
+   "monto": "29917653841",
+   "creditos": "32",
+   "tasa_x_monto": "466790308007.48"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Oficial o Gobierno",
+   "monto": "32760192950",
+   "creditos": "29",
+   "tasa_x_monto": "444065491689.78"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Otros Comercial",
+   "monto": "33375296333.89",
+   "creditos": "272",
+   "tasa_x_monto": "604748245244.9326"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Otros Construcción (Colocacion en pesos)",
+   "monto": "11196330000",
+   "creditos": "7",
+   "tasa_x_monto": "182418919900.00"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona jurídica o persona natural",
+   "monto": "1918060693097.43",
+   "creditos": "17786",
+   "tasa_x_monto": "44824681670659.9371"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Tarjeta de crédito empresarial",
+   "monto": "266718344437.68",
+   "creditos": "472502",
+   "tasa_x_monto": "2841272812818.6040"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "monto": "42496500000",
+   "creditos": "22",
+   "tasa_x_monto": "304292475000.00"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "monto": "40846346600",
+   "creditos": "26",
+   "tasa_x_monto": "295266245520.00"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Corporativo",
+   "monto": "907604976713.40",
+   "creditos": "3531",
+   "tasa_x_monto": "13604548759064.1337"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Otros Construcción",
+   "monto": "34650000000",
+   "creditos": "1",
+   "tasa_x_monto": "538461000000.00"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "producto_de_cr_dito": "Empresarial - Tesoreria",
+   "monto": "100335311679.85",
+   "creditos": "864",
+   "tasa_x_monto": "1412270661733.7365"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Consumo empleados",
+   "monto": "7101000689.83",
+   "creditos": "1340",
+   "tasa_x_monto": "87787378214.0622"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Consumo otros",
+   "monto": "6188576741.99",
+   "creditos": "1694",
+   "tasa_x_monto": "101522505888.5701"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Crédito rotativo",
+   "monto": "159216892322.51",
+   "creditos": "89357",
+   "tasa_x_monto": "4166487886469.9672"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Créditos de consumo de bajo monto",
+   "monto": "99480686505.39",
+   "creditos": "69745",
+   "tasa_x_monto": "4974736488862.3554"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Créditos educativos diferentes a libranza",
+   "monto": "11321031",
+   "creditos": "2",
+   "tasa_x_monto": "269541514.19"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Libranza otros",
+   "monto": "380432270335.49",
+   "creditos": "8802",
+   "tasa_x_monto": "6971733040604.8110"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Libre inversión",
+   "monto": "890338785560.49",
+   "creditos": "54727",
+   "tasa_x_monto": "20324669013505.5272"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona natural",
+   "monto": "56837028438.68",
+   "creditos": "51260",
+   "tasa_x_monto": "1609342509648.3505"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos hasta 2 SMMLV",
+   "monto": "737133200891.24",
+   "creditos": "5025896",
+   "tasa_x_monto": "15945192826040.5712"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos superiores a 2 SMMLV",
+   "monto": "2540611558839.67",
+   "creditos": "11608457",
+   "tasa_x_monto": "44264242544996.5983"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Vehículo",
+   "monto": "151018121888.23",
+   "creditos": "2083",
+   "tasa_x_monto": "3129259014631.8398"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo rural (con recursos de redescuento)",
+   "monto": "5296306260",
+   "creditos": "794",
+   "tasa_x_monto": "94922596471.80"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo rural (sin recursos de redescuento)",
+   "monto": "11888614837.80",
+   "creditos": "3081",
+   "tasa_x_monto": "678736425790.1983"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo urbano  (con recursos de redescuento)",
+   "monto": "4251559340",
+   "creditos": "635",
+   "tasa_x_monto": "78076573131.80"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo urbano (sin recursos de redescuento)",
+   "monto": "57332460879.31",
+   "creditos": "16750",
+   "tasa_x_monto": "3608100066754.2493"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo de mayor monto (con recursos de redescuento)",
+   "monto": "18622452000",
+   "creditos": "314",
+   "tasa_x_monto": "340084710590.00"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo de mayor monto (sin recursos de redescuento)",
+   "monto": "89545934599.38",
+   "creditos": "1358",
+   "tasa_x_monto": "2674261971838.0946"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo rural  (con recursos de redescuento)",
+   "monto": "28471822780",
+   "creditos": "1278",
+   "tasa_x_monto": "495914277997.40"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo rural (sin recursos de redescuento)",
+   "monto": "18674329289.07",
+   "creditos": "1067",
+   "tasa_x_monto": "576096346708.9154"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo urbano  (con recursos de redescuento)",
+   "monto": "21249355904",
+   "creditos": "969",
+   "tasa_x_monto": "371164122096.48"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo urbano (sin recursos de redescuento)",
+   "monto": "81057935987.42",
+   "creditos": "5004",
+   "tasa_x_monto": "3699363487967.1478"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda no vis (colocación en pesos)",
+   "monto": "115210683596.73",
+   "creditos": "540",
+   "tasa_x_monto": "1781956625104.906"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda no vis (colocación en uvr)",
+   "monto": "16041526729",
+   "creditos": "44",
+   "tasa_x_monto": "146846842314.40"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda vis (colocación en pesos)",
+   "monto": "88975434832.72",
+   "creditos": "790",
+   "tasa_x_monto": "1277204926821.2852"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda vis (colocación en uvr)",
+   "monto": "43191678547.39",
+   "creditos": "349",
+   "tasa_x_monto": "341904572596.7484"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional no vis (colocación en pesos)",
+   "monto": "26456266910",
+   "creditos": "77",
+   "tasa_x_monto": "381757979382.76"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional no vis (colocación en uvr)",
+   "monto": "248000000",
+   "creditos": "1",
+   "tasa_x_monto": "2256800000.0"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional vis (colocación en pesos)",
+   "monto": "3938312040",
+   "creditos": "26",
+   "tasa_x_monto": "51832862936.25"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional vis (colocación en uvr)",
+   "monto": "136000000",
+   "creditos": "1",
+   "tasa_x_monto": "1081200000.00"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual no vis (colocación en pesos)",
+   "monto": "7514827049",
+   "creditos": "37",
+   "tasa_x_monto": "116732681351.1"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual no vis (colocación en uvr)",
+   "monto": "653482133",
+   "creditos": "3",
+   "tasa_x_monto": "6592301699.0"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual vis (colocación en pesos)",
+   "monto": "931710703",
+   "creditos": "16",
+   "tasa_x_monto": "14363947806.9"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual vis (colocación en uvr)",
+   "monto": "304623507",
+   "creditos": "3",
+   "tasa_x_monto": "2785328875.5"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Libranza adquisición de vivienda diferente de vis (colocación en pesos)",
+   "monto": "6728431456.02",
+   "creditos": "24",
+   "tasa_x_monto": "60439338813.3708"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Libranza adquisición de vivienda vis (colocación en pesos)",
+   "monto": "2465432849",
+   "creditos": "19",
+   "tasa_x_monto": "21880852727.42"
+  },
+  {
+   "fecha_corte": "2026-11-06T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Vivienda empleados",
+   "monto": "16400377368",
+   "creditos": "67",
+   "tasa_x_monto": "126903123006.79"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "producto_de_cr_dito": "Comerciales especiales establecidos mediante leyes",
+   "monto": "15495697527",
+   "creditos": "649",
+   "tasa_x_monto": "232285943352.80"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Comerciales con recursos provenientes de redescuento",
+   "monto": "260424852935",
+   "creditos": "241",
+   "tasa_x_monto": "3647970817394.95"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "monto": "26201956408",
+   "creditos": "16",
+   "tasa_x_monto": "393746607317.55"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "monto": "27757928245",
+   "creditos": "19",
+   "tasa_x_monto": "207897696151.95"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos)",
+   "monto": "54229634774",
+   "creditos": "35",
+   "tasa_x_monto": "776538055304.66"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en uvr)",
+   "monto": "65511145745",
+   "creditos": "38",
+   "tasa_x_monto": "488965557402.80"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción - financiación de proyectos viales en pesos",
+   "monto": "853830000",
+   "creditos": "8",
+   "tasa_x_monto": "18498709800.00"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción - financiación de proyectos viales en UVR",
+   "monto": "20940170939",
+   "creditos": "1",
+   "tasa_x_monto": "112029914523.65"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Empresarial en pesos",
+   "monto": "1712915824825.52",
+   "creditos": "9429",
+   "tasa_x_monto": "27845739044116.5262"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Empresarial en UVR",
+   "monto": "5790555555",
+   "creditos": "2",
+   "tasa_x_monto": "30950388886.05"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Factoring",
+   "monto": "1288939269239.45",
+   "creditos": "35602",
+   "tasa_x_monto": "19190228251261.9509"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Financiero e institucional",
+   "monto": "61399851347",
+   "creditos": "32",
+   "tasa_x_monto": "929492907493.55"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Financiero e institucional para colocaciones con recursos de redescuento",
+   "monto": "360921787701",
+   "creditos": "8521",
+   "tasa_x_monto": "3360055905911.21"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación inmuebles diferente de habitacional",
+   "monto": "51653469172",
+   "creditos": "41",
+   "tasa_x_monto": "862663570243.26"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación maquinaria y equipo",
+   "monto": "46861980900",
+   "creditos": "76",
+   "tasa_x_monto": "718666447343.26"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación vehículos",
+   "monto": "72094437497.87",
+   "creditos": "151",
+   "tasa_x_monto": "1163390540669.0012"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - otros",
+   "monto": "57851836816",
+   "creditos": "82",
+   "tasa_x_monto": "807416949468.91"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Oficial o Gobierno",
+   "monto": "429560529977.84",
+   "creditos": "31",
+   "tasa_x_monto": "5939702359209.6291"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Otros Comercial",
+   "monto": "27995262235.12",
+   "creditos": "195",
+   "tasa_x_monto": "497615020787.8480"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Otros Construcción (Colocacion en pesos)",
+   "monto": "1084561000",
+   "creditos": "5",
+   "tasa_x_monto": "22596485450.00"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona jurídica o persona natural",
+   "monto": "2707561073484.87",
+   "creditos": "18798",
+   "tasa_x_monto": "55689744109107.5305"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Tarjeta de crédito empresarial",
+   "monto": "284126172060.46",
+   "creditos": "517892",
+   "tasa_x_monto": "2725941663208.6757"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "monto": "884000000",
+   "creditos": "1",
+   "tasa_x_monto": "13215800000.00"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "monto": "54294200700",
+   "creditos": "28",
+   "tasa_x_monto": "386300434900.00"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "monto": "47253407992",
+   "creditos": "32",
+   "tasa_x_monto": "328202619204.80"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción - financiación de proyectos viales",
+   "monto": "21117552912",
+   "creditos": "1",
+   "tasa_x_monto": "130084125937.92"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Corporativo",
+   "monto": "1748415252794.58",
+   "creditos": "3334",
+   "tasa_x_monto": "25321372224281.6033"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Otros Construcción",
+   "monto": "33623135853",
+   "creditos": "1",
+   "tasa_x_monto": "528891926967.69"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Otros Construcción (Colocacion en UVR)",
+   "monto": "2530000000",
+   "creditos": "2",
+   "tasa_x_monto": "19678800000.00"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "producto_de_cr_dito": "Empresarial - Tesoreria",
+   "monto": "342202104046.27",
+   "creditos": "3883",
+   "tasa_x_monto": "4612039764697.6060"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "producto_de_cr_dito": "Otros Comercial",
+   "monto": "350000000",
+   "creditos": "1",
+   "tasa_x_monto": "7514500000.00"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Consumo empleados",
+   "monto": "8031379119.61",
+   "creditos": "1236",
+   "tasa_x_monto": "102869540686.0032"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Consumo otros",
+   "monto": "8474348615.60",
+   "creditos": "1841",
+   "tasa_x_monto": "133251798807.8169"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Crédito rotativo",
+   "monto": "161800251360.03",
+   "creditos": "95739",
+   "tasa_x_monto": "4396374086614.4464"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Créditos de consumo de bajo monto",
+   "monto": "82939878029.45",
+   "creditos": "68179",
+   "tasa_x_monto": "3927446733574.230"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Créditos educativos diferentes a libranza",
+   "monto": "22864822.43",
+   "creditos": "3",
+   "tasa_x_monto": "518416680.0839"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Libranza otros",
+   "monto": "542782264616.35",
+   "creditos": "13387",
+   "tasa_x_monto": "10106476763334.8872"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Libre inversión",
+   "monto": "1015133650342.35",
+   "creditos": "58082",
+   "tasa_x_monto": "22670722365773.1948"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona natural",
+   "monto": "55870671936.68",
+   "creditos": "49591",
+   "tasa_x_monto": "1581031691427.2473"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos hasta 2 SMMLV",
+   "monto": "740076170578.53",
+   "creditos": "5182542",
+   "tasa_x_monto": "16664661168420.1704"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos superiores a 2 SMMLV",
+   "monto": "2621751108938.43",
+   "creditos": "11958382",
+   "tasa_x_monto": "49953145971156.8801"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Vehículo",
+   "monto": "218399867183.55",
+   "creditos": "3000",
+   "tasa_x_monto": "4487695529116.1449"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo rural (con recursos de redescuento)",
+   "monto": "6108705800",
+   "creditos": "909",
+   "tasa_x_monto": "110142864658.00"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo rural (sin recursos de redescuento)",
+   "monto": "18558920588.66",
+   "creditos": "4402",
+   "tasa_x_monto": "1061456409746.1938"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo urbano  (con recursos de redescuento)",
+   "monto": "5417384500",
+   "creditos": "788",
+   "tasa_x_monto": "98891706756.00"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo urbano (sin recursos de redescuento)",
+   "monto": "84901099072.76",
+   "creditos": "22988",
+   "tasa_x_monto": "5367095196349.7720"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo de mayor monto (con recursos de redescuento)",
+   "monto": "23164276500",
+   "creditos": "390",
+   "tasa_x_monto": "425001395665.00"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo de mayor monto (sin recursos de redescuento)",
+   "monto": "102913336695.63",
+   "creditos": "1582",
+   "tasa_x_monto": "3175833865163.0591"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo rural  (con recursos de redescuento)",
+   "monto": "36344163728",
+   "creditos": "1650",
+   "tasa_x_monto": "631766551473.34"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo rural (sin recursos de redescuento)",
+   "monto": "30388429935.39",
+   "creditos": "1750",
+   "tasa_x_monto": "949964195131.2620"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo urbano  (con recursos de redescuento)",
+   "monto": "27682371496",
+   "creditos": "1272",
+   "tasa_x_monto": "497534051707.20"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo urbano (sin recursos de redescuento)",
+   "monto": "114953576239.03",
+   "creditos": "6828",
+   "tasa_x_monto": "5360371953030.1656"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda no vis (colocación en pesos)",
+   "monto": "177211853053.21",
+   "creditos": "768",
+   "tasa_x_monto": "2715521372368.535"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda no vis (colocación en uvr)",
+   "monto": "22007966154.2",
+   "creditos": "87",
+   "tasa_x_monto": "194958711625.28"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda vis (colocación en pesos)",
+   "monto": "150309884112.41",
+   "creditos": "1319",
+   "tasa_x_monto": "2135512594486.1943"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda vis (colocación en uvr)",
+   "monto": "84053265495.90",
+   "creditos": "670",
+   "tasa_x_monto": "615706026002.5608"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional no vis (colocación en pesos)",
+   "monto": "49520677666.63",
+   "creditos": "140",
+   "tasa_x_monto": "744100637871.0164"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional no vis (colocación en uvr)",
+   "monto": "1011300000",
+   "creditos": "3",
+   "tasa_x_monto": "9202830000.0"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional vis (colocación en pesos)",
+   "monto": "5042077484",
+   "creditos": "34",
+   "tasa_x_monto": "69648183437.88"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional vis (colocación en uvr)",
+   "monto": "323400000",
+   "creditos": "3",
+   "tasa_x_monto": "2619540000.0"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual no vis (colocación en pesos)",
+   "monto": "10127098731",
+   "creditos": "54",
+   "tasa_x_monto": "157421726153.5"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual no vis (colocación en uvr)",
+   "monto": "418739716",
+   "creditos": "4",
+   "tasa_x_monto": "4283309002.0"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual vis (colocación en pesos)",
+   "monto": "1671278270.5",
+   "creditos": "26",
+   "tasa_x_monto": "25125456393.10"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual vis (colocación en uvr)",
+   "monto": "131866719",
+   "creditos": "4",
+   "tasa_x_monto": "1223898850.5"
+  },
+  {
+   "fecha_corte": "2026-11-13T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Vivienda empleados",
+   "monto": "17331419458",
+   "creditos": "77",
+   "tasa_x_monto": "117566278175.91"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "producto_de_cr_dito": "Comerciales especiales directos por la banca de segundo piso",
+   "monto": "4510000000",
+   "creditos": "3",
+   "tasa_x_monto": "64199100000.00"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial especial",
+   "producto_de_cr_dito": "Comerciales especiales establecidos mediante leyes",
+   "monto": "3821464158",
+   "creditos": "295",
+   "tasa_x_monto": "59277463741.79"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Comerciales con recursos provenientes de redescuento",
+   "monto": "120436201751",
+   "creditos": "248",
+   "tasa_x_monto": "1808578897843.38"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "monto": "37340102145",
+   "creditos": "23",
+   "tasa_x_monto": "538137264648.38"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "monto": "37059401606",
+   "creditos": "14",
+   "tasa_x_monto": "269952725418.66"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos)",
+   "monto": "33485332736",
+   "creditos": "26",
+   "tasa_x_monto": "489003439979.98"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en uvr)",
+   "monto": "47194151060.82",
+   "creditos": "18",
+   "tasa_x_monto": "352493526750.774"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción - financiación de proyectos viales en pesos",
+   "monto": "1084400000",
+   "creditos": "7",
+   "tasa_x_monto": "21462195000.00"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Empresarial en pesos",
+   "monto": "1868555456762.79",
+   "creditos": "9306",
+   "tasa_x_monto": "30592686944172.1238"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Empresarial en UVR",
+   "monto": "1251246269",
+   "creditos": "3",
+   "tasa_x_monto": "10340796533.85"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Factoring",
+   "monto": "1424406216693.08",
+   "creditos": "48335",
+   "tasa_x_monto": "21357430746283.3235"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Financiero e institucional",
+   "monto": "47552121317",
+   "creditos": "19",
+   "tasa_x_monto": "648996470084.25"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Financiero e institucional para colocaciones con recursos de redescuento",
+   "monto": "174195953610",
+   "creditos": "5421",
+   "tasa_x_monto": "1698018406816.74"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación inmuebles diferente de habitacional",
+   "monto": "102072948473",
+   "creditos": "40",
+   "tasa_x_monto": "1664256445409.72"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación maquinaria y equipo",
+   "monto": "18036039028",
+   "creditos": "52",
+   "tasa_x_monto": "292852412509.78"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación vehículos",
+   "monto": "53332898740",
+   "creditos": "100",
+   "tasa_x_monto": "848394870234.98"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - otros",
+   "monto": "47871808876",
+   "creditos": "67",
+   "tasa_x_monto": "698600619228.82"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Oficial o Gobierno",
+   "monto": "138238879051",
+   "creditos": "41",
+   "tasa_x_monto": "1980549300689.74"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Otros Comercial",
+   "monto": "56214135015.37",
+   "creditos": "246",
+   "tasa_x_monto": "987820240610.6266"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Otros Construcción (Colocacion en pesos)",
+   "monto": "5925640000",
+   "creditos": "8",
+   "tasa_x_monto": "104105358600.00"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona jurídica o persona natural",
+   "monto": "2848631387553.79",
+   "creditos": "19688",
+   "tasa_x_monto": "56488076351546.0183"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Tarjeta de crédito empresarial",
+   "monto": "293848911958.21",
+   "creditos": "478984",
+   "tasa_x_monto": "2890404739875.1973"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "monto": "15734000000",
+   "creditos": "10",
+   "tasa_x_monto": "112319500000.00"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos)",
+   "monto": "1289000000",
+   "creditos": "2",
+   "tasa_x_monto": "19081350000.00"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "monto": "41641840000",
+   "creditos": "29",
+   "tasa_x_monto": "288461074000.00"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Corporativo",
+   "monto": "1295159693123.90",
+   "creditos": "4037",
+   "tasa_x_monto": "19188098027919.4775"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Otros Construcción",
+   "monto": "300000000000",
+   "creditos": "1",
+   "tasa_x_monto": "3774000000000.00"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Otros Construcción (Colocacion en UVR)",
+   "monto": "4482000000",
+   "creditos": "3",
+   "tasa_x_monto": "35035500000.00"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial tesoreria",
+   "producto_de_cr_dito": "Empresarial - Tesoreria",
+   "monto": "198943648590.09",
+   "creditos": "1939",
+   "tasa_x_monto": "2678954993599.2671"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Consumo empleados",
+   "monto": "5909934176.73",
+   "creditos": "1206",
+   "tasa_x_monto": "78811143952.8593"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Consumo otros",
+   "monto": "6289354086.95",
+   "creditos": "1603",
+   "tasa_x_monto": "106200873746.9735"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Crédito rotativo",
+   "monto": "168433890537.56",
+   "creditos": "100190",
+   "tasa_x_monto": "4549857662314.7687"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Créditos de consumo de bajo monto",
+   "monto": "95545155364.03",
+   "creditos": "77354",
+   "tasa_x_monto": "4526690039458.7778"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Créditos educativos diferentes a libranza",
+   "monto": "30953769",
+   "creditos": "3",
+   "tasa_x_monto": "660725105.04"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Libranza otros",
+   "monto": "497431920041.33",
+   "creditos": "12193",
+   "tasa_x_monto": "9267787296619.5487"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Libre inversión",
+   "monto": "928638866426.96",
+   "creditos": "53486",
+   "tasa_x_monto": "20713542314278.1852"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Sobregiro en cuenta corriente persona natural",
+   "monto": "55865967604.99",
+   "creditos": "53689",
+   "tasa_x_monto": "1580738326073.6748"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos hasta 2 SMMLV",
+   "monto": "792593021426.04",
+   "creditos": "5296052",
+   "tasa_x_monto": "17181263197427.1704"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Tarjeta de crédito para ingresos superiores a 2 SMMLV",
+   "monto": "2675496678202.31",
+   "creditos": "12144936",
+   "tasa_x_monto": "47898585326808.1811"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Consumo",
+   "producto_de_cr_dito": "Vehículo",
+   "monto": "195986171924.93",
+   "creditos": "2638",
+   "tasa_x_monto": "3938017437499.1148"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo rural (con recursos de redescuento)",
+   "monto": "6552243800",
+   "creditos": "1009",
+   "tasa_x_monto": "119272268890.00"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo rural (sin recursos de redescuento)",
+   "monto": "15245282046.59",
+   "creditos": "3637",
+   "tasa_x_monto": "865632969381.6184"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo urbano  (con recursos de redescuento)",
+   "monto": "5175910850",
+   "creditos": "772",
+   "tasa_x_monto": "96441083490.80"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito popular productivo urbano (sin recursos de redescuento)",
+   "monto": "69291481981.56",
+   "creditos": "19533",
+   "tasa_x_monto": "4378183421597.0183"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo de mayor monto (con recursos de redescuento)",
+   "monto": "22742743991",
+   "creditos": "394",
+   "tasa_x_monto": "415978291939.45"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo de mayor monto (sin recursos de redescuento)",
+   "monto": "91407900946.19",
+   "creditos": "1430",
+   "tasa_x_monto": "2787415182989.0834"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo rural  (con recursos de redescuento)",
+   "monto": "34421170000",
+   "creditos": "1550",
+   "tasa_x_monto": "610364144597.20"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo rural (sin recursos de redescuento)",
+   "monto": "23991998188.86",
+   "creditos": "1392",
+   "tasa_x_monto": "751920404376.6421"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo urbano  (con recursos de redescuento)",
+   "monto": "25985437220",
+   "creditos": "1205",
+   "tasa_x_monto": "471918486325.40"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Crédito productivo",
+   "producto_de_cr_dito": "Crédito productivo urbano (sin recursos de redescuento)",
+   "monto": "97071540668.59",
+   "creditos": "5823",
+   "tasa_x_monto": "4503288670583.3800"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda no vis (colocación en pesos)",
+   "monto": "185086434441.47",
+   "creditos": "766",
+   "tasa_x_monto": "2826161814438.6338"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda no vis (colocación en uvr)",
+   "monto": "24030906394.82",
+   "creditos": "86",
+   "tasa_x_monto": "210685614041.6925"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda vis (colocación en pesos)",
+   "monto": "137859516050.90",
+   "creditos": "1178",
+   "tasa_x_monto": "1956346250916.8423"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda vis (colocación en uvr)",
+   "monto": "82785124047.99",
+   "creditos": "656",
+   "tasa_x_monto": "612708880917.2639"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional no vis (colocación en pesos)",
+   "monto": "38748070567",
+   "creditos": "109",
+   "tasa_x_monto": "576214145441.11"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional no vis (colocación en uvr)",
+   "monto": "1516800000",
+   "creditos": "4",
+   "tasa_x_monto": "13802880000.0"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional vis (colocación en pesos)",
+   "monto": "6001957033",
+   "creditos": "40",
+   "tasa_x_monto": "84953553918.15"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional vis (colocación en uvr)",
+   "monto": "200000000",
+   "creditos": "1",
+   "tasa_x_monto": "1620000000.0"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual no vis (colocación en pesos)",
+   "monto": "10080936742",
+   "creditos": "45",
+   "tasa_x_monto": "153629045487.10"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual no vis (colocación en uvr)",
+   "monto": "683914707",
+   "creditos": "7",
+   "tasa_x_monto": "6798204054.2"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual vis (colocación en pesos)",
+   "monto": "1564776948",
+   "creditos": "29",
+   "tasa_x_monto": "22973620366.60"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual vis (colocación en uvr)",
+   "monto": "54241174",
+   "creditos": "2",
+   "tasa_x_monto": "464301150.8"
+  },
+  {
+   "fecha_corte": "2026-11-20T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Vivienda empleados",
+   "monto": "12173158757.24",
+   "creditos": "53",
+   "tasa_x_monto": "75568769654.0114"
+  }
+ ]
+}
