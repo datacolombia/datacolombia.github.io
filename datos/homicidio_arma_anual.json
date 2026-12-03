@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/m8fd-ahd9.json?%24select=arma_medio%2C+date_extract_y%28fecha_hecho%29+as+anio%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272023-01-01T00%3A00%3A00%27+and+date_extract_m%28fecha_hecho%29+%3C%3D+9&%24group=arma_medio%2C+anio&%24order=anio%2C+casos+desc&%24limit=500",
- "extraido": "2026-12-03T07:27:21.625211+00:00",
+ "extraido": "2026-12-03T08:09:59.231749+00:00",
  "meta": {
   "id": "m8fd-ahd9",
   "nombre": "HOMICIDIO",
