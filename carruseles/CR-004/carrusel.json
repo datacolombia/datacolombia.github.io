@@ -5,7 +5,7 @@
  "publicar_en": "2026-12-03T07:40:00-05:00",
  "seccion": "cifras",
  "codigo_seccion": "ECO",
- "tema": "Tasas de interés de los créditos de consumo: semana con corte al 20 de noviembre de 2026",
+ "tema": "Tasas de interés de consumo, semana al 20 nov. 2026",
  "enfoque": "ultima_semana",
  "territorio": "Colombia",
  "sensible": false,
@@ -70,7 +70,32 @@
    "dec": 1,
    "suf": " %",
    "desc": "cobran los [créditos de bajo monto]; la vivienda en pesos, 15,3 %",
-   "barras": [["Bajo monto", 47.4], ["Rotativo", 27.0], ["Libre inv.", 22.3], ["Tarjeta", 18.8], ["Libranza", 18.6], ["Vivienda", 15.3]],
+   "barras": [
+    [
+     "Bajo monto",
+     47.4
+    ],
+    [
+     "Rotativo",
+     27.0
+    ],
+    [
+     "Libre inv.",
+     22.3
+    ],
+    [
+     "Tarjeta",
+     18.8
+    ],
+    [
+     "Libranza",
+     18.6
+    ],
+    [
+     "Vivienda",
+     15.3
+    ]
+   ],
    "dec_barras": 1,
    "resaltar": 0
   },
@@ -81,7 +106,16 @@
    "dec": 1,
    "suf": " puntos",
    "desc": "más paga quien gana [hasta dos salarios mínimos]: 21,7 % frente a 17,9 %",
-   "barras": [["Hasta 2 salarios", 21.7], ["Más de 2", 17.9]],
+   "barras": [
+    [
+     "Hasta 2 salarios",
+     21.7
+    ],
+    [
+     "Más de 2",
+     17.9
+    ]
+   ],
    "dec_barras": 1,
    "resaltar": 0
   },
@@ -89,8 +123,65 @@
    "tipo": "grafica",
    "ov": "Consumo · tasa promedio por mes",
    "texto": "En un año pasó de [17,5 %] a [20,5 %]",
-   "linea3d": [["Nov. 25", 17.5], ["Dic.", 17.13], ["Ene.", 17.47], ["Feb.", 17.92], ["Mar.", 18.05], ["Abr.", 19.1], ["May.", 19.45], ["Jun.", 19.71], ["Jul.", 20.05], ["Ago.", 20.63], ["Sep.", 20.29], ["Oct.", 20.23], ["Nov. 26", 20.46]],
-   "linea3d_marcas": [0, 9, 12],
+   "linea3d": [
+    [
+     "Nov. 2025",
+     17.5
+    ],
+    [
+     "Dic.",
+     17.13
+    ],
+    [
+     "Ene.",
+     17.47
+    ],
+    [
+     "Feb.",
+     17.92
+    ],
+    [
+     "Mar.",
+     18.05
+    ],
+    [
+     "Abr.",
+     19.1
+    ],
+    [
+     "May.",
+     19.45
+    ],
+    [
+     "Jun.",
+     19.71
+    ],
+    [
+     "Jul.",
+     20.05
+    ],
+    [
+     "Ago.",
+     20.63
+    ],
+    [
+     "Sep.",
+     20.29
+    ],
+    [
+     "Oct.",
+     20.23
+    ],
+    [
+     "Nov. 2026",
+     20.46
+    ]
+   ],
+   "linea3d_marcas": [
+    0,
+    9,
+    12
+   ],
    "dec_linea": 1
   },
   {
