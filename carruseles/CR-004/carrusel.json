@@ -1,8 +1,8 @@
 {
  "codigo": "CR-004",
- "estado": "en_espera",
+ "estado": "listo",
  "publicar": true,
- "publicar_en": "2026-12-03T09:40:00-05:00",
+ "publicar_en": "2026-12-03T10:40:00-05:00",
  "seccion": "cifras",
  "codigo_seccion": "ECO",
  "tema": "Tasas de interés de consumo, semana al 20 nov. 2026",
@@ -35,7 +35,6 @@
    "consulta": "datos/cr004_tasas_hist_producto.json"
   }
  ],
- "excepcion_fotos": "Solo hay 2 fotos que corresponden al tema (tarjetas y datáfono, entregadas el 2 dic.); la foto del 3 dic. es de tránsito y el banco no tiene otra de crédito.",
  "texto_publicacion": "En la semana con corte al 20 de noviembre de 2026, los créditos de consumo se otorgaron en Colombia a una tasa efectiva anual promedio de 20,3 %, frente a 17,9 % en la misma semana de 2025. Con tarjeta de crédito, quien gana hasta dos salarios mínimos pagó 21,7 %, y quien gana más, 17,9 %: una diferencia de 3,8 puntos que hace un año era de 1,8. Son tasas pactadas en los créditos nuevos, promediadas según el monto desembolsado.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 3 dic. 2026.\n#DataColombia #Crédito #DatosAbiertos",
  "expediente": {
   "pregunta": "¿Cuánto cobran los bancos esta semana por cada tipo de crédito de consumo y cómo ha cambiado en un año?",
@@ -45,7 +44,8 @@
    "Por producto (semana al 20 nov. 2026): bajo monto 47,38 %; crédito rotativo 27,01 %; libre inversión 22,31 %; vehículo 20,09 %; tarjeta de crédito de personas 18,77 %; libranza 18,63 %; vivienda no VIS en pesos 15,27 %.",
    "Tarjeta de crédito para ingresos hasta 2 salarios mínimos: 21,68 %; para ingresos superiores: 17,90 % (3,8 puntos de diferencia). La diferencia fue de 3,6 a 3,9 puntos en las seis semanas desde el 16 de octubre.",
    "Un año antes (semana al 21 nov. 2025): 17,77 % frente a 15,95 % (1,8 puntos).",
-   "Promedio mensual del consumo: 17,50 % en noviembre de 2025, 17,47 % en enero de 2026, 19,10 % en abril, 20,63 % en agosto y 20,46 % en noviembre de 2026 (tres semanas)."
+   "Promedio mensual del consumo: 17,50 % en noviembre de 2025, 17,47 % en enero de 2026, 19,10 % en abril, 20,63 % en agosto y 20,46 % en noviembre de 2026 (tres semanas).",
+   "Libre inversión: 20,37 % en la semana al 21 nov. 2025 y 22,31 % en la semana al 20 nov. 2026; libranza: 16,96 % y 18,63 %."
   ],
   "limitaciones": [
    "Son tasas pactadas en los créditos desembolsados esa semana, no el costo de las deudas que ya existían.",
@@ -60,8 +60,8 @@
    "titulo": "¿Cuánto cuesta hoy un crédito de consumo?",
    "subtitulo": "Tasa efectiva anual promedio, semana al 20 de noviembre; un año antes era 17,9 %",
    "cifra": "20,3 %",
-   "foto": "fotos/entrantes/2026-12-02/tarjetas_01.jpg",
-   "lugar": "Colombia"
+   "foto": "fotos/entrantes/2026-12-03/banco_davivienda_01.jpg",
+   "lugar": "Bogotá"
   },
   {
    "tipo": "cifra",
@@ -98,6 +98,12 @@
    ],
    "dec_barras": 1,
    "resaltar": 0
+  },
+  {
+   "tipo": "foto",
+   "foto": "fotos/entrantes/2026-12-03/banco_avvillas_02.jpg",
+   "texto": "En un año, el crédito de libre inversión pasó de 20,4 % a [22,3 %]",
+   "lugar": "Bogotá"
   },
   {
    "tipo": "cifra",
@@ -186,9 +192,9 @@
   },
   {
    "tipo": "foto",
-   "foto": "fotos/entrantes/2026-12-02/datafono_01.jpg",
+   "foto": "fotos/entrantes/2026-12-03/datafono_redeban_03.jpg",
    "texto": "Hace un año, la brecha en la tarjeta era de [1,8 puntos]: 17,8 % frente a 15,9 %",
-   "lugar": "Colombia"
+   "lugar": "Bogotá"
   },
   {
    "tipo": "metodo",
