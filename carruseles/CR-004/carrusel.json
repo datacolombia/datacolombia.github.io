@@ -1,8 +1,8 @@
 {
  "codigo": "CR-004",
- "estado": "listo",
+ "estado": "en_espera",
  "publicar": true,
- "publicar_en": "2026-12-03T07:40:00-05:00",
+ "publicar_en": "2026-12-03T09:40:00-05:00",
  "seccion": "cifras",
  "codigo_seccion": "ECO",
  "tema": "Tasas de interés de consumo, semana al 20 nov. 2026",
