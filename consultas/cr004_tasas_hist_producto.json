@@ -1,0 +1,4 @@
+[
+ {"nombre": "cr004_tasas_hist_producto", "dataset": "w9zh-vetq",
+  "params": {"$select": "fecha_corte, producto_de_cr_dito, sum(montos_desembolsados) as monto, sum(tasa_efectiva_promedio * montos_desembolsados) as tasa_x_monto", "$where": "tipo_de_cr_dito = 'Consumo' AND fecha_corte >= '2025-10-15T00:00:00' AND fecha_corte <= '2025-11-30T00:00:00'", "$group": "fecha_corte, producto_de_cr_dito", "$order": "fecha_corte", "$limit": 5000}}
+]
