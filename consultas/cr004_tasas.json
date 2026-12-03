@@ -1,0 +1,6 @@
+[
+ {"nombre": "cr004_tasas_semana_tipo", "dataset": "qzsc-9esp",
+  "params": {"$select": "fecha_corte, tipo_de_cr_dito, sum(montos_desembolsados) as monto, sum(numero_de_creditos) as creditos, sum(tasa_efectiva_promedio * montos_desembolsados) as tasa_x_monto, count(*) as filas", "$group": "fecha_corte, tipo_de_cr_dito", "$order": "fecha_corte, tipo_de_cr_dito", "$limit": 5000}},
+ {"nombre": "cr004_tasas_semana_producto", "dataset": "qzsc-9esp",
+  "params": {"$select": "fecha_corte, tipo_de_cr_dito, producto_de_cr_dito, sum(montos_desembolsados) as monto, sum(numero_de_creditos) as creditos, sum(tasa_efectiva_promedio * montos_desembolsados) as tasa_x_monto", "$where": "fecha_corte >= '2026-10-15T00:00:00'", "$group": "fecha_corte, tipo_de_cr_dito, producto_de_cr_dito", "$order": "fecha_corte", "$limit": 20000}}
+]
