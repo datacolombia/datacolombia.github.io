@@ -1,19 +1,6 @@
 {
- "estado": "programado",
- "buffer": {
-  "threads": {
-   "id": "6b112357659233990371c811",
-   "dueAt": "2026-12-03T12:40:00.000Z"
-  },
-  "tiktok": {
-   "id": "6b11235867d9e457b817a643",
-   "dueAt": "2026-12-03T12:40:00.000Z"
-  },
-  "instagram": {
-   "id": "6b1123585e9ca16977430740",
-   "dueAt": "2026-12-03T12:40:00.000Z"
-  }
- },
+ "estado": "cancelado",
+ "buffer": {},
  "imagenes": [
   "https://datacolombia.github.io/carruseles/CR-004/slide_01.jpg?v=07fa6891ed",
   "https://datacolombia.github.io/carruseles/CR-004/slide_02.jpg?v=07fa6891ed",
