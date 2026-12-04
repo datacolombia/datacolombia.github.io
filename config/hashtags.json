@@ -104,5 +104,6 @@
     "#trending",
     "#xyzbca"
   ],
-  "maximo": 3
+  "maximo": 3,
+  "regla_contratacion": "Pedido del usuario (4 dic. 2026): toda pieza de contratación pública (SECOP) lleva #SECOP en lugar de #DatosAbiertos: #DataColombia #ContrataciónPública #SECOP. Si hay territorio concreto, #DataColombia #SECOP #<Territorio>."
 }
