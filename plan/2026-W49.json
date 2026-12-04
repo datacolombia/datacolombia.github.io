@@ -830,7 +830,7 @@
    "fuentes": [
     {
      "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
-     "dataset": "esjx-krut"
+     "dataset": "p6dx-8zbt"
     }
    ],
    "pregunta": "¿Cuánto contrató el Estado en noviembre, dónde y de qué forma?",
@@ -840,22 +840,17 @@
     {
      "escena": 1,
      "tipo": "mapa3d",
-     "contenido": "Mapa 3D: valor contratado en noviembre por departamento"
+     "contenido": "Mapa 3D: procesos publicados en noviembre por departamento, con la cifra total"
     },
     {
      "escena": 2,
-     "tipo": "cifra",
-     "contenido": "Valor total contratado en noviembre"
+     "tipo": "pictograma",
+     "contenido": "Casi 9 de cada 10: contratación directa o régimen especial"
     },
     {
      "escena": 3,
-     "tipo": "pictograma",
-     "contenido": "De cada 10 procesos, cuántos fueron contratación directa"
-    },
-    {
-     "escena": 4,
      "tipo": "frase",
-     "contenido": "Cómo leer: procesos publicados, no pagos"
+     "contenido": "Licitación pública: menos de 1 de cada 100"
     }
    ],
    "sensible": false,
@@ -879,7 +874,8 @@
     ],
     "plazo": "2026-12-03 22:00"
    },
-   "cambio": "Reel del viernes (pedido del usuario): SECOP a nivel nacional en lugar del carrusel de pagos con tarjeta y del reel de Cúcuta."
+   "cambio": "Reel del viernes (pedido del usuario): SECOP a nivel nacional en lugar del carrusel de pagos con tarjeta y del reel de Cúcuta. Producido como DC-016 con el SECOP II nacional (p6dx-8zbt): esjx-krut es solo la vista de la Alcaldía de Cúcuta. Se cuentan procesos, no valor (precio base con montos atípicos, p. ej. 25,2 billones en un solo proceso): se usa la alternativa del plan. 3 escenas (la cifra va con el mapa) para que el video sea corto.",
+   "producido": "DC-016"
   },
   {
    "fecha": "2026-12-04",

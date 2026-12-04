@@ -1,0 +1,101 @@
+{
+ "codigo": "DC-016",
+ "estado": "listo",
+ "publicar_en": "2026-12-04T12:40:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Contratación pública en Colombia, noviembre de 2026",
+ "enfoque": "contratacion",
+ "territorio": "Colombia",
+ "seccion": "por_dentro",
+ "codigo_seccion": "TER",
+ "formato": "A",
+ "apertura": "portada",
+ "sonido": "pad",
+ "duracion": "corta",
+ "fondo": "navy",
+ "transicion": "corte",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "mapa3d",
+   "contenido": "Mapa 3D: procesos publicados en noviembre por departamento de la entidad, con la cifra total (130.823)"
+  },
+  {
+   "escena": 2,
+   "tipo": "pictograma",
+   "contenido": "Casi 9 de cada 10 procesos fueron contratación directa o de régimen especial (89,0 %)"
+  },
+  {
+   "escena": 3,
+   "tipo": "frase",
+   "contenido": "Licitación pública: menos de 1 de cada 100 procesos (734; 0,6 %)"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "p6dx-8zbt",
+   "nombre": "SECOP II - Procesos de Contratación",
+   "consulta": "datos/dc016_secop_modalidad.json"
+  },
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "p6dx-8zbt",
+   "nombre": "SECOP II - Procesos de Contratación (por departamento y por mes)",
+   "consulta": "datos/dc016_secop_depto.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "¿Cómo contrata",
+   "el Estado?"
+  ],
+  "tema": "Contratación pública",
+  "hallazgo_num": "89 %",
+  "hallazgo_txt": "fue contratación directa o régimen especial",
+  "periodo": "Noviembre de 2026",
+  "fecha": "4 dic. 2026",
+  "lectura": "Procesos publicados en el SECOP II, no pagos.",
+  "entidades": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+  "grafica": 0
+ },
+ "escenas": [
+  {
+   "narracion": "¿Cómo contrata el Estado? En noviembre publicó casi 131.000 procesos.",
+   "min": 4.5
+  },
+  {
+   "narracion": "Casi nueve de cada diez fueron contratación directa o de régimen especial.",
+   "min": 4.5
+  },
+  {
+   "narracion": "Por licitación pública, menos de uno de cada cien.",
+   "min": 3.0
+  }
+ ],
+ "cierre": 2.0,
+ "hashtags": [
+  "#DataColombia",
+  "#ContrataciónPública",
+  "#DatosAbiertos"
+ ],
+ "texto_publicacion": "En noviembre de 2026, las entidades públicas publicaron 130.823 procesos de contratación en el SECOP II, 12,4 % menos que en octubre (149.295). El 89 % fueron contratación directa (34,2 %) o de régimen especial (54,8 %), la modalidad de hospitales públicos, universidades y empresas del Estado con reglas propias. Por licitación pública salieron 734 procesos (0,6 %). En noviembre de 2025 la proporción fue similar (90 %). Son procesos publicados, no contratos firmados ni pagos; el valor no se suma porque la base tiene montos atípicos.\nFuente: Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, datos abiertos en www.datos.gov.co. Consulta: 4 dic. 2026.\n#DataColombia #ContrataciónPública #DatosAbiertos",
+ "expediente": {
+  "pregunta": "¿Cuántos procesos de contratación publicaron las entidades públicas en noviembre de 2026 y por qué modalidad?",
+  "metodo": "Conteo de filas del conjunto SECOP II - Procesos de Contratación (p6dx-8zbt) con fecha de publicación del proceso entre el 1 y el 30 de noviembre de 2026, agrupadas por modalidad de contratación y por departamento de la entidad. Cada fila es un proceso (130.813 identificadores distintos en 130.823 filas). «Contratación directa» incluye «Contratación Directa (con ofertas)» y «régimen especial» incluye «Contratación régimen especial (con ofertas)». Comparación con octubre de 2026 y noviembre de 2025 con el mismo criterio. El mapa usa el departamento de la entidad contratante (sin los 11.236 procesos con departamento «No Definido» ni los 393 de San Andrés, que no está en el mapa).",
+  "hallazgos": [
+   "Noviembre de 2026: 130.823 procesos publicados; octubre: 149.295 (−12,4 %); noviembre de 2025: 149.923 (−12,7 %).",
+   "Régimen especial: 71.675 procesos (54,8 %); contratación directa: 44.711 (34,2 %); juntas, 89,0 % (91,2 % en octubre y 90,0 % en noviembre de 2025).",
+   "Modalidades competitivas (mínima cuantía, selección abreviada, subasta inversa, concurso de méritos, licitación): 12.591 procesos (9,6 %). Licitación pública (incluida la de obra pública): 734 (0,6 %).",
+   "Por departamento de la entidad: Bogotá 19.603 (15,0 %), Antioquia 14.324 y Valle del Cauca 12.970."
+  ],
+  "limitaciones": [
+   "Cuenta procesos publicados, no contratos firmados ni pagos; algunos procesos pueden quedar desiertos o cancelados.",
+   "No se suma el valor (precio base): noviembre incluye registros atípicos, como un proceso con precio base de 25,2 billones de pesos, que distorsionan cualquier total.",
+   "El régimen especial no significa contratación sin competencia: las entidades que lo usan (hospitales públicos, universidades, empresas del Estado) siguen sus propios manuales, que pueden incluir convocatorias.",
+   "Noviembre de 2026 tuvo dos festivos (2 y 16 de noviembre); parte de la baja frente a octubre puede deberse a menos días hábiles.",
+   "Solo SECOP II; no incluye procesos publicados en SECOP I ni en la Tienda Virtual del Estado Colombiano."
+  ]
+ }
+}

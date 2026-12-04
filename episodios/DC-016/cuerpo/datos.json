@@ -1,0 +1,65 @@
+{
+ "tema": "Contratación pública en Colombia, noviembre de 2026",
+ "transicion": "corte",
+ "tarjetas": [
+  {
+   "ov": "Noviembre de 2026 · procesos publicados",
+   "big": 130823,
+   "desc": "12,4 % menos que en octubre",
+   "fondo": "navy",
+   "mapa3d": {
+    "BOGOTA": 19603,
+    "ANTIOQUIA": 14324,
+    "VALLE DEL CAUCA": 12970,
+    "SANTANDER": 6076,
+    "CUNDINAMARCA": 5595,
+    "MAGDALENA": 5053,
+    "NORTE DE SANTANDER": 4509,
+    "BOYACÁ": 4303,
+    "ATLÁNTICO": 4299,
+    "NARIÑO": 4116,
+    "BOLÍVAR": 4107,
+    "HUILA": 3200,
+    "TOLIMA": 3151,
+    "CAUCA": 2889,
+    "CALDAS": 2757,
+    "CESAR": 2726,
+    "RISARALDA": 2402,
+    "META": 2382,
+    "CÓRDOBA": 2144,
+    "QUINDÍO": 2110,
+    "PUTUMAYO": 1830,
+    "CAQUETÁ": 1675,
+    "CASANARE": 1611,
+    "LA GUAJIRA": 1393,
+    "SUCRE": 1172,
+    "ARAUCA": 1141,
+    "CHOCÓ": 504,
+    "AMAZONAS": 402,
+    "VICHADA": 311,
+    "GUAVIARE": 168,
+    "GUAINÍA": 156,
+    "VAUPÉS": 115
+   },
+   "mapa3d_top": 3
+  },
+  {
+   "ov": "Modalidad · noviembre de 2026",
+   "big": 89,
+   "dec": 0,
+   "suf": " %",
+   "desc": "contratación directa o de régimen especial",
+   "fondo": "marfil",
+   "pictograma": {
+    "total": 10,
+    "resaltados": 9
+   }
+  },
+  {
+   "ov": "Licitación pública · noviembre",
+   "big": null,
+   "frase": "Por licitación pública: [menos de 1 de cada 100] procesos.",
+   "fondo": "navy"
+  }
+ ]
+}
