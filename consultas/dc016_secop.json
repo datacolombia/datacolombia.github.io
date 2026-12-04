@@ -1,0 +1,16 @@
+[
+ {"nombre": "dc016_secop_mensual", "dataset": "p6dx-8zbt",
+  "params": {"$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, count(*) as procesos, sum(precio_base) as valor", "$where": "fecha_de_publicacion_del >= '2024-01-01T00:00:00' AND fecha_de_publicacion_del < '2026-12-01T00:00:00'", "$group": "mes", "$order": "mes", "$limit": 100}},
+ {"nombre": "dc016_secop_depto", "dataset": "p6dx-8zbt",
+  "params": {"$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, departamento_entidad, count(*) as procesos, sum(precio_base) as valor", "$where": "fecha_de_publicacion_del >= '2025-10-01T00:00:00' AND fecha_de_publicacion_del < '2026-12-01T00:00:00'", "$group": "mes, departamento_entidad", "$order": "mes", "$limit": 5000}},
+ {"nombre": "dc016_secop_modalidad", "dataset": "p6dx-8zbt",
+  "params": {"$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, modalidad_de_contratacion, count(*) as procesos, sum(precio_base) as valor", "$where": "fecha_de_publicacion_del >= '2025-10-01T00:00:00' AND fecha_de_publicacion_del < '2026-12-01T00:00:00'", "$group": "mes, modalidad_de_contratacion", "$order": "mes", "$limit": 5000}},
+ {"nombre": "dc016_secop_estado_nov", "dataset": "p6dx-8zbt",
+  "params": {"$select": "modalidad_de_contratacion, estado_del_procedimiento, fase, count(*) as procesos, sum(precio_base) as valor", "$where": "fecha_de_publicacion_del >= '2026-11-01T00:00:00' AND fecha_de_publicacion_del < '2026-12-01T00:00:00'", "$group": "modalidad_de_contratacion, estado_del_procedimiento, fase", "$limit": 5000}},
+ {"nombre": "dc016_secop_mayores_nov", "dataset": "p6dx-8zbt",
+  "params": {"$select": "entidad, departamento_entidad, modalidad_de_contratacion, id_del_proceso, estado_del_procedimiento, sum(precio_base) as valor, count(*) as filas", "$where": "fecha_de_publicacion_del >= '2026-11-01T00:00:00' AND fecha_de_publicacion_del < '2026-12-01T00:00:00'", "$group": "entidad, departamento_entidad, modalidad_de_contratacion, id_del_proceso, estado_del_procedimiento", "$order": "valor DESC", "$limit": 60}},
+ {"nombre": "dc016_secop_diario", "dataset": "p6dx-8zbt",
+  "params": {"$select": "date_trunc_ymd(fecha_de_publicacion_del) as dia, count(*) as procesos, sum(precio_base) as valor", "$where": "fecha_de_publicacion_del >= '2026-09-01T00:00:00'", "$group": "dia", "$order": "dia", "$limit": 200}},
+ {"nombre": "dc016_secop_distintos_nov", "dataset": "p6dx-8zbt",
+  "params": {"$select": "count(distinct id_del_proceso) as procesos_distintos, count(*) as filas", "$where": "fecha_de_publicacion_del >= '2026-11-01T00:00:00' AND fecha_de_publicacion_del < '2026-12-01T00:00:00'", "$limit": 5}}
+]
