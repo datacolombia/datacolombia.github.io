@@ -1,0 +1,2880 @@
+{
+ "consulta": {
+  "nombre": "dc016_secop_depto",
+  "dataset": "p6dx-8zbt",
+  "params": {
+   "$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, departamento_entidad, count(*) as procesos, sum(precio_base) as valor",
+   "$where": "fecha_de_publicacion_del >= '2025-10-01T00:00:00' AND fecha_de_publicacion_del < '2026-12-01T00:00:00'",
+   "$group": "mes, departamento_entidad",
+   "$order": "mes",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/p6dx-8zbt.json?%24select=date_trunc_ym%28fecha_de_publicacion_del%29+as+mes%2C+departamento_entidad%2C+count%28%2A%29+as+procesos%2C+sum%28precio_base%29+as+valor&%24where=fecha_de_publicacion_del+%3E%3D+%272025-10-01T00%3A00%3A00%27+AND+fecha_de_publicacion_del+%3C+%272026-12-01T00%3A00%3A00%27&%24group=mes%2C+departamento_entidad&%24order=mes&%24limit=5000",
+ "extraido": "2026-12-04T07:55:48.151944+00:00",
+ "meta": {
+  "id": "p6dx-8zbt",
+  "nombre": "SECOP II - Procesos de Contratación",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-03T09:34:50+00:00",
+  "url": "https://www.datos.gov.co/d/p6dx-8zbt"
+ },
+ "filas": [
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Amazonas",
+   "procesos": "518",
+   "valor": "48444307039"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Antioquia",
+   "procesos": "17836",
+   "valor": "7057876873526"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Arauca",
+   "procesos": "808",
+   "valor": "143139478129"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Atlántico",
+   "procesos": "4992",
+   "valor": "749390256341"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Bolívar",
+   "procesos": "5529",
+   "valor": "894616265437"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Boyacá",
+   "procesos": "5348",
+   "valor": "806997164173"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Caldas",
+   "procesos": "2934",
+   "valor": "408057253579"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Caquetá",
+   "procesos": "1683",
+   "valor": "124558187341"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Casanare",
+   "procesos": "2189",
+   "valor": "227700069898"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Cauca",
+   "procesos": "3132",
+   "valor": "367563801388"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Cesar",
+   "procesos": "2169",
+   "valor": "554647722840"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Chocó",
+   "procesos": "321",
+   "valor": "25155993934"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Córdoba",
+   "procesos": "2642",
+   "valor": "598390138203"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Cundinamarca",
+   "procesos": "7593",
+   "valor": "924686872959"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "procesos": "31094",
+   "valor": "25706783734110"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Guainía",
+   "procesos": "164",
+   "valor": "6459956662"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Guaviare",
+   "procesos": "113",
+   "valor": "9322455464"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Huila",
+   "procesos": "3719",
+   "valor": "1473225395289"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "La Guajira",
+   "procesos": "2248",
+   "valor": "196801590260"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Magdalena",
+   "procesos": "5751",
+   "valor": "146184280091"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Meta",
+   "procesos": "3898",
+   "valor": "443610424846"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Nariño",
+   "procesos": "4983",
+   "valor": "204521622889"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "No Definido",
+   "procesos": "14775",
+   "valor": "2405887382620"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Norte de Santander",
+   "procesos": "5079",
+   "valor": "7834483468730"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Putumayo",
+   "procesos": "1353",
+   "valor": "87570519848"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Quindío",
+   "procesos": "2838",
+   "valor": "156891468247"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Risaralda",
+   "procesos": "2591",
+   "valor": "317274223514"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "San Andrés, Providencia y Santa Catalina",
+   "procesos": "541",
+   "valor": "100109202880"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Santander",
+   "procesos": "7669",
+   "valor": "777076878556"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Sucre",
+   "procesos": "1642",
+   "valor": "82668287140"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Tolima",
+   "procesos": "4341",
+   "valor": "528064291800"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Valle del Cauca",
+   "procesos": "11289",
+   "valor": "2113502447798"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Vaupés",
+   "procesos": "105",
+   "valor": "5041530078"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento_entidad": "Vichada",
+   "procesos": "210",
+   "valor": "4404317816"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Amazonas",
+   "procesos": "469",
+   "valor": "49252739403"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Antioquia",
+   "procesos": "16503",
+   "valor": "6857561373780"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Arauca",
+   "procesos": "729",
+   "valor": "192321289435"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Atlántico",
+   "procesos": "4449",
+   "valor": "979820756915"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Bolívar",
+   "procesos": "4384",
+   "valor": "1259048741559"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Boyacá",
+   "procesos": "5244",
+   "valor": "743474453006"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Caldas",
+   "procesos": "2959",
+   "valor": "513621285950"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Caquetá",
+   "procesos": "1115",
+   "valor": "129074978782"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Casanare",
+   "procesos": "1675",
+   "valor": "237550307811"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Cauca",
+   "procesos": "3122",
+   "valor": "597644397413"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Cesar",
+   "procesos": "2157",
+   "valor": "611635423388"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Chocó",
+   "procesos": "390",
+   "valor": "92946524030"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Córdoba",
+   "procesos": "2099",
+   "valor": "422896718542"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Cundinamarca",
+   "procesos": "7973",
+   "valor": "1577966399224"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "procesos": "28614",
+   "valor": "28718999770847"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Guainía",
+   "procesos": "66",
+   "valor": "7523082063"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Guaviare",
+   "procesos": "106",
+   "valor": "2862353542"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Huila",
+   "procesos": "2731",
+   "valor": "725011071017"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "La Guajira",
+   "procesos": "1849",
+   "valor": "177154506219"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Magdalena",
+   "procesos": "4520",
+   "valor": "180282241631"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Meta",
+   "procesos": "3340",
+   "valor": "482564197162"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Nariño",
+   "procesos": "4200",
+   "valor": "391426839261"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "No Definido",
+   "procesos": "14002",
+   "valor": "792879569385"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Norte de Santander",
+   "procesos": "4097",
+   "valor": "634564534708"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Putumayo",
+   "procesos": "2398",
+   "valor": "98127970413"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Quindío",
+   "procesos": "2645",
+   "valor": "234513872930"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Risaralda",
+   "procesos": "2809",
+   "valor": "711193311769"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "San Andrés, Providencia y Santa Catalina",
+   "procesos": "1594",
+   "valor": "86076923184"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Santander",
+   "procesos": "6161",
+   "valor": "1058186652310"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Sucre",
+   "procesos": "1097",
+   "valor": "253897713033"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Tolima",
+   "procesos": "3651",
+   "valor": "725469817033"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Valle del Cauca",
+   "procesos": "12317",
+   "valor": "2529863066106"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Vaupés",
+   "procesos": "124",
+   "valor": "34824926158"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento_entidad": "Vichada",
+   "procesos": "334",
+   "valor": "12692554970"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Amazonas",
+   "procesos": "296",
+   "valor": "76067066037"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Antioquia",
+   "procesos": "13569",
+   "valor": "4846720976795"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Arauca",
+   "procesos": "975",
+   "valor": "261996874840"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Atlántico",
+   "procesos": "4271",
+   "valor": "494226984954"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Bolívar",
+   "procesos": "3377",
+   "valor": "949307930453"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Boyacá",
+   "procesos": "4029",
+   "valor": "430886020406"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Caldas",
+   "procesos": "2982",
+   "valor": "526363658306"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Caquetá",
+   "procesos": "1571",
+   "valor": "213223824229"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Casanare",
+   "procesos": "1175",
+   "valor": "329458333460"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Cauca",
+   "procesos": "2643",
+   "valor": "542614402537"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Cesar",
+   "procesos": "1661",
+   "valor": "1048314518256"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Chocó",
+   "procesos": "488",
+   "valor": "233782603893"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Córdoba",
+   "procesos": "2044",
+   "valor": "484386780032"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Cundinamarca",
+   "procesos": "6804",
+   "valor": "689926995981"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "procesos": "21804",
+   "valor": "101097888445500"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Guainía",
+   "procesos": "109",
+   "valor": "9509132459"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Guaviare",
+   "procesos": "90",
+   "valor": "22522619854"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Huila",
+   "procesos": "2139",
+   "valor": "377793921808"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "La Guajira",
+   "procesos": "1512",
+   "valor": "146675154789"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Magdalena",
+   "procesos": "6229",
+   "valor": "1397903182002"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Meta",
+   "procesos": "1979",
+   "valor": "324990561824"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Nariño",
+   "procesos": "3971",
+   "valor": "267519906221"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "No Definido",
+   "procesos": "13088",
+   "valor": "1000058422708"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Norte de Santander",
+   "procesos": "2423",
+   "valor": "1407486349352"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Putumayo",
+   "procesos": "2862",
+   "valor": "236341714515"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Quindío",
+   "procesos": "1284",
+   "valor": "174530610659"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Risaralda",
+   "procesos": "1856",
+   "valor": "524103501254"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "San Andrés, Providencia y Santa Catalina",
+   "procesos": "237",
+   "valor": "67690328933"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Santander",
+   "procesos": "4098",
+   "valor": "886627308102"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Sucre",
+   "procesos": "725",
+   "valor": "208224930787"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Tolima",
+   "procesos": "2572",
+   "valor": "634034205848"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Valle del Cauca",
+   "procesos": "7301",
+   "valor": "2204159698705"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Vaupés",
+   "procesos": "91",
+   "valor": "7403208119"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento_entidad": "Vichada",
+   "procesos": "307",
+   "valor": "7654607098"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Amazonas",
+   "procesos": "3139",
+   "valor": "164346862404"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Antioquia",
+   "procesos": "59047",
+   "valor": "7460338692479"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Arauca",
+   "procesos": "2074",
+   "valor": "117855583130"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Atlántico",
+   "procesos": "10626",
+   "valor": "2980558225213"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Bolívar",
+   "procesos": "19465",
+   "valor": "2202634742402"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Boyacá",
+   "procesos": "18040",
+   "valor": "1468021606623"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Caldas",
+   "procesos": "9657",
+   "valor": "955738253904"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Caquetá",
+   "procesos": "3328",
+   "valor": "252556751473"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Casanare",
+   "procesos": "9289",
+   "valor": "746925525814"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Cauca",
+   "procesos": "10116",
+   "valor": "673743116656"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Cesar",
+   "procesos": "8022",
+   "valor": "787020759281"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Chocó",
+   "procesos": "1592",
+   "valor": "367083023150"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Córdoba",
+   "procesos": "5618",
+   "valor": "512707382126"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Cundinamarca",
+   "procesos": "33454",
+   "valor": "1690757326261"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "procesos": "146838",
+   "valor": "80876322378981"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Guainía",
+   "procesos": "438",
+   "valor": "33497507362"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Guaviare",
+   "procesos": "379",
+   "valor": "168195337554"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Huila",
+   "procesos": "10063",
+   "valor": "1006374080375"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "La Guajira",
+   "procesos": "4070",
+   "valor": "1020848906239"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Magdalena",
+   "procesos": "11665",
+   "valor": "938652289321"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Meta",
+   "procesos": "12404",
+   "valor": "727204588111"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Nariño",
+   "procesos": "11404",
+   "valor": "2401039426015"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "No Definido",
+   "procesos": "20563",
+   "valor": "1599751763047"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Norte de Santander",
+   "procesos": "16133",
+   "valor": "2045483536821"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Putumayo",
+   "procesos": "4119",
+   "valor": "218985034736"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Quindío",
+   "procesos": "11379",
+   "valor": "320243582416"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Risaralda",
+   "procesos": "12837",
+   "valor": "801906573696"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "San Andrés, Providencia y Santa Catalina",
+   "procesos": "4165",
+   "valor": "144900147514"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Santander",
+   "procesos": "25078",
+   "valor": "1417046342406"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Sucre",
+   "procesos": "3827",
+   "valor": "254339672863"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Tolima",
+   "procesos": "16419",
+   "valor": "765710457473"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Valle del Cauca",
+   "procesos": "46968",
+   "valor": "3471656607847"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Vaupés",
+   "procesos": "629",
+   "valor": "63329704905"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento_entidad": "Vichada",
+   "procesos": "783",
+   "valor": "36445070246"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Amazonas",
+   "procesos": "74",
+   "valor": "5710280138"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Antioquia",
+   "procesos": "13552",
+   "valor": "2941360210163"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Arauca",
+   "procesos": "703",
+   "valor": "107704928007"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Atlántico",
+   "procesos": "2329",
+   "valor": "680118094419"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Bolívar",
+   "procesos": "2456",
+   "valor": "572676343048"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Boyacá",
+   "procesos": "5243",
+   "valor": "629604328117"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Caldas",
+   "procesos": "2776",
+   "valor": "427860943044"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Caquetá",
+   "procesos": "1391",
+   "valor": "89376541225"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Casanare",
+   "procesos": "1251",
+   "valor": "442968475688"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Cauca",
+   "procesos": "1888",
+   "valor": "186797050431"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Cesar",
+   "procesos": "2256",
+   "valor": "433805215719"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Chocó",
+   "procesos": "658",
+   "valor": "502332702568"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Córdoba",
+   "procesos": "2592",
+   "valor": "794945159751"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Cundinamarca",
+   "procesos": "6976",
+   "valor": "731892148721"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "procesos": "16083",
+   "valor": "8009230003575"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Guainía",
+   "procesos": "54",
+   "valor": "5040228792"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Guaviare",
+   "procesos": "252",
+   "valor": "8854967647"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Huila",
+   "procesos": "3010",
+   "valor": "314065847698"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "La Guajira",
+   "procesos": "1949",
+   "valor": "1311625343575"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Magdalena",
+   "procesos": "4774",
+   "valor": "255674116293"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Meta",
+   "procesos": "1950",
+   "valor": "637085548558"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Nariño",
+   "procesos": "5415",
+   "valor": "306038416019"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "No Definido",
+   "procesos": "15358",
+   "valor": "3520543644764"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Norte de Santander",
+   "procesos": "2573",
+   "valor": "412670879390"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Putumayo",
+   "procesos": "1888",
+   "valor": "68157540990"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Quindío",
+   "procesos": "986",
+   "valor": "93475069477"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Risaralda",
+   "procesos": "2285",
+   "valor": "332841813029"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "San Andrés, Providencia y Santa Catalina",
+   "procesos": "281",
+   "valor": "10418608095"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Santander",
+   "procesos": "4693",
+   "valor": "560319390697"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Sucre",
+   "procesos": "759",
+   "valor": "185232391179"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Tolima",
+   "procesos": "2145",
+   "valor": "346108154757"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Valle del Cauca",
+   "procesos": "5817",
+   "valor": "2246775038516"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Vaupés",
+   "procesos": "77",
+   "valor": "3324419472"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento_entidad": "Vichada",
+   "procesos": "242",
+   "valor": "7091113653"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Amazonas",
+   "procesos": "93",
+   "valor": "67272555507"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Antioquia",
+   "procesos": "8275",
+   "valor": "1762429252703"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Arauca",
+   "procesos": "327",
+   "valor": "60460511650"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Atlántico",
+   "procesos": "2827",
+   "valor": "1098602386311"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Bolívar",
+   "procesos": "2098",
+   "valor": "772434573860"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Boyacá",
+   "procesos": "3504",
+   "valor": "549385739988"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Caldas",
+   "procesos": "1585",
+   "valor": "354730380510"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Caquetá",
+   "procesos": "1092",
+   "valor": "109082627847"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Casanare",
+   "procesos": "615",
+   "valor": "204522363171"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Cauca",
+   "procesos": "1597",
+   "valor": "212864756592"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Cesar",
+   "procesos": "2048",
+   "valor": "239685009308"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Chocó",
+   "procesos": "172",
+   "valor": "41147701309"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Córdoba",
+   "procesos": "1685",
+   "valor": "268743220623"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Cundinamarca",
+   "procesos": "4445",
+   "valor": "711273370397"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "procesos": "10817",
+   "valor": "33685852791011"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Guainía",
+   "procesos": "89",
+   "valor": "5782819950"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Guaviare",
+   "procesos": "50",
+   "valor": "11150837216"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Huila",
+   "procesos": "1816",
+   "valor": "455827931759"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "La Guajira",
+   "procesos": "1192",
+   "valor": "202831095804"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Magdalena",
+   "procesos": "3840",
+   "valor": "173481246955"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Meta",
+   "procesos": "1637",
+   "valor": "668352700067"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Nariño",
+   "procesos": "2278",
+   "valor": "372177059918"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "No Definido",
+   "procesos": "8012",
+   "valor": "604993000951"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Norte de Santander",
+   "procesos": "1578",
+   "valor": "389762984018"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Putumayo",
+   "procesos": "1177",
+   "valor": "57025712376"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Quindío",
+   "procesos": "643",
+   "valor": "108185170613"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Risaralda",
+   "procesos": "1376",
+   "valor": "338100591321"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "San Andrés, Providencia y Santa Catalina",
+   "procesos": "102",
+   "valor": "16755278113"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Santander",
+   "procesos": "2209",
+   "valor": "822095910214"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Sucre",
+   "procesos": "304",
+   "valor": "128068601745"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Tolima",
+   "procesos": "1429",
+   "valor": "373491999508"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Valle del Cauca",
+   "procesos": "3156",
+   "valor": "798150007067"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Vaupés",
+   "procesos": "54",
+   "valor": "1929166435"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento_entidad": "Vichada",
+   "procesos": "156",
+   "valor": "11428786015"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Amazonas",
+   "procesos": "269",
+   "valor": "46278499953"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Antioquia",
+   "procesos": "6556",
+   "valor": "1880582825545"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Arauca",
+   "procesos": "603",
+   "valor": "72884953332"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Atlántico",
+   "procesos": "2984",
+   "valor": "453467520085"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Bolívar",
+   "procesos": "1585",
+   "valor": "641085042809"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Boyacá",
+   "procesos": "2012",
+   "valor": "479368671867"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Caldas",
+   "procesos": "1478",
+   "valor": "359643925482"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Caquetá",
+   "procesos": "824",
+   "valor": "61047324740"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Casanare",
+   "procesos": "717",
+   "valor": "118769068755"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Cauca",
+   "procesos": "1233",
+   "valor": "223075948026"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Cesar",
+   "procesos": "1235",
+   "valor": "424055126537"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Chocó",
+   "procesos": "498",
+   "valor": "34087559871"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Córdoba",
+   "procesos": "1830",
+   "valor": "548377919749"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Cundinamarca",
+   "procesos": "4172",
+   "valor": "707324054294"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "procesos": "9421",
+   "valor": "30127534137963"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Guainía",
+   "procesos": "167",
+   "valor": "15796486137"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Guaviare",
+   "procesos": "56",
+   "valor": "13000936456"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Huila",
+   "procesos": "1654",
+   "valor": "265394890219"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "La Guajira",
+   "procesos": "1286",
+   "valor": "171030088167"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Magdalena",
+   "procesos": "3696",
+   "valor": "1405332336987"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Meta",
+   "procesos": "1043",
+   "valor": "418203203760"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Nariño",
+   "procesos": "2745",
+   "valor": "251249285096"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "No Definido",
+   "procesos": "8055",
+   "valor": "589200312463"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Norte de Santander",
+   "procesos": "1819",
+   "valor": "234548169663"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Putumayo",
+   "procesos": "1966",
+   "valor": "75183616503"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Quindío",
+   "procesos": "638",
+   "valor": "63749777621"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Risaralda",
+   "procesos": "1151",
+   "valor": "640316311721"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "San Andrés, Providencia y Santa Catalina",
+   "procesos": "159",
+   "valor": "62644264934"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Santander",
+   "procesos": "2139",
+   "valor": "664152374045"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Sucre",
+   "procesos": "439",
+   "valor": "88829864797"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Tolima",
+   "procesos": "1420",
+   "valor": "270100071362"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Valle del Cauca",
+   "procesos": "2668",
+   "valor": "904896435105"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Vaupés",
+   "procesos": "61",
+   "valor": "3328511855"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento_entidad": "Vichada",
+   "procesos": "475",
+   "valor": "9625100659"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Amazonas",
+   "procesos": "152",
+   "valor": "36179367447"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Antioquia",
+   "procesos": "6983",
+   "valor": "1462426560025"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Arauca",
+   "procesos": "579",
+   "valor": "66920828175"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Atlántico",
+   "procesos": "2257",
+   "valor": "416137211419"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Bolívar",
+   "procesos": "1698",
+   "valor": "568098693490"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Boyacá",
+   "procesos": "1602",
+   "valor": "211925212700"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Caldas",
+   "procesos": "1522",
+   "valor": "463647813017"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Caquetá",
+   "procesos": "882",
+   "valor": "86155641514"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Casanare",
+   "procesos": "687",
+   "valor": "86721672798"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Cauca",
+   "procesos": "1296",
+   "valor": "255067097430"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Cesar",
+   "procesos": "1347",
+   "valor": "628551919938"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Chocó",
+   "procesos": "289",
+   "valor": "32764946616"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Córdoba",
+   "procesos": "1276",
+   "valor": "532595632275"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Cundinamarca",
+   "procesos": "4405",
+   "valor": "588554830996"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "procesos": "8909",
+   "valor": "7495284063430"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Guainía",
+   "procesos": "39",
+   "valor": "2957509957"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Guaviare",
+   "procesos": "38",
+   "valor": "6516248054"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Huila",
+   "procesos": "1618",
+   "valor": "372550344392"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "La Guajira",
+   "procesos": "1489",
+   "valor": "230102864646"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Magdalena",
+   "procesos": "3461",
+   "valor": "1013649774112"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Meta",
+   "procesos": "1048",
+   "valor": "1997919265110"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Nariño",
+   "procesos": "2811",
+   "valor": "240454324480"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "No Definido",
+   "procesos": "7514",
+   "valor": "939630116779"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Norte de Santander",
+   "procesos": "2021",
+   "valor": "208217155004"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Putumayo",
+   "procesos": "1565",
+   "valor": "77472979448"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Quindío",
+   "procesos": "496",
+   "valor": "57548907642"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Risaralda",
+   "procesos": "771",
+   "valor": "153808229833"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "San Andrés, Providencia y Santa Catalina",
+   "procesos": "91",
+   "valor": "61468442272"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Santander",
+   "procesos": "2169",
+   "valor": "1219031221578"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Sucre",
+   "procesos": "600",
+   "valor": "104406752230"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Tolima",
+   "procesos": "1236",
+   "valor": "232834062150"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Valle del Cauca",
+   "procesos": "2377",
+   "valor": "1102902114984"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Vaupés",
+   "procesos": "387",
+   "valor": "9967932555"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento_entidad": "Vichada",
+   "procesos": "241",
+   "valor": "5770946768"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Amazonas",
+   "procesos": "377",
+   "valor": "64329830688"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Antioquia",
+   "procesos": "10506",
+   "valor": "2076833989755"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Arauca",
+   "procesos": "425",
+   "valor": "118620036877"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Atlántico",
+   "procesos": "3193",
+   "valor": "711559198566"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Bolívar",
+   "procesos": "1786",
+   "valor": "408925232491"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Boyacá",
+   "procesos": "1803",
+   "valor": "330509126535"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Caldas",
+   "procesos": "1871",
+   "valor": "335543525999"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Caquetá",
+   "procesos": "582",
+   "valor": "137770539895"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Casanare",
+   "procesos": "637",
+   "valor": "193883095083"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Cauca",
+   "procesos": "1425",
+   "valor": "128354221368"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Cesar",
+   "procesos": "1263",
+   "valor": "435756223428"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Chocó",
+   "procesos": "210",
+   "valor": "18194625169"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Córdoba",
+   "procesos": "1334",
+   "valor": "196743981820"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Cundinamarca",
+   "procesos": "4148",
+   "valor": "622748728549"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "procesos": "13767",
+   "valor": "14148986041100"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Guainía",
+   "procesos": "71",
+   "valor": "109738752145"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Guaviare",
+   "procesos": "45",
+   "valor": "5627610166"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Huila",
+   "procesos": "1473",
+   "valor": "214099477881"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "La Guajira",
+   "procesos": "885",
+   "valor": "164924544921"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Magdalena",
+   "procesos": "3666",
+   "valor": "220334239673"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Meta",
+   "procesos": "1108",
+   "valor": "451630211689"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Nariño",
+   "procesos": "2473",
+   "valor": "275334766299"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "No Definido",
+   "procesos": "7274",
+   "valor": "382755600852"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Norte de Santander",
+   "procesos": "2327",
+   "valor": "3218295454787"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Putumayo",
+   "procesos": "2089",
+   "valor": "122448576031"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Quindío",
+   "procesos": "633",
+   "valor": "53862086193"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Risaralda",
+   "procesos": "780",
+   "valor": "172555664031"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "San Andrés, Providencia y Santa Catalina",
+   "procesos": "262",
+   "valor": "28218524780"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Santander",
+   "procesos": "1882",
+   "valor": "578634057372"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Sucre",
+   "procesos": "419",
+   "valor": "66108177812"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Tolima",
+   "procesos": "1526",
+   "valor": "197424275500"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Valle del Cauca",
+   "procesos": "3053",
+   "valor": "853249991950"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Vaupés",
+   "procesos": "139",
+   "valor": "6796884881"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento_entidad": "Vichada",
+   "procesos": "340",
+   "valor": "16916700564"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Amazonas",
+   "procesos": "646",
+   "valor": "80640275124"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Antioquia",
+   "procesos": "24031",
+   "valor": "3331964624000"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Arauca",
+   "procesos": "1096",
+   "valor": "120564874441"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Atlántico",
+   "procesos": "3580",
+   "valor": "1136277543844"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Bolívar",
+   "procesos": "3844",
+   "valor": "704138890864"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Boyacá",
+   "procesos": "4806",
+   "valor": "449835306500"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Caldas",
+   "procesos": "3880",
+   "valor": "335960910810"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Caquetá",
+   "procesos": "1542",
+   "valor": "225129273191"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Casanare",
+   "procesos": "1773",
+   "valor": "246653117548"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Cauca",
+   "procesos": "3206",
+   "valor": "337787726489"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Cesar",
+   "procesos": "1922",
+   "valor": "793117427281"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Chocó",
+   "procesos": "364",
+   "valor": "111130642636"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Córdoba",
+   "procesos": "3044",
+   "valor": "247052425535"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Cundinamarca",
+   "procesos": "8658",
+   "valor": "619224600135"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "procesos": "33005",
+   "valor": "21940361743121"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Guainía",
+   "procesos": "43",
+   "valor": "34116166258"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Guaviare",
+   "procesos": "66",
+   "valor": "4489298936"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Huila",
+   "procesos": "3579",
+   "valor": "1226375662720"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "La Guajira",
+   "procesos": "1835",
+   "valor": "175056602876"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Magdalena",
+   "procesos": "6275",
+   "valor": "301577989767"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Meta",
+   "procesos": "4360",
+   "valor": "335974140385"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Nariño",
+   "procesos": "5749",
+   "valor": "352488676022"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "No Definido",
+   "procesos": "12389",
+   "valor": "676641108485"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Norte de Santander",
+   "procesos": "3955",
+   "valor": "557724996534"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Putumayo",
+   "procesos": "2049",
+   "valor": "183618127203"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Quindío",
+   "procesos": "2735",
+   "valor": "235027523917"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Risaralda",
+   "procesos": "3103",
+   "valor": "691908708114"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "San Andrés, Providencia y Santa Catalina",
+   "procesos": "119",
+   "valor": "15767801415"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Santander",
+   "procesos": "6080",
+   "valor": "618110090906"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Sucre",
+   "procesos": "1610",
+   "valor": "94693980273"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Tolima",
+   "procesos": "3694",
+   "valor": "499022654230"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Valle del Cauca",
+   "procesos": "21019",
+   "valor": "1517690167381"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Vaupés",
+   "procesos": "373",
+   "valor": "15890591104"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento_entidad": "Vichada",
+   "procesos": "285",
+   "valor": "6946645370"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Amazonas",
+   "procesos": "1591",
+   "valor": "57423885517"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Antioquia",
+   "procesos": "21518",
+   "valor": "2802821272613"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Arauca",
+   "procesos": "793",
+   "valor": "137482235220"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Atlántico",
+   "procesos": "4299",
+   "valor": "1283167374196"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Bolívar",
+   "procesos": "6666",
+   "valor": "575601193153"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Boyacá",
+   "procesos": "4548",
+   "valor": "481724897080"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Caldas",
+   "procesos": "2903",
+   "valor": "622615709412"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Caquetá",
+   "procesos": "1622",
+   "valor": "63576866731"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Casanare",
+   "procesos": "2491",
+   "valor": "194473811229"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Cauca",
+   "procesos": "3573",
+   "valor": "190002349644"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Cesar",
+   "procesos": "2292",
+   "valor": "157914587358"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Chocó",
+   "procesos": "613",
+   "valor": "126676806290"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Córdoba",
+   "procesos": "2537",
+   "valor": "324175230829"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Cundinamarca",
+   "procesos": "8888",
+   "valor": "545636184394"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "procesos": "24239",
+   "valor": "18802146312148"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Guainía",
+   "procesos": "91",
+   "valor": "6753027830"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Guaviare",
+   "procesos": "81",
+   "valor": "16665524582"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Huila",
+   "procesos": "3767",
+   "valor": "280238179353"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "La Guajira",
+   "procesos": "2015",
+   "valor": "148369078192"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Magdalena",
+   "procesos": "5227",
+   "valor": "261062332001"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Meta",
+   "procesos": "3914",
+   "valor": "865254098661"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Nariño",
+   "procesos": "5748",
+   "valor": "229279026252"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "No Definido",
+   "procesos": "11550",
+   "valor": "482378497402"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Norte de Santander",
+   "procesos": "4572",
+   "valor": "281624091663"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Putumayo",
+   "procesos": "2272",
+   "valor": "211518922208"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Quindío",
+   "procesos": "3327",
+   "valor": "149430458080"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Risaralda",
+   "procesos": "2955",
+   "valor": "142346733827"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "San Andrés, Providencia y Santa Catalina",
+   "procesos": "400",
+   "valor": "17404033546"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Santander",
+   "procesos": "10270",
+   "valor": "1205128321385"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Sucre",
+   "procesos": "1428",
+   "valor": "199280155808"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Tolima",
+   "procesos": "4781",
+   "valor": "355002707587"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Valle del Cauca",
+   "procesos": "11886",
+   "valor": "1091419541765"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Vaupés",
+   "procesos": "258",
+   "valor": "12610729650"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento_entidad": "Vichada",
+   "procesos": "415",
+   "valor": "7938381541"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Amazonas",
+   "procesos": "557",
+   "valor": "43813439917"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Antioquia",
+   "procesos": "20164",
+   "valor": "5223066847049"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Arauca",
+   "procesos": "635",
+   "valor": "106096344272"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Atlántico",
+   "procesos": "4047",
+   "valor": "584481574188"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Bolívar",
+   "procesos": "7338",
+   "valor": "730609296550"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Boyacá",
+   "procesos": "5368",
+   "valor": "522194415926"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Caldas",
+   "procesos": "2933",
+   "valor": "415568807213"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Caquetá",
+   "procesos": "1772",
+   "valor": "109096872934"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Casanare",
+   "procesos": "2295",
+   "valor": "187860932749"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Cauca",
+   "procesos": "3392",
+   "valor": "689881520194"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Cesar",
+   "procesos": "3458",
+   "valor": "479655097435"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Chocó",
+   "procesos": "403",
+   "valor": "51009167543"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Córdoba",
+   "procesos": "2746",
+   "valor": "398448218463"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Cundinamarca",
+   "procesos": "7542",
+   "valor": "707667921551"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "procesos": "20836",
+   "valor": "10230114679999"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Guainía",
+   "procesos": "138",
+   "valor": "10935780523"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Guaviare",
+   "procesos": "131",
+   "valor": "6588360699"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Huila",
+   "procesos": "3209",
+   "valor": "346927767056"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "La Guajira",
+   "procesos": "2076",
+   "valor": "307850017494"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Magdalena",
+   "procesos": "5992",
+   "valor": "239006109329"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Meta",
+   "procesos": "3826",
+   "valor": "265981473618"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Nariño",
+   "procesos": "5159",
+   "valor": "221271846976"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "No Definido",
+   "procesos": "13209",
+   "valor": "485894768341"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Norte de Santander",
+   "procesos": "4373",
+   "valor": "336295255490"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Putumayo",
+   "procesos": "1814",
+   "valor": "102718817433"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Quindío",
+   "procesos": "4013",
+   "valor": "196308178675"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Risaralda",
+   "procesos": "4655",
+   "valor": "197264874535"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "San Andrés, Providencia y Santa Catalina",
+   "procesos": "658",
+   "valor": "14931762085"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Santander",
+   "procesos": "8314",
+   "valor": "596268891217"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Sucre",
+   "procesos": "1401",
+   "valor": "102334092009"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Tolima",
+   "procesos": "4594",
+   "valor": "345652160010"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Valle del Cauca",
+   "procesos": "12174",
+   "valor": "1326092673530"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Vaupés",
+   "procesos": "169",
+   "valor": "5931449731"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento_entidad": "Vichada",
+   "procesos": "175",
+   "valor": "39455205323"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Amazonas",
+   "procesos": "570",
+   "valor": "41651061403"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Antioquia",
+   "procesos": "15593",
+   "valor": "9188539055970"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Arauca",
+   "procesos": "735",
+   "valor": "152857041720"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Atlántico",
+   "procesos": "4002",
+   "valor": "1067768426340"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Bolívar",
+   "procesos": "5876",
+   "valor": "870724514483"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Boyacá",
+   "procesos": "5196",
+   "valor": "341638936150"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Caldas",
+   "procesos": "3429",
+   "valor": "278147644412"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Caquetá",
+   "procesos": "939",
+   "valor": "108664425540"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Casanare",
+   "procesos": "1659",
+   "valor": "147164316189"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Cauca",
+   "procesos": "3097",
+   "valor": "450036291891"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Cesar",
+   "procesos": "2416",
+   "valor": "505982428655"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Chocó",
+   "procesos": "463",
+   "valor": "95036669983"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Córdoba",
+   "procesos": "2516",
+   "valor": "257935155121"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Cundinamarca",
+   "procesos": "6444",
+   "valor": "596331481404"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "procesos": "23588",
+   "valor": "34811960171404"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Guainía",
+   "procesos": "62",
+   "valor": "4570380276"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Guaviare",
+   "procesos": "156",
+   "valor": "35043375496"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Huila",
+   "procesos": "3090",
+   "valor": "358689950968"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "La Guajira",
+   "procesos": "1306",
+   "valor": "178430879032"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Magdalena",
+   "procesos": "6180",
+   "valor": "188069317164"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Meta",
+   "procesos": "3211",
+   "valor": "417328097937"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Nariño",
+   "procesos": "5052",
+   "valor": "268372376263"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "No Definido",
+   "procesos": "12749",
+   "valor": "1136057676542"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Norte de Santander",
+   "procesos": "5771",
+   "valor": "506717665765"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Putumayo",
+   "procesos": "2199",
+   "valor": "135963064847"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Quindío",
+   "procesos": "2131",
+   "valor": "105462109532"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Risaralda",
+   "procesos": "3417",
+   "valor": "316659425187"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "San Andrés, Providencia y Santa Catalina",
+   "procesos": "817",
+   "valor": "17837438338"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Santander",
+   "procesos": "6068",
+   "valor": "897701893537"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Sucre",
+   "procesos": "985",
+   "valor": "170586710341"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Tolima",
+   "procesos": "4599",
+   "valor": "372145066976"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Valle del Cauca",
+   "procesos": "14562",
+   "valor": "1361358506822"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Vaupés",
+   "procesos": "126",
+   "valor": "43184850905"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento_entidad": "Vichada",
+   "procesos": "291",
+   "valor": "17205609160"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Amazonas",
+   "procesos": "402",
+   "valor": "51912331294"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Antioquia",
+   "procesos": "14324",
+   "valor": "3304540317944"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Arauca",
+   "procesos": "1141",
+   "valor": "115905100774"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Atlántico",
+   "procesos": "4299",
+   "valor": "811809874414"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Bolívar",
+   "procesos": "4107",
+   "valor": "1123389037759"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Boyacá",
+   "procesos": "4303",
+   "valor": "550235832985"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Caldas",
+   "procesos": "2757",
+   "valor": "399850780447"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Caquetá",
+   "procesos": "1675",
+   "valor": "219547602799"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Casanare",
+   "procesos": "1611",
+   "valor": "321819466530"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Cauca",
+   "procesos": "2889",
+   "valor": "263499868153"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Cesar",
+   "procesos": "2726",
+   "valor": "455379861672"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Chocó",
+   "procesos": "504",
+   "valor": "167147017975"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Córdoba",
+   "procesos": "2144",
+   "valor": "164686048689"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Cundinamarca",
+   "procesos": "5595",
+   "valor": "1381000946050"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "procesos": "19603",
+   "valor": "58124415196003"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Guainía",
+   "procesos": "156",
+   "valor": "6520687648"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Guaviare",
+   "procesos": "168",
+   "valor": "9095453094"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Huila",
+   "procesos": "3200",
+   "valor": "1624770281462"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "La Guajira",
+   "procesos": "1393",
+   "valor": "201859515535"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Magdalena",
+   "procesos": "5053",
+   "valor": "467910910357"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Meta",
+   "procesos": "2382",
+   "valor": "881167163757"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Nariño",
+   "procesos": "4116",
+   "valor": "901348647939"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "No Definido",
+   "procesos": "11236",
+   "valor": "506220006123"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Norte de Santander",
+   "procesos": "4509",
+   "valor": "792814271198"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Putumayo",
+   "procesos": "1830",
+   "valor": "100417833413"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Quindío",
+   "procesos": "2110",
+   "valor": "151145174676"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Risaralda",
+   "procesos": "2402",
+   "valor": "498288617335"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "San Andrés, Providencia y Santa Catalina",
+   "procesos": "393",
+   "valor": "53695659827"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Santander",
+   "procesos": "6076",
+   "valor": "1212507906907"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Sucre",
+   "procesos": "1172",
+   "valor": "54472228703"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Tolima",
+   "procesos": "3151",
+   "valor": "459514133362"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Valle del Cauca",
+   "procesos": "12970",
+   "valor": "1409998845996"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Vaupés",
+   "procesos": "115",
+   "valor": "3441399330"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento_entidad": "Vichada",
+   "procesos": "311",
+   "valor": "9452506233"
+  }
+ ]
+}

@@ -1,0 +1,564 @@
+{
+ "consulta": {
+  "nombre": "dc016_secop_mayores_nov",
+  "dataset": "p6dx-8zbt",
+  "params": {
+   "$select": "entidad, departamento_entidad, modalidad_de_contratacion, id_del_proceso, estado_del_procedimiento, sum(precio_base) as valor, count(*) as filas",
+   "$where": "fecha_de_publicacion_del >= '2026-11-01T00:00:00' AND fecha_de_publicacion_del < '2026-12-01T00:00:00'",
+   "$group": "entidad, departamento_entidad, modalidad_de_contratacion, id_del_proceso, estado_del_procedimiento",
+   "$order": "valor DESC",
+   "$limit": 60
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/p6dx-8zbt.json?%24select=entidad%2C+departamento_entidad%2C+modalidad_de_contratacion%2C+id_del_proceso%2C+estado_del_procedimiento%2C+sum%28precio_base%29+as+valor%2C+count%28%2A%29+as+filas&%24where=fecha_de_publicacion_del+%3E%3D+%272026-11-01T00%3A00%3A00%27+AND+fecha_de_publicacion_del+%3C+%272026-12-01T00%3A00%3A00%27&%24group=entidad%2C+departamento_entidad%2C+modalidad_de_contratacion%2C+id_del_proceso%2C+estado_del_procedimiento&%24order=valor+DESC&%24limit=60",
+ "extraido": "2026-12-04T07:56:01.251975+00:00",
+ "meta": {
+  "id": "p6dx-8zbt",
+  "nombre": "SECOP II - Procesos de Contratación",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-03T09:34:50+00:00",
+  "url": "https://www.datos.gov.co/d/p6dx-8zbt"
+ },
+ "filas": [
+  {
+   "entidad": "ICBF SEDE NACIONAL",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "id_del_proceso": "CO1.REQ.11424544",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "25236053836000",
+   "filas": "1"
+  },
+  {
+   "entidad": "EMPRESA COLOMBIANA DE PETROLEOS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "id_del_proceso": "CO1.REQ.11387692",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "6594140000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "MINISTERIO DE EDUCACION NACIONAL (MEN)",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública",
+   "id_del_proceso": "CO1.REQ.11368458",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "6214000000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PÚBLICOS..",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Contratación directa",
+   "id_del_proceso": "CO1.REQ.11409382",
+   "estado_del_procedimiento": "Seleccionado",
+   "valor": "2021744048839",
+   "filas": "1"
+  },
+  {
+   "entidad": "EJERCITO DIRECCION DE ADQUISICIONES",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "id_del_proceso": "CO1.REQ.11365137",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "1706670000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "ARMADA  NACIONAL JEFATURA DE OPERACIONES LOGISTICAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Contratación directa",
+   "id_del_proceso": "CO1.REQ.11433108",
+   "estado_del_procedimiento": "Seleccionado",
+   "valor": "1096780789000",
+   "filas": "1"
+  },
+  {
+   "entidad": "ESE HOSPITAL SAN FRANCISCO JAVIER",
+   "departamento_entidad": "Huila",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "id_del_proceso": "CO1.REQ.11394637",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "1006096257000",
+   "filas": "1"
+  },
+  {
+   "entidad": "EMPRESA SOCIAL DEL ESTADO PRIMER NIVEL DE EL ROSARIO-*",
+   "departamento_entidad": "Nariño",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "id_del_proceso": "CO1.REQ.11366619",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "593776000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "ARMADA  NACIONAL JEFATURA DE OPERACIONES LOGISTICAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Contratación directa",
+   "id_del_proceso": "CO1.REQ.11406413",
+   "estado_del_procedimiento": "Seleccionado",
+   "valor": "449641602278",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11436697",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "404800000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11430562",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "395600000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "METRO DE BOGOTA SA",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "id_del_proceso": "CO1.REQ.11411798",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "385018594483",
+   "filas": "1"
+  },
+  {
+   "entidad": "SECRETARIA DISTRITAL DE HACIENDA",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "id_del_proceso": "CO1.REQ.11451620",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "350000000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "FISCALÍA GENERAL DE LA NACIÓN NIVEL CENTRAL.",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública",
+   "id_del_proceso": "CO1.REQ.11331246",
+   "estado_del_procedimiento": "Abierto",
+   "valor": "335214318503",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11429450",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "322000000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+   "departamento_entidad": "Antioquia",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "id_del_proceso": "CO1.REQ.11369934",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "319975722265",
+   "filas": "1"
+  },
+  {
+   "entidad": "RNEC",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "id_del_proceso": "CO1.REQ.11375259",
+   "estado_del_procedimiento": "Evaluación",
+   "valor": "303074186000",
+   "filas": "1"
+  },
+  {
+   "entidad": "RNEC",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "id_del_proceso": "CO1.REQ.11320726",
+   "estado_del_procedimiento": "Evaluación",
+   "valor": "303074186000",
+   "filas": "1"
+  },
+  {
+   "entidad": "RNEC",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "id_del_proceso": "CO1.REQ.11399683",
+   "estado_del_procedimiento": "Abierto",
+   "valor": "303074186000",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11429540",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "294584000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "EJERCITO DIRECCION DE ADQUISICIONES",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "id_del_proceso": "CO1.REQ.11429785",
+   "estado_del_procedimiento": "Evaluación",
+   "valor": "273535838169",
+   "filas": "1"
+  },
+  {
+   "entidad": "EJERCITO DIRECCION DE ADQUISICIONES",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "id_del_proceso": "CO1.REQ.11362907",
+   "estado_del_procedimiento": "Evaluación",
+   "valor": "273535838169",
+   "filas": "1"
+  },
+  {
+   "entidad": "EJERCITO DIRECCION DE ADQUISICIONES",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "id_del_proceso": "CO1.REQ.11443080",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "273535838169",
+   "filas": "1"
+  },
+  {
+   "entidad": "DIRECCION DE SANIDAD DE LA POLICIA NACIONAL - DISAN PONAL",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Contratación directa",
+   "id_del_proceso": "CO1.REQ.11345298",
+   "estado_del_procedimiento": "Seleccionado",
+   "valor": "264370000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11437236",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "245591725132",
+   "filas": "1"
+  },
+  {
+   "entidad": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+   "departamento_entidad": "Antioquia",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "id_del_proceso": "CO1.REQ.11374874",
+   "estado_del_procedimiento": "Seleccionado",
+   "valor": "222887182914",
+   "filas": "1"
+  },
+  {
+   "entidad": "ESE HOSPITAL SAN FRANCISCO JAVIER",
+   "departamento_entidad": "Huila",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "id_del_proceso": "CO1.REQ.11389371",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "214702603000",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11446335",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "193200000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "DILOF",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "id_del_proceso": "CO1.REQ.11415497",
+   "estado_del_procedimiento": "Evaluación",
+   "valor": "192144387523",
+   "filas": "1"
+  },
+  {
+   "entidad": "DILOF",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "id_del_proceso": "CO1.REQ.11381924",
+   "estado_del_procedimiento": "Cancelado",
+   "valor": "192144387523",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11446834",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "184460000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "DEPARTAMENTO DEL ATLANTICO**",
+   "departamento_entidad": "Atlántico",
+   "modalidad_de_contratacion": "Contratación directa",
+   "id_del_proceso": "CO1.REQ.11440534",
+   "estado_del_procedimiento": "Seleccionado",
+   "valor": "177092605887",
+   "filas": "1"
+  },
+  {
+   "entidad": "DILOF",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "id_del_proceso": "CO1.REQ.11394615",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "174293747995",
+   "filas": "1"
+  },
+  {
+   "entidad": "MUNICIPIO DE SAN JOSE DE CUCUTA.",
+   "departamento_entidad": "Norte de Santander",
+   "modalidad_de_contratacion": "Licitación pública",
+   "id_del_proceso": "CO1.REQ.11362258",
+   "estado_del_procedimiento": "Abierto",
+   "valor": "166584451194",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11434879",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "165738000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11450711",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "165600000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "AGUAS DE FACATATIVA S.A.S. E.S.P.",
+   "departamento_entidad": "Cundinamarca",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "id_del_proceso": "CO1.REQ.11445303",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "164393302737",
+   "filas": "1"
+  },
+  {
+   "entidad": "SERVICIO AEREO A TERRITORIOS NACIONALES S.A.",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "id_del_proceso": "CO1.REQ.11425674",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "164045375586",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11437509",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "156869200000",
+   "filas": "1"
+  },
+  {
+   "entidad": "EMPRESAS PUBLICAS DE MEDELLIN E.S.P.",
+   "departamento_entidad": "Antioquia",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "id_del_proceso": "CO1.REQ.11376852",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "149922328368",
+   "filas": "1"
+  },
+  {
+   "entidad": "METRO DE BOGOTA SA",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "id_del_proceso": "CO1.REQ.11412579",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "149788930817",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11434636",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "138000000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11446636",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "138000000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "METRO CALI S.A ACUERDO DE REESTRUCTURACION",
+   "departamento_entidad": "Valle del Cauca",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "id_del_proceso": "CO1.REQ.11402370",
+   "estado_del_procedimiento": "Seleccionado",
+   "valor": "125895713104",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "id_del_proceso": "CO1.REQ.11319856",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "123449178666",
+   "filas": "1"
+  },
+  {
+   "entidad": "SECRETARIA DE EDUCACION DE CALI",
+   "departamento_entidad": "Valle del Cauca",
+   "modalidad_de_contratacion": "Licitación pública",
+   "id_del_proceso": "CO1.REQ.11421858",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "120724118160",
+   "filas": "1"
+  },
+  {
+   "entidad": "EMPRESA DE DESARROLLO URBANO Y RURAL TAMESIS",
+   "departamento_entidad": "Antioquia",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "id_del_proceso": "CO1.REQ.11435542",
+   "estado_del_procedimiento": "Seleccionado",
+   "valor": "119500000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "INSTITUTO COLOMBIANO DE CREDITO EDUCATIVO Y ESTUDIO TÉCNICOS EN EL EXTERIOR MARIANO OSPINA PEREZ.",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "id_del_proceso": "CO1.REQ.11394123",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "113829712704",
+   "filas": "1"
+  },
+  {
+   "entidad": "SANTIAGO DE CALI DISTRITO ESPECIAL - DEPARTAMENTO ADMINISTRATIVO DE CONTRATACION PUBLICA",
+   "departamento_entidad": "Valle del Cauca",
+   "modalidad_de_contratacion": "Licitación pública",
+   "id_del_proceso": "CO1.REQ.11417208",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "111794017541",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11446846",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "110400000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11452210",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "110400000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "GOBERNACIÓN DE BOLÍVAR//",
+   "departamento_entidad": "Bolívar",
+   "modalidad_de_contratacion": "Licitación pública",
+   "id_del_proceso": "CO1.REQ.11406211",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "107416558080",
+   "filas": "1"
+  },
+  {
+   "entidad": "BANCO DE LA REPUBLICA",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "id_del_proceso": "CO1.REQ.11346159",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "102545801440",
+   "filas": "1"
+  },
+  {
+   "entidad": "GOBERNACIÓN DE BOLÍVAR//",
+   "departamento_entidad": "Bolívar",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11419852",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "101916306759",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11430499",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "101200000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11435009",
+   "estado_del_procedimiento": "Cancelado",
+   "valor": "101200000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "INVIAS",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "id_del_proceso": "CO1.REQ.11443268",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "101200000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "AGENCIA NACIONAL DE HIDROCARBUROS**",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública",
+   "id_del_proceso": "CO1.REQ.11344560",
+   "estado_del_procedimiento": "Evaluación",
+   "valor": "100000000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "AGENCIA NACIONAL DE HIDROCARBUROS**",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Licitación pública",
+   "id_del_proceso": "CO1.REQ.11439587",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "100000000000",
+   "filas": "1"
+  },
+  {
+   "entidad": "SECRETARIA DISTRITAL DE HACIENDA",
+   "departamento_entidad": "Distrito Capital de Bogotá",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "id_del_proceso": "CO1.REQ.11448682",
+   "estado_del_procedimiento": "Publicado",
+   "valor": "100000000000",
+   "filas": "1"
+  }
+ ]
+}

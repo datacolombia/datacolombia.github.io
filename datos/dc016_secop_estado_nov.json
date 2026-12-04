@@ -1,0 +1,1094 @@
+{
+ "consulta": {
+  "nombre": "dc016_secop_estado_nov",
+  "dataset": "p6dx-8zbt",
+  "params": {
+   "$select": "modalidad_de_contratacion, estado_del_procedimiento, fase, count(*) as procesos, sum(precio_base) as valor",
+   "$where": "fecha_de_publicacion_del >= '2026-11-01T00:00:00' AND fecha_de_publicacion_del < '2026-12-01T00:00:00'",
+   "$group": "modalidad_de_contratacion, estado_del_procedimiento, fase",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/p6dx-8zbt.json?%24select=modalidad_de_contratacion%2C+estado_del_procedimiento%2C+fase%2C+count%28%2A%29+as+procesos%2C+sum%28precio_base%29+as+valor&%24where=fecha_de_publicacion_del+%3E%3D+%272026-11-01T00%3A00%3A00%27+AND+fecha_de_publicacion_del+%3C+%272026-12-01T00%3A00%3A00%27&%24group=modalidad_de_contratacion%2C+estado_del_procedimiento%2C+fase&%24limit=5000",
+ "extraido": "2026-12-04T07:55:59.762396+00:00",
+ "meta": {
+  "id": "p6dx-8zbt",
+  "nombre": "SECOP II - Procesos de Contratación",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-03T09:34:50+00:00",
+  "url": "https://www.datos.gov.co/d/p6dx-8zbt"
+ },
+ "filas": [
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Presentación de oferta",
+   "procesos": "412",
+   "valor": "231579588867"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Proceso de ofertas",
+   "procesos": "1",
+   "valor": "90000000"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación directa",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Fase de ofertas",
+   "procesos": "3",
+   "valor": "19424667"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Fase de ofertas",
+   "procesos": "11",
+   "valor": "2608930593"
+  },
+  {
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de observaciones",
+   "procesos": "3",
+   "valor": "107995720"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de observaciones",
+   "procesos": "118",
+   "valor": "89231797556"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Fase de ofertas",
+   "procesos": "1",
+   "valor": "173000000"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Presentación de oferta",
+   "procesos": "1622",
+   "valor": "74044563688"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de oferta",
+   "procesos": "3",
+   "valor": "7944481000"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de oferta",
+   "procesos": "57",
+   "valor": "62485717086"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "estado_del_procedimiento": "Aprobado",
+   "fase": "Presentación de oferta",
+   "procesos": "3",
+   "valor": "41850511"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Selección de ofertas (borrador)",
+   "procesos": "10",
+   "valor": "6416581318"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de observaciones",
+   "procesos": "18",
+   "valor": "5214408311"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Borrador",
+   "procesos": "3",
+   "valor": "571577608"
+  },
+  {
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Fase de ofertas",
+   "procesos": "20",
+   "valor": "0"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Fase de ofertas",
+   "procesos": "3",
+   "valor": "10847470303"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de oferta",
+   "procesos": "534",
+   "valor": "135846588808"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de oferta",
+   "procesos": "195",
+   "valor": "194656124839"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de observaciones",
+   "procesos": "55",
+   "valor": "495775757078"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Proceso de ofertas",
+   "procesos": "3",
+   "valor": "3511616488"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Presentación de oferta",
+   "procesos": "223",
+   "valor": "252432033301"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Manifestación de interés (Menor Cuantía)",
+   "procesos": "91",
+   "valor": "65683357204"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de oferta",
+   "procesos": "145",
+   "valor": "4182275520"
+  },
+  {
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de oferta",
+   "procesos": "4",
+   "valor": "17001041741"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de oferta",
+   "procesos": "886",
+   "valor": "41150254604"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Fase de ofertas",
+   "procesos": "23",
+   "valor": "158262556"
+  },
+  {
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de observaciones",
+   "procesos": "4",
+   "valor": "2219801147"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de oferta",
+   "procesos": "13",
+   "valor": "3664081916"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Presentación de oferta",
+   "procesos": "703",
+   "valor": "948077984617"
+  },
+  {
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de oferta",
+   "procesos": "6",
+   "valor": "1159495273"
+  },
+  {
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de oferta",
+   "procesos": "267",
+   "valor": "0"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "En aprobación",
+   "procesos": "1",
+   "valor": "60087083"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de observaciones",
+   "procesos": "5",
+   "valor": "1642927363"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de observaciones",
+   "procesos": "3",
+   "valor": "13252799522"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Suspendido",
+   "fase": "Presentación de oferta",
+   "procesos": "2",
+   "valor": "1773566485"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación directa",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de oferta",
+   "procesos": "57",
+   "valor": "25856784383"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Fase de ofertas",
+   "procesos": "3",
+   "valor": "107946324"
+  },
+  {
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Estimate Phase",
+   "procesos": "2",
+   "valor": "0"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de oferta",
+   "procesos": "210",
+   "valor": "113513012681"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Presentación de oferta",
+   "procesos": "470",
+   "valor": "166953216134"
+  },
+  {
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de observaciones",
+   "procesos": "7",
+   "valor": "6943390502"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Fase de ofertas",
+   "procesos": "3",
+   "valor": "527202554"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "En aprobación",
+   "procesos": "1",
+   "valor": "322004480"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Presentación de oferta",
+   "procesos": "118",
+   "valor": "137426003334"
+  },
+  {
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de observaciones",
+   "procesos": "7",
+   "valor": "25135285746"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Proceso de ofertas",
+   "procesos": "2",
+   "valor": "8155756340"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Clarification submission",
+   "procesos": "1",
+   "valor": "111794017541"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de oferta",
+   "procesos": "3",
+   "valor": "7096210355"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "Borrador",
+   "procesos": "1",
+   "valor": "8233458241"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de oferta",
+   "procesos": "328",
+   "valor": "10361547099"
+  },
+  {
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Presentación de oferta",
+   "procesos": "1",
+   "valor": "2080121259"
+  },
+  {
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Estimate Phase",
+   "procesos": "21",
+   "valor": "0"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de oferta",
+   "procesos": "1",
+   "valor": "0"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de oferta",
+   "procesos": "49",
+   "valor": "32495182004"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Selección de ofertas (borrador)",
+   "procesos": "5",
+   "valor": "443702947"
+  },
+  {
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Estimate Phase",
+   "procesos": "3",
+   "valor": "0"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de observaciones",
+   "procesos": "549",
+   "valor": "387639032446"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Fase de ofertas",
+   "procesos": "3",
+   "valor": "1159506103"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de oferta",
+   "procesos": "104",
+   "valor": "932868642739"
+  },
+  {
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de oferta",
+   "procesos": "1374",
+   "valor": "0"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Fase de Selección (Presentación de ofertas)",
+   "procesos": "68",
+   "valor": "664375979734"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Fase de ofertas",
+   "procesos": "325",
+   "valor": "167235588412"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de observaciones",
+   "procesos": "11",
+   "valor": "5467368746"
+  },
+  {
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de observaciones",
+   "procesos": "7",
+   "valor": "13332199654"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Fase de Selección (Presentación de ofertas)",
+   "procesos": "5",
+   "valor": "16679435909"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación directa",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Presentación de oferta",
+   "procesos": "41609",
+   "valor": "6454051892073"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de oferta",
+   "procesos": "5",
+   "valor": "3509392638"
+  },
+  {
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "estado_del_procedimiento": "Suspendido",
+   "fase": "Presentación de oferta",
+   "procesos": "1",
+   "valor": "6833333"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Fase de ofertas",
+   "procesos": "4",
+   "valor": "541374731"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Pré-Calificación de competidores",
+   "procesos": "18",
+   "valor": "45653348141"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de observaciones",
+   "procesos": "70",
+   "valor": "661705665748"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de observaciones",
+   "procesos": "111",
+   "valor": "1173218939463"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Fase de ofertas",
+   "procesos": "63",
+   "valor": "2893637523"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Fase de ofertas",
+   "procesos": "8",
+   "valor": "98858000"
+  },
+  {
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Fase de ofertas",
+   "procesos": "1",
+   "valor": "1400000000"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Presentación de oferta",
+   "procesos": "45",
+   "valor": "10813288348"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de observaciones",
+   "procesos": "327",
+   "valor": "1903872850806"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Presentación de oferta",
+   "procesos": "154",
+   "valor": "163316032962"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Fase de ofertas",
+   "procesos": "6",
+   "valor": "2313717551"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de observaciones",
+   "procesos": "720",
+   "valor": "926235759502"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de observaciones",
+   "procesos": "125",
+   "valor": "89370681002"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Presentación de oferta",
+   "procesos": "91",
+   "valor": "1030261466436"
+  },
+  {
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Presentación de oferta",
+   "procesos": "8",
+   "valor": "28263329244"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación directa",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Fase de ofertas",
+   "procesos": "1726",
+   "valor": "91798013169"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de oferta",
+   "procesos": "59015",
+   "valor": "14767851810761"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "En aprobación",
+   "procesos": "1",
+   "valor": "6867359166"
+  },
+  {
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de oferta",
+   "procesos": "1",
+   "valor": "4349"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Fase de ofertas",
+   "procesos": "4",
+   "valor": "25109315612"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "estado_del_procedimiento": "Suspendido",
+   "fase": "Presentación de oferta",
+   "procesos": "6",
+   "valor": "162841504"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Fase de ofertas",
+   "procesos": "42",
+   "valor": "1621154409"
+  },
+  {
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Estimate Phase",
+   "procesos": "40",
+   "valor": "0"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de observaciones",
+   "procesos": "7",
+   "valor": "171114901278"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Fase de ofertas",
+   "procesos": "17",
+   "valor": "11717839826"
+  },
+  {
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Fase de Concurso",
+   "procesos": "2",
+   "valor": "0"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "estado_del_procedimiento": "Aprobado",
+   "fase": "Presentación de oferta",
+   "procesos": "1",
+   "valor": "2800000"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Fase de Selección (Presentación de ofertas)",
+   "procesos": "76",
+   "valor": "546277265168"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "Borrador",
+   "procesos": "1",
+   "valor": "5201077929"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de oferta",
+   "procesos": "132",
+   "valor": "398642152449"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de oferta",
+   "procesos": "117",
+   "valor": "278808839506"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación directa",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de oferta",
+   "procesos": "301",
+   "valor": "148529796486"
+  },
+  {
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Presentación de oferta",
+   "procesos": "2",
+   "valor": "521884100"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de oferta",
+   "procesos": "44",
+   "valor": "13183254454"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Presentación de oferta",
+   "procesos": "494",
+   "valor": "657427418091"
+  },
+  {
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de oferta",
+   "procesos": "3",
+   "valor": "766586195"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de oferta",
+   "procesos": "24",
+   "valor": "7792569555"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Clarification submission",
+   "procesos": "17",
+   "valor": "11425667545"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Selección de ofertas (borrador)",
+   "procesos": "5",
+   "valor": "628178178625"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Clarification submission",
+   "procesos": "19",
+   "valor": "46576216422"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "estado_del_procedimiento": "Suspendido",
+   "fase": "Presentación de oferta",
+   "procesos": "1",
+   "valor": "956841662"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Fase de ofertas",
+   "procesos": "3",
+   "valor": "1225000000"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación directa",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Fase de ofertas",
+   "procesos": "15",
+   "valor": "350993375"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación directa",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de oferta",
+   "procesos": "76",
+   "valor": "12884032547"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de oferta",
+   "procesos": "54",
+   "valor": "51739429170"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de oferta",
+   "procesos": "350",
+   "valor": "364819178125"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Presentación de oferta",
+   "procesos": "23",
+   "valor": "6982370293"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Borrador",
+   "procesos": "4",
+   "valor": "1834240168"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Presentación de oferta",
+   "procesos": "84",
+   "valor": "161359424308"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Presentación de oferta",
+   "procesos": "28",
+   "valor": "121927737942"
+  },
+  {
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Fase de Concurso",
+   "procesos": "1",
+   "valor": "0"
+  },
+  {
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de oferta",
+   "procesos": "1",
+   "valor": "48500000"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos con precalificación",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Pré-Calificación de competidores (borrador)",
+   "procesos": "1",
+   "valor": "4730535305"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Manifestación de interés (Menor Cuantía)",
+   "procesos": "1019",
+   "valor": "1131904148256"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Fase de ofertas",
+   "procesos": "27",
+   "valor": "718241942"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de oferta",
+   "procesos": "4",
+   "valor": "9337132288"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Clarification submission",
+   "procesos": "1",
+   "valor": "2000000000"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Fase de Selección (Presentación de ofertas)",
+   "procesos": "1",
+   "valor": "14756817774"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Fase de ofertas",
+   "procesos": "14",
+   "valor": "7063270731"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Proceso de ofertas",
+   "procesos": "8",
+   "valor": "2145911249"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Fase de ofertas",
+   "procesos": "9",
+   "valor": "69589676256"
+  },
+  {
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de oferta",
+   "procesos": "3",
+   "valor": "12775127233"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Fase de ofertas",
+   "procesos": "26",
+   "valor": "17910875982"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de oferta",
+   "procesos": "93",
+   "valor": "7076913729462"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Fase de ofertas",
+   "procesos": "5",
+   "valor": "1480742134"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Manifestación de interés (Menor Cuantía)",
+   "procesos": "9",
+   "valor": "4379081278"
+  },
+  {
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de observaciones",
+   "procesos": "1",
+   "valor": "514809385"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública",
+   "estado_del_procedimiento": "Suspendido",
+   "fase": "Presentación de oferta",
+   "procesos": "2",
+   "valor": "81102205547"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Fase de ofertas",
+   "procesos": "4",
+   "valor": "9801365893"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Fase de ofertas",
+   "procesos": "6",
+   "valor": "95972848"
+  },
+  {
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Presentación de oferta",
+   "procesos": "2882",
+   "valor": "113297480842"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Presentación de oferta",
+   "procesos": "7857",
+   "valor": "898193852246"
+  },
+  {
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de Observaciones",
+   "procesos": "1",
+   "valor": "11326869400"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Fase de ofertas",
+   "procesos": "2894",
+   "valor": "542639176769"
+  },
+  {
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Proceso de ofertas",
+   "procesos": "8",
+   "valor": "4086842491"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de observaciones",
+   "procesos": "95",
+   "valor": "3783000656811"
+  },
+  {
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Clarification submission",
+   "procesos": "1",
+   "valor": "4349"
+  },
+  {
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Fase de Selección (Presentación de ofertas)",
+   "procesos": "2",
+   "valor": "2255450234"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Clarification submission",
+   "procesos": "27",
+   "valor": "11690209575"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Evaluación",
+   "fase": "Clarification submission",
+   "procesos": "10",
+   "valor": "3608715323"
+  },
+  {
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Presentación de observaciones",
+   "procesos": "370",
+   "valor": "26082424093435"
+  },
+  {
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "estado_del_procedimiento": "Seleccionado",
+   "fase": "Presentación de oferta",
+   "procesos": "32",
+   "valor": "0"
+  },
+  {
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "estado_del_procedimiento": "Publicado",
+   "fase": "Pré-Calificación de competidores",
+   "procesos": "7",
+   "valor": "7638565236"
+  },
+  {
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de oferta",
+   "procesos": "52",
+   "valor": "0"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "estado_del_procedimiento": "Abierto",
+   "fase": "Presentación de oferta",
+   "procesos": "1",
+   "valor": "89974526"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "estado_del_procedimiento": "Cancelado",
+   "fase": "Presentación de oferta",
+   "procesos": "58",
+   "valor": "331249191453"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "consulta": {
+  "nombre": "dc016_secop_distintos_nov",
+  "dataset": "p6dx-8zbt",
+  "params": {
+   "$select": "count(distinct id_del_proceso) as procesos_distintos, count(*) as filas",
+   "$where": "fecha_de_publicacion_del >= '2026-11-01T00:00:00' AND fecha_de_publicacion_del < '2026-12-01T00:00:00'",
+   "$limit": 5
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/p6dx-8zbt.json?%24select=count%28distinct+id_del_proceso%29+as+procesos_distintos%2C+count%28%2A%29+as+filas&%24where=fecha_de_publicacion_del+%3E%3D+%272026-11-01T00%3A00%3A00%27+AND+fecha_de_publicacion_del+%3C+%272026-12-01T00%3A00%3A00%27&%24limit=5",
+ "extraido": "2026-12-04T07:56:10.009506+00:00",
+ "meta": {
+  "id": "p6dx-8zbt",
+  "nombre": "SECOP II - Procesos de Contratación",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-03T09:34:50+00:00",
+  "url": "https://www.datos.gov.co/d/p6dx-8zbt"
+ },
+ "filas": [
+  {
+   "procesos_distintos": "130813",
+   "filas": "130823"
+  }
+ ]
+}

@@ -1,0 +1,1350 @@
+{
+ "consulta": {
+  "nombre": "dc016_secop_modalidad",
+  "dataset": "p6dx-8zbt",
+  "params": {
+   "$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, modalidad_de_contratacion, count(*) as procesos, sum(precio_base) as valor",
+   "$where": "fecha_de_publicacion_del >= '2025-10-01T00:00:00' AND fecha_de_publicacion_del < '2026-12-01T00:00:00'",
+   "$group": "mes, modalidad_de_contratacion",
+   "$order": "mes",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/p6dx-8zbt.json?%24select=date_trunc_ym%28fecha_de_publicacion_del%29+as+mes%2C+modalidad_de_contratacion%2C+count%28%2A%29+as+procesos%2C+sum%28precio_base%29+as+valor&%24where=fecha_de_publicacion_del+%3E%3D+%272025-10-01T00%3A00%3A00%27+AND+fecha_de_publicacion_del+%3C+%272026-12-01T00%3A00%3A00%27&%24group=mes%2C+modalidad_de_contratacion&%24order=mes&%24limit=5000",
+ "extraido": "2026-12-04T07:55:58.686515+00:00",
+ "meta": {
+  "id": "p6dx-8zbt",
+  "nombre": "SECOP II - Procesos de Contratación",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-03T09:34:50+00:00",
+  "url": "https://www.datos.gov.co/d/p6dx-8zbt"
+ },
+ "filas": [
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "procesos": "688",
+   "valor": "1289154648882"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación directa",
+   "procesos": "53658",
+   "valor": "6063405648646"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "procesos": "1585",
+   "valor": "3529782315729"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "procesos": "89297",
+   "valor": "28680891061117"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "procesos": "1074",
+   "valor": "883687460125"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "procesos": "17",
+   "valor": "85588532817"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "procesos": "30",
+   "valor": "13878066017"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública",
+   "procesos": "399",
+   "valor": "2182638228910"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "procesos": "2",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "procesos": "402",
+   "valor": "8114519392814"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "procesos": "6398",
+   "valor": "233773972719"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "procesos": "3998",
+   "valor": "2583149988815"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "procesos": "27",
+   "valor": "262739238542"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "procesos": "2083",
+   "valor": "1607899308292"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "procesos": "2416",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "procesos": "23",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "procesos": "606",
+   "valor": "736074412699"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación directa",
+   "procesos": "50101",
+   "valor": "11411478537973"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "procesos": "1748",
+   "valor": "3683837085080"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "procesos": "82224",
+   "valor": "18189234595202"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "procesos": "910",
+   "valor": "1039439866628"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "procesos": "19",
+   "valor": "113273958304"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "procesos": "26",
+   "valor": "61060473030"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública",
+   "procesos": "354",
+   "valor": "2550690143115"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "procesos": "1",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "procesos": "357",
+   "valor": "9506074848023"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "procesos": "6439",
+   "valor": "276806097035"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "procesos": "3464",
+   "valor": "2583945915849"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "procesos": "29",
+   "valor": "246081205273"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "procesos": "2127",
+   "valor": "1724933224768"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "procesos": "1489",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "procesos": "29",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "procesos": "549",
+   "valor": "2999668155632"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación directa",
+   "procesos": "23963",
+   "valor": "6888283809654"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "procesos": "493",
+   "valor": "6058340265183"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "procesos": "85147",
+   "valor": "71484330464218"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "procesos": "726",
+   "valor": "1666170081752"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "procesos": "20",
+   "valor": "46876534511"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "procesos": "15",
+   "valor": "1747261959"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública",
+   "procesos": "317",
+   "valor": "3875268745105"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "procesos": "291",
+   "valor": "26086306982575"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "procesos": "5404",
+   "valor": "182288465469"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "procesos": "1730",
+   "valor": "1591301228579"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "procesos": "19",
+   "valor": "401588285379"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "procesos": "889",
+   "valor": "848224500700"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "procesos": "979",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "procesos": "20",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "procesos": "111",
+   "valor": "182512456571"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación directa",
+   "procesos": "418779",
+   "valor": "32990979666856"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "procesos": "1421",
+   "valor": "2972292372202"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "procesos": "127482",
+   "valor": "77248601459822"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "procesos": "703",
+   "valor": "1584925756806"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "procesos": "1",
+   "valor": "76919700"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "procesos": "7",
+   "valor": "2866095239"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública",
+   "procesos": "210",
+   "valor": "1442606375244"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "procesos": "1",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "procesos": "85",
+   "valor": "1187803737229"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "procesos": "1550",
+   "valor": "69232880062"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "procesos": "635",
+   "valor": "334070110855"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "procesos": "6",
+   "valor": "379102710731"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "procesos": "318",
+   "valor": "297150317527"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "procesos": "2319",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "procesos": "328",
+   "valor": "310900044582"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación directa",
+   "procesos": "2657",
+   "valor": "712202106430"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "procesos": "54",
+   "valor": "79579235678"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "procesos": "97603",
+   "valor": "17043352108855"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "procesos": "815",
+   "valor": "2989864017873"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "procesos": "6",
+   "valor": "98619028952"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "procesos": "6",
+   "valor": "839098998"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública",
+   "procesos": "334",
+   "valor": "1970619873760"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "procesos": "219",
+   "valor": "2038500197760"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "procesos": "5562",
+   "valor": "216306646008"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "procesos": "2066",
+   "valor": "967456581813"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "procesos": "5",
+   "valor": "12851431109"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "procesos": "870",
+   "valor": "740634585397"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "procesos": "4208",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "procesos": "3",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "procesos": "393",
+   "valor": "285817821632"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación directa",
+   "procesos": "1368",
+   "valor": "17364913120785"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "procesos": "124",
+   "valor": "58009585046"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "procesos": "53611",
+   "valor": "10018726120668"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "procesos": "1089",
+   "valor": "1565247243254"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "procesos": "8",
+   "valor": "14838917918"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "procesos": "19",
+   "valor": "1786800140"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública",
+   "procesos": "365",
+   "valor": "2019018955107"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "procesos": "4",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "procesos": "217",
+   "valor": "3033991619166"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "procesos": "6302",
+   "valor": "252398514158"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "procesos": "3141",
+   "valor": "9934729554496"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "procesos": "10",
+   "valor": "18568222141"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "procesos": "1253",
+   "valor": "1110031666321"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "procesos": "4359",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "procesos": "15",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "procesos": "459",
+   "valor": "414071333459"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación directa",
+   "procesos": "1663",
+   "valor": "296188499316"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "procesos": "95",
+   "valor": "25560235232"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "procesos": "48796",
+   "valor": "25862181281372"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "procesos": "1241",
+   "valor": "3009514844305"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "procesos": "5",
+   "valor": "25667610836"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "procesos": "13",
+   "valor": "19074827377"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública",
+   "procesos": "319",
+   "valor": "2142168874317"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "procesos": "7",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "procesos": "234",
+   "valor": "2867907136257"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "procesos": "6177",
+   "valor": "268618003781"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "procesos": "3249",
+   "valor": "6073937499270"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "procesos": "15",
+   "valor": "61253453428"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "procesos": "1399",
+   "valor": "1258021017608"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "procesos": "3360",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "procesos": "22",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "procesos": "459",
+   "valor": "484090916512"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación directa",
+   "procesos": "1642",
+   "valor": "1690406646564"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "procesos": "87",
+   "valor": "28514361651"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "procesos": "46646",
+   "valor": "9911666791240"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "procesos": "975",
+   "valor": "970103619422"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "procesos": "5",
+   "valor": "23298809351"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "procesos": "17",
+   "valor": "21176814752"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública",
+   "procesos": "263",
+   "valor": "1771805329047"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "procesos": "4",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "procesos": "216",
+   "valor": "2357343213023"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "procesos": "5782",
+   "valor": "241387430979"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "procesos": "3319",
+   "valor": "1991214115357"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "procesos": "21",
+   "valor": "149461655878"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "procesos": "1380",
+   "valor": "1327770979488"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "procesos": "3019",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "procesos": "21",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "procesos": "493",
+   "valor": "454474692409"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación directa",
+   "procesos": "10324",
+   "valor": "3914253395943"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "procesos": "215",
+   "valor": "302599346876"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "procesos": "48489",
+   "valor": "11815070750066"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "procesos": "875",
+   "valor": "1221376414687"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "procesos": "14",
+   "valor": "19090991167"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "procesos": "17",
+   "valor": "7182374872"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública",
+   "procesos": "271",
+   "valor": "3591859088962"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "procesos": "3",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "procesos": "229",
+   "valor": "1898651405918"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "procesos": "5323",
+   "valor": "227797663242"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "procesos": "3263",
+   "valor": "2450938653110"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "procesos": "27",
+   "valor": "36946798403"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "procesos": "1423",
+   "valor": "1127472419195"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "procesos": "2789",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "procesos": "17",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "procesos": "451",
+   "valor": "375868359341"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación directa",
+   "procesos": "79542",
+   "valor": "4302034570823"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "procesos": "860",
+   "valor": "2889204480507"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "procesos": "81103",
+   "valor": "10579061892746"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "procesos": "799",
+   "valor": "1425871210064"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "procesos": "9",
+   "valor": "55434662992"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "procesos": "19",
+   "valor": "2911832222"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública",
+   "procesos": "287",
+   "valor": "12955968262023"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "procesos": "2",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "procesos": "227",
+   "valor": "2620677189726"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "procesos": "4558",
+   "valor": "188907857361"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "procesos": "3054",
+   "valor": "1606188055442"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "procesos": "12",
+   "valor": "47173159766"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "procesos": "1309",
+   "valor": "1173658780402"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "procesos": "2454",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "procesos": "29",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "procesos": "379",
+   "valor": "283471612983"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación directa",
+   "procesos": "79115",
+   "valor": "3472467114508"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "procesos": "806",
+   "valor": "1100918465587"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "procesos": "72748",
+   "valor": "17941716780063"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "procesos": "745",
+   "valor": "780605328119"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "procesos": "3",
+   "valor": "302999600"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "procesos": "13",
+   "valor": "997208163"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública",
+   "procesos": "219",
+   "valor": "4524757012665"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "procesos": "248",
+   "valor": "2163433732086"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "procesos": "3557",
+   "valor": "141811915796"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "procesos": "2513",
+   "valor": "1065572390090"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "procesos": "11",
+   "valor": "14777528771"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "procesos": "1058",
+   "valor": "838310468716"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "procesos": "2098",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "procesos": "17",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "procesos": "461",
+   "valor": "429612873481"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación directa",
+   "procesos": "70979",
+   "valor": "3943511742249"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "procesos": "763",
+   "valor": "816615956068"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "procesos": "74897",
+   "valor": "8578216209953"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "procesos": "842",
+   "valor": "916079562368"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "procesos": "10",
+   "valor": "32309388233"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "procesos": "17",
+   "valor": "1080795350"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública",
+   "procesos": "266",
+   "valor": "5692751864255"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "procesos": "243",
+   "valor": "2142505388795"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "procesos": "4410",
+   "valor": "173160919562"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "procesos": "2861",
+   "valor": "1507024607811"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "procesos": "15",
+   "valor": "32779379817"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "procesos": "1313",
+   "valor": "1361625932115"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "procesos": "2475",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "procesos": "14",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "procesos": "445",
+   "valor": "312054599133"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos con precalificación",
+   "procesos": "2",
+   "valor": "9461070610"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación directa",
+   "procesos": "56838",
+   "valor": "4354355268259"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "procesos": "769",
+   "valor": "999186544259"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "procesos": "77746",
+   "valor": "33462326183022"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "procesos": "798",
+   "valor": "841604509150"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "procesos": "7",
+   "valor": "59549461133"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "procesos": "16",
+   "valor": "1210649569"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública",
+   "procesos": "343",
+   "valor": "8850001702943"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "procesos": "1",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "procesos": "270",
+   "valor": "2101706719246"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "procesos": "4812",
+   "valor": "187463454205"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "procesos": "3590",
+   "valor": "2174590582208"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "procesos": "18",
+   "valor": "49601032197"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "procesos": "1571",
+   "valor": "2042710239819"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "procesos": "2018",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "procesos": "51",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "procesos": "511",
+   "valor": "425555440341"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Concurso de méritos con precalificación",
+   "procesos": "1",
+   "valor": "4730535305"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación directa",
+   "procesos": "43787",
+   "valor": "6733490936700"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "procesos": "924",
+   "valor": "1571582244556"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "procesos": "70869",
+   "valor": "16625579000744"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "procesos": "806",
+   "valor": "1484028845527"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "procesos": "8",
+   "valor": "929915248"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "procesos": "24",
+   "valor": "30008516105"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública",
+   "procesos": "413",
+   "valor": "10310953062939"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "procesos": "1",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "procesos": "321",
+   "valor": "6358371228526"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "procesos": "6011",
+   "valor": "248638716303"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "procesos": "3440",
+   "valor": "5376535159814"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "procesos": "30",
+   "valor": "92664847277"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "procesos": "1863",
+   "valor": "27536712076998"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "procesos": "1791",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "modalidad_de_contratacion": "Subasta de prueba",
+   "procesos": "23",
+   "valor": "0"
+  }
+ ]
+}
