@@ -134,12 +134,50 @@ def portada_html(g, D, ep, out, port, cod_ed, num, env):
     return visual
 
 
+# Campos del guion que NO cambian el video (solo el texto de las redes, el expediente o la hora).
+SOLO_TEXTO = {"texto_publicacion", "texto_threads", "hashtags", "expediente", "correcciones", "estado", "publicar_en",
+              "graficas", "enfoque", "cambio", "notas", "amplia", "basado_en"}
+
+
+def firma_video(g, ep, cfg):
+    """Huella de todo lo que cambia el video: guion (sin los campos de SOLO_TEXTO), cuerpo/ y ajustes de video, audio y voz.
+    Si no cambia, no hace falta volver a renderizar (ahorra tiempo de Actions y de revisión)."""
+    import hashlib
+    h = hashlib.sha256()
+    base = {k: v for k, v in g.items() if k not in SOLO_TEXTO}
+    base["fuentes"] = [f.get("entidad") for f in g.get("fuentes", [])]  # solo la entidad sale en pantalla
+    h.update(json.dumps(base, sort_keys=True, ensure_ascii=False).encode())
+    h.update(json.dumps({k: cfg.get(k) for k in ("video", "audio", "voz")}, sort_keys=True).encode())
+    cu = os.path.join(ep, "cuerpo")
+    for raiz, _, archivos in sorted(os.walk(cu)):
+        for a in sorted(archivos):
+            h.update(a.encode()); h.update(open(os.path.join(raiz, a), "rb").read())
+    return h.hexdigest()[:16]
+
+
+def video_publicado(url):
+    import urllib.request
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30) as r:
+            return r.status == 200
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def main():
     codigo = sys.argv[1]
     sin_voz = "--sin-voz" in sys.argv
     cfg = json.load(open(os.path.join(RAIZ, "config", "config.json")))
     ep = os.path.join(RAIZ, "episodios", codigo)
     g = json.load(open(os.path.join(ep, "guion.json")))
+    firma = firma_video(g, ep, cfg)
+    prod_p = os.path.join(ep, "produccion.json")
+    previa = json.load(open(prod_p)) if os.path.exists(prod_p) else {}
+    if (not sin_voz and "--forzar" not in sys.argv and previa.get("firma_video") == firma and (previa.get("qa") or {}).get("ok")
+            and video_publicado(cfg["pages_base"] + codigo + ".mp4")):
+        # Solo cambió el texto (hashtags, texto de publicación, expediente u hora): el video publicado sirve tal cual.
+        print(f"Video sin cambios (firma {firma}): no se vuelve a producir; solo se actualizan el expediente y Buffer.")
+        return
     out = os.path.join(RAIZ, "build", codigo)
     shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
     cv = cfg["video"]
@@ -337,7 +375,7 @@ def main():
             "texto_hablado": [V.preparar(t)[1] for t in textos], "voz": g.get("voz_grabada") or cfg["voz"]["voice_id"],
             "codigo_editorial": cod_ed, "huella": HI.huella_de(g, D, total),
             "miniatura_ms": int(1000 * max(0.5, T[1] - 0.6)) if apertura == "movimiento" else 700,
-            "caracteres_voz": sum(x["caracteres"] for x in narr), "qa": rep}
+            "caracteres_voz": sum(x["caracteres"] for x in narr), "qa": rep, "firma_video": firma}
     json.dump(prod, open(os.path.join(ep, "produccion.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps(rep, ensure_ascii=False, indent=1))
     if not rep["ok"]:

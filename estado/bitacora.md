@@ -37,3 +37,4 @@
 | 2026-12-04 | DC-014, DC-015 | Guiones marcados «publicado» (ya salieron en redes); consulta dc016_secop archivada | — | — | publicado | 0 |
 | 2026-12-04 | DC-016 | Pedido del usuario: hashtag #SECOP en lugar de #DatosAbiertos (máximo 3). Publicación cancelada en Buffer y reprogramada a las 12:40 con el texto nuevo; misma toma de voz | Agencia Nacional de Contratación Pública - Colombia Compra Eficiente | 12:40 | programado | 0 |
 | 2026-12-04 | — | Regla nueva del usuario: las piezas de contratación pública (SECOP) llevan #SECOP en lugar de #DatosAbiertos (config/hashtags.json y CLAUDE.md) | — | — | — | 0 |
+| 2026-12-04 | — | Flujo: los cambios solo de texto (hashtags, texto de publicación, expediente, hora) ya no vuelven a renderizar el video; Buffer se actualiza con el mismo video (firma_video en produccion.json, buffer_firma en estado.json). Firmas de DC-016 cargadas | — | — | — | 0 |

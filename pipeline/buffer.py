@@ -96,6 +96,13 @@ def texto_corto(g, limite=500, codigo=None):
     return f"{out}\n{fuente}\n{tags}"
 
 
+def firma_textos(g, cfg, codigo, url):
+    """Huella de lo que va a Buffer (texto de cada red, hora y video). Si cambia, programar() reemplaza las publicaciones."""
+    import hashlib
+    x = {"textos": {r: texto_red(g, r, cfg, codigo) for r in cfg["buffer"]["canales"]}, "due": g["publicar_en"], "url": url}
+    return hashlib.sha256(json.dumps(x, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
+
+
 CREAR = """mutation($input: CreatePostInput!) { createPost(input: $input) {
   ... on PostActionSuccess { post { id dueAt } }
   ... on MutationError { message } } }"""
@@ -110,8 +117,19 @@ def programar(codigo, borrador=False, ahora=False, solo=None):
         raise SystemExit(f"El video no está disponible en {url}")
     estado_p = os.path.join(ep, "estado.json")
     estado = json.load(open(estado_p)) if os.path.exists(estado_p) else {}
+    firma = firma_textos(g, cfg, codigo, url)
     if estado.get("buffer") and not borrador and not ahora:
-        print("Ya programado:", estado["buffer"]); return
+        if estado.get("buffer_firma") in (None, firma):
+            print("Ya programado (sin cambios en texto, hora ni video):", estado["buffer"]); return
+        from datetime import datetime, timezone
+        if datetime.fromisoformat(g["publicar_en"]) <= datetime.now(timezone.utc):
+            print("AVISO: cambió el texto, pero la hora de publicación ya pasó; no se reemplaza para no publicar dos veces."); return
+        # Cambió el texto o la hora: se reemplazan las publicaciones de Buffer con el mismo video (sin volver a renderizar).
+        for s_, p_ in estado["buffer"].items():
+            if p_.get("id"):
+                gql("mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename } }", {"i": {"id": p_["id"]}})
+                print(f"{s_}: reemplazado {p_['id']}")
+        estado["buffer"] = {}
     if g.get("sensible") and cfg["buffer"].get("sensibles_requieren_aprobacion") and not estado.get("aprobado") and not borrador and not ahora:
         print("Tema sensible: queda como borrador hasta la aprobación explícita del usuario («aprueba DC-NNN»).")
         borrador = True
@@ -150,6 +168,8 @@ def programar(codigo, borrador=False, ahora=False, solo=None):
             print(f"{s}: {'borrador' if borrador else 'programado'} {r['post']['id']} {r['post']['dueAt'] or ''}")
     ok = any("id" in p for p in posts.values())
     estado.update({"estado": ("borrador" if borrador else "programado") if ok else "error", ("borradores" if borrador else "buffer"): posts, "video_url": url})
+    if ok and not borrador and not ahora:
+        estado["buffer_firma"] = firma
     json.dump(estado, open(estado_p, "w"), ensure_ascii=False, indent=1)
     if any("error" in p for p in posts.values()):
         sys.exit(1)
