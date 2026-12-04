@@ -1,0 +1,80 @@
+{
+ "codigo": "DC-016",
+ "duracion": 17.79,
+ "T": [
+  0.0,
+  5.54,
+  10.73,
+  14.54
+ ],
+ "caps": [
+  [
+   0.25,
+   1.89,
+   "¿Cómo contrata el Estado?"
+  ],
+  [
+   1.89,
+   3.06,
+   "En noviembre publicó"
+  ],
+  [
+   3.06,
+   5.39,
+   "casi 131.000 procesos."
+  ],
+  [
+   5.81,
+   7.37,
+   "Casi nueve de cada diez"
+  ],
+  [
+   7.37,
+   8.99,
+   "fueron contratación directa"
+  ],
+  [
+   8.99,
+   10.59,
+   "o de régimen especial."
+  ],
+  [
+   11.0,
+   12.46,
+   "Por licitación pública,"
+  ],
+  [
+   12.46,
+   14.37,
+   "menos de uno de cada cien."
+  ]
+ ],
+ "variante_musical": "Do menor · i-iv-VII-III · 78 BPM · arpegio lento · cristal",
+ "texto_hablado": [
+  "¿Cómo contrata el Estado? En noviembre publicó casi ciento treinta y un mil procesos.",
+  "Casi nueve de cada diez fueron contratación directa o de régimen especial.",
+  "Por licitación pública, menos de uno de cada cien."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-TER-016",
+ "huella": {
+  "formato": "A",
+  "grafica": "mapa3d",
+  "apertura": "portada",
+  "duracion": "corta",
+  "escenas": "pocas",
+  "fondo": "navy",
+  "camara": "cortes",
+  "sonido": "pad"
+ },
+ "miniatura_ms": 700,
+ "caracteres_voz": 211,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 17.79,
+  "lufs": -16.0,
+  "pico_dbfs": -3.4
+ }
+}

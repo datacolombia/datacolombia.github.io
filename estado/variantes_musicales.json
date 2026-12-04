@@ -142,5 +142,14 @@
   "textura": "arpegio_lento",
   "timbre": "seno",
   "nombre": "Do menor · i-iv-i-V+ · 73 BPM · arpegio lento · seno"
+ },
+ "DC-016": {
+  "tonica": 0,
+  "modo": "menor",
+  "prog": "i-iv-VII-III",
+  "bpm": 78,
+  "textura": "arpegio_lento",
+  "timbre": "cristal",
+  "nombre": "Do menor · i-iv-VII-III · 78 BPM · arpegio lento · cristal"
  }
 }

@@ -354,6 +354,50 @@
     "camara": "cortes",
     "sonido": "pulso"
    }
+  },
+  {
+   "codigo": "DC-016",
+   "fecha": "2026-12-04",
+   "tema": "Contratación pública en Colombia, noviembre de 2026",
+   "datasets": [
+    "p6dx-8zbt"
+   ],
+   "enfoque": "contratacion",
+   "territorio": "Colombia",
+   "periodo": "Noviembre de 2026",
+   "hallazgo": "89 % fue contratación directa o régimen especial",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "mapa3d",
+     "contenido": "Mapa 3D: procesos publicados en noviembre por departamento de la entidad, con la cifra total (130.823)"
+    },
+    {
+     "escena": 2,
+     "tipo": "pictograma",
+     "contenido": "Casi 9 de cada 10 procesos fueron contratación directa o de régimen especial (89,0 %)"
+    },
+    {
+     "escena": 3,
+     "tipo": "frase",
+     "contenido": "Licitación pública: menos de 1 de cada 100 procesos (734; 0,6 %)"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "por_dentro",
+   "huella": {
+    "formato": "A",
+    "grafica": "mapa3d",
+    "apertura": "portada",
+    "duracion": "corta",
+    "escenas": "pocas",
+    "fondo": "navy",
+    "camara": "cortes",
+    "sonido": "pad"
+   }
   }
  ]
 }
