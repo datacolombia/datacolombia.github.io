@@ -1039,7 +1039,7 @@
    ],
    "pregunta": "¿Cuántos dispositivos médicos autorizó el Invima en noviembre y de qué tipo?",
    "hallazgo_preliminar": "Por consultar: registros sanitarios de noviembre (último mes) por clase de riesgo y tipo de trámite; verificar qué cuenta cada fila (nuevo, renovación o modificación). Si la base no está al día, «datos_recientes»: false y balance del año corrido frente a 2025.",
-   "estado_datos": "por verificar",
+   "estado_datos": "verificado (registros distintos por mes de vencimiento)",
    "graficas": [
     {
      "escena": 1,
@@ -1107,7 +1107,7 @@
     ],
     "plazo": "2026-12-04 22:00"
    },
-   "cambio": "Carrusel del sábado (patrón semanal): dispositivos médicos del Invima, último mes; 3 fotos y 2 gráficas 3D."
+   "cambio": "Carrusel del sábado (CR-005). La base del Invima no trae fecha de expedición (solo de vencimiento), así que no permite contar autorizaciones de noviembre: se cuenta lo que sí registra, los registros sanitarios que vencieron en noviembre (168 registros distintos; el +170 % del descubrimiento era en filas, no en registros). Gráficas: línea 3D mensual y barras 3D. Sin fotos (no llegaron; excepcion_fotos)."
   },
   {
    "fecha": "2026-12-05",

@@ -1,0 +1,245 @@
+{
+ "codigo": "CR-005",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-05T10:40:00-05:00",
+ "seccion": "sociedad",
+ "codigo_seccion": "SOC",
+ "tema": "Registros sanitarios de dispositivos médicos que vencieron en noviembre de 2026",
+ "enfoque": "ultimo_mes",
+ "territorio": "Colombia",
+ "sensible": false,
+ "excepcion_fotos": "No llegaron fotos para el 5 de diciembre (plazo: 4 dic., 22:00) y el banco no tiene fotos de dispositivos médicos ni droguerías; carrusel sin fotos.",
+ "fuentes": [
+  {
+   "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+   "dataset": "y4qt-w6tk",
+   "nombre": "Registros sanitarios de dispositivos médicos y otras tecnologías – registros distintos por mes de vencimiento",
+   "consulta": "datos/cr005_dm_mensual_distintos.json"
+  },
+  {
+   "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+   "dataset": "y4qt-w6tk",
+   "nombre": "Registros sanitarios de dispositivos médicos y otras tecnologías – vencimientos de noviembre de 2026",
+   "consulta": "datos/cr005_dm_nov2026_registros.json"
+  },
+  {
+   "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+   "dataset": "y4qt-w6tk",
+   "nombre": "Registros sanitarios de dispositivos médicos y otras tecnologías – vencimientos de noviembre de 2025",
+   "consulta": "datos/cr005_dm_nov2025_registros.json"
+  },
+  {
+   "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+   "dataset": "y4qt-w6tk",
+   "nombre": "Registros sanitarios de dispositivos médicos y otras tecnologías – filas por mes de vencimiento",
+   "consulta": "datos/cr005_dm_mensual.json"
+  },
+  {
+   "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+   "dataset": "y4qt-w6tk",
+   "nombre": "Registros sanitarios de dispositivos médicos y otras tecnologías – estado y nivel de riesgo",
+   "consulta": "datos/cr005_dm_estado_riesgo.json"
+  }
+ ],
+ "texto_publicacion": "En noviembre de 2026 vencieron 168 registros sanitarios de dispositivos médicos y reactivos de diagnóstico en Colombia, según la base del Instituto Nacional de Vigilancia de Medicamentos y Alimentos. Un año antes fueron 105, y ningún mes desde enero de 2023 tuvo tantos. De diciembre de 2026 a noviembre de 2027 vencerán 1.873, frente a 1.225 en los doce meses anteriores. La base cuenta permisos con su fecha de vencimiento, no autorizaciones nuevas, y repite cada registro por producto y por empresa: aquí se cuentan registros distintos.\nFuente: Instituto Nacional de Vigilancia de Medicamentos y Alimentos, datos abiertos en www.datos.gov.co. Consulta: 5 dic. 2026.\n#DataColombia #Salud #DatosAbiertos",
+ "expediente": {
+  "pregunta": "¿Cuántos registros sanitarios de dispositivos médicos vencieron en noviembre de 2026 y qué viene en los próximos meses?",
+  "metodo": "La base del Invima lista los registros sanitarios de dispositivos médicos y otras tecnologías con su fecha de vencimiento; no trae la fecha en que se otorgó cada permiso, por eso no permite contar autorizaciones nuevas por mes (la pregunta inicial del plan). Cada registro aparece en varias filas (una por producto, presentación y empresa: fabricante, importador, acondicionador, apoderado), así que contamos registros distintos (count distinct de registro_sanitario) por mes de vencimiento. Las características de los 168 registros de noviembre se obtienen agrupando por registro. El año de otorgamiento se lee del número del registro (p. ej. «INVIMA 2016DM-…»). Base actualizada el 16 de noviembre de 2026.",
+  "hallazgos": [
+   "Noviembre de 2026: 168 registros distintos con vencimiento en el mes (3.973 filas); noviembre de 2025: 105 (942 filas).",
+   "Ningún mes desde enero de 2023 tuvo tantos vencimientos; el máximo anterior fue septiembre de 2025, con 126.",
+   "De los 168: 153 con modalidad importar y vender (91 %), 12 fabricar y vender, 3 otras modalidades de importación.",
+   "Por grupo: 94 médico-quirúrgicos, 73 reactivos de diagnóstico y 1 odontológico.",
+   "144 de los 168 llevan en el número el año 2016; 22, el año 2021; 2, el año 2017.",
+   "Estado en la base (corte del 16 nov.): 92 vigentes, 59 vencidos, 10 en trámite de renovación, 3 cancelados, 2 suspendidos y 2 con pérdida de fuerza ejecutoria.",
+   "Diciembre de 2025 a noviembre de 2026: 1.225 registros vencieron; diciembre de 2026 a noviembre de 2027: 1.873 tienen vencimiento programado (+53 %).",
+   "El salto que el descubrimiento automático marcaba (+170 % en filas) se debe en parte a que algunos registros tienen muchas filas; en registros distintos, enero a noviembre de 2026 suma 1.100 frente a 1.071 en 2025."
+  ],
+  "limitaciones": [
+   "La base no tiene fecha de expedición: no sirve para contar permisos nuevos.",
+   "Que un registro venza no significa que el producto salga del mercado: puede estar en trámite de renovación o reemplazado por otro registro.",
+   "El estado se actualizó el 16 de noviembre; los registros que vencían después de esa fecha aún figuraban como vigentes.",
+   "Los vencimientos futuros pueden cambiar si los registros se cancelan o se renuevan.",
+   "Los niveles de riesgo de dispositivos (I, IIa, IIb, III) y de reactivos de diagnóstico (I, II, III) usan escalas distintas; por eso no se suman."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "¿Cuántos permisos de dispositivos médicos vencieron en noviembre?",
+   "subtitulo": "Registros sanitarios con vencimiento en noviembre de 2026; un año antes fueron 105",
+   "cifra": "168"
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Registros que vencen cada mes",
+   "texto": "Ningún mes desde [enero de 2023] tuvo tantos vencimientos",
+   "linea3d": [
+    [
+     "Dic. 2024",
+     115
+    ],
+    [
+     "Ene.",
+     74
+    ],
+    [
+     "Feb.",
+     60
+    ],
+    [
+     "Mar.",
+     110
+    ],
+    [
+     "Abr.",
+     117
+    ],
+    [
+     "May.",
+     91
+    ],
+    [
+     "Jun.",
+     98
+    ],
+    [
+     "Jul.",
+     113
+    ],
+    [
+     "Ago.",
+     90
+    ],
+    [
+     "Sep.",
+     126
+    ],
+    [
+     "Oct.",
+     87
+    ],
+    [
+     "Nov. 2025",
+     105
+    ],
+    [
+     "Dic.",
+     125
+    ],
+    [
+     "Ene.",
+     41
+    ],
+    [
+     "Feb.",
+     71
+    ],
+    [
+     "Mar.",
+     109
+    ],
+    [
+     "Abr.",
+     120
+    ],
+    [
+     "May.",
+     110
+    ],
+    [
+     "Jun.",
+     101
+    ],
+    [
+     "Jul.",
+     91
+    ],
+    [
+     "Ago.",
+     106
+    ],
+    [
+     "Sep.",
+     97
+    ],
+    [
+     "Oct.",
+     86
+    ],
+    [
+     "Nov. 2026",
+     168
+    ]
+   ],
+   "linea3d_marcas": [
+    0,
+    11,
+    23
+   ],
+   "dec_linea": 0
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Vencimientos de noviembre · modalidad",
+   "big": 91,
+   "suf": " %",
+   "desc": "eran permisos para [importar y vender]; 12, para fabricar en el país",
+   "barras": [
+    [
+     "Importar",
+     153
+    ],
+    [
+     "Fabricar",
+     12
+    ],
+    [
+     "Otras",
+     3
+    ]
+   ],
+   "resaltar": 0
+  },
+  {
+   "tipo": "texto",
+   "ov": "Qué productos",
+   "texto": "[94] eran de productos médico-quirúrgicos y [73] de reactivos de diagnóstico; uno era odontológico"
+  },
+  {
+   "tipo": "texto",
+   "ov": "De dónde vienen",
+   "texto": "[144] de los 168 se otorgaron en 2016. El Decreto 4725 de 2005 fija en diez años la vigencia del registro de un dispositivo médico"
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Próximos doce meses",
+   "big": 1873,
+   "desc": "registros vencen de diciembre de 2026 a noviembre de 2027; en los doce meses anteriores fueron [1.225]",
+   "barras": [
+    [
+     "Último año",
+     1225
+    ],
+    [
+     "Próximo año",
+     1873
+    ]
+   ]
+  },
+  {
+   "tipo": "metodo",
+   "texto": "El [registro sanitario] es el permiso para fabricar, importar o vender un dispositivo médico. La base repite cada registro por producto y por empresa: contamos registros distintos. Que un registro venza no saca el producto del mercado: puede estar en renovación."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+   "conjunto": "Registros sanitarios de dispositivos médicos y otras tecnologías",
+   "consulta": "5 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
