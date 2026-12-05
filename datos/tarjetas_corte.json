@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/h2jg-r3zg.json?%24select=fechacorte%2C+descripcion%2C+sum%28total_tarjetas%29+as+tarjetas&%24where=fechacorte+%3E%3D+%272024-01-01T00%3A00%3A00%27&%24group=fechacorte%2C+descripcion&%24order=fechacorte&%24limit=2000",
- "extraido": "2026-12-05T07:55:02.903154+00:00",
+ "extraido": "2026-12-05T07:59:02.049858+00:00",
  "meta": {
   "id": "h2jg-r3zg",
   "nombre": "Tarjetas de crédito y débito",
