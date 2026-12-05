@@ -1,0 +1,16 @@
+[
+ {"nombre": "cr005_dm_mensual", "dataset": "y4qt-w6tk",
+  "params": {"$select": "date_trunc_ym(fecha_vencimiento) as mes, count(*) as filas", "$where": "fecha_vencimiento between '2023-01-01T00:00:00' and '2027-12-31T23:59:59'", "$group": "mes", "$order": "mes", "$limit": 200}},
+ {"nombre": "cr005_dm_mensual_distintos", "dataset": "y4qt-w6tk",
+  "params": {"$select": "date_trunc_ym(fecha_vencimiento) as mes, count(distinct registro_sanitario) as registros", "$where": "fecha_vencimiento between '2023-01-01T00:00:00' and '2027-12-31T23:59:59'", "$group": "mes", "$order": "mes", "$limit": 200}},
+ {"nombre": "cr005_dm_nov2026_registros", "dataset": "y4qt-w6tk",
+  "params": {"$select": "registro_sanitario, nivel_riesgo, estado_registro, grupo, modalidad, pais_titular, count(*) as filas", "$where": "fecha_vencimiento between '2026-11-01T00:00:00' and '2026-11-30T23:59:59'", "$group": "registro_sanitario, nivel_riesgo, estado_registro, grupo, modalidad, pais_titular", "$limit": 50000}},
+ {"nombre": "cr005_dm_nov2025_registros", "dataset": "y4qt-w6tk",
+  "params": {"$select": "registro_sanitario, nivel_riesgo, estado_registro, grupo, modalidad, pais_titular, count(*) as filas", "$where": "fecha_vencimiento between '2025-11-01T00:00:00' and '2025-11-30T23:59:59'", "$group": "registro_sanitario, nivel_riesgo, estado_registro, grupo, modalidad, pais_titular", "$limit": 50000}},
+ {"nombre": "cr005_dm_estado_riesgo", "dataset": "y4qt-w6tk",
+  "params": {"$select": "estado_registro, nivel_riesgo, count(*) as filas", "$group": "estado_registro, nivel_riesgo", "$order": "filas desc", "$limit": 500}},
+ {"nombre": "cr005_dm_vence_anual", "dataset": "y4qt-w6tk",
+  "params": {"$select": "date_extract_y(fecha_vencimiento) as anio, estado_registro, count(*) as filas", "$group": "anio, estado_registro", "$order": "anio", "$limit": 2000}},
+ {"nombre": "cr005_dm_rol", "dataset": "y4qt-w6tk",
+  "params": {"$select": "rol, count(*) as filas", "$group": "rol", "$order": "filas desc", "$limit": 100}}
+]
