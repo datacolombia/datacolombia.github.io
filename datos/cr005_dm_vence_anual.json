@@ -1,0 +1,723 @@
+{
+ "consulta": {
+  "nombre": "cr005_dm_vence_anual",
+  "dataset": "y4qt-w6tk",
+  "params": {
+   "$select": "date_extract_y(fecha_vencimiento) as anio, estado_registro, count(*) as filas",
+   "$group": "anio, estado_registro",
+   "$order": "anio",
+   "$limit": 2000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/y4qt-w6tk.json?%24select=date_extract_y%28fecha_vencimiento%29+as+anio%2C+estado_registro%2C+count%28%2A%29+as+filas&%24group=anio%2C+estado_registro&%24order=anio&%24limit=2000",
+ "extraido": "2026-12-05T07:55:36.854009+00:00",
+ "meta": {
+  "id": "y4qt-w6tk",
+  "nombre": "REGISTROS SANITARIOS DE DISPOSITIVOS MÉDICOS Y OTRAS TECNOLOGÍAS",
+  "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+  "actualizado": "2026-11-16T12:29:49+00:00",
+  "url": "https://www.datos.gov.co/d/y4qt-w6tk"
+ },
+ "filas": [
+  {
+   "anio": "1900",
+   "estado_registro": "Abandono",
+   "filas": "1105"
+  },
+  {
+   "anio": "1900",
+   "estado_registro": "Anulado error Radicacion",
+   "filas": "4"
+  },
+  {
+   "anio": "1900",
+   "estado_registro": "Cancelado",
+   "filas": "88"
+  },
+  {
+   "anio": "1900",
+   "estado_registro": "Desistido",
+   "filas": "520"
+  },
+  {
+   "anio": "1900",
+   "estado_registro": "En Estudio",
+   "filas": "2803"
+  },
+  {
+   "anio": "1900",
+   "estado_registro": "Negado",
+   "filas": "1774"
+  },
+  {
+   "anio": "1900",
+   "estado_registro": "No Aplica Registro",
+   "filas": "57"
+  },
+  {
+   "anio": "1900",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "7"
+  },
+  {
+   "anio": "1900",
+   "estado_registro": "Suspendido",
+   "filas": "9"
+  },
+  {
+   "anio": "1900",
+   "estado_registro": "Vencido",
+   "filas": "20"
+  },
+  {
+   "anio": "1900",
+   "estado_registro": "Vigente",
+   "filas": "8"
+  },
+  {
+   "anio": "1999",
+   "estado_registro": "Abandono",
+   "filas": "6"
+  },
+  {
+   "anio": "1999",
+   "estado_registro": "Desistido",
+   "filas": "2"
+  },
+  {
+   "anio": "1999",
+   "estado_registro": "Negado",
+   "filas": "2"
+  },
+  {
+   "anio": "1999",
+   "estado_registro": "Vencido",
+   "filas": "3"
+  },
+  {
+   "anio": "2006",
+   "estado_registro": "Vencido",
+   "filas": "43"
+  },
+  {
+   "anio": "2007",
+   "estado_registro": "Vencido",
+   "filas": "195"
+  },
+  {
+   "anio": "2008",
+   "estado_registro": "Vencido",
+   "filas": "42"
+  },
+  {
+   "anio": "2009",
+   "estado_registro": "Vencido",
+   "filas": "148"
+  },
+  {
+   "anio": "2010",
+   "estado_registro": "Vencido",
+   "filas": "394"
+  },
+  {
+   "anio": "2011",
+   "estado_registro": "Vencido",
+   "filas": "197"
+  },
+  {
+   "anio": "2012",
+   "estado_registro": "Cancelado",
+   "filas": "7"
+  },
+  {
+   "anio": "2012",
+   "estado_registro": "Negado",
+   "filas": "2"
+  },
+  {
+   "anio": "2012",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "3"
+  },
+  {
+   "anio": "2012",
+   "estado_registro": "Vencido",
+   "filas": "288"
+  },
+  {
+   "anio": "2013",
+   "estado_registro": "Cancelado",
+   "filas": "20"
+  },
+  {
+   "anio": "2013",
+   "estado_registro": "Negado",
+   "filas": "5"
+  },
+  {
+   "anio": "2013",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "16"
+  },
+  {
+   "anio": "2013",
+   "estado_registro": "Vencido",
+   "filas": "525"
+  },
+  {
+   "anio": "2014",
+   "estado_registro": "Cancelado",
+   "filas": "24"
+  },
+  {
+   "anio": "2014",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "10"
+  },
+  {
+   "anio": "2014",
+   "estado_registro": "Vencido",
+   "filas": "740"
+  },
+  {
+   "anio": "2015",
+   "estado_registro": "Cancelado",
+   "filas": "46"
+  },
+  {
+   "anio": "2015",
+   "estado_registro": "Negado",
+   "filas": "13"
+  },
+  {
+   "anio": "2015",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "56"
+  },
+  {
+   "anio": "2015",
+   "estado_registro": "Vencido",
+   "filas": "550"
+  },
+  {
+   "anio": "2016",
+   "estado_registro": "Cancelado",
+   "filas": "91"
+  },
+  {
+   "anio": "2016",
+   "estado_registro": "Negado",
+   "filas": "13"
+  },
+  {
+   "anio": "2016",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "30"
+  },
+  {
+   "anio": "2016",
+   "estado_registro": "Vencido",
+   "filas": "3690"
+  },
+  {
+   "anio": "2017",
+   "estado_registro": "Cancelado",
+   "filas": "468"
+  },
+  {
+   "anio": "2017",
+   "estado_registro": "Negado",
+   "filas": "16"
+  },
+  {
+   "anio": "2017",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "103"
+  },
+  {
+   "anio": "2017",
+   "estado_registro": "Vencido",
+   "filas": "12992"
+  },
+  {
+   "anio": "2018",
+   "estado_registro": "Cancelado",
+   "filas": "592"
+  },
+  {
+   "anio": "2018",
+   "estado_registro": "Negado",
+   "filas": "39"
+  },
+  {
+   "anio": "2018",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "80"
+  },
+  {
+   "anio": "2018",
+   "estado_registro": "Vencido",
+   "filas": "12233"
+  },
+  {
+   "anio": "2019",
+   "estado_registro": "Cancelado",
+   "filas": "408"
+  },
+  {
+   "anio": "2019",
+   "estado_registro": "Negado",
+   "filas": "15"
+  },
+  {
+   "anio": "2019",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "49"
+  },
+  {
+   "anio": "2019",
+   "estado_registro": "Vencido",
+   "filas": "11372"
+  },
+  {
+   "anio": "2020",
+   "estado_registro": "Abandono",
+   "filas": "7"
+  },
+  {
+   "anio": "2020",
+   "estado_registro": "Cancelado",
+   "filas": "722"
+  },
+  {
+   "anio": "2020",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "84"
+  },
+  {
+   "anio": "2020",
+   "estado_registro": "Vencido",
+   "filas": "2878"
+  },
+  {
+   "anio": "2021",
+   "estado_registro": "Abandono",
+   "filas": "8"
+  },
+  {
+   "anio": "2021",
+   "estado_registro": "Cancelado",
+   "filas": "918"
+  },
+  {
+   "anio": "2021",
+   "estado_registro": "Negado",
+   "filas": "133"
+  },
+  {
+   "anio": "2021",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "41"
+  },
+  {
+   "anio": "2021",
+   "estado_registro": "Vencido",
+   "filas": "17471"
+  },
+  {
+   "anio": "2022",
+   "estado_registro": "Abandono",
+   "filas": "6"
+  },
+  {
+   "anio": "2022",
+   "estado_registro": "Cancelado",
+   "filas": "636"
+  },
+  {
+   "anio": "2022",
+   "estado_registro": "Negado",
+   "filas": "3"
+  },
+  {
+   "anio": "2022",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "20"
+  },
+  {
+   "anio": "2022",
+   "estado_registro": "Vencido",
+   "filas": "6474"
+  },
+  {
+   "anio": "2023",
+   "estado_registro": "Abandono",
+   "filas": "2"
+  },
+  {
+   "anio": "2023",
+   "estado_registro": "Cancelado",
+   "filas": "416"
+  },
+  {
+   "anio": "2023",
+   "estado_registro": "Desistido",
+   "filas": "16"
+  },
+  {
+   "anio": "2023",
+   "estado_registro": "Negado",
+   "filas": "16"
+  },
+  {
+   "anio": "2023",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "35"
+  },
+  {
+   "anio": "2023",
+   "estado_registro": "Vencido",
+   "filas": "8160"
+  },
+  {
+   "anio": "2024",
+   "estado_registro": "Cancelado",
+   "filas": "591"
+  },
+  {
+   "anio": "2024",
+   "estado_registro": "Negado",
+   "filas": "841"
+  },
+  {
+   "anio": "2024",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "52"
+  },
+  {
+   "anio": "2024",
+   "estado_registro": "Vencido",
+   "filas": "10488"
+  },
+  {
+   "anio": "2025",
+   "estado_registro": "Abandono",
+   "filas": "8"
+  },
+  {
+   "anio": "2025",
+   "estado_registro": "Cancelado",
+   "filas": "520"
+  },
+  {
+   "anio": "2025",
+   "estado_registro": "En tramite renov",
+   "filas": "100"
+  },
+  {
+   "anio": "2025",
+   "estado_registro": "Negado",
+   "filas": "107"
+  },
+  {
+   "anio": "2025",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "82"
+  },
+  {
+   "anio": "2025",
+   "estado_registro": "Vencido",
+   "filas": "9399"
+  },
+  {
+   "anio": "2026",
+   "estado_registro": "Cancelado",
+   "filas": "584"
+  },
+  {
+   "anio": "2026",
+   "estado_registro": "En tramite renov",
+   "filas": "1293"
+  },
+  {
+   "anio": "2026",
+   "estado_registro": "Negado",
+   "filas": "12"
+  },
+  {
+   "anio": "2026",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "75"
+  },
+  {
+   "anio": "2026",
+   "estado_registro": "Suspendido",
+   "filas": "31"
+  },
+  {
+   "anio": "2026",
+   "estado_registro": "Vencido",
+   "filas": "12516"
+  },
+  {
+   "anio": "2026",
+   "estado_registro": "Vigente",
+   "filas": "4761"
+  },
+  {
+   "anio": "2027",
+   "estado_registro": "Cancelado",
+   "filas": "268"
+  },
+  {
+   "anio": "2027",
+   "estado_registro": "Negado",
+   "filas": "4"
+  },
+  {
+   "anio": "2027",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "110"
+  },
+  {
+   "anio": "2027",
+   "estado_registro": "Suspendido",
+   "filas": "309"
+  },
+  {
+   "anio": "2027",
+   "estado_registro": "Vigente",
+   "filas": "44035"
+  },
+  {
+   "anio": "2028",
+   "estado_registro": "Cancelado",
+   "filas": "75"
+  },
+  {
+   "anio": "2028",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "41"
+  },
+  {
+   "anio": "2028",
+   "estado_registro": "Suspendido",
+   "filas": "176"
+  },
+  {
+   "anio": "2028",
+   "estado_registro": "Vigente",
+   "filas": "35328"
+  },
+  {
+   "anio": "2029",
+   "estado_registro": "Cancelado",
+   "filas": "62"
+  },
+  {
+   "anio": "2029",
+   "estado_registro": "Negado",
+   "filas": "5"
+  },
+  {
+   "anio": "2029",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "211"
+  },
+  {
+   "anio": "2029",
+   "estado_registro": "Suspendido",
+   "filas": "207"
+  },
+  {
+   "anio": "2029",
+   "estado_registro": "Vencido",
+   "filas": "4"
+  },
+  {
+   "anio": "2029",
+   "estado_registro": "Vigente",
+   "filas": "41617"
+  },
+  {
+   "anio": "2030",
+   "estado_registro": "Cancelado",
+   "filas": "456"
+  },
+  {
+   "anio": "2030",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "351"
+  },
+  {
+   "anio": "2030",
+   "estado_registro": "Revocado",
+   "filas": "4"
+  },
+  {
+   "anio": "2030",
+   "estado_registro": "Suspendido",
+   "filas": "43"
+  },
+  {
+   "anio": "2030",
+   "estado_registro": "Vigente",
+   "filas": "25940"
+  },
+  {
+   "anio": "2031",
+   "estado_registro": "Cancelado",
+   "filas": "876"
+  },
+  {
+   "anio": "2031",
+   "estado_registro": "Desistido",
+   "filas": "8"
+  },
+  {
+   "anio": "2031",
+   "estado_registro": "Negado",
+   "filas": "9"
+  },
+  {
+   "anio": "2031",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "905"
+  },
+  {
+   "anio": "2031",
+   "estado_registro": "Suspendido",
+   "filas": "160"
+  },
+  {
+   "anio": "2031",
+   "estado_registro": "Vigente",
+   "filas": "31422"
+  },
+  {
+   "anio": "2032",
+   "estado_registro": "Cancelado",
+   "filas": "1202"
+  },
+  {
+   "anio": "2032",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "306"
+  },
+  {
+   "anio": "2032",
+   "estado_registro": "Suspendido",
+   "filas": "80"
+  },
+  {
+   "anio": "2032",
+   "estado_registro": "Vigente",
+   "filas": "16125"
+  },
+  {
+   "anio": "2033",
+   "estado_registro": "Cancelado",
+   "filas": "1421"
+  },
+  {
+   "anio": "2033",
+   "estado_registro": "En tramite renov",
+   "filas": "6"
+  },
+  {
+   "anio": "2033",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "1067"
+  },
+  {
+   "anio": "2033",
+   "estado_registro": "Suspendido",
+   "filas": "55"
+  },
+  {
+   "anio": "2033",
+   "estado_registro": "Vigente",
+   "filas": "20939"
+  },
+  {
+   "anio": "2034",
+   "estado_registro": "Cancelado",
+   "filas": "116"
+  },
+  {
+   "anio": "2034",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "2016"
+  },
+  {
+   "anio": "2034",
+   "estado_registro": "Suspendido",
+   "filas": "45"
+  },
+  {
+   "anio": "2034",
+   "estado_registro": "Vigente",
+   "filas": "24385"
+  },
+  {
+   "anio": "2035",
+   "estado_registro": "Cancelado",
+   "filas": "430"
+  },
+  {
+   "anio": "2035",
+   "estado_registro": "Desistido",
+   "filas": "1"
+  },
+  {
+   "anio": "2035",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "1780"
+  },
+  {
+   "anio": "2035",
+   "estado_registro": "Suspendido",
+   "filas": "11"
+  },
+  {
+   "anio": "2035",
+   "estado_registro": "Vigente",
+   "filas": "26962"
+  },
+  {
+   "anio": "2036",
+   "estado_registro": "Cancelado",
+   "filas": "269"
+  },
+  {
+   "anio": "2036",
+   "estado_registro": "Desistido",
+   "filas": "4"
+  },
+  {
+   "anio": "2036",
+   "estado_registro": "Negado",
+   "filas": "5"
+  },
+  {
+   "anio": "2036",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "5407"
+  },
+  {
+   "anio": "2036",
+   "estado_registro": "Revocado",
+   "filas": "17"
+  },
+  {
+   "anio": "2036",
+   "estado_registro": "Vigente",
+   "filas": "19701"
+  },
+  {
+   "anio": "3000",
+   "estado_registro": "Vigente",
+   "filas": "67"
+  }
+ ]
+}

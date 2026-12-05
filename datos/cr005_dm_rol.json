@@ -1,0 +1,107 @@
+{
+ "consulta": {
+  "nombre": "cr005_dm_rol",
+  "dataset": "y4qt-w6tk",
+  "params": {
+   "$select": "rol, count(*) as filas",
+   "$group": "rol",
+   "$order": "filas desc",
+   "$limit": 100
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/y4qt-w6tk.json?%24select=rol%2C+count%28%2A%29+as+filas&%24group=rol&%24order=filas+desc&%24limit=100",
+ "extraido": "2026-12-05T07:55:37.737271+00:00",
+ "meta": {
+  "id": "y4qt-w6tk",
+  "nombre": "REGISTROS SANITARIOS DE DISPOSITIVOS MÉDICOS Y OTRAS TECNOLOGÍAS",
+  "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+  "actualizado": "2026-11-16T12:29:49+00:00",
+  "url": "https://www.datos.gov.co/d/y4qt-w6tk"
+ },
+ "filas": [
+  {
+   "rol": "FABRICANTE",
+   "filas": "141390"
+  },
+  {
+   "rol": "IMPORTADOR",
+   "filas": "100230"
+  },
+  {
+   "rol": "ACONDICIONADOR",
+   "filas": "98246"
+  },
+  {
+   "rol": "APODERADO",
+   "filas": "50134"
+  },
+  {
+   "rol": "null",
+   "filas": "28161"
+  },
+  {
+   "rol": "REPRESENTANTE LEGAL",
+   "filas": "16755"
+  },
+  {
+   "rol": "ALMACENADOR",
+   "filas": "958"
+  },
+  {
+   "rol": "EMPACADOR",
+   "filas": "318"
+  },
+  {
+   "rol": "REPRESENTANTE LEGAL PARALELO",
+   "filas": "147"
+  },
+  {
+   "rol": "ENVASADOR",
+   "filas": "47"
+  },
+  {
+   "rol": "QUIMICO FARMACEUTICO",
+   "filas": "22"
+  },
+  {
+   "rol": "EXPORTADOR",
+   "filas": "21"
+  },
+  {
+   "rol": "RESPONSABLE",
+   "filas": "14"
+  },
+  {
+   "rol": "LICENCIATARIO",
+   "filas": "8"
+  },
+  {
+   "rol": "ACONDICIONADOR PARALELO",
+   "filas": "8"
+  },
+  {
+   "rol": "MAQUILADOR",
+   "filas": "4"
+  },
+  {
+   "rol": "ENTIDAD RESPONSABLE SISMED",
+   "filas": "2"
+  },
+  {
+   "rol": "FABRICANTE SOLVENTE",
+   "filas": "2"
+  },
+  {
+   "rol": "IMPORTADOR PARALELO",
+   "filas": "2"
+  },
+  {
+   "rol": "FABRICANTE GRANEL",
+   "filas": "2"
+  },
+  {
+   "rol": "HIDRATADOR",
+   "filas": "1"
+  }
+ ]
+}

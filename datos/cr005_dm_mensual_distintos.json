@@ -1,0 +1,264 @@
+{
+ "consulta": {
+  "nombre": "cr005_dm_mensual_distintos",
+  "dataset": "y4qt-w6tk",
+  "params": {
+   "$select": "date_trunc_ym(fecha_vencimiento) as mes, count(distinct registro_sanitario) as registros",
+   "$where": "fecha_vencimiento between '2023-01-01T00:00:00' and '2027-12-31T23:59:59'",
+   "$group": "mes",
+   "$order": "mes",
+   "$limit": 200
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/y4qt-w6tk.json?%24select=date_trunc_ym%28fecha_vencimiento%29+as+mes%2C+count%28distinct+registro_sanitario%29+as+registros&%24where=fecha_vencimiento+between+%272023-01-01T00%3A00%3A00%27+and+%272027-12-31T23%3A59%3A59%27&%24group=mes&%24order=mes&%24limit=200",
+ "extraido": "2026-12-05T07:55:28.385081+00:00",
+ "meta": {
+  "id": "y4qt-w6tk",
+  "nombre": "REGISTROS SANITARIOS DE DISPOSITIVOS MÉDICOS Y OTRAS TECNOLOGÍAS",
+  "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+  "actualizado": "2026-11-16T12:29:49+00:00",
+  "url": "https://www.datos.gov.co/d/y4qt-w6tk"
+ },
+ "filas": [
+  {
+   "mes": "2023-01-01T00:00:00.000",
+   "registros": "62"
+  },
+  {
+   "mes": "2023-02-01T00:00:00.000",
+   "registros": "54"
+  },
+  {
+   "mes": "2023-03-01T00:00:00.000",
+   "registros": "58"
+  },
+  {
+   "mes": "2023-04-01T00:00:00.000",
+   "registros": "73"
+  },
+  {
+   "mes": "2023-05-01T00:00:00.000",
+   "registros": "67"
+  },
+  {
+   "mes": "2023-06-01T00:00:00.000",
+   "registros": "55"
+  },
+  {
+   "mes": "2023-07-01T00:00:00.000",
+   "registros": "79"
+  },
+  {
+   "mes": "2023-08-01T00:00:00.000",
+   "registros": "62"
+  },
+  {
+   "mes": "2023-09-01T00:00:00.000",
+   "registros": "83"
+  },
+  {
+   "mes": "2023-10-01T00:00:00.000",
+   "registros": "58"
+  },
+  {
+   "mes": "2023-11-01T00:00:00.000",
+   "registros": "82"
+  },
+  {
+   "mes": "2023-12-01T00:00:00.000",
+   "registros": "109"
+  },
+  {
+   "mes": "2024-01-01T00:00:00.000",
+   "registros": "81"
+  },
+  {
+   "mes": "2024-02-01T00:00:00.000",
+   "registros": "43"
+  },
+  {
+   "mes": "2024-03-01T00:00:00.000",
+   "registros": "59"
+  },
+  {
+   "mes": "2024-04-01T00:00:00.000",
+   "registros": "95"
+  },
+  {
+   "mes": "2024-05-01T00:00:00.000",
+   "registros": "90"
+  },
+  {
+   "mes": "2024-06-01T00:00:00.000",
+   "registros": "69"
+  },
+  {
+   "mes": "2024-07-01T00:00:00.000",
+   "registros": "94"
+  },
+  {
+   "mes": "2024-08-01T00:00:00.000",
+   "registros": "111"
+  },
+  {
+   "mes": "2024-09-01T00:00:00.000",
+   "registros": "116"
+  },
+  {
+   "mes": "2024-10-01T00:00:00.000",
+   "registros": "122"
+  },
+  {
+   "mes": "2024-11-01T00:00:00.000",
+   "registros": "93"
+  },
+  {
+   "mes": "2024-12-01T00:00:00.000",
+   "registros": "115"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "registros": "74"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "registros": "60"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "registros": "110"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "registros": "117"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "registros": "91"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "registros": "98"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "registros": "113"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "registros": "90"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "registros": "126"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "registros": "87"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "registros": "105"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "registros": "125"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "registros": "41"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "registros": "71"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "registros": "109"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "registros": "120"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "registros": "110"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "registros": "101"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "registros": "91"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "registros": "106"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "registros": "97"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "registros": "86"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "registros": "168"
+  },
+  {
+   "mes": "2026-12-01T00:00:00.000",
+   "registros": "149"
+  },
+  {
+   "mes": "2027-01-01T00:00:00.000",
+   "registros": "114"
+  },
+  {
+   "mes": "2027-02-01T00:00:00.000",
+   "registros": "99"
+  },
+  {
+   "mes": "2027-03-01T00:00:00.000",
+   "registros": "166"
+  },
+  {
+   "mes": "2027-04-01T00:00:00.000",
+   "registros": "142"
+  },
+  {
+   "mes": "2027-05-01T00:00:00.000",
+   "registros": "155"
+  },
+  {
+   "mes": "2027-06-01T00:00:00.000",
+   "registros": "165"
+  },
+  {
+   "mes": "2027-07-01T00:00:00.000",
+   "registros": "123"
+  },
+  {
+   "mes": "2027-08-01T00:00:00.000",
+   "registros": "201"
+  },
+  {
+   "mes": "2027-09-01T00:00:00.000",
+   "registros": "227"
+  },
+  {
+   "mes": "2027-10-01T00:00:00.000",
+   "registros": "180"
+  },
+  {
+   "mes": "2027-11-01T00:00:00.000",
+   "registros": "152"
+  },
+  {
+   "mes": "2027-12-01T00:00:00.000",
+   "registros": "221"
+  }
+ ]
+}

@@ -1,0 +1,1616 @@
+{
+ "consulta": {
+  "nombre": "cr005_dm_nov2026_registros",
+  "dataset": "y4qt-w6tk",
+  "params": {
+   "$select": "registro_sanitario, nivel_riesgo, estado_registro, grupo, modalidad, pais_titular, count(*) as filas",
+   "$where": "fecha_vencimiento between '2026-11-01T00:00:00' and '2026-11-30T23:59:59'",
+   "$group": "registro_sanitario, nivel_riesgo, estado_registro, grupo, modalidad, pais_titular",
+   "$limit": 50000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/y4qt-w6tk.json?%24select=registro_sanitario%2C+nivel_riesgo%2C+estado_registro%2C+grupo%2C+modalidad%2C+pais_titular%2C+count%28%2A%29+as+filas&%24where=fecha_vencimiento+between+%272026-11-01T00%3A00%3A00%27+and+%272026-11-30T23%3A59%3A59%27&%24group=registro_sanitario%2C+nivel_riesgo%2C+estado_registro%2C+grupo%2C+modalidad%2C+pais_titular&%24limit=50000",
+ "extraido": "2026-12-05T07:55:31.641461+00:00",
+ "meta": {
+  "id": "y4qt-w6tk",
+  "nombre": "REGISTROS SANITARIOS DE DISPOSITIVOS MÉDICOS Y OTRAS TECNOLOGÍAS",
+  "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+  "actualizado": "2026-11-16T12:29:49+00:00",
+  "url": "https://www.datos.gov.co/d/y4qt-w6tk"
+ },
+ "filas": [
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003916",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "18"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015452",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "INDIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003938",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "CHINA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003924",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "16"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003949",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ALEMANIA",
+   "filas": "18"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007202",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007204",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "CHINA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007203",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003948",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "6"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007173",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015566",
+   "nivel_riesgo": "I",
+   "estado_registro": "Suspendido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "12"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003909",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "10"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003896",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015497",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003925",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ALEMANIA",
+   "filas": "18"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015520",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "MEXICO",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015509",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003960",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ALEMANIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015521",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003940",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007224",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "6"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015429",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "BRASIL",
+   "filas": "128"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015421",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR, EMPACAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "7"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0000035-R1",
+   "nivel_riesgo": "null",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "9"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003939",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "17"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003951",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015482",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ALEMANIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015422",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015445",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "108"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015523",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015465",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "16"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015542",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015420",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015424",
+   "nivel_riesgo": "III",
+   "estado_registro": "En tramite renov",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "FABRICAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003950",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ALEMANIA",
+   "filas": "12"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003946",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "6"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015476",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESPAÑA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015550",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003944",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ALEMANIA",
+   "filas": "18"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003934",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "CHINA",
+   "filas": "6"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015442",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "En tramite renov",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "15"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003915",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015427",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "FABRICAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "12"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003917",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "REINO UNIDO",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015540",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015554",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "SUIZA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007171",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "CHINA",
+   "filas": "7"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015446",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ALEMANIA",
+   "filas": "6"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015448",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Cancelado",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "FABRICAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "2"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015525",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015495",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015546",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "12"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003936",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "CHINA",
+   "filas": "7"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003904",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "CHINA",
+   "filas": "18"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003918",
+   "nivel_riesgo": "II",
+   "estado_registro": "Cancelado",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "10"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003921",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ALEMANIA",
+   "filas": "7"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015499",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015472",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESPAÑA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015533",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015517",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "FABRICAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "2"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003947",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "10"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0000186-R1",
+   "nivel_riesgo": "III",
+   "estado_registro": "En tramite renov",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2017DM-0000425-R1",
+   "nivel_riesgo": "I",
+   "estado_registro": "Suspendido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "FABRICAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015435",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "10"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003945",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ALEMANIA",
+   "filas": "18"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0000035-R1",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003914",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "15"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0002015-R1",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003969",
+   "nivel_riesgo": "null",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "10"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003941",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "18"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015513",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "FABRICAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "34"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015415",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "12"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015531",
+   "nivel_riesgo": "I",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003922",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ALEMANIA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007227",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015502",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015457",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "FABRICAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015478",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "3"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015436",
+   "nivel_riesgo": "III",
+   "estado_registro": "En tramite renov",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "12"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007223",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "6"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003903",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "20"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003902",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "6"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015511",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015438",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "BRASIL",
+   "filas": "72"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003935",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "CHINA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2017DM-0016117",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "Perdida Fuerza Ejec",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015419",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015508",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "6"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003901",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "7"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003910",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "17"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015492",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003952",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "7"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007218",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "CHINA",
+   "filas": "9"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003931",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0000359-R1",
+   "nivel_riesgo": "III",
+   "estado_registro": "En tramite renov",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015505",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007220",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR, ENVASAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015555",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "BRASIL",
+   "filas": "170"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015475",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "INDIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007169",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003911",
+   "nivel_riesgo": "null",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "1"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003969",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007174",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "6"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003911",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "13"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003929",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "3"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0003576-R1",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "54"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0000122-R1",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "MEXICO",
+   "filas": "3"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015524",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR, SEMIELABORAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "1944"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015518",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "7"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015453",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "INDIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015552",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015444",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "INDIA",
+   "filas": "12"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015433",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "20"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007179",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "6"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015570",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015544",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015428",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "FABRICAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "16"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015549",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003953",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015528",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "BRASIL",
+   "filas": "7"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0000266-R1",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ALEMANIA",
+   "filas": "45"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0000129- R2",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "ODONTOLOGICOS",
+   "modalidad": "FABRICAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "6"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003933",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "6"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007215",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015466",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "En tramite renov",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "7"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015564",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015474",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "20"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015463",
+   "nivel_riesgo": "III",
+   "estado_registro": "En tramite renov",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "20"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015512",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "FABRICAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003907",
+   "nivel_riesgo": "null",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "1"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007196",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0000252-R1",
+   "nivel_riesgo": "III",
+   "estado_registro": "En tramite renov",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003940",
+   "nivel_riesgo": "null",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "1"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003930",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "16"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015527",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015451",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "BRASIL",
+   "filas": "96"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003942",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015426",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015551",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015547",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015470",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "12"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003907",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003932",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ALEMANIA",
+   "filas": "9"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015485",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "CHINA",
+   "filas": "11"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003902",
+   "nivel_riesgo": "null",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "1"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003943",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "18"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003919",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015479",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESPAÑA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007168",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007185",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003934",
+   "nivel_riesgo": "null",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "CHINA",
+   "filas": "1"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015235",
+   "nivel_riesgo": "III",
+   "estado_registro": "En tramite renov",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "36"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015498",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007226",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015238",
+   "nivel_riesgo": "IIb",
+   "estado_registro": "Cancelado",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007172",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015543",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007195",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015480",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015522",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-002043 R2",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "32"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003923",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "15"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003926",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015534",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "10"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015516",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003939",
+   "nivel_riesgo": "null",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "1"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015461",
+   "nivel_riesgo": "III",
+   "estado_registro": "En tramite renov",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "22"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003920",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "15"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003910",
+   "nivel_riesgo": "null",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "1"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015477",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESPAÑA",
+   "filas": "8"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007217",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "CHINA",
+   "filas": "9"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015515",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ESTADOS UNIDOS DE AMÉRICA",
+   "filas": "5"
+  },
+  {
+   "registro_sanitario": "INVIMA 2021RD-0007180",
+   "nivel_riesgo": "III",
+   "estado_registro": "Vencido",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "7"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015560",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "FABRICAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "2"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016RD-0003961",
+   "nivel_riesgo": "II",
+   "estado_registro": "Vigente",
+   "grupo": "REACTIVO DIAGNOSTICO",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "ALEMANIA",
+   "filas": "4"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015514",
+   "nivel_riesgo": "I",
+   "estado_registro": "Vigente",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "FABRICAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "30"
+  },
+  {
+   "registro_sanitario": "INVIMA 2016DM-0015418",
+   "nivel_riesgo": "IIa",
+   "estado_registro": "Vencido",
+   "grupo": "MEDICO QUIRURGICOS",
+   "modalidad": "IMPORTAR Y VENDER",
+   "pais_titular": "COLOMBIA",
+   "filas": "5"
+  }
+ ]
+}

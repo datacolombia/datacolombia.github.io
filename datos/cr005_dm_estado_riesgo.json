@@ -1,0 +1,367 @@
+{
+ "consulta": {
+  "nombre": "cr005_dm_estado_riesgo",
+  "dataset": "y4qt-w6tk",
+  "params": {
+   "$select": "estado_registro, nivel_riesgo, count(*) as filas",
+   "$group": "estado_registro, nivel_riesgo",
+   "$order": "filas desc",
+   "$limit": 500
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/y4qt-w6tk.json?%24select=estado_registro%2C+nivel_riesgo%2C+count%28%2A%29+as+filas&%24group=estado_registro%2C+nivel_riesgo&%24order=filas+desc&%24limit=500",
+ "extraido": "2026-12-05T07:55:35.755988+00:00",
+ "meta": {
+  "id": "y4qt-w6tk",
+  "nombre": "REGISTROS SANITARIOS DE DISPOSITIVOS MÉDICOS Y OTRAS TECNOLOGÍAS",
+  "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+  "actualizado": "2026-11-16T12:29:49+00:00",
+  "url": "https://www.datos.gov.co/d/y4qt-w6tk"
+ },
+ "filas": [
+  {
+   "estado_registro": "Vigente",
+   "nivel_riesgo": "I",
+   "filas": "118179"
+  },
+  {
+   "estado_registro": "Vigente",
+   "nivel_riesgo": "IIa",
+   "filas": "80189"
+  },
+  {
+   "estado_registro": "Vencido",
+   "nivel_riesgo": "IIa",
+   "filas": "38044"
+  },
+  {
+   "estado_registro": "Vigente",
+   "nivel_riesgo": "III",
+   "filas": "35973"
+  },
+  {
+   "estado_registro": "Vencido",
+   "nivel_riesgo": "I",
+   "filas": "35078"
+  },
+  {
+   "estado_registro": "Vigente",
+   "nivel_riesgo": "II",
+   "filas": "27531"
+  },
+  {
+   "estado_registro": "Vigente",
+   "nivel_riesgo": "IIb",
+   "filas": "20892"
+  },
+  {
+   "estado_registro": "Vencido",
+   "nivel_riesgo": "II",
+   "filas": "16819"
+  },
+  {
+   "estado_registro": "Vencido",
+   "nivel_riesgo": "III",
+   "filas": "12351"
+  },
+  {
+   "estado_registro": "Vencido",
+   "nivel_riesgo": "IIb",
+   "filas": "8435"
+  },
+  {
+   "estado_registro": "Perdida Fuerza Ejec",
+   "nivel_riesgo": "I",
+   "filas": "6075"
+  },
+  {
+   "estado_registro": "Vigente",
+   "nivel_riesgo": "null",
+   "filas": "5415"
+  },
+  {
+   "estado_registro": "Cancelado",
+   "nivel_riesgo": "IIa",
+   "filas": "3815"
+  },
+  {
+   "estado_registro": "Cancelado",
+   "nivel_riesgo": "I",
+   "filas": "3601"
+  },
+  {
+   "estado_registro": "Vigente",
+   "filas": "2987"
+  },
+  {
+   "estado_registro": "Perdida Fuerza Ejec",
+   "nivel_riesgo": "IIa",
+   "filas": "2675"
+  },
+  {
+   "estado_registro": "Perdida Fuerza Ejec",
+   "nivel_riesgo": "II",
+   "filas": "1708"
+  },
+  {
+   "estado_registro": "Cancelado",
+   "nivel_riesgo": "II",
+   "filas": "1501"
+  },
+  {
+   "estado_registro": "Negado",
+   "nivel_riesgo": "IIb",
+   "filas": "1482"
+  },
+  {
+   "estado_registro": "En Estudio",
+   "nivel_riesgo": "III",
+   "filas": "1420"
+  },
+  {
+   "estado_registro": "Negado",
+   "nivel_riesgo": "III",
+   "filas": "1414"
+  },
+  {
+   "estado_registro": "Perdida Fuerza Ejec",
+   "nivel_riesgo": "III",
+   "filas": "1381"
+  },
+  {
+   "estado_registro": "Cancelado",
+   "nivel_riesgo": "III",
+   "filas": "1146"
+  },
+  {
+   "estado_registro": "Cancelado",
+   "nivel_riesgo": "IIb",
+   "filas": "1102"
+  },
+  {
+   "estado_registro": "En Estudio",
+   "nivel_riesgo": "IIb",
+   "filas": "1006"
+  },
+  {
+   "estado_registro": "Perdida Fuerza Ejec",
+   "nivel_riesgo": "IIb",
+   "filas": "880"
+  },
+  {
+   "estado_registro": "En tramite renov",
+   "nivel_riesgo": "IIb",
+   "filas": "742"
+  },
+  {
+   "estado_registro": "En tramite renov",
+   "nivel_riesgo": "III",
+   "filas": "646"
+  },
+  {
+   "estado_registro": "Abandono",
+   "nivel_riesgo": "III",
+   "filas": "606"
+  },
+  {
+   "estado_registro": "Abandono",
+   "nivel_riesgo": "IIb",
+   "filas": "503"
+  },
+  {
+   "estado_registro": "Suspendido",
+   "nivel_riesgo": "I",
+   "filas": "443"
+  },
+  {
+   "estado_registro": "Suspendido",
+   "nivel_riesgo": "IIa",
+   "filas": "317"
+  },
+  {
+   "estado_registro": "Suspendido",
+   "nivel_riesgo": "II",
+   "filas": "289"
+  },
+  {
+   "estado_registro": "Desistido",
+   "nivel_riesgo": "III",
+   "filas": "282"
+  },
+  {
+   "estado_registro": "En Estudio",
+   "nivel_riesgo": "IIa",
+   "filas": "213"
+  },
+  {
+   "estado_registro": "Perdida Fuerza Ejec",
+   "nivel_riesgo": "null",
+   "filas": "199"
+  },
+  {
+   "estado_registro": "Vigente",
+   "nivel_riesgo": "IIA",
+   "filas": "124"
+  },
+  {
+   "estado_registro": "Desistido",
+   "nivel_riesgo": "IIb",
+   "filas": "121"
+  },
+  {
+   "estado_registro": "Cancelado",
+   "nivel_riesgo": "null",
+   "filas": "117"
+  },
+  {
+   "estado_registro": "En Estudio",
+   "nivel_riesgo": "I",
+   "filas": "92"
+  },
+  {
+   "estado_registro": "Vencido",
+   "nivel_riesgo": "null",
+   "filas": "82"
+  },
+  {
+   "estado_registro": "Desistido",
+   "nivel_riesgo": "IIa",
+   "filas": "75"
+  },
+  {
+   "estado_registro": "En Estudio",
+   "nivel_riesgo": "II",
+   "filas": "66"
+  },
+  {
+   "estado_registro": "Desistido",
+   "nivel_riesgo": "I",
+   "filas": "65"
+  },
+  {
+   "estado_registro": "Negado",
+   "nivel_riesgo": "IIa",
+   "filas": "58"
+  },
+  {
+   "estado_registro": "Suspendido",
+   "nivel_riesgo": "null",
+   "filas": "50"
+  },
+  {
+   "estado_registro": "Negado",
+   "nivel_riesgo": "I",
+   "filas": "32"
+  },
+  {
+   "estado_registro": "Negado",
+   "nivel_riesgo": "II",
+   "filas": "26"
+  },
+  {
+   "estado_registro": "Cancelado",
+   "filas": "24"
+  },
+  {
+   "estado_registro": "No Aplica Registro",
+   "nivel_riesgo": "IIb",
+   "filas": "22"
+  },
+  {
+   "estado_registro": "Perdida Fuerza Ejec",
+   "filas": "19"
+  },
+  {
+   "estado_registro": "No Aplica Registro",
+   "nivel_riesgo": "IIa",
+   "filas": "18"
+  },
+  {
+   "estado_registro": "No Aplica Registro",
+   "nivel_riesgo": "III",
+   "filas": "17"
+  },
+  {
+   "estado_registro": "Revocado",
+   "nivel_riesgo": "II",
+   "filas": "17"
+  },
+  {
+   "estado_registro": "Abandono",
+   "nivel_riesgo": "IIa",
+   "filas": "14"
+  },
+  {
+   "estado_registro": "Suspendido",
+   "nivel_riesgo": "III",
+   "filas": "13"
+  },
+  {
+   "estado_registro": "Vencido",
+   "filas": "13"
+  },
+  {
+   "estado_registro": "Abandono",
+   "nivel_riesgo": "null",
+   "filas": "12"
+  },
+  {
+   "estado_registro": "En tramite renov",
+   "nivel_riesgo": "II",
+   "filas": "10"
+  },
+  {
+   "estado_registro": "Suspendido",
+   "filas": "9"
+  },
+  {
+   "estado_registro": "Abandono",
+   "nivel_riesgo": "I",
+   "filas": "7"
+  },
+  {
+   "estado_registro": "Desistido",
+   "nivel_riesgo": "II",
+   "filas": "6"
+  },
+  {
+   "estado_registro": "Suspendido",
+   "nivel_riesgo": "IIb",
+   "filas": "5"
+  },
+  {
+   "estado_registro": "En Estudio",
+   "filas": "4"
+  },
+  {
+   "estado_registro": "Revocado",
+   "nivel_riesgo": "IIb",
+   "filas": "4"
+  },
+  {
+   "estado_registro": "Anulado error Radicacion",
+   "nivel_riesgo": "II",
+   "filas": "4"
+  },
+  {
+   "estado_registro": "Negado",
+   "nivel_riesgo": "null",
+   "filas": "2"
+  },
+  {
+   "estado_registro": "Desistido",
+   "nivel_riesgo": "null",
+   "filas": "2"
+  },
+  {
+   "estado_registro": "En Estudio",
+   "nivel_riesgo": "null",
+   "filas": "2"
+  },
+  {
+   "estado_registro": "En tramite renov",
+   "nivel_riesgo": "null",
+   "filas": "1"
+  }
+ ]
+}
