@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/esjx-krut.json?%24select=date_trunc_ym%28fecha_de_publicacion_del%29+as+mes%2C+count%28%2A%29+as+procesos%2C+sum%28precio_base%29+as+valor&%24where=fecha_de_publicacion_del+%3E%3D+%272024-01-01T00%3A00%3A00%27&%24group=mes&%24order=mes&%24limit=200",
- "extraido": "2026-12-04T14:55:42.338888+00:00",
+ "extraido": "2026-12-05T07:55:01.558314+00:00",
  "meta": {
   "id": "esjx-krut",
   "nombre": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
@@ -197,8 +197,8 @@
   },
   {
    "mes": "2026-12-01T00:00:00.000",
-   "procesos": "7",
-   "valor": "27018466"
+   "procesos": "9",
+   "valor": "1099835279"
   }
  ]
 }
