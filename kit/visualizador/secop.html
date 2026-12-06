@@ -241,12 +241,17 @@ function pintarRanking() {
   });
 }
 
+// Etiquetas cortas para pantallas angostas
+const CORTAS = {'Menos de $10 millones': '< $10 M', '$10 a $50 millones': '$10–50 M', '$50 a $200 millones': '$50–200 M', '$200 a $1.000 millones': '$200 M–1.000 M',
+  '$1.000 a $100.000 millones': '$1.000–100.000 M', 'Más de $100.000 millones': '> $100.000 M', 'Contratación directa': 'Directa', 'Régimen especial': 'Régimen especial',
+  'Selección abreviada y subasta': 'Selección abreviada', 'Licitación pública': 'Licitación', 'Concurso de méritos': 'Concurso de méritos'};
 // Barras horizontales clicables: filas = [[clave, etiqueta, valor]]
 function barras(el, filas, dim, color) {
-  const W = Math.max(320, Math.min(640, el.clientWidth || 560)), alto = 34, H = filas.length * alto + 8, izq = Math.min(200, Math.round(W * 0.42)), max = Math.max(1, ...filas.map(f => f[2]));
+  const W = Math.max(320, Math.min(640, el.clientWidth || 560)), angosto = W < 480, alto = 34, H = filas.length * alto + 8, izq = angosto ? 124 : 200, max = Math.max(1, ...filas.map(f => f[2]));
+  if (angosto) filas = filas.map(f => [f[0], CORTAS[f[1]] || f[1], f[2]]);
   const total = filas.reduce((s, f) => s + f[2], 0), sel = estado[dim];
   el.innerHTML = `<svg viewBox="0 0 ${W} ${H}">` + filas.map((f, i) => {
-    const w = (W - izq - (W < 480 ? 96 : 110)) * f[2] / max, y = i * alto + 6, on = sel === String(f[0]), apagado = sel !== '' && !on;
+    const w = (W - izq - (angosto ? 120 : 110)) * f[2] / max, y = i * alto + 6, on = sel === String(f[0]), apagado = sel !== '' && !on;
     return `<g class="clic${on ? ' on' : ''}${apagado ? ' off' : ''}" data-v="${esc(f[0])}" tabindex="0" role="button" aria-label="Filtrar por ${esc(f[1])}">` +
       `<rect x="0" y="${y}" width="${W}" height="${alto - 2}" fill="transparent"/>` +
       `<text x="${izq - 10}" y="${y + 17}" text-anchor="end" class="et">${esc(f[1])}</text><rect x="${izq}" y="${y + 4}" width="${Math.max(1, w).toFixed(1)}" height="20" rx="3" fill="${on ? '#DC4A38' : color}"/>` +
