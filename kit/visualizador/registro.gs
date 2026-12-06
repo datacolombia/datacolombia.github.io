@@ -8,6 +8,8 @@
  * haya vencido y que el correo esté verificado) y agrega una fila a la hoja «Descargas». Nunca recibe contraseñas.
  */
 const CLIENT_ID = 'PEGAR_AQUI_EL_ID_DE_CLIENTE.apps.googleusercontent.com';
+// Si el script no está dentro de la hoja (proyecto independiente), pon aquí el ID de la hoja (está en su URL).
+const HOJA_ID = '';
 const ORIGEN = 'https://datacolombia.github.io';
 const HOJA = 'Descargas';
 const COLUMNAS = ['fecha', 'correo', 'nombre', 'perfil', 'boletin', 'autorizacion', 'politica_version', 'informe',
@@ -46,7 +48,7 @@ function verificar(token) {
 }
 
 function hoja() {
-  const libro = SpreadsheetApp.getActiveSpreadsheet();
+  const libro = HOJA_ID ? SpreadsheetApp.openById(HOJA_ID) : SpreadsheetApp.getActiveSpreadsheet();
   let h = libro.getSheetByName(HOJA);
   if (!h) { h = libro.insertSheet(HOJA); h.appendRow(COLUMNAS); h.setFrozenRows(1); }
   return h;
