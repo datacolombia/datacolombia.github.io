@@ -294,7 +294,8 @@ function pintarKpis() {
   // comparación con el mismo periodo del año anterior (hasta el último mes con datos del año elegido)
   const a = estado.anio, cb = cubos[a], ca = cubos[a - 1];
   if (cb && ca && !estado.mes && cb.filas.length) {
-    const ult = Math.max(...cb.filas.map(x => x[C.mes]));
+    // en el año en curso se compara solo hasta el mes actual (la base trae algunas firmas con fecha futura)
+    const hoy = new Date(), ult = a === hoy.getFullYear() ? hoy.getMonth() + 1 : Math.max(...cb.filas.map(x => x[C.mes]));
     const prev = suma(filas(a - 1).filter(x => x[C.mes] <= ult)), act = suma(L.filter(x => x[C.mes] <= ult));
     $('k-cmp').textContent = prev ? `${act >= prev ? '+' : ''}${PF.format(100 * (act - prev) / prev)} % frente a ${ult < 12 ? 'ene.–' + MESES[ult - 1].toLowerCase() + '. de ' : ''}${a - 1}` : '';
   } else $('k-cmp').textContent = '';
@@ -375,6 +376,7 @@ async function iniciar3D() {
     const piso = new T.Mesh(new T.PlaneGeometry(30, 30), new T.ShadowMaterial({opacity: 0.12})); piso.receiveShadow = true; piso.position.z = -0.001; grupo.add(piso);
     const [, , vw, vh] = GEO.viewBox.split(' ').map(Number), esc3 = 9 / Math.max(vw, vh);
     const P = (x, y) => new T.Vector2((x - vw / 2) * esc3, (vh / 2 - y) * esc3);
+    const linea = new T.LineBasicMaterial({color: 0xffffff, transparent: true, opacity: 0.7});
     for (const [c, g] of Object.entries(GEO.departamentos)) {
       const formas = g.d.split('M').filter(Boolean).map(seg => {
         const pts = seg.replace('Z', '').split('L').map(p => p.trim().split(' ').map(Number)).map(([x, y]) => P(x, y));
@@ -383,12 +385,16 @@ async function iniciar3D() {
       const geo = new T.ExtrudeGeometry(formas, {depth: 1, bevelEnabled: false});
       const mat = new T.MeshStandardMaterial({color: 0xeef1f5, roughness: 0.65, metalness: 0.05});
       const m = new T.Mesh(geo, mat); m.castShadow = m.receiveShadow = true; m.userData = {c, meta: 0.05}; m.scale.z = 0.05;
-      const borde = new T.LineSegments(new T.EdgesGeometry(geo, 30), new T.LineBasicMaterial({color: 0xffffff, transparent: true, opacity: 0.55}));
-      m.add(borde); grupo.add(m); M3.mallas[c] = m;
+      // contorno blanco solo en la cara superior (z = 1 en la geometría; escala con la altura)
+      for (const f of formas) {
+        const pts = f.getPoints().map(p => new T.Vector3(p.x, p.y, 1.002));
+        m.add(new T.LineLoop(new T.BufferGeometry().setFromPoints(pts), linea));
+      }
+      grupo.add(m); M3.mallas[c] = m;
     }
     // cámara orbital simple: arrastrar gira, rueda o pellizco acerca
-    let giro = -0.25, incl = 0.95, dist = 15.5, animando = true;
-    const ponerCam = () => { cam.position.set(Math.sin(giro) * Math.sin(incl) * dist, -Math.cos(giro) * Math.sin(incl) * dist, Math.cos(incl) * dist); cam.up.set(0, 0, 1); cam.lookAt(0, 0.2, 0.6); };
+    let giro = -0.18, incl = 0.78, dist = 21, animando = true;
+    const ponerCam = () => { cam.position.set(Math.sin(giro) * Math.sin(incl) * dist, -Math.cos(giro) * Math.sin(incl) * dist, Math.cos(incl) * dist); cam.up.set(0, 0, 1); cam.lookAt(0, 0.35, 0.4); };
     const tam = () => { const w = caja.clientWidth || 500, h = Math.max(320, Math.min(620, w * 1.05)); r.setSize(w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); animando = true; };
     new ResizeObserver(tam).observe(caja); tam(); ponerCam();
     const ray = new T.Raycaster(), mouse = new T.Vector2();
@@ -404,7 +410,7 @@ async function iniciar3D() {
       if (punteros.has(e.pointerId)) punteros.set(e.pointerId, e);
       if (arrastre && punteros.size === 2) {
         const [a, b] = [...punteros.values()], d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
-        arrastre.pinza = arrastre.pinza || d; dist = Math.max(8, Math.min(26, arrastre.dist * arrastre.pinza / d)); ponerCam(); animando = true; movido = 99; return;
+        arrastre.pinza = arrastre.pinza || d; dist = Math.max(9, Math.min(34, arrastre.dist * arrastre.pinza / d)); ponerCam(); animando = true; movido = 99; return;
       }
       if (arrastre) {
         const dx = e.clientX - arrastre.x, dy = e.clientY - arrastre.y; movido = Math.max(movido, Math.abs(dx) + Math.abs(dy));
@@ -419,7 +425,7 @@ async function iniciar3D() {
     };
     r.domElement.addEventListener('pointerup', soltar); r.domElement.addEventListener('pointercancel', soltar);
     r.domElement.addEventListener('pointerleave', () => { sobre = null; infoDpto(null); animando = true; });
-    r.domElement.addEventListener('wheel', e => { e.preventDefault(); dist = Math.max(8, Math.min(26, dist * (1 + Math.sign(e.deltaY) * 0.08))); ponerCam(); animando = true; }, {passive: false});
+    r.domElement.addEventListener('wheel', e => { e.preventDefault(); dist = Math.max(9, Math.min(34, dist * (1 + Math.sign(e.deltaY) * 0.08))); ponerCam(); animando = true; }, {passive: false});
     M3.resaltar = c => { resaltado = c; animando = true; };
     M3.actualizar = () => {
       const vals = Object.values(mapaDatos).map(valorMetrica).filter(v => v != null);
