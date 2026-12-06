@@ -64,3 +64,6 @@ details.consultas{margin-top:12px;font-size:13px}details.consultas code{display:
 .grafica g.clic.on text.et{fill:var(--bermellon);font-weight:700}.grafica g.clic:focus{outline:none}.grafica g.clic:focus text.et{text-decoration:underline}
 .grafica text.val{fill:var(--prusia);font-weight:600}
 .ranking li:focus{outline:2px solid var(--zafiro)}
+
+#t-entidades tr.fila-ent{cursor:pointer}#t-entidades tr.fila-ent:hover td{background:var(--tiza)}
+#t-entidades tr.fila-ent.sel td{background:#fdecea;font-weight:600}#t-entidades tr.fila-ent:focus{outline:2px solid var(--zafiro)}
