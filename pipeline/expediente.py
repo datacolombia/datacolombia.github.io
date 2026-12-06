@@ -6,7 +6,9 @@ archivo/legado/<código>.json (piezas anteriores al flujo).
 Imagen destacada: archivo/destacadas/<código>.jpg o, si no existe, la vista previa de la escena con la gráfica más vistosa.
 Video: archivo/medios/<código>.mp4 (se copia al sitio) o el video publicado en GitHub Pages.
 Escribe <salida>/<código>.html, <salida>/fichas/<código>.json, img/, medios/, assets/ y regenera <salida>/index.html
-(portada con la publicación más reciente y su gráfica, expedientes recientes, videos y carruseles).
+(portada con la publicación más reciente y su gráfica, expedientes recientes, videos y carruseles) y <salida>/secop.html
+(visualizador de contratación pública: kit/visualizador/, mapa en kit/expediente/colombia_dptos.json).
+Menú: Inicio · Datos que cuentan (Expedientes, Videos, Carruseles) · Contratación pública.
 """
 import html, json, os, shutil, sys
 from datetime import datetime
@@ -24,6 +26,10 @@ a{color:var(--zafiro)}header.sitio{background:#fff;border-bottom:1px solid var(-
 .lema{font-size:14px;color:var(--pizarra);border-left:2px solid var(--denim);padding-left:12px}
 nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--prusia);font-size:15px;padding:6px 10px;border-radius:4px}
 nav a:hover,nav a.activo{background:var(--tiza);color:var(--zafiro)}
+nav .grupo{position:relative}nav .grupo>button{font:inherit;font-size:15px;background:none;border:0;color:var(--prusia);padding:6px 10px;border-radius:4px;cursor:pointer}
+nav .grupo>button:hover,nav .grupo>button.activo,nav .grupo:focus-within>button{background:var(--tiza);color:var(--zafiro)}
+nav .sub{display:none;position:absolute;right:0;top:100%;min-width:180px;background:#fff;border:1px solid var(--denim);border-radius:8px;box-shadow:0 10px 24px rgba(12,30,63,.12);padding:6px;z-index:9}
+nav .sub a{display:block}nav .grupo:hover .sub,nav .grupo:focus-within .sub{display:block}
 main{max-width:1080px;margin:0 auto;padding:36px 24px 70px}main.lectura{max-width:860px}
 h1{font-size:34px;line-height:1.15;margin:.2em 0}h2{font-size:21px;margin-top:2em;border-top:3px solid var(--zafiro);padding-top:.6em}
 .cod{color:var(--pizarra);letter-spacing:.06em;font-size:13px;text-transform:uppercase}.id{text-transform:none}
@@ -53,15 +59,32 @@ footer.sitio .lm{font-size:18px;color:#fff;font-weight:700}
 .flecha:hover{background:var(--zafiro);color:#fff}.flecha.izq{left:18px}.flecha.der{right:18px}
 .pasos{display:flex;justify-content:space-between;gap:16px;margin-top:2.5em;border-top:1px solid var(--denim);padding-top:1em}.pasos a{text-decoration:none;max-width:48%}.pasos .r{text-align:right;margin-left:auto}
 .pasos small{display:block;color:var(--pizarra);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
-@media(max-width:760px){.flecha{top:auto;bottom:16px;transform:none}.ficha{grid-template-columns:1fr}.ficha .portada{max-width:260px}.heroe .in{grid-template-columns:1fr}.heroe .marco{justify-self:start;max-width:300px}nav{margin-left:0}.heroe h1{font-size:30px}}"""
+@media(max-width:760px){nav .sub{left:0;right:auto}.flecha{top:auto;bottom:16px;transform:none}.ficha{grid-template-columns:1fr}.ficha .portada{max-width:260px}.heroe .in{grid-template-columns:1fr}.heroe .marco{justify-self:start;max-width:300px}nav{margin-left:0}.heroe h1{font-size:30px}}"""
 
-MENU = [("index.html#inicio", "Inicio"), ("index.html#expedientes", "Expedientes"), ("index.html#videos", "Videos"), ("index.html#carruseles", "Carruseles")]
+# Menú: Inicio · Datos que cuentan (Expedientes, Videos, Carruseles) · Contratación pública (visualizador SECOP)
+MENU = [("index.html#inicio", "Inicio", None),
+        (None, "Datos que cuentan", [("index.html#expedientes", "Expedientes"), ("index.html#videos", "Videos"),
+                                     ("index.html#carruseles", "Carruseles")]),
+        ("secop.html", "Contratación pública", None)]
 
 
-def cabecera(titulo, activo=""):
-    nav = "".join(f"<a href='{h}'{' class=activo' if t == activo else ''}>{t}</a>" for h, t in MENU)
+def menu_html(activo=""):
+    out = []
+    for h, t, sub in MENU:
+        if not sub:
+            out.append(f"<a href='{h}'{' class=activo' if t == activo else ''}>{t}</a>")
+            continue
+        dentro = activo == t or any(st == activo for _, st in sub)
+        items = "".join(f"<a href='{sh}'{' class=activo' if st == activo else ''}>{st}</a>" for sh, st in sub)
+        out.append(f"<div class='grupo'><button type='button' class='{'activo' if dentro else ''}' aria-haspopup='true'>{t} <span aria-hidden='true'>&#9662;</span></button>"
+                   f"<div class='sub' role='menu'>{items}</div></div>")
+    return "".join(out)
+
+
+def cabecera(titulo, activo="", extra_css=""):
+    nav = menu_html(activo)
     return (f"<!doctype html><html lang='es'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
-            f"<title>{E(titulo)} · Data Colombia</title><link rel='icon' href='assets/patron.png'><style>{CSS}</style></head><body>"
+            f"<title>{E(titulo)} · Data Colombia</title><link rel='icon' href='assets/patron.png'><style>{CSS}{extra_css}</style></head><body>"
             f"<header class='sitio'><div class='barra'><a class='marca' href='index.html#inicio'><img src='assets/logo-navy.png' alt='Data Colombia'></a>"
             f"<span class='lema'>Datos que cuentan</span><nav>{nav}</nav></div></header>")
 
@@ -315,6 +338,16 @@ def indice(salida):
           "<h2 id='videos'>Videos</h2>", tarjetas([x for x in fichas if x["tipo"] == "video"]),
           "<h2 id='carruseles'>Carruseles</h2>", tarjetas([x for x in fichas if x["tipo"] == "carrusel"]), "</main>", PIE]
     open(os.path.join(salida, "index.html"), "w").write("".join(H))
+    visualizador_secop(salida)
+
+
+def visualizador_secop(salida):
+    """secop.html: visualizador de contratación pública (SECOP Integrado, rpmr-utcd), consultado en vivo desde el navegador."""
+    base = os.path.join(RAIZ, "kit", "visualizador")
+    css = open(os.path.join(base, "secop.css")).read()
+    cuerpo = open(os.path.join(base, "secop.html")).read()
+    open(os.path.join(salida, "secop.html"), "w").write(
+        cabecera("Contratación pública", "Contratación pública", css) + cuerpo + PIE)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,45 @@
+
+.vz-intro{background:#fff;border-bottom:1px solid var(--denim)}
+.vz-intro .in{max-width:1080px;margin:0 auto;padding:36px 24px 28px}
+.vz-intro .sobre{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--bermellon);font-weight:700}
+.vz-intro h1{font-size:38px;margin:.2em 0 .25em}.vz-intro p{max-width:760px;margin:.3em 0;color:#2c3b57;font-size:17px}
+.vz-intro .fuente{font-size:13px;color:var(--pizarra)}
+.filtros{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end;background:#fff;border:1px solid var(--denim);border-radius:10px;padding:14px 16px;position:sticky;top:68px;z-index:4}
+.filtros label{display:flex;flex-direction:column;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--pizarra);gap:4px}
+.filtros select{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--denim);border-radius:6px;background:#fff;color:var(--prusia);min-width:150px}
+.filtros .estado{margin-left:auto;font-size:13px;color:var(--pizarra)}
+.filtros .estado.error{color:var(--bermellon)}
+.limpiar{font:inherit;font-size:14px;background:none;border:1px solid var(--zafiro);color:var(--zafiro);border-radius:6px;padding:7px 12px;cursor:pointer}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:22px 0 0}
+.kpi{background:#fff;border:1px solid var(--denim);border-radius:10px;padding:16px 18px}
+.kpi .v{font-size:34px;font-weight:800;line-height:1.1;color:var(--prusia);font-variant-numeric:tabular-nums}
+.kpi .l{font-size:14px;color:var(--pizarra);margin-top:4px}
+.kpi.acento .v{color:var(--zafiro)}
+.panel{background:#fff;border:1px solid var(--denim);border-radius:10px;padding:18px 20px;margin-top:18px}
+.panel h3{margin:0 0 4px;font-size:18px}.panel .nota{font-size:13px;color:var(--pizarra);margin:0 0 12px}
+.dos{display:grid;grid-template-columns:1.05fr 1fr;gap:18px}
+.mapa-caja{position:relative}.mapa-caja svg{width:100%;height:auto;display:block;max-height:620px}
+.mapa-caja path{stroke:#fff;stroke-width:1.2;cursor:pointer;transition:opacity .15s}
+.mapa-caja path:hover{opacity:.8;stroke:var(--prusia);stroke-width:1.6}
+.mapa-caja path.sel{stroke:var(--bermellon);stroke-width:3}
+.info{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.95);border:1px solid var(--denim);border-radius:8px;padding:8px 12px;font-size:14px;min-width:190px;pointer-events:none}
+.info b{display:block}
+.leyenda{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--pizarra);margin-top:8px}
+.leyenda i{display:inline-block;width:26px;height:10px}
+.metricas{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.metricas button{font:inherit;font-size:13px;border:1px solid var(--denim);background:#fff;color:var(--prusia);border-radius:16px;padding:5px 12px;cursor:pointer}
+.metricas button.on{background:var(--prusia);color:#fff;border-color:var(--prusia)}
+.ranking{list-style:none;padding:0;margin:0}
+.ranking li{display:grid;grid-template-columns:150px 1fr 70px;gap:10px;align-items:center;font-size:14px;padding:5px 0;cursor:pointer;border-radius:4px}
+.ranking li:hover{background:var(--tiza)}.ranking li.sel{background:#fdecea}
+.ranking .barra-h{height:12px;background:var(--zafiro);border-radius:3px}
+.ranking .n{text-align:right;font-variant-numeric:tabular-nums}
+.grafica svg{width:100%;height:auto;display:block}
+.grafica text{font-family:Inter,Roboto,system-ui,sans-serif;fill:var(--pizarra);font-size:12px}
+.tabla-scroll{overflow-x:auto}
+table.datos td.n,table.datos th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.alerta{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--bermellon);border-radius:8px;padding:1px 7px;margin-left:6px;white-space:nowrap}
+.cargando{opacity:.45;transition:opacity .2s}
+details.consultas{margin-top:12px;font-size:13px}details.consultas code{display:block;margin:4px 0}
+.metodo li{font-size:15px}
+@media(max-width:860px){.dos{grid-template-columns:1fr}.filtros{position:static}.filtros .estado{margin-left:0;width:100%}.ranking li{grid-template-columns:110px 1fr 60px}.vz-intro h1{font-size:30px}}
