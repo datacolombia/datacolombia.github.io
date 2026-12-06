@@ -359,7 +359,7 @@ def visualizador_secop(salida):
     if politica:
         tpl = open(os.path.join(base, "privacidad.html")).read()
         for k, v in {"nombre": resp.get("nombre", ""), "documento": resp.get("documento", ""), "correo": resp.get("correo", ""),
-                     "ciudad": resp.get("ciudad", "Colombia"), "version": cfg.get("politica_version", "")}.items():
+                     "ciudad": resp.get("ciudad", "Colombia"), "telefono": resp.get("telefono", "") or "no disponible", "version": cfg.get("politica_version", "")}.items():
             tpl = tpl.replace("{{" + k + "}}", E(v))
         open(os.path.join(salida, "privacidad.html"), "w").write(cabecera("Política de tratamiento de datos") + tpl + PIE)
 
