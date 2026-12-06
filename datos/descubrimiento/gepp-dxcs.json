@@ -15,13 +15,13 @@
  ],
  "familia": "Seguridad y Defensa",
  "columnas": {
+  "municipio": "Text",
+  "zona": "Text",
   "cantidad": "Number",
   "cod_depto": "Text",
-  "cod_muni": "Text",
   "departamento": "Text",
-  "zona": "Text",
-  "municipio": "Text",
-  "fecha_hecho": "Calendar date"
+  "fecha_hecho": "Calendar date",
+  "cod_muni": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
@@ -96,5 +96,5 @@
   ],
   "filas_total": 679674
  },
- "extraido": "2026-12-06T07:54:08.273774+00:00"
+ "extraido": "2026-12-06T18:46:47.032611+00:00"
 }

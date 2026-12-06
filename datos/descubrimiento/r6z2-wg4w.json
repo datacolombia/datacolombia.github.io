@@ -2,35 +2,35 @@
  "id": "r6z2-wg4w",
  "nombre": "Pueba COVID Mayo 2020",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 5.9754,
+ "puntaje": 5.9811499999999995,
  "en_catalogo": false,
  "busqueda": "SECOP II Contratos Electrónicos",
  "url": "https://www.datos.gov.co/d/r6z2-wg4w",
  "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 97,
+ "vistas_mes": 98,
  "categoria": "Gastos Gubernamentales",
  "fechas": [
   "fecha_de_firma",
-  "fecha_inicio_liquidacion",
-  "fecha_fin_liquidacion"
+  "fecha_fin_liquidacion",
+  "fecha_inicio_liquidacion"
  ],
  "familia": "SECOP II Contratos Electrónicos",
  "columnas": {
-  "modalidad_de_contratacion": "Text",
-  "codigo_entidad": "Number",
   "referencia_del_contrato": "Text",
-  "descripcion_del_proceso": "Text",
-  "nit_entidad": "Number",
-  "nombre_entidad": "Text",
-  "justificacion_modalidad_de": "Text",
-  "tipo_de_contrato": "Text",
-  "fecha_de_firma": "Calendar date",
-  "documento_proveedor": "Text",
   "proveedor_adjudicado": "Text",
+  "documento_proveedor": "Text",
+  "fecha_de_firma": "Calendar date",
+  "justificacion_modalidad_de": "Text",
+  "nombre_entidad": "Text",
+  "tipo_de_contrato": "Text",
+  "modalidad_de_contratacion": "Text",
   "valor_del_contrato": "Number",
-  "fecha_inicio_liquidacion": "Calendar date",
-  "fecha_fin_liquidacion": "Calendar date"
+  "descripcion_del_proceso": "Text",
+  "codigo_entidad": "Number",
+  "fecha_fin_liquidacion": "Calendar date",
+  "nit_entidad": "Number",
+  "fecha_inicio_liquidacion": "Calendar date"
  },
  "perfil": {
   "columna_fecha": "fecha_de_firma",
@@ -90,5 +90,5 @@
   ],
   "filas_total": 17130
  },
- "extraido": "2026-12-06T07:54:08.273774+00:00"
+ "extraido": "2026-12-06T18:46:47.032611+00:00"
 }

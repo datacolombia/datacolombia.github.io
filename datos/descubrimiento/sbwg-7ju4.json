@@ -2,31 +2,31 @@
  "id": "sbwg-7ju4",
  "nombre": "Temperatura Ambiente del Aire",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.368849999999999,
+ "puntaje": 4.36655,
  "en_catalogo": true,
  "busqueda": "calidad del aire",
  "url": "https://www.datos.gov.co/d/sbwg-7ju4",
  "descripcion": "Anteriormente este set de datos se denominaba: \"Datos Hidrometeorológicos Crudos - Red de Estaciones IDEAM\" el cual se actualiza por \"Temperatura Ambiente del Aire\".\nContiene datos de la temperatura ambiente del aire registrada cada hora en diferentes estaciones meteorológicas ubicadas en el territo",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 1349,
+ "vistas_mes": 1338,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
  ],
  "familia": "calidad del aire",
  "columnas": {
+  "valorobservado": "Number",
+  "codigoestacion": "Text",
   "nombreestacion": "Text",
   "municipio": "Text",
-  "codigoestacion": "Text",
-  "fechaobservacion": "Calendar date",
-  "longitud": "Number",
-  "zonahidrografica": "Text",
+  "descripcionsensor": "Text",
   "codigosensor": "Text",
-  "latitud": "Number",
-  "unidadmedida": "Text",
+  "fechaobservacion": "Calendar date",
   "departamento": "Text",
-  "valorobservado": "Number",
-  "descripcionsensor": "Text"
+  "unidadmedida": "Text",
+  "zonahidrografica": "Text",
+  "longitud": "Number",
+  "latitud": "Number"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -56,7 +56,7 @@
    "2026-09": 599281,
    "2026-10": 639066,
    "2026-11": 537026,
-   "2026-12": 88819
+   "2026-12": 111274
   },
   "variacion_interanual_3m": -1.4,
   "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
@@ -64,7 +64,7 @@
    "mes": "2024-12",
    "z": 2.37
   },
-  "ultimo_mes_vs_anio_anterior_pct": -86.7,
+  "ultimo_mes_vs_anio_anterior_pct": -83.3,
   "ultimo_mes_posible_preliminar": true,
   "categoria": "departamento",
   "top_12_meses": [
@@ -94,14 +94,14 @@
    ],
    [
     "Antioquia",
-    232645
+    234965
    ],
    [
     "NORTE DE SANTANDER",
     229483
    ]
   ],
-  "filas_total": 94406129
+  "filas_total": 94428584
  },
- "extraido": "2026-12-06T07:54:08.273774+00:00"
+ "extraido": "2026-12-06T18:46:47.032611+00:00"
 }

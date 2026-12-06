@@ -15,17 +15,17 @@
  ],
  "familia": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
  "columnas": {
-  "descripcion_categoria_principal": "Text",
-  "espyme": "Text",
+  "tipo_empresa": "Text",
+  "fecha_creacion": "Calendar date",
   "nombre": "Text",
+  "codigo_categoria_principal": "Text",
   "pais": "Text",
   "municipio": "Text",
-  "nit": "Text",
-  "ubicacion": "Text",
+  "descripcion_categoria_principal": "Text",
   "departamento": "Text",
-  "fecha_creacion": "Calendar date",
-  "tipo_empresa": "Text",
-  "codigo_categoria_principal": "Text"
+  "ubicacion": "Text",
+  "espyme": "Text",
+  "nit": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_creacion",
@@ -42,5 +42,5 @@
   ],
   "filas_total": 12
  },
- "extraido": "2026-12-06T07:54:08.273774+00:00"
+ "extraido": "2026-12-06T18:46:47.032611+00:00"
 }

@@ -2,27 +2,27 @@
  "id": "u8eq-92tb",
  "nombre": "MASACRES",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.202,
+ "puntaje": 3.197,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/u8eq-92tb",
  "descripcion": "No es un tipo penal, es una categoría especial para hacer un seguimiento al fenómeno. Se entiende por masacre el homicidio intencional y simultáneo de 3 o más personas en estado de indefensión en iguales circunstancias de tiempo, modo y lugar, por el mismo autor y que se distingue por la exposición ",
  "dias_desde_actualizacion": 18,
- "vistas_mes": 325,
+ "vistas_mes": 319,
  "categoria": "Seguridad y Defensa",
  "fechas": [
   "fecha_hecho"
  ],
  "familia": "Seguridad y Defensa",
  "columnas": {
-  "victimas": "Number",
-  "fecha_hecho": "Calendar date",
-  "casos": "Number",
-  "zona": "Text",
   "cod_muni": "Text",
-  "cod_depto": "Text",
+  "zona": "Text",
   "municipio": "Text",
-  "departamento": "Text"
+  "victimas": "Number",
+  "cod_depto": "Text",
+  "fecha_hecho": "Calendar date",
+  "departamento": "Text",
+  "casos": "Number"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
@@ -97,5 +97,5 @@
   ],
   "filas_total": 456
  },
- "extraido": "2026-12-06T07:54:08.273774+00:00"
+ "extraido": "2026-12-06T18:46:47.032611+00:00"
 }

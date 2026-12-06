@@ -8,25 +8,25 @@
  "url": "https://www.datos.gov.co/d/ccvq-rp9s",
  "descripcion": "Contiene datos de la temperatura máxima del aire registrada cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM)",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 537,
+ "vistas_mes": 536,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
  ],
  "familia": "calidad del aire",
  "columnas": {
-  "valorobservado": "Number",
-  "longitud": "Number",
-  "departamento": "Text",
-  "latitud": "Number",
-  "nombreestacion": "Text",
-  "municipio": "Text",
-  "descripcionsensor": "Text",
-  "codigosensor": "Text",
   "codigoestacion": "Text",
-  "fechaobservacion": "Calendar date",
   "unidadmedida": "Text",
-  "zonahidrografica": "Text"
+  "fechaobservacion": "Calendar date",
+  "municipio": "Text",
+  "codigosensor": "Text",
+  "zonahidrografica": "Text",
+  "descripcionsensor": "Text",
+  "valorobservado": "Number",
+  "departamento": "Text",
+  "longitud": "Number",
+  "latitud": "Number",
+  "nombreestacion": "Text"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -56,7 +56,7 @@
    "2026-09": 194973,
    "2026-10": 216032,
    "2026-11": 195592,
-   "2026-12": 31316
+   "2026-12": 39191
   },
   "variacion_interanual_3m": -9.7,
   "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
@@ -64,7 +64,7 @@
    "mes": "2025-01",
    "z": 2.36
   },
-  "ultimo_mes_vs_anio_anterior_pct": -87.4,
+  "ultimo_mes_vs_anio_anterior_pct": -84.3,
   "ultimo_mes_posible_preliminar": true,
   "categoria": "departamento",
   "top_12_meses": [
@@ -98,10 +98,10 @@
    ],
    [
     "Antioquia",
-    87953
+    88837
    ]
   ],
-  "filas_total": 28141405
+  "filas_total": 28149280
  },
- "extraido": "2026-12-06T07:54:08.273774+00:00"
+ "extraido": "2026-12-06T18:46:47.032611+00:00"
 }

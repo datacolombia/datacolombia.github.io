@@ -2,64 +2,64 @@
  "id": "32sa-8pi3",
  "nombre": "Tasa de Cambio Representativa del Mercado- TRM",
  "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
- "puntaje": 3.395,
+ "puntaje": 3.394,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/32sa-8pi3",
  "descripcion": "La Tasa de Cambio Representativa del Mercado–TRM corresponde al promedio ponderado de las operaciones de compra y venta de contado de dólares de los Estados Unidos de América a cambio de moneda legal colombiana.\nSe adjunta archivo con explicación detallada.",
  "dias_desde_actualizacion": 1,
- "vistas_mes": 13281,
+ "vistas_mes": 13212,
  "categoria": "Economía y Finanzas",
  "fechas": [
-  "vigenciadesde",
-  "vigenciahasta"
+  "vigenciahasta",
+  "vigenciadesde"
  ],
  "familia": "Economía y Finanzas",
  "columnas": {
-  "vigenciadesde": "Calendar date",
   "vigenciahasta": "Calendar date",
-  "unidad": "Text",
-  "valor": "Number"
+  "vigenciadesde": "Calendar date",
+  "valor": "Number",
+  "unidad": "Text"
  },
  "perfil": {
-  "columna_fecha": "vigenciadesde",
+  "columna_fecha": "vigenciahasta",
   "serie_mensual": {
-   "2024-11": 19,
+   "2024-11": 18,
    "2024-12": 20,
-   "2025-01": 19,
+   "2025-01": 20,
    "2025-02": 19,
    "2025-03": 20,
    "2025-04": 20,
-   "2025-05": 21,
+   "2025-05": 20,
    "2025-06": 17,
-   "2025-07": 21,
-   "2025-08": 20,
-   "2025-09": 20,
+   "2025-07": 22,
+   "2025-08": 19,
+   "2025-09": 21,
    "2025-10": 22,
-   "2025-11": 17,
+   "2025-11": 16,
    "2025-12": 20,
    "2026-01": 19,
    "2026-02": 19,
-   "2026-03": 20,
+   "2026-03": 21,
    "2026-04": 20,
-   "2026-05": 19,
-   "2026-06": 17,
+   "2026-05": 18,
+   "2026-06": 18,
    "2026-07": 21,
    "2026-08": 19,
    "2026-09": 21,
-   "2026-10": 22,
-   "2026-11": 16,
-   "2026-12": 5
+   "2026-10": 21,
+   "2026-11": 17,
+   "2026-12": 4
   },
   "variacion_interanual_3m": 0.0,
   "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
   "mes_atipico": {
-   "mes": "2026-10",
-   "z": 1.65
+   "mes": "2025-10",
+   "z": 1.62
   },
-  "ultimo_mes_vs_anio_anterior_pct": -75.0,
+  "ultimo_mes_vs_anio_anterior_pct": -80.0,
   "ultimo_mes_posible_preliminar": true,
   "filas_total": 8400
  },
- "extraido": "2026-12-06T07:54:08.273774+00:00"
+ "extraido": "2026-12-06T18:46:47.032611+00:00"
 }

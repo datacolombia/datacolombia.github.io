@@ -2,13 +2,13 @@
  "id": "sgfv-3yp8",
  "nombre": "Velocidad del Viento",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.2596,
+ "puntaje": 4.25845,
  "en_catalogo": false,
  "busqueda": "calidad del aire",
  "url": "https://www.datos.gov.co/d/sgfv-3yp8",
  "descripcion": "Contiene datos de humedad del aire registrada a 2 metros y cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM).",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 947,
+ "vistas_mes": 946,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
@@ -16,17 +16,17 @@
  "familia": "calidad del aire",
  "columnas": {
   "longitud": "Number",
-  "latitud": "Number",
-  "unidadmedida": "Text",
-  "codigosensor": "Text",
-  "nombreestacion": "Text",
-  "fechaobservacion": "Calendar date",
-  "valorobservado": "Number",
-  "departamento": "Text",
-  "zonahidrografica": "Text",
-  "codigoestacion": "Text",
   "descripcionsensor": "Text",
-  "municipio": "Text"
+  "nombreestacion": "Text",
+  "unidadmedida": "Text",
+  "municipio": "Text",
+  "departamento": "Text",
+  "valorobservado": "Number",
+  "zonahidrografica": "Text",
+  "codigosensor": "Text",
+  "latitud": "Number",
+  "fechaobservacion": "Calendar date",
+  "codigoestacion": "Text"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -56,7 +56,7 @@
    "2026-09": 1577496,
    "2026-10": 1750512,
    "2026-11": 1520218,
-   "2026-12": 243789
+   "2026-12": 305181
   },
   "variacion_interanual_3m": 0.5,
   "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
@@ -64,7 +64,7 @@
    "mes": "2024-12",
    "z": 2.05
   },
-  "ultimo_mes_vs_anio_anterior_pct": -86.8,
+  "ultimo_mes_vs_anio_anterior_pct": -83.4,
   "ultimo_mes_posible_preliminar": true,
   "categoria": "departamento",
   "top_12_meses": [
@@ -90,7 +90,7 @@
    ],
    [
     "Antioquia",
-    685894
+    692678
    ],
    [
     "TOLIMA",
@@ -101,7 +101,7 @@
     569199
    ]
   ],
-  "filas_total": 179562455
+  "filas_total": 179623847
  },
- "extraido": "2026-12-06T07:54:08.273774+00:00"
+ "extraido": "2026-12-06T18:46:47.032611+00:00"
 }

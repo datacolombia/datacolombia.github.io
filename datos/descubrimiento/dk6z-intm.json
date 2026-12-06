@@ -2,29 +2,29 @@
  "id": "dk6z-intm",
  "nombre": "NACIDOS VIVOS HOSPITAL SUSANA LOPEZ DE VALENCIA",
  "entidad": "E.S.E. Hospital Susana López de Valencia de Popayán, Cauca",
- "puntaje": 3.721,
+ "puntaje": 3.731,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/dk6z-intm",
  "descripcion": "REGISTRO DE NACIDOS VIVOS POR PERIODO",
- "dias_desde_actualizacion": 4,
- "vistas_mes": 100,
+ "dias_desde_actualizacion": 5,
+ "vistas_mes": 103,
  "categoria": "Salud y Protección Social",
  "fechas": [
   "fecha_nacimiento"
  ],
  "familia": "Salud y Protección Social",
  "columnas": {
-  "talla": "Number",
-  "sexo": "Text",
   "peso": "Number",
-  "tiempo_gestaci_n": "Number",
-  "edad_padre": "Number",
-  "fecha_nacimiento": "Calendar date",
-  "tipo_parto": "Text",
-  "multiplicidad_embarazo": "Text",
+  "sexo": "Text",
   "municipio_residencia": "Text",
-  "edad_madre": "Number"
+  "talla": "Number",
+  "multiplicidad_embarazo": "Text",
+  "edad_padre": "Number",
+  "tiempo_gestaci_n": "Number",
+  "tipo_parto": "Text",
+  "edad_madre": "Number",
+  "fecha_nacimiento": "Calendar date"
  },
  "perfil": {
   "columna_fecha": "fecha_nacimiento",
@@ -95,5 +95,5 @@
   ],
   "filas_total": 10217
  },
- "extraido": "2026-12-06T07:54:08.273774+00:00"
+ "extraido": "2026-12-06T18:46:47.032611+00:00"
 }

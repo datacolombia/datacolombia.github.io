@@ -2,25 +2,25 @@
  "id": "uav5-b85g",
  "nombre": "HOMICIDIO EN ACCIDENTE DE TRÁNSITO",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.76395,
+ "puntaje": 3.7673999999999994,
  "en_catalogo": false,
  "busqueda": "accidentes de tránsito",
  "url": "https://www.datos.gov.co/d/uav5-b85g",
  "descripcion": "homicidio no intencional como resultado de un comportamiento negligente, temerario o descuidado durante la utilización de un vehículo que no esté dirigido intencionalmente\na la víctima. Se mide en víctimas",
  "dias_desde_actualizacion": 18,
- "vistas_mes": 158,
+ "vistas_mes": 160,
  "categoria": "Seguridad y Defensa",
  "fechas": [
   "fecha_hecho"
  ],
  "familia": "accidentes de tránsito",
  "columnas": {
-  "municipio": "Text",
   "cantidad": "Number",
+  "municipio": "Text",
+  "cod_depto": "Text",
   "fecha_hecho": "Calendar date",
-  "cod_muni": "Text",
   "departamento": "Text",
-  "cod_depto": "Text"
+  "cod_muni": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
@@ -95,5 +95,5 @@
   ],
   "filas_total": 129049
  },
- "extraido": "2026-12-06T07:54:08.273774+00:00"
+ "extraido": "2026-12-06T18:46:47.032611+00:00"
 }

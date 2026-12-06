@@ -2,31 +2,31 @@
  "id": "3hdv-smhz",
  "nombre": "TVEC - Compras por item",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 3.206,
+ "puntaje": 3.207,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/3hdv-smhz",
  "descripcion": "Registro de las compras hechas a través de la Tienda Virtual del Estado Colombiano por item",
- "dias_desde_actualizacion": 1,
- "vistas_mes": 1303,
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 1308,
  "categoria": "Estadísticas Nacionales",
  "fechas": [
   "fecha"
  ],
  "familia": "Estadísticas Nacionales",
  "columnas": {
+  "entidad": "Text",
+  "price": "Number",
+  "provedor": "Text",
+  "nit_proveedor": "Text",
+  "fecha": "Calendar date",
+  "unidad_de_medida": "Text",
   "item": "Text",
-  "line_total": "Number",
   "orden_de_compra": "Text",
   "cdp": "Text",
   "nit_entidad": "Text",
-  "entidad": "Text",
   "qty": "Number",
-  "unidad_de_medida": "Text",
-  "nit_proveedor": "Text",
-  "price": "Number",
-  "provedor": "Text",
-  "fecha": "Calendar date"
+  "line_total": "Number"
  },
  "perfil": {
   "columna_fecha": "fecha",
@@ -78,7 +78,7 @@
    ],
    [
     "No definido",
-    4618
+    4633
    ],
    [
     "SUPERINTENDENCIA DE NOTARIADO Y REGISTRO",
@@ -103,5 +103,5 @@
   ],
   "filas_total": 1518009
  },
- "extraido": "2026-12-06T07:54:08.273774+00:00"
+ "extraido": "2026-12-06T18:46:47.032611+00:00"
 }

@@ -1,0 +1,42 @@
+{
+ "id": "ni93-8mm5",
+ "nombre": "Precios base de minerales para la Liquidación de Regalías",
+ "entidad": "Unidad de Planeación Minero Energética - UPME, Bogotá D.C.",
+ "puntaje": 3.16,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/ni93-8mm5",
+ "descripcion": "Precios base de minerales para la Liquidación de Regalías",
+ "dias_desde_actualizacion": 6,
+ "vistas_mes": 334,
+ "categoria": "Minas y Energía",
+ "fechas": [
+  "fecha_inicio",
+  "fecha_de_resolucion",
+  "fecha_fin"
+ ],
+ "familia": "Minas y Energía",
+ "columnas": {
+  "precio": "Number",
+  "fecha_inicio": "Calendar date",
+  "unidad": "Text",
+  "resolucion": "Number",
+  "fecha_de_resolucion": "Calendar date",
+  "fecha_fin": "Calendar date",
+  "mineral": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_inicio",
+  "serie_mensual": {
+   "2025-01": 41,
+   "2025-04": 86,
+   "2025-07": 41,
+   "2025-10": 41,
+   "2026-01": 82,
+   "2026-04": 86,
+   "2026-07": 40
+  },
+  "filas_total": 5909
+ },
+ "extraido": "2026-12-06T18:46:47.032611+00:00"
+}

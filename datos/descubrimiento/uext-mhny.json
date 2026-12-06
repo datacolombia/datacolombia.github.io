@@ -2,31 +2,31 @@
  "id": "uext-mhny",
  "nombre": "Humedad del Aire",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.13885,
+ "puntaje": 4.1354,
  "en_catalogo": false,
  "busqueda": "calidad del aire",
  "url": "https://www.datos.gov.co/d/uext-mhny",
  "descripcion": "Contiene datos de humedad del aire registrada a 2 metros y cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM).",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 641,
+ "vistas_mes": 634,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
  ],
  "familia": "calidad del aire",
  "columnas": {
-  "nombreestacion": "Text",
-  "fechaobservacion": "Calendar date",
-  "departamento": "Text",
-  "codigoestacion": "Text",
-  "zonahidrografica": "Text",
+  "descripcionsensor": "Text",
+  "municipio": "Text",
+  "longitud": "Number",
+  "latitud": "Number",
   "unidadmedida": "Text",
   "valorobservado": "Number",
+  "departamento": "Text",
+  "fechaobservacion": "Calendar date",
+  "nombreestacion": "Text",
+  "zonahidrografica": "Text",
   "codigosensor": "Text",
-  "latitud": "Number",
-  "descripcionsensor": "Text",
-  "longitud": "Number",
-  "municipio": "Text"
+  "codigoestacion": "Text"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -56,7 +56,7 @@
    "2026-09": 597712,
    "2026-10": 649841,
    "2026-11": 551657,
-   "2026-12": 88719
+   "2026-12": 111124
   },
   "variacion_interanual_3m": 1.3,
   "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
@@ -64,7 +64,7 @@
    "mes": "2024-12",
    "z": 2.47
   },
-  "ultimo_mes_vs_anio_anterior_pct": -86.6,
+  "ultimo_mes_vs_anio_anterior_pct": -83.2,
   "ultimo_mes_posible_preliminar": true,
   "categoria": "departamento",
   "top_12_meses": [
@@ -94,14 +94,14 @@
    ],
    [
     "Antioquia",
-    232703
+    235014
    ],
    [
     "BOGOTÁ",
     228479
    ]
   ],
-  "filas_total": 90865797
+  "filas_total": 90888202
  },
- "extraido": "2026-12-06T07:54:08.273774+00:00"
+ "extraido": "2026-12-06T18:46:47.032611+00:00"
 }
