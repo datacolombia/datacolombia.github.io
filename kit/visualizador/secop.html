@@ -10,6 +10,7 @@
     <label>Departamento<select id="f-dpto"><option value="">Todo el país</option></select></label>
     <div class="chips" id="chips"></div>
     <button type="button" class="boton-excel" id="excel" disabled>Descargar informe en Excel</button>
+    <span class="sesion" id="sesion"></span>
     <span class="estado" id="estado">Cargando datos…</span>
   </div>
 
@@ -794,7 +795,7 @@ async function cargarHistorial(v, sig) {
     <h5>Contratos más recientes</h5>
     <div class="tabla-scroll"><table class="datos"><tr><th>Firma</th><th>Entidad</th><th>Objeto</th><th class="n">Valor</th></tr>${lista.slice(0, 15).map(r => `<tr><td>${esc((r[FECHA] || '').slice(0, 10))}</td><td>${esc(r.nombre_de_la_entidad)}</td><td>${esc((r.objeto_a_contratar || '').slice(0, 120))}${(r.objeto_a_contratar || '').length > 120 ? '…' : ''}</td><td class="n">${r.url_contrato ? `<a href="${esc(r.url_contrato)}" target="_blank" rel="noopener">${plata(+r.valor_contrato || 0)}</a>` : plata(+r.valor_contrato || 0)}${+r.valor_contrato >= 1e12 ? '<span class="alerta">Por verificar</span>' : ''}</td></tr>`).join('')}</table></div>
   </div>`;
-  $('hist-excel').addEventListener('click', excelHistorial);
+  $('hist-excel').addEventListener('click', () => conRegistro('Historial de contratista', excelHistorial));
   const u = new URL(location.href); u.searchParams.set('nit', v.base); history.replaceState(null, '', u);
 }
 function excelHistorial() {
@@ -814,6 +815,76 @@ function excelHistorial() {
   const a = document.createElement('a'); a.href = URL.createObjectURL(libro); a.download = `historial-contratista-${h.nit}.xlsx`;
   document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 2000);
 }
+
+// ---------- registro con Google antes de descargar (solo si config/visualizador.json lo activa) ----------
+const VZC = window.VZ || {};
+const registroActivo = () => !!(VZC.google_client_id && VZC.registro_url);
+const PERFILES = ['Periodista', 'Investigador o académico', 'Servidor público', 'Veedor o control ciudadano', 'Empresa o contratista', 'Estudiante', 'Organización social', 'Otro'];
+function sesion() {
+  try { const x = JSON.parse(sessionStorage.getItem('vz_sesion') || 'null'); return x && x.exp * 1000 > Date.now() + 60000 ? x : null; } catch (e) { return null; }
+}
+function cargaToken(t) { try { return JSON.parse(decodeURIComponent(escape(atob(t.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))))); } catch (e) { return {}; } }
+async function enviarRegistro(x, informe) {
+  const datos = {origen: location.origin, credential: x.credential, autorizacion: true, politica_version: VZC.politica_version, perfil: x.perfil, boletin: x.boletin,
+    informe, enlace: location.href, filtros: {anio: estado.anio, dpto: estado.dpto ? nombres[estado.dpto] : '', mes: estado.mes, f: estado.f, n: estado.n, s: estado.s, r: estado.r, ent: estado.ent, nit: informe.startsWith('Historial') && historial ? historial.nit : ''}};
+  try {
+    const ctl = new AbortController(); setTimeout(() => ctl.abort(), 6000);
+    const r = await fetch(VZC.registro_url, {method: 'POST', body: JSON.stringify(datos), headers: {'Content-Type': 'text/plain;charset=utf-8'}, signal: ctl.signal});
+    const j = await r.json().catch(() => ({}));
+    if (j.error === 'token') { sessionStorage.removeItem('vz_sesion'); return false; }
+  } catch (e) { console.warn('Registro no disponible; la descarga sigue', e); }
+  return true;
+}
+function pintarSesion() {
+  const x = sesion(), el = $('sesion');
+  if (!el) return;
+  el.innerHTML = x ? `Sesión: ${esc(x.nombre || x.email)} · <a href="#" id="salir">cerrar</a>` : '';
+  if (x) $('salir').addEventListener('click', e => { e.preventDefault(); sessionStorage.removeItem('vz_sesion'); try { google.accounts.id.disableAutoSelect(); } catch (_) {} pintarSesion(); });
+}
+async function conRegistro(informe, accion) {
+  if (!registroActivo()) return accion();
+  const x = sesion();
+  if (x && await enviarRegistro(x, informe)) return accion();
+  abrirRegistro(informe, accion);
+}
+function abrirRegistro(informe, accion) {
+  let m = $('modal-registro');
+  if (!m) {
+    document.body.insertAdjacentHTML('beforeend', `<div class="modal-fondo" id="modal-registro" role="dialog" aria-modal="true" aria-labelledby="mr-t"><div class="modal">
+      <button type="button" class="cerrar" id="mr-cerrar" aria-label="Cerrar">×</button>
+      <h3 id="mr-t">Descarga el informe con tu cuenta de Google</h3>
+      <p class="nota">Pedimos iniciar sesión solo para los informes en Excel. Google nos comparte tu nombre y correo; nunca vemos tu contraseña. Las gráficas, el buscador y los historiales siguen libres.</p>
+      <label>¿Cuál es tu perfil? (opcional)<select id="mr-perfil"><option value="">Prefiero no decirlo</option>${PERFILES.map(p => `<option>${p}</option>`).join('')}</select></label>
+      <label class="check"><input type="checkbox" id="mr-boletin"> Quiero recibir el boletín de Data Colombia (opcional).</label>
+      <label class="check"><input type="checkbox" id="mr-acepto"> <span>Autorizo a Data Colombia a tratar mi nombre, correo, perfil y los filtros de mis descargas para las finalidades de la <a href="${esc(VZC.politica_url || 'privacidad.html')}" target="_blank" rel="noopener">política de tratamiento de datos</a> (Ley 1581 de 2012).</span></label>
+      <div class="gis-caja" id="mr-gis-caja"><div id="mr-gis"></div><div class="gis-tapa" id="mr-tapa">Marca la autorización para continuar</div></div>
+      <p class="vacio" id="mr-error"></p>
+    </div></div>`);
+    m = $('modal-registro');
+    $('mr-cerrar').addEventListener('click', () => { m.hidden = true; });
+    m.addEventListener('click', e => { if (e.target === m) m.hidden = true; });
+    $('mr-acepto').addEventListener('change', e => { $('mr-gis-caja').classList.toggle('listo', e.target.checked); });
+  }
+  m.hidden = false; $('mr-error').textContent = '';
+  m.dataset.informe = informe; M_ACCION = accion;
+  const arrancar = () => {
+    google.accounts.id.initialize({client_id: VZC.google_client_id, auto_select: false, context: 'signin', ux_mode: 'popup', callback: async resp => {
+      if (!$('mr-acepto').checked) { $('mr-error').textContent = 'Marca la casilla de autorización para continuar.'; return; }
+      const c = cargaToken(resp.credential);
+      const x = {credential: resp.credential, exp: c.exp, nombre: c.name, email: c.email, perfil: $('mr-perfil').value, boletin: $('mr-boletin').checked};
+      sessionStorage.setItem('vz_sesion', JSON.stringify(x));
+      $('mr-error').textContent = 'Registrando…';
+      await enviarRegistro(x, m.dataset.informe);
+      m.hidden = true; pintarSesion(); if (M_ACCION) M_ACCION();
+    }});
+    $('mr-gis').innerHTML = '';
+    google.accounts.id.renderButton($('mr-gis'), {theme: 'filled_blue', size: 'large', text: 'continue_with', shape: 'pill', locale: 'es'});
+  };
+  if (window.google && google.accounts) arrancar();
+  else { const sc = document.createElement('script'); sc.src = 'https://accounts.google.com/gsi/client'; sc.async = true; sc.onload = arrancar;
+    sc.onerror = () => { $('mr-error').textContent = 'No se pudo cargar el inicio de sesión de Google. Revisa tu conexión o bloqueadores.'; }; document.head.appendChild(sc); }
+}
+let M_ACCION = null;
 
 // ---------- arranque ----------
 async function cambiarAnio(a) {
@@ -851,7 +922,9 @@ async function iniciar() {
     metrica = b.dataset.m; $('metricas').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); pintarMapa(); pintarRanking();
   }));
   $('vistas').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { vista = b.dataset.v; ponerVista(); }));
-  $('excel').addEventListener('click', informe);
+  $('excel').addEventListener('click', () => conRegistro('Informe filtrado', informe));
+  pintarSesion();
+  if (VZC.politica_url) $('lista-consultas').closest('section').insertAdjacentHTML('beforeend', `<p class="nota">Descargas de informes: <a href="${esc(VZC.politica_url)}">política de tratamiento de datos</a>.</p>`);
   $('f-buscar').addEventListener('submit', buscarContrato);
   $('f-hist').addEventListener('submit', buscarHistorial);
   if (u.searchParams.get('nit')) { $('q-hist').value = u.searchParams.get('nit'); buscarHistorial(); }

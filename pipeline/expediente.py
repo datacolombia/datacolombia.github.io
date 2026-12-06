@@ -346,8 +346,22 @@ def visualizador_secop(salida):
     base = os.path.join(RAIZ, "kit", "visualizador")
     css = open(os.path.join(base, "secop.css")).read()
     cuerpo = open(os.path.join(base, "secop.html")).read()
+    cfg_ruta = os.path.join(RAIZ, "config", "visualizador.json")
+    cfg = json.load(open(cfg_ruta)) if os.path.exists(cfg_ruta) else {}
+    resp = cfg.get("responsable") or {}
+    politica = bool(resp.get("nombre") and resp.get("correo"))
+    registro = bool(cfg.get("google_client_id") and cfg.get("registro_url") and politica)  # sin política publicada no se piden datos
+    publico = {"google_client_id": cfg.get("google_client_id", "") if registro else "", "registro_url": cfg.get("registro_url", "") if registro else "",
+               "politica_version": cfg.get("politica_version", ""), "politica_url": "privacidad.html" if politica else ""}
+    conf = "<script>window.VZ = " + json.dumps(publico, ensure_ascii=False) + ";</script>"
     open(os.path.join(salida, "secop.html"), "w").write(
-        cabecera("Contratación pública", "Contratación pública", css) + cuerpo + PIE)
+        cabecera("Contratación pública", "Contratación pública", css) + conf + cuerpo + PIE)
+    if politica:
+        tpl = open(os.path.join(base, "privacidad.html")).read()
+        for k, v in {"nombre": resp.get("nombre", ""), "documento": resp.get("documento", ""), "correo": resp.get("correo", ""),
+                     "ciudad": resp.get("ciudad", "Colombia"), "telefono": resp.get("telefono", "") or "no disponible", "version": cfg.get("politica_version", "")}.items():
+            tpl = tpl.replace("{{" + k + "}}", E(v))
+        open(os.path.join(salida, "privacidad.html"), "w").write(cabecera("Política de tratamiento de datos") + tpl + PIE)
 
 
 if __name__ == "__main__":
