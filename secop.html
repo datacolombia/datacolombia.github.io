@@ -1,0 +1,416 @@
+<!doctype html><html lang='es'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Contratación pública · Data Colombia</title><link rel='icon' href='assets/patron.png'><style>:root{--prusia:#0C1E3F;--tiza:#F4F6F9;--zafiro:#1B52BA;--bermellon:#DC4A38;--denim:#CBD5E1;--pizarra:#55657a}
+*{box-sizing:border-box}body{font-family:Inter,Roboto,system-ui,sans-serif;background:var(--tiza);color:var(--prusia);margin:0;line-height:1.5}
+a{color:var(--zafiro)}header.sitio{background:#fff;border-bottom:1px solid var(--denim);position:sticky;top:0;z-index:5}
+.barra{max-width:1080px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;text-decoration:none}.marca img{height:46px}
+.lema{font-size:14px;color:var(--pizarra);border-left:2px solid var(--denim);padding-left:12px}
+nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--prusia);font-size:15px;padding:6px 10px;border-radius:4px}
+nav a:hover,nav a.activo{background:var(--tiza);color:var(--zafiro)}
+nav .grupo{position:relative}nav .grupo>button{font:inherit;font-size:15px;background:none;border:0;color:var(--prusia);padding:6px 10px;border-radius:4px;cursor:pointer}
+nav .grupo>button:hover,nav .grupo>button.activo,nav .grupo:focus-within>button{background:var(--tiza);color:var(--zafiro)}
+nav .sub{display:none;position:absolute;right:0;top:100%;min-width:180px;background:#fff;border:1px solid var(--denim);border-radius:8px;box-shadow:0 10px 24px rgba(12,30,63,.12);padding:6px;z-index:9}
+nav .sub a{display:block}nav .grupo:hover .sub,nav .grupo:focus-within .sub{display:block}
+main{max-width:1080px;margin:0 auto;padding:36px 24px 70px}main.lectura{max-width:860px}
+h1{font-size:34px;line-height:1.15;margin:.2em 0}h2{font-size:21px;margin-top:2em;border-top:3px solid var(--zafiro);padding-top:.6em}
+.cod{color:var(--pizarra);letter-spacing:.06em;font-size:13px;text-transform:uppercase}.id{text-transform:none}
+.preg{font-size:21px;background:var(--prusia);color:var(--tiza);padding:18px 22px;border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--denim);padding:6px 8px;text-align:left;vertical-align:top}
+code{background:#e6eaf0;padding:2px 5px;border-radius:3px;font-size:13px;word-break:break-all}li{margin:.35em 0}
+video,.vertical{width:100%;max-width:340px;border-radius:10px;background:#000;display:block}
+.boton{display:inline-block;padding:9px 16px;border-radius:6px;text-decoration:none;font-weight:600;font-size:15px;margin:6px 8px 0 0;border:1px solid var(--zafiro)}
+.boton.lleno{background:var(--zafiro);color:#fff}.boton.borde{color:var(--zafiro);background:#fff}
+.heroe{background:#fff;border-bottom:1px solid var(--denim)}.heroe .in{max-width:1080px;margin:0 auto;padding:44px 24px;display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center}
+.heroe .sobre{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--bermellon);font-weight:700}
+.heroe h1{font-size:40px;margin:.25em 0 .3em}.heroe .pregunta{font-size:20px;color:#2c3b57;margin:.2em 0 .8em}
+.heroe .hallazgo{font-size:17px;border-left:4px solid var(--zafiro);padding-left:14px;margin:0 0 1em}
+.heroe .marco{justify-self:end;width:100%;max-width:380px;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(12,30,63,.18);border:1px solid var(--denim)}
+.heroe .marco img{width:100%;display:block}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;padding:0;list-style:none}
+.tarjeta{background:#fff;border:1px solid var(--denim);border-radius:10px;overflow:hidden;margin:0}.tarjeta a{text-decoration:none;color:var(--prusia);display:block}
+.tarjeta .img{height:230px;background:var(--tiza) center top/cover no-repeat;border-bottom:1px solid var(--denim)}.tarjeta .tx{padding:12px 14px 16px}
+.tarjeta .t{font-weight:700;font-size:17px;margin:.3em 0;line-height:1.25}
+.etiqueta{display:inline-block;font-size:12px;padding:2px 8px;border-radius:10px;background:var(--tiza);color:var(--zafiro)}.etiqueta.car{color:var(--bermellon)}
+.vacio{color:var(--pizarra)}
+footer.sitio{background:var(--prusia);color:var(--tiza)}footer.sitio .in{max-width:1080px;margin:0 auto;padding:28px 24px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+footer.sitio img.lg{height:54px}footer.sitio img.pt{height:54px;border-radius:4px}footer.sitio p{margin:0;font-size:14px;color:var(--denim)}
+footer.sitio .lm{font-size:18px;color:#fff;font-weight:700}
+.ficha{display:grid;grid-template-columns:1fr 300px;gap:32px;align-items:start}.ficha .portada{width:100%;border-radius:6px;box-shadow:0 12px 30px rgba(12,30,63,.16);border:1px solid var(--denim)}
+.flecha{position:fixed;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid var(--denim);box-shadow:0 6px 18px rgba(12,30,63,.15);display:flex;align-items:center;justify-content:center;font-size:24px;text-decoration:none;color:var(--prusia);z-index:6}
+.flecha:hover{background:var(--zafiro);color:#fff}.flecha.izq{left:18px}.flecha.der{right:18px}
+.pasos{display:flex;justify-content:space-between;gap:16px;margin-top:2.5em;border-top:1px solid var(--denim);padding-top:1em}.pasos a{text-decoration:none;max-width:48%}.pasos .r{text-align:right;margin-left:auto}
+.pasos small{display:block;color:var(--pizarra);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+@media(max-width:760px){nav .sub{left:0;right:auto}.flecha{top:auto;bottom:16px;transform:none}.ficha{grid-template-columns:1fr}.ficha .portada{max-width:260px}.heroe .in{grid-template-columns:1fr}.heroe .marco{justify-self:start;max-width:300px}nav{margin-left:0}.heroe h1{font-size:30px}}
+.vz-intro{background:#fff;border-bottom:1px solid var(--denim)}
+.vz-intro .in{max-width:1080px;margin:0 auto;padding:36px 24px 28px}
+.vz-intro .sobre{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--bermellon);font-weight:700}
+.vz-intro h1{font-size:38px;margin:.2em 0 .25em}.vz-intro p{max-width:760px;margin:.3em 0;color:#2c3b57;font-size:17px}
+.vz-intro .fuente{font-size:13px;color:var(--pizarra)}
+.filtros{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end;background:#fff;border:1px solid var(--denim);border-radius:10px;padding:14px 16px;position:sticky;top:68px;z-index:4}
+.filtros label{display:flex;flex-direction:column;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--pizarra);gap:4px}
+.filtros select{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--denim);border-radius:6px;background:#fff;color:var(--prusia);min-width:150px}
+.filtros .estado{margin-left:auto;font-size:13px;color:var(--pizarra)}
+.filtros .estado.error{color:var(--bermellon)}
+.limpiar{font:inherit;font-size:14px;background:none;border:1px solid var(--zafiro);color:var(--zafiro);border-radius:6px;padding:7px 12px;cursor:pointer}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:22px 0 0}
+.kpi{background:#fff;border:1px solid var(--denim);border-radius:10px;padding:16px 18px}
+.kpi .v{font-size:34px;font-weight:800;line-height:1.1;color:var(--prusia);font-variant-numeric:tabular-nums}
+.kpi .l{font-size:14px;color:var(--pizarra);margin-top:4px}
+.kpi.acento .v{color:var(--zafiro)}
+.panel{background:#fff;border:1px solid var(--denim);border-radius:10px;padding:18px 20px;margin-top:18px}
+.panel h3{margin:0 0 4px;font-size:18px}.panel .nota{font-size:13px;color:var(--pizarra);margin:0 0 12px}
+.dos{display:grid;grid-template-columns:1.05fr 1fr;gap:18px}
+.mapa-caja{position:relative}.mapa-caja svg{width:100%;height:auto;display:block;max-height:620px}
+.mapa-caja path{stroke:#fff;stroke-width:1.2;cursor:pointer;transition:opacity .15s}
+.mapa-caja path:hover{opacity:.8;stroke:var(--prusia);stroke-width:1.6}
+.mapa-caja path.sel{stroke:var(--bermellon);stroke-width:3}
+.info{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.95);border:1px solid var(--denim);border-radius:8px;padding:8px 12px;font-size:14px;min-width:190px;pointer-events:none}
+.info b{display:block}
+.leyenda{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--pizarra);margin-top:8px}
+.leyenda i{display:inline-block;width:26px;height:10px}
+.metricas{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.metricas button{font:inherit;font-size:13px;border:1px solid var(--denim);background:#fff;color:var(--prusia);border-radius:16px;padding:5px 12px;cursor:pointer}
+.metricas button.on{background:var(--prusia);color:#fff;border-color:var(--prusia)}
+.ranking{list-style:none;padding:0;margin:0}
+.ranking li{display:grid;grid-template-columns:150px 1fr 70px;gap:10px;align-items:center;font-size:14px;padding:5px 0;cursor:pointer;border-radius:4px}
+.ranking li:hover{background:var(--tiza)}.ranking li.sel{background:#fdecea}
+.ranking .barra-h{height:12px;background:var(--zafiro);border-radius:3px}
+.ranking .n{text-align:right;font-variant-numeric:tabular-nums}
+.grafica svg{width:100%;height:auto;display:block}
+.grafica text{font-family:Inter,Roboto,system-ui,sans-serif;fill:var(--pizarra);font-size:12px}
+.tabla-scroll{overflow-x:auto}
+table.datos td.n,table.datos th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.alerta{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--bermellon);border-radius:8px;padding:1px 7px;margin-left:6px;white-space:nowrap}
+.cargando{opacity:.45;transition:opacity .2s}
+details.consultas{margin-top:12px;font-size:13px}details.consultas code{display:block;margin:4px 0}
+.metodo li{font-size:15px}
+@media(max-width:860px){.dos{grid-template-columns:1fr}.filtros{position:static}.filtros .estado{margin-left:0;width:100%}.ranking li{grid-template-columns:110px 1fr 60px}.vz-intro h1{font-size:30px}}
+</style></head><body><header class='sitio'><div class='barra'><a class='marca' href='index.html#inicio'><img src='assets/logo-navy.png' alt='Data Colombia'></a><span class='lema'>Datos que cuentan</span><nav><a href='index.html#inicio'>Inicio</a><div class='grupo'><button type='button' class='' aria-haspopup='true'>Datos que cuentan <span aria-hidden='true'>&#9662;</span></button><div class='sub' role='menu'><a href='index.html#expedientes'>Expedientes</a><a href='index.html#videos'>Videos</a><a href='index.html#carruseles'>Carruseles</a></div></div><a href='secop.html' class=activo>Contratación pública</a></nav></div></header><section class="vz-intro"><div class="in">
+  <div class="sobre">Contratación pública · Visualizador</div>
+  <h1>¿Cómo contrata el Estado en tu región?</h1>
+  <p>Contratos firmados por las entidades públicas, por año, departamento y modalidad. Las cifras se consultan en vivo en datos abiertos cada vez que abres esta página.</p>
+  <p class="fuente">Fuente: Agencia Nacional de Contratación Pública – Colombia Compra Eficiente · SECOP Integrado (SECOP I y II), conjunto <code>rpmr-utcd</code> en www.datos.gov.co. El departamento es el de la entidad que contrata.</p>
+</div></section>
+<main>
+  <div class="filtros" id="filtros">
+    <label>Año de firma<select id="f-anio"></select></label>
+    <label>Departamento<select id="f-dpto"><option value="">Todo el país</option></select></label>
+    <button type="button" class="limpiar" id="f-limpiar">Ver todo el país</button>
+    <span class="estado" id="estado">Cargando datos…</span>
+  </div>
+
+  <div class="kpis" id="kpis">
+    <div class="kpi"><div class="v" id="k-total">–</div><div class="l">contratos firmados</div></div>
+    <div class="kpi acento"><div class="v" id="k-directa">–</div><div class="l">por contratación directa</div></div>
+    <div class="kpi"><div class="v" id="k-naturales">–</div><div class="l">con personas naturales (cédula)</div></div>
+    <div class="kpi"><div class="v" id="k-servicios">–</div><div class="l">de prestación de servicios</div></div>
+  </div>
+
+  <div class="dos">
+    <section class="panel">
+      <h3>Mapa por departamento</h3>
+      <p class="nota">Haz clic en un departamento para filtrar toda la página.</p>
+      <div class="metricas" id="metricas">
+        <button type="button" data-m="total" class="on">Contratos</button>
+        <button type="button" data-m="directa">% directa</button>
+        <button type="button" data-m="naturales">% personas naturales</button>
+      </div>
+      <div class="mapa-caja"><svg id="mapa" role="img" aria-label="Mapa de Colombia por departamento"></svg>
+        <div class="info" id="info">Pasa el cursor sobre un departamento</div></div>
+      <div class="leyenda" id="leyenda"></div>
+    </section>
+    <section class="panel">
+      <h3 id="t-ranking">Departamentos con más contratos</h3>
+      <p class="nota" id="n-ranking">Número de contratos firmados en el año.</p>
+      <ul class="ranking" id="ranking"></ul>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h3>Contratos firmados por mes</h3>
+    <p class="nota" id="n-meses">Barras: año seleccionado. Línea: año anterior.</p>
+    <div class="grafica" id="g-meses"></div>
+  </section>
+
+  <div class="dos">
+    <section class="panel">
+      <h3>¿Cuánto vale un contrato?</h3>
+      <p class="nota">Número de contratos por rango de valor (pesos).</p>
+      <div class="grafica" id="g-rangos"></div>
+    </section>
+    <section class="panel">
+      <h3>Modalidades de contratación</h3>
+      <p class="nota">Agrupadas por familia; SECOP I y II usan nombres distintos para la misma modalidad.</p>
+      <div class="grafica" id="g-modalidad"></div>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h3>Entidades que más contratos firmaron</h3>
+    <div class="tabla-scroll"><table class="datos" id="t-entidades"></table></div>
+  </section>
+
+  <section class="panel">
+    <h3>Contratos de mayor valor</h3>
+    <p class="nota">Valores tal como aparecen en la base. Los marcados «Por verificar» superan $1 billón y pueden ser errores de digitación: revisa el contrato en SECOP antes de citarlos.</p>
+    <div class="tabla-scroll"><table class="datos" id="t-mayores"></table></div>
+  </section>
+
+  <section class="panel metodo">
+    <h3>Cómo leer estos datos</h3>
+    <ul>
+      <li>Cada fila de SECOP Integrado es un contrato firmado en SECOP I o SECOP II. Se cuenta por la <b>fecha de firma</b>; el año en curso está incompleto.</li>
+      <li>Mostramos <b>conteos</b> y no sumas de dinero: la base tiene valores atípicos (por ejemplo, un contrato de logística registrado por $944 billones en 2025) y filas repetidas que inflan cualquier suma.</li>
+      <li>«Personas naturales» agrupa contratistas identificados con cédula de ciudadanía o de extranjería, NIT de persona natural o permiso de protección temporal.</li>
+      <li>«Contratación directa» agrupa todas las variantes de esa modalidad en SECOP I y II. En 2018, 2022 y 2026 la Ley de Garantías prohibió la contratación directa entre finales de enero y la elección presidencial, por eso esos años tienen un pico en enero y una caída de febrero a junio.</li>
+      <li>El departamento es el de la entidad que firma, no el lugar donde se ejecuta el contrato. Las entidades nacionales con sede en Bogotá aparecen en Bogotá.</li>
+    </ul>
+    <details class="consultas"><summary>Ver las consultas usadas (API de datos abiertos)</summary><div id="lista-consultas"></div></details>
+  </section>
+</main>
+<script>
+(() => {
+const API = 'https://www.datos.gov.co/resource/rpmr-utcd.json';
+const FECHA = 'fecha_de_firma_del_contrato', DPTO = 'departamento_entidad', MOD = 'modalidad_de_contrataci_n';
+const NF = new Intl.NumberFormat('es-CO'), PF = new Intl.NumberFormat('es-CO', {maximumFractionDigits: 1});
+const MESES = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+const GARANTIAS = {2018: 'Ley de Garantías: sin contratación directa del 27 ene. al 17 jun.', 2022: 'Ley de Garantías: sin contratación directa del 29 ene. al 19 jun.', 2026: 'Ley de Garantías: sin contratación directa del 31 ene. al 21 jun.'};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lit = s => "'" + String(s).replace(/'/g, "''") + "'";
+const clave = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase().replace(/[^A-Z]+/g, ' ').trim();
+const consultas = [];
+
+let GEO = null, codigoPorClave = {}, variantes = {}, nombres = {}, porDpto = {}, metrica = 'total';
+const estado = {anio: null, dpto: ''};
+
+function codigoDe(nombre) {
+  const k = clave(nombre);
+  if (!k) return null;
+  if (k.includes('BOGOTA')) return '11';
+  if (k.includes('SAN ANDRES')) return '88';
+  return codigoPorClave[k] || null;
+}
+
+async function q(params, etiqueta) {
+  const url = API + '?' + new URLSearchParams(params).toString();
+  if (etiqueta) consultas.push([etiqueta, url]);
+  const r = await fetch(url);
+  if (!r.ok) throw new Error('La API respondió ' + r.status);
+  return r.json();
+}
+
+const rangoAnio = a => `${FECHA} between '${a}-01-01T00:00:00' and '${a}-12-31T23:59:59'`;
+function filtro(a, conDpto = true) {
+  let w = rangoAnio(a);
+  if (conDpto && estado.dpto && variantes[estado.dpto]) w += ` and ${DPTO} in (${variantes[estado.dpto].map(lit).join(',')})`;
+  return w;
+}
+const DIRECTA = `upper(${MOD}) like '%DIRECTA%'`;
+const NATURAL = `(upper(tipo_documento_proveedor) like '%DULA%' or upper(tipo_documento_proveedor) like '%PERSONA NATURAL%' or upper(tipo_documento_proveedor) like '%PROTECCI%')`;
+const SERVICIOS = `upper(tipo_de_contrato) like '%PRESTACI%'`;
+
+function porcentaje(a, b) { return b ? PF.format(100 * a / b) + ' %' : '–'; }
+
+function familia(m) {
+  const k = clave(m);
+  if (k.includes('DIRECTA')) return 'Contratación directa';
+  if (k.includes('REGIMEN ESPECIAL')) return 'Régimen especial';
+  if (k.includes('MINIMA CUANTIA')) return 'Mínima cuantía';
+  if (k.includes('SUBASTA') || k.includes('SELECCION ABREVIADA') || k.includes('ACUERDO MARCO')) return 'Selección abreviada y subasta';
+  if (k.includes('LICITACION')) return 'Licitación pública';
+  if (k.includes('CONCURSO')) return 'Concurso de méritos';
+  return 'Otras';
+}
+
+function plata(v) {
+  v = Number(v);
+  if (v >= 1e12) return '$' + PF.format(v / 1e12) + ' billones';
+  if (v >= 1e9) return '$' + PF.format(v / 1e9) + ' mil millones';
+  if (v >= 1e6) return '$' + PF.format(v / 1e6) + ' millones';
+  return '$' + NF.format(Math.round(v));
+}
+
+// ---------- gráficas (SVG propio, sin librerías) ----------
+const PALETA = ['#E3EAF7', '#B4C8EC', '#7FA0DC', '#4876C9', '#1B52BA', '#0C1E3F'];
+// Clases por cuantiles: Bogotá concentra un tercio de los contratos y una escala lineal dejaría el resto del mapa sin contraste.
+function cortes(vals) {
+  const o = [...vals].sort((a, b) => a - b);
+  return PALETA.slice(1).map((_, i) => o[Math.floor((i + 1) * o.length / PALETA.length)]);
+}
+function escala(v, cs) {
+  if (v == null) return '#EEF1F5';
+  let i = 0; while (i < cs.length && v >= cs[i]) i++;
+  return PALETA[i];
+}
+
+function valorMapa(d) {
+  if (!d) return null;
+  if (metrica === 'total') return d.total;
+  if (metrica === 'directa') return d.total ? 100 * d.directa / d.total : null;
+  return d.total ? 100 * d.naturales / d.total : null;
+}
+const fmtMetrica = v => v == null ? 'sin datos' : metrica === 'total' ? NF.format(v) + ' contratos' : PF.format(v) + ' %';
+
+function dibujarMapa() {
+  const svg = $('mapa');
+  if (!GEO) return;
+  svg.setAttribute('viewBox', GEO.viewBox);
+  const vals = Object.keys(GEO.departamentos).map(c => valorMapa(porDpto[c])).filter(v => v != null);
+  const cs = cortes(vals);
+  svg.innerHTML = Object.entries(GEO.departamentos).map(([c, g]) => {
+    const v = valorMapa(porDpto[c]);
+    return `<path d="${g.d}" data-c="${c}" fill="${escala(v, cs)}" class="${c === estado.dpto ? 'sel' : ''}"><title>${esc(nombres[c] || g.nombre)}: ${fmtMetrica(v)}</title></path>`;
+  }).join('');
+  svg.querySelectorAll('path').forEach(p => {
+    p.addEventListener('mouseenter', () => { const c = p.dataset.c; $('info').innerHTML = `<b>${esc(nombres[c] || GEO.departamentos[c].nombre)}</b>${fmtMetrica(valorMapa(porDpto[c]))}`; });
+    p.addEventListener('click', () => elegirDpto(p.dataset.c === estado.dpto ? '' : p.dataset.c));
+  });
+  const f = v => metrica === 'total' ? NF.format(Math.round(v)) : PF.format(v) + ' %';
+  $('leyenda').innerHTML = vals.length ? `<span>${f(Math.min(...vals))}</span>` + PALETA.map((c, i) => `<i style="background:${c}" title="${i ? 'desde ' + f(cs[i - 1]) : 'menos de ' + f(cs[0])}"></i>`).join('') + `<span>${f(Math.max(...vals))}</span><span>· seis grupos con el mismo número de departamentos</span>` : '';
+}
+
+function dibujarRanking() {
+  const filas = Object.entries(porDpto).map(([c, d]) => ({c, v: valorMapa(d), d})).filter(x => x.v != null && x.d.total >= (metrica === 'total' ? 0 : 200));
+  filas.sort((a, b) => b.v - a.v);
+  const top = filas.slice(0, 12), max = Math.max(1, ...top.map(x => x.v));
+  $('t-ranking').textContent = metrica === 'total' ? 'Departamentos con más contratos' : metrica === 'directa' ? 'Mayor proporción de contratación directa' : 'Mayor proporción de contratos con personas naturales';
+  $('n-ranking').textContent = metrica === 'total' ? 'Número de contratos firmados en el año, según el departamento de la entidad.' : 'Porcentaje sobre los contratos del departamento (solo departamentos con 200 contratos o más).';
+  $('ranking').innerHTML = top.map(x => `<li data-c="${x.c}" class="${x.c === estado.dpto ? 'sel' : ''}"><span>${esc(nombres[x.c] || x.c)}</span><span><div class="barra-h" style="width:${(100 * x.v / max).toFixed(1)}%"></div></span><span class="n">${metrica === 'total' ? NF.format(x.v) : PF.format(x.v) + ' %'}</span></li>`).join('');
+  $('ranking').querySelectorAll('li').forEach(li => li.addEventListener('click', () => elegirDpto(li.dataset.c === estado.dpto ? '' : li.dataset.c)));
+}
+
+function barrasHorizontales(el, filas, color = '#1B52BA') {
+  const W = 560, fila = 34, H = filas.length * fila + 8, izq = 190, max = Math.max(1, ...filas.map(f => f[1]));
+  const total = filas.reduce((s, f) => s + f[1], 0);
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}">` + filas.map((f, i) => {
+    const w = (W - izq - 110) * f[1] / max, y = i * fila + 6;
+    return `<text x="${izq - 10}" y="${y + 17}" text-anchor="end">${esc(f[0])}</text><rect x="${izq}" y="${y + 4}" width="${Math.max(1, w).toFixed(1)}" height="20" rx="3" fill="${color}"/>` +
+      `<text x="${izq + w + 8}" y="${y + 18}" style="fill:#0C1E3F;font-weight:600">${NF.format(f[1])}</text><text x="${W - 4}" y="${y + 18}" text-anchor="end">${porcentaje(f[1], total)}</text>`;
+  }).join('') + '</svg>';
+}
+
+function dibujarMeses(actual, anterior, anio) {
+  const W = 1000, H = 300, iz = 64, ab = 34, ar = 18, an = (W - iz - 12) / 12;
+  const a = Array(12).fill(0), p = Array(12).fill(null);
+  actual.forEach(r => { a[+r.mes.slice(5, 7) - 1] = +r.n; });
+  anterior.forEach(r => { p[+r.mes.slice(5, 7) - 1] = +r.n; });
+  const max = Math.max(1, ...a, ...p.filter(v => v != null));
+  const Y = v => H - ab - (H - ab - ar) * v / max;
+  let s = `<svg viewBox="0 0 ${W} ${H}">`;
+  if (GARANTIAS[anio]) s += `<rect x="${iz + an}" y="${ar}" width="${an * 5}" height="${H - ab - ar}" fill="#FDECEA"/><text x="${iz + an + 8}" y="${ar + 16}" style="fill:#DC4A38;font-weight:600">${GARANTIAS[anio]}</text>`;
+  for (let k = 0; k <= 4; k++) { const v = max * k / 4, y = Y(v); s += `<line x1="${iz}" x2="${W - 8}" y1="${y}" y2="${y}" stroke="#CBD5E1" stroke-width="${k ? 0.6 : 1}"/><text x="${iz - 8}" y="${y + 4}" text-anchor="end">${NF.format(Math.round(v))}</text>`; }
+  a.forEach((v, i) => { const x = iz + i * an + an * 0.18, y = Y(v); s += `<rect x="${x}" y="${y}" width="${an * 0.64}" height="${H - ab - y}" rx="3" fill="#1B52BA"><title>${MESES[i]} ${anio}: ${NF.format(v)} contratos</title></rect><text x="${iz + i * an + an / 2}" y="${H - 12}" text-anchor="middle">${MESES[i]}</text>`; });
+  const pts = p.map((v, i) => v == null ? null : `${(iz + i * an + an / 2).toFixed(1)},${Y(v).toFixed(1)}`).filter(Boolean);
+  if (pts.length > 1) s += `<polyline points="${pts.join(' ')}" fill="none" stroke="#DC4A38" stroke-width="2.5"/>` + p.map((v, i) => v == null ? '' : `<circle cx="${iz + i * an + an / 2}" cy="${Y(v)}" r="4" fill="#DC4A38"><title>${MESES[i]} ${anio - 1}: ${NF.format(v)} contratos</title></circle>`).join('');
+  $('g-meses').innerHTML = s + '</svg>';
+  $('n-meses').innerHTML = `Barras azules: ${anio}. Línea roja: ${anio - 1}.` + (anio === new Date().getFullYear() ? ' El año en curso está incompleto.' : '');
+}
+
+// ---------- carga ----------
+async function cargarMapa() {
+  const a = estado.anio;
+  const [tot, dir, nat] = await Promise.all([
+    q({$select: `${DPTO}, count(*) as n`, $where: rangoAnio(a), $group: DPTO, $limit: 200}, 'Contratos por departamento'),
+    q({$select: `${DPTO}, count(*) as n`, $where: rangoAnio(a) + ' and ' + DIRECTA, $group: DPTO, $limit: 200}, 'Contratación directa por departamento'),
+    q({$select: `${DPTO}, count(*) as n`, $where: rangoAnio(a) + ' and ' + NATURAL, $group: DPTO, $limit: 200}, 'Personas naturales por departamento'),
+  ]);
+  porDpto = {}; variantes = {};
+  const sumar = (filas, campo) => filas.forEach(r => {
+    const c = codigoDe(r[DPTO]); if (!c) return;
+    porDpto[c] = porDpto[c] || {total: 0, directa: 0, naturales: 0};
+    porDpto[c][campo] += +r.n;
+    if (campo === 'total') (variantes[c] = variantes[c] || []).push(r[DPTO]);
+  });
+  sumar(tot, 'total'); sumar(dir, 'directa'); sumar(nat, 'naturales');
+  const sel = $('f-dpto'), actual = estado.dpto;
+  sel.innerHTML = '<option value="">Todo el país</option>' + Object.keys(GEO.departamentos)
+    .sort((x, y) => (nombres[x] || '').localeCompare(nombres[y] || '', 'es'))
+    .map(c => `<option value="${c}"${c === actual ? ' selected' : ''}${variantes[c] ? '' : ' disabled'}>${esc(nombres[c])}</option>`).join('');
+  dibujarMapa(); dibujarRanking();
+}
+
+async function cargarDetalle() {
+  const a = estado.anio, w = filtro(a);
+  const wAnt = filtro(a - 1);
+  const [total, dir, nat, serv, meses, mesesAnt, rangos, mods, ents, mayores] = await Promise.all([
+    q({$select: 'count(*) as n', $where: w}, 'Total de contratos'),
+    q({$select: 'count(*) as n', $where: w + ' and ' + DIRECTA}, 'Contratación directa'),
+    q({$select: 'count(*) as n', $where: w + ' and ' + NATURAL}, 'Personas naturales'),
+    q({$select: 'count(*) as n', $where: w + ' and ' + SERVICIOS}, 'Prestación de servicios'),
+    q({$select: `date_trunc_ym(${FECHA}) as mes, count(*) as n`, $where: w, $group: 'mes', $order: 'mes'}, 'Contratos por mes'),
+    q({$select: `date_trunc_ym(${FECHA}) as mes, count(*) as n`, $where: wAnt, $group: 'mes', $order: 'mes'}, 'Contratos por mes, año anterior'),
+    q({$select: "case(valor_contrato < 10000000, 'a', valor_contrato < 50000000, 'b', valor_contrato < 200000000, 'c', valor_contrato < 1000000000, 'd', valor_contrato < 100000000000, 'e', true, 'f') as r, count(*) as n", $where: w + ' and valor_contrato > 0', $group: 'r', $order: 'r'}, 'Contratos por rango de valor'),
+    q({$select: `${MOD}, count(*) as n`, $where: w, $group: MOD, $order: 'n desc', $limit: 60}, 'Contratos por modalidad'),
+    q({$select: 'nombre_de_la_entidad, count(*) as n', $where: w, $group: 'nombre_de_la_entidad', $order: 'n desc', $limit: 10}, 'Entidades con más contratos'),
+    q({$select: 'nombre_de_la_entidad, objeto_a_contratar, nom_raz_social_contratista, tipo_documento_proveedor, valor_contrato, url_contrato, ' + FECHA, $where: w, $order: 'valor_contrato desc', $limit: 40}, 'Contratos de mayor valor'),
+  ]);
+  const T = +(total[0]?.n || 0);
+  $('k-total').textContent = NF.format(T);
+  $('k-directa').textContent = porcentaje(+(dir[0]?.n || 0), T);
+  $('k-naturales').textContent = porcentaje(+(nat[0]?.n || 0), T);
+  $('k-servicios').textContent = porcentaje(+(serv[0]?.n || 0), T);
+  dibujarMeses(meses, mesesAnt, a);
+  const R = {a: 'Menos de $10 millones', b: '$10 a $50 millones', c: '$50 a $200 millones', d: '$200 millones a $1.000 millones', e: '$1.000 a $100.000 millones', f: 'Más de $100.000 millones'};
+  barrasHorizontales($('g-rangos'), rangos.map(r => [R[r.r], +r.n]));
+  const fam = {}; mods.forEach(r => { const f = familia(r[MOD]); fam[f] = (fam[f] || 0) + +r.n; });
+  barrasHorizontales($('g-modalidad'), Object.entries(fam).sort((x, y) => y[1] - x[1]), '#0C1E3F');
+  $('t-entidades').innerHTML = '<tr><th>#</th><th>Entidad</th><th class="n">Contratos</th><th class="n">% del total</th></tr>' +
+    ents.map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.nombre_de_la_entidad)}</td><td class="n">${NF.format(+r.n)}</td><td class="n">${porcentaje(+r.n, T)}</td></tr>`).join('');
+  const vistos = new Set(), unicos = [];
+  for (const r of mayores) { const k = r.url_contrato || (r.nombre_de_la_entidad + r.valor_contrato); if (vistos.has(k)) continue; vistos.add(k); unicos.push(r); if (unicos.length === 10) break; }
+  const natural = t => /c[ée]dula|persona natural|protecci/i.test(t || '');
+  $('t-mayores').innerHTML = '<tr><th>Entidad</th><th>Objeto</th><th>Contratista</th><th class="n">Valor</th><th>Firma</th></tr>' +
+    unicos.map(r => `<tr><td>${esc(r.nombre_de_la_entidad)}</td><td>${esc((r.objeto_a_contratar || '').slice(0, 140))}${(r.objeto_a_contratar || '').length > 140 ? '…' : ''}</td>` +
+      `<td>${natural(r.tipo_documento_proveedor) ? '<i>Persona natural</i>' : esc(r.nom_raz_social_contratista)}</td>` +
+      `<td class="n">${r.url_contrato ? `<a href="${esc(r.url_contrato)}" target="_blank" rel="noopener">${plata(r.valor_contrato)}</a>` : plata(r.valor_contrato)}${+r.valor_contrato >= 1e12 ? '<span class="alerta">Por verificar</span>' : ''}</td>` +
+      `<td>${esc((r[FECHA] || '').slice(0, 10))}</td></tr>`).join('');
+}
+
+async function actualizar(todo) {
+  consultas.length = 0;
+  $('estado').className = 'estado'; $('estado').textContent = 'Consultando datos abiertos…';
+  document.querySelector('main').classList.add('cargando');
+  try {
+    if (todo) await cargarMapa(); else { dibujarMapa(); dibujarRanking(); }
+    await cargarDetalle();
+    const lugar = estado.dpto ? nombres[estado.dpto] : 'todo el país';
+    $('estado').textContent = `${lugar} · ${estado.anio} · consultado ${new Date().toLocaleString('es-CO', {dateStyle: 'medium', timeStyle: 'short'})}`;
+    $('lista-consultas').innerHTML = consultas.map(([t, u]) => `<p><b>${esc(t)}</b><code>${esc(u)}</code></p>`).join('');
+  } catch (e) {
+    $('estado').className = 'estado error';
+    $('estado').textContent = 'No se pudo consultar datos.gov.co (' + e.message + '). Intenta de nuevo en unos minutos.';
+  }
+  document.querySelector('main').classList.remove('cargando');
+  const u = new URL(location.href); u.searchParams.set('anio', estado.anio);
+  if (estado.dpto) u.searchParams.set('dpto', estado.dpto); else u.searchParams.delete('dpto');
+  history.replaceState(null, '', u);
+}
+
+function elegirDpto(c) { estado.dpto = c; $('f-dpto').value = c; actualizar(false); }
+
+async function iniciar() {
+  const hoy = new Date().getFullYear(), sel = $('f-anio');
+  for (let a = hoy; a >= 2016; a--) sel.insertAdjacentHTML('beforeend', `<option value="${a}">${a}${a === hoy ? ' (en curso)' : ''}</option>`);
+  const u = new URL(location.href);
+  estado.anio = +(u.searchParams.get('anio') || hoy - 1);
+  estado.dpto = u.searchParams.get('dpto') || '';
+  sel.value = estado.anio;
+  try { GEO = await (await fetch('assets/colombia_dptos.json')).json(); } catch (e) { GEO = {viewBox: '0 0 10 10', departamentos: {}}; }
+  const titulo = s => s.toLowerCase().replace(/(^|[\s,(])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\b(De|Del|La|Y|D\.c\.)\b/g, w => w === 'D.c.' ? 'D. C.' : w.toLowerCase());
+  for (const [c, g] of Object.entries(GEO.departamentos)) {
+    codigoPorClave[clave(g.nombre)] = c;
+    nombres[c] = c === '11' ? 'Bogotá' : c === '88' ? 'San Andrés y Providencia' : titulo(g.nombre);
+  }
+  sel.addEventListener('change', () => { estado.anio = +sel.value; actualizar(true); });
+  $('f-dpto').addEventListener('change', e => elegirDpto(e.target.value));
+  $('f-limpiar').addEventListener('click', () => elegirDpto(''));
+  $('metricas').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    metrica = b.dataset.m; $('metricas').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+    dibujarMapa(); dibujarRanking();
+  }));
+  actualizar(true);
+}
+iniciar();
+})();
+</script>
+<footer class='sitio'><div class='in'><img class='lg' src='assets/logo-blanco.png' alt='Data Colombia'><div><div class='lm'>Datos que cuentan.</div><p>Data Colombia explica Colombia a través de sus datos abiertos. Cada pieza tiene un expediente con sus fuentes oficiales, el método y sus limitaciones.</p></div></div></footer></body></html>

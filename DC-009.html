@@ -6,6 +6,10 @@ a{color:var(--zafiro)}header.sitio{background:#fff;border-bottom:1px solid var(-
 .lema{font-size:14px;color:var(--pizarra);border-left:2px solid var(--denim);padding-left:12px}
 nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--prusia);font-size:15px;padding:6px 10px;border-radius:4px}
 nav a:hover,nav a.activo{background:var(--tiza);color:var(--zafiro)}
+nav .grupo{position:relative}nav .grupo>button{font:inherit;font-size:15px;background:none;border:0;color:var(--prusia);padding:6px 10px;border-radius:4px;cursor:pointer}
+nav .grupo>button:hover,nav .grupo>button.activo,nav .grupo:focus-within>button{background:var(--tiza);color:var(--zafiro)}
+nav .sub{display:none;position:absolute;right:0;top:100%;min-width:180px;background:#fff;border:1px solid var(--denim);border-radius:8px;box-shadow:0 10px 24px rgba(12,30,63,.12);padding:6px;z-index:9}
+nav .sub a{display:block}nav .grupo:hover .sub,nav .grupo:focus-within .sub{display:block}
 main{max-width:1080px;margin:0 auto;padding:36px 24px 70px}main.lectura{max-width:860px}
 h1{font-size:34px;line-height:1.15;margin:.2em 0}h2{font-size:21px;margin-top:2em;border-top:3px solid var(--zafiro);padding-top:.6em}
 .cod{color:var(--pizarra);letter-spacing:.06em;font-size:13px;text-transform:uppercase}.id{text-transform:none}
@@ -35,7 +39,7 @@ footer.sitio .lm{font-size:18px;color:#fff;font-weight:700}
 .flecha:hover{background:var(--zafiro);color:#fff}.flecha.izq{left:18px}.flecha.der{right:18px}
 .pasos{display:flex;justify-content:space-between;gap:16px;margin-top:2.5em;border-top:1px solid var(--denim);padding-top:1em}.pasos a{text-decoration:none;max-width:48%}.pasos .r{text-align:right;margin-left:auto}
 .pasos small{display:block;color:var(--pizarra);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
-@media(max-width:760px){.flecha{top:auto;bottom:16px;transform:none}.ficha{grid-template-columns:1fr}.ficha .portada{max-width:260px}.heroe .in{grid-template-columns:1fr}.heroe .marco{justify-self:start;max-width:300px}nav{margin-left:0}.heroe h1{font-size:30px}}</style></head><body><header class='sitio'><div class='barra'><a class='marca' href='index.html#inicio'><img src='assets/logo-navy.png' alt='Data Colombia'></a><span class='lema'>Datos que cuentan</span><nav><a href='index.html#inicio'>Inicio</a><a href='index.html#expedientes' class=activo>Expedientes</a><a href='index.html#videos'>Videos</a><a href='index.html#carruseles'>Carruseles</a></nav></div></header>
+@media(max-width:760px){nav .sub{left:0;right:auto}.flecha{top:auto;bottom:16px;transform:none}.ficha{grid-template-columns:1fr}.ficha .portada{max-width:260px}.heroe .in{grid-template-columns:1fr}.heroe .marco{justify-self:start;max-width:300px}nav{margin-left:0}.heroe h1{font-size:30px}}</style></head><body><header class='sitio'><div class='barra'><a class='marca' href='index.html#inicio'><img src='assets/logo-navy.png' alt='Data Colombia'></a><span class='lema'>Datos que cuentan</span><nav><a href='index.html#inicio'>Inicio</a><div class='grupo'><button type='button' class='activo' aria-haspopup='true'>Datos que cuentan <span aria-hidden='true'>&#9662;</span></button><div class='sub' role='menu'><a href='index.html#expedientes' class=activo>Expedientes</a><a href='index.html#videos'>Videos</a><a href='index.html#carruseles'>Carruseles</a></div></div><a href='secop.html'>Contratación pública</a></nav></div></header>
 <main class='lectura'><div class='ficha'><div>
 <div class='cod'>Expediente DC-009 · Video · 2026-11-02</div><h1>Hurto a personas por día</h1>
 <p>Hurto a personas por día de la semana en las cinco ciudades con más casos · Bogotá, Medellín, Cali, Barranquilla y Cartagena</p>
@@ -55,7 +59,7 @@ footer.sitio .lm{font-size:18px;color:#fff;font-weight:700}
 <h2>Limitaciones</h2><ul><li>Son casos denunciados: no todos los robos se denuncian.</li><li>Los meses recientes pueden aumentar cuando se incorporan denuncias tardías.</li></ul>
 <h2>La pieza</h2>
 <p><b>Texto de publicación:</b><br>En agosto de 2026, las cinco ciudades con más hurtos a personas registraron 14.084 casos: Bogotá 9.012, Medellín 2.076, Cali 1.276, Barranquilla 921 y Cartagena 799. En conjunto, los domingos y festivos tuvieron 27 % menos casos que un día hábil (345 frente a 475 por día). Bogotá concentró el 39 % de los casos del país. <br>Fuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 2 nov. 2026.<br>#Colombia #DataColombia #Seguridad</p>
-<p class='cod' style='margin-top:3em'>Expediente actualizado el 2026-11-28. Data Colombia no modifica los registros originales.</p><nav class='pasos' id='pasos'></nav></main><script>
+<p class='cod' style='margin-top:3em'>Expediente actualizado el 2026-12-06. Data Colombia no modifica los registros originales.</p><nav class='pasos' id='pasos'></nav></main><script>
 (async () => {
   const actual = location.pathname.split('/').pop().replace('.html', '');
   let L = [];
