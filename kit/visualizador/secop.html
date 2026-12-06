@@ -145,10 +145,16 @@ function plata(v) {
 }
 
 // ---------- gráficas (SVG propio, sin librerías) ----------
-function escala(v, max) {
-  const C = ['#E3EAF7', '#B4C8EC', '#7FA0DC', '#4876C9', '#1B52BA', '#0C1E3F'];
-  if (v == null || !max) return '#EEF1F5';
-  return C[Math.min(C.length - 1, Math.floor((v / max) * (C.length - 1) + 0.0001))];
+const PALETA = ['#E3EAF7', '#B4C8EC', '#7FA0DC', '#4876C9', '#1B52BA', '#0C1E3F'];
+// Clases por cuantiles: Bogotá concentra un tercio de los contratos y una escala lineal dejaría el resto del mapa sin contraste.
+function cortes(vals) {
+  const o = [...vals].sort((a, b) => a - b);
+  return PALETA.slice(1).map((_, i) => o[Math.floor((i + 1) * o.length / PALETA.length)]);
+}
+function escala(v, cs) {
+  if (v == null) return '#EEF1F5';
+  let i = 0; while (i < cs.length && v >= cs[i]) i++;
+  return PALETA[i];
 }
 
 function valorMapa(d) {
@@ -164,19 +170,17 @@ function dibujarMapa() {
   if (!GEO) return;
   svg.setAttribute('viewBox', GEO.viewBox);
   const vals = Object.keys(GEO.departamentos).map(c => valorMapa(porDpto[c])).filter(v => v != null);
-  const max = metrica === 'total' ? Math.max(1, ...vals) : 100;
-  const min = metrica === 'total' ? 0 : Math.min(...vals, 100);
+  const cs = cortes(vals);
   svg.innerHTML = Object.entries(GEO.departamentos).map(([c, g]) => {
     const v = valorMapa(porDpto[c]);
-    const rel = v == null ? null : metrica === 'total' ? v : (v - min) / Math.max(1, 100 - min) * 100;
-    return `<path d="${g.d}" data-c="${c}" fill="${escala(rel, metrica === 'total' ? max : 100)}" class="${c === estado.dpto ? 'sel' : ''}"><title>${esc(nombres[c] || g.nombre)}: ${fmtMetrica(v)}</title></path>`;
+    return `<path d="${g.d}" data-c="${c}" fill="${escala(v, cs)}" class="${c === estado.dpto ? 'sel' : ''}"><title>${esc(nombres[c] || g.nombre)}: ${fmtMetrica(v)}</title></path>`;
   }).join('');
   svg.querySelectorAll('path').forEach(p => {
     p.addEventListener('mouseenter', () => { const c = p.dataset.c; $('info').innerHTML = `<b>${esc(nombres[c] || GEO.departamentos[c].nombre)}</b>${fmtMetrica(valorMapa(porDpto[c]))}`; });
     p.addEventListener('click', () => elegirDpto(p.dataset.c === estado.dpto ? '' : p.dataset.c));
   });
-  const leyendaMin = metrica === 'total' ? '0' : PF.format(min) + ' %', leyendaMax = metrica === 'total' ? NF.format(max) : '100 %';
-  $('leyenda').innerHTML = `<span>${leyendaMin}</span>` + ['#E3EAF7', '#B4C8EC', '#7FA0DC', '#4876C9', '#1B52BA', '#0C1E3F'].map(c => `<i style="background:${c}"></i>`).join('') + `<span>${leyendaMax}</span>`;
+  const f = v => metrica === 'total' ? NF.format(Math.round(v)) : PF.format(v) + ' %';
+  $('leyenda').innerHTML = vals.length ? `<span>${f(Math.min(...vals))}</span>` + PALETA.map((c, i) => `<i style="background:${c}" title="${i ? 'desde ' + f(cs[i - 1]) : 'menos de ' + f(cs[0])}"></i>`).join('') + `<span>${f(Math.max(...vals))}</span><span>· seis grupos con el mismo número de departamentos</span>` : '';
 }
 
 function dibujarRanking() {
