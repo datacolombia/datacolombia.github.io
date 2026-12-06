@@ -2,7 +2,7 @@
   "_nota": "Inicio de sesión con Google para descargar los Excel del visualizador (secop.html). Si google_client_id o registro_url están vacíos, las descargas siguen libres y sin registro. El ID de cliente no es secreto. Ver kit/visualizador/REGISTRO.md.",
   "google_client_id": "298381172752-4vf4stcu650asjubvji0q2sl8qegst4n.apps.googleusercontent.com",
   "registro_url": "https://script.google.com/macros/s/AKfycbya32fGzsyrUlI1douMx203h8kEG4SSkAyXVZXnasI_sUg5m57H5NmoX0YiowG3Sbsf/exec",
-  "politica_version": "2026-12-06",
+  "politica_version": "2026-12-06.2",
   "responsable": {
     "nombre": "Diego F. Peña G.",
     "documento": "",
@@ -11,5 +11,10 @@
     "ciudad": "Bogotá D. C."
   },
   "hoja_registro": "https://docs.google.com/spreadsheets/d/1TFvTkV5pVcOHoIfRzvFwpv-uS3YUshH4R_bh2YS0_70/edit",
-  "proyecto_google_cloud": "data-colombia-516919"
+  "proyecto_google_cloud": "data-colombia-516919",
+  "avisos": {
+    "script": "Data Colombia - avisos (cuenta datacolombia.info, Apps Script)",
+    "bajas_url": "https://script.google.com/macros/s/AKfycbymI_00kg6z3V-75juzjJwPgUt0BW0bCyFHcsBPYcwi4DLh6wiPEecnA1_nA3NWU91ZMA/exec",
+    "envio": "lunes 7:00 America/Bogota"
+  }
 }

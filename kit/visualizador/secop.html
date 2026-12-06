@@ -841,13 +841,16 @@ function pintarSesion() {
   el.innerHTML = x ? `Sesión: ${esc(x.nombre || x.email)} · <a href="#" id="salir">cerrar</a>` : '';
   if (x) $('salir').addEventListener('click', e => { e.preventDefault(); sessionStorage.removeItem('vz_sesion'); try { google.accounts.id.disableAutoSelect(); } catch (_) {} pintarSesion(); });
 }
+const objetivoSeguimiento = informe => informe.startsWith('Historial') && historial ? historial.nombre : estado.ent || '';
 async function conRegistro(informe, accion) {
   if (!registroActivo()) return accion();
   const x = sesion();
-  if (x && await enviarRegistro(x, informe)) return accion();
+  // Con sesión iniciada: si hay algo que seguir, se pregunta de nuevo (sin volver a iniciar sesión); si no, se descarga directo.
+  if (x && objetivoSeguimiento(informe)) return abrirRegistro(informe, accion, x);
+  if (x && await enviarRegistro(Object.assign({}, x, {boletin: false}), informe)) return accion();
   abrirRegistro(informe, accion);
 }
-function abrirRegistro(informe, accion) {
+function abrirRegistro(informe, accion, conSesion) {
   let m = $('modal-registro');
   if (!m) {
     document.body.insertAdjacentHTML('beforeend', `<div class="modal-fondo" id="modal-registro" role="dialog" aria-modal="true" aria-labelledby="mr-t"><div class="modal">
@@ -855,8 +858,9 @@ function abrirRegistro(informe, accion) {
       <h3 id="mr-t">Descarga el informe con tu cuenta de Google</h3>
       <p class="nota">Pedimos iniciar sesión solo para los informes en Excel. Google nos comparte tu nombre y correo; nunca vemos tu contraseña. Las gráficas, el buscador y los historiales siguen libres.</p>
       <label>¿Cuál es tu perfil? (opcional)<select id="mr-perfil"><option value="">Prefiero no decirlo</option>${PERFILES.map(p => `<option>${p}</option>`).join('')}</select></label>
-      <label class="check"><input type="checkbox" id="mr-boletin"> Quiero recibir el boletín de Data Colombia (opcional).</label>
-      <label class="check"><input type="checkbox" id="mr-acepto"> <span>Autorizo a Data Colombia a tratar mi nombre, correo, perfil y los filtros de mis descargas para las finalidades de la <a href="${esc(VZC.politica_url || 'privacidad.html')}" target="_blank" rel="noopener">política de tratamiento de datos</a> (Ley 1581 de 2012).</span></label>
+      <label class="check" id="mr-boletin-caja"><input type="checkbox" id="mr-boletin"> <span id="mr-boletin-txt"></span></label>
+      <label class="check"><input type="checkbox" id="mr-acepto"> <span>Autorizo a Data Colombia a tratar mi nombre, correo, perfil y los filtros de mis descargas (y, si lo marqué, a enviarme avisos de seguimiento) para las finalidades de la <a href="${esc(VZC.politica_url || 'privacidad.html')}" target="_blank" rel="noopener">política de tratamiento de datos</a> (Ley 1581 de 2012).</span></label>
+      <button type="button" class="boton-excel" id="mr-descargar" hidden>Descargar</button>
       <div class="gis-caja" id="mr-gis-caja"><div id="mr-gis"></div><div class="gis-tapa" id="mr-tapa">Marca la autorización para continuar</div></div>
       <p class="vacio" id="mr-error"></p>
     </div></div>`);
@@ -866,6 +870,20 @@ function abrirRegistro(informe, accion) {
     $('mr-acepto').addEventListener('change', e => { $('mr-gis-caja').classList.toggle('listo', e.target.checked); });
   }
   m.hidden = false; $('mr-error').textContent = '';
+  // La casilla ofrece seguir lo que se está descargando: el contratista del historial o la entidad filtrada.
+  const sigue = objetivoSeguimiento(informe);
+  $('mr-boletin-caja').hidden = !sigue; $('mr-boletin').checked = false;
+  $('mr-boletin-txt').textContent = sigue ? `Avísenme por correo cuando ${sigue} firme contratos nuevos en SECOP (un correo semanal solo si hay novedades; opcional).` : '';
+  // Modo con sesión: sin botón de Google, solo «Descargar».
+  $('mr-t').textContent = conSesion ? '¿Quieres seguir este caso?' : 'Descarga el informe con tu cuenta de Google';
+  $('mr-gis-caja').hidden = !!conSesion; $('mr-descargar').hidden = !conSesion;
+  $('mr-descargar').onclick = async () => {
+    if (!$('mr-acepto').checked) { $('mr-error').textContent = 'Marca la casilla de autorización para continuar.'; return; }
+    $('mr-error').textContent = 'Registrando…';
+    await enviarRegistro(Object.assign({}, conSesion, {perfil: $('mr-perfil').value || conSesion.perfil, boletin: $('mr-boletin').checked}), informe);
+    m.hidden = true; accion();
+  };
+  if (conSesion) return;
   m.dataset.informe = informe; M_ACCION = accion;
   const arrancar = () => {
     google.accounts.id.initialize({client_id: VZC.google_client_id, auto_select: false, context: 'signin', ux_mode: 'popup', callback: async resp => {
