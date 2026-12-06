@@ -243,10 +243,10 @@ function pintarRanking() {
 
 // Barras horizontales clicables: filas = [[clave, etiqueta, valor]]
 function barras(el, filas, dim, color) {
-  const W = 560, alto = 34, H = filas.length * alto + 8, izq = 200, max = Math.max(1, ...filas.map(f => f[2]));
+  const W = Math.max(320, Math.min(640, el.clientWidth || 560)), alto = 34, H = filas.length * alto + 8, izq = Math.min(200, Math.round(W * 0.42)), max = Math.max(1, ...filas.map(f => f[2]));
   const total = filas.reduce((s, f) => s + f[2], 0), sel = estado[dim];
   el.innerHTML = `<svg viewBox="0 0 ${W} ${H}">` + filas.map((f, i) => {
-    const w = (W - izq - 110) * f[2] / max, y = i * alto + 6, on = sel === String(f[0]), apagado = sel !== '' && !on;
+    const w = (W - izq - (W < 480 ? 96 : 110)) * f[2] / max, y = i * alto + 6, on = sel === String(f[0]), apagado = sel !== '' && !on;
     return `<g class="clic${on ? ' on' : ''}${apagado ? ' off' : ''}" data-v="${esc(f[0])}" tabindex="0" role="button" aria-label="Filtrar por ${esc(f[1])}">` +
       `<rect x="0" y="${y}" width="${W}" height="${alto - 2}" fill="transparent"/>` +
       `<text x="${izq - 10}" y="${y + 17}" text-anchor="end" class="et">${esc(f[1])}</text><rect x="${izq}" y="${y + 4}" width="${Math.max(1, w).toFixed(1)}" height="20" rx="3" fill="${on ? '#DC4A38' : color}"/>` +
@@ -259,13 +259,13 @@ function barras(el, filas, dim, color) {
 }
 
 function pintarMeses() {
-  const a = estado.anio, W = 1000, H = 300, iz = 64, ab = 34, ar = 18, an = (W - iz - 12) / 12;
+  const a = estado.anio, W = Math.max(330, Math.min(1000, $('g-meses').clientWidth || 1000)), H = W < 600 ? 240 : 300, iz = W < 600 ? 46 : 64, ab = 34, ar = 18, an = (W - iz - 12) / 12;
   const act = agrupar(filas(a, ['mes']), C.mes), prev = cubos[a - 1] ? agrupar(filas(a - 1, ['mes']), C.mes) : null;
   const A = MESES.map((_, i) => act[i + 1] || 0), P = prev ? MESES.map((_, i) => prev[i + 1] ?? null) : [];
   const max = Math.max(1, ...A, ...P.filter(v => v != null));
   const Y = v => H - ab - (H - ab - ar) * v / max, sel = estado.mes;
   let s = `<svg viewBox="0 0 ${W} ${H}">`;
-  if (GARANTIAS[a]) s += `<rect x="${iz + an}" y="${ar}" width="${an * 5}" height="${H - ab - ar}" fill="#FDECEA"/><text x="${iz + an + 8}" y="${ar + 16}" style="fill:#DC4A38;font-weight:600">${GARANTIAS[a]}</text>`;
+  if (GARANTIAS[a]) s += `<rect x="${iz + an}" y="${ar}" width="${an * 5}" height="${H - ab - ar}" fill="#FDECEA"/><text x="${iz + an + 6}" y="${ar + 16}" style="fill:#DC4A38;font-weight:600">${W < 600 ? 'Ley de Garantías' : GARANTIAS[a]}</text>`;
   for (let k = 0; k <= 4; k++) { const v = max * k / 4, y = Y(v); s += `<line x1="${iz}" x2="${W - 8}" y1="${y}" y2="${y}" stroke="#CBD5E1" stroke-width="${k ? 0.6 : 1}"/><text x="${iz - 8}" y="${y + 4}" text-anchor="end">${NF.format(Math.round(v))}</text>`; }
   A.forEach((v, i) => {
     const x = iz + i * an, y = Y(v), on = sel === String(i + 1), off = sel !== '' && !on;
@@ -300,6 +300,13 @@ function pintarKpis() {
     const d = prev ? `${act >= prev ? '+' : ''}${PF.format(100 * (act - prev) / prev)} %` : '';
     $('k-cmp').textContent = !d ? '' : rango ? `${d} en ${rango}frente al mismo periodo de ${a - 1}` : `${d} frente a ${a - 1}`;
   } else $('k-cmp').textContent = '';
+}
+
+function redibujar() {  // solo gráficas SVG, sin volver a consultar las tablas
+  pintarMeses();
+  barras($('g-rangos'), IND.dimensiones.r.map((t, i) => [i, t, agrupar(filas(estado.anio, ['r']), C.r)[i] || 0]).filter(x => x[2] > 0), 'r', '#1B52BA');
+  const F = agrupar(filas(estado.anio, ['f']), C.f);
+  barras($('g-modalidad'), FAMILIAS.map(k => [k, IND.dimensiones.f[k], F[k] || 0]).filter(x => x[2] > 0).sort((a, b) => b[2] - a[2]), 'f', '#0C1E3F');
 }
 
 function pintar() {
@@ -396,7 +403,7 @@ async function iniciar3D() {
     // cámara orbital simple: arrastrar gira, rueda o pellizco acerca
     let giro = -0.1, incl = 0.72, dist = 16, animando = true;
     const ponerCam = () => { cam.position.set(Math.sin(giro) * Math.sin(incl) * dist, -Math.cos(giro) * Math.sin(incl) * dist, Math.cos(incl) * dist); cam.up.set(0, 0, 1); cam.lookAt(0, 0.35, 0.4); };
-    const tam = () => { const w = caja.clientWidth || 500, h = Math.max(320, Math.min(620, w * 1.05)); r.setSize(w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); animando = true; };
+    const tam = () => { const w = caja.clientWidth || 500, h = Math.max(320, Math.min(620, w * 1.05)); r.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); animando = true; };
     new ResizeObserver(tam).observe(caja); tam(); ponerCam();
     const ray = new T.Raycaster(), mouse = new T.Vector2();
     let sobre = null, resaltado = null, arrastre = null, movido = 0;
@@ -605,6 +612,8 @@ async function iniciar() {
   $('vistas').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { vista = b.dataset.v; ponerVista(); }));
   $('excel').addEventListener('click', informe);
   ponerVista();
+  let anchoPrevio = 0, t;
+  new ResizeObserver(() => { const w = $('g-meses').clientWidth; if (Math.abs(w - anchoPrevio) > 30 && cubos[estado.anio]) { anchoPrevio = w; clearTimeout(t); t = setTimeout(redibujar, 150); } }).observe(document.querySelector('main'));
   await cambiarAnio(a);
 }
 iniciar();
