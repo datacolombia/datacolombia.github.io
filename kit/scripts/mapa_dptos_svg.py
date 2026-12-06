@@ -1,6 +1,6 @@
 """Genera kit/expediente/colombia_dptos.json: trazos SVG simplificados de los 33 departamentos
 (fuente: kit/geo_src/colombia_mapa/co_2018_MGN_DPTO_POLITICO.geojson, DANE MGN 2018).
-Lo usa el visualizador de contratación pública (secop.html). Uso: python kit/scripts/mapa_dptos_svg.py"""
+Lo usa el visualizador de contratación pública (secop.html). San Andrés va ampliado en recuadro. Uso: python kit/scripts/mapa_dptos_svg.py"""
 import json, math, os
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 g = json.load(open(os.path.join(RAIZ, "kit/geo_src/colombia_mapa/co_2018_MGN_DPTO_POLITICO.geojson")))
@@ -20,17 +20,31 @@ def anillos(geo):
     polys = geo["coordinates"] if geo["type"] == "MultiPolygon" else [geo["coordinates"]]
     return [r for poly in polys for r in poly]
 
-pts = [c for f in g["features"] for r in anillos(f["geometry"]) for c in r]
-x0 = min(p[0] for p in pts); y1 = max(p[1] for p in pts)
+# San Andrés y Providencia (88) va como recuadro ampliado ×4 en el Caribe, cerca de la costa (como en los mapas oficiales).
+ISLA, AUMENTO = "88", 4
+tierra = [c for f in g["features"] if f["properties"]["DPTO_CCDGO"] != ISLA for r in anillos(f["geometry"]) for c in r]
+x0 = min(p[0] for p in tierra); y1 = max(p[1] for p in tierra)
+isla = [c for f in g["features"] if f["properties"]["DPTO_CCDGO"] == ISLA for r in anillos(f["geometry"]) for c in r]
+cx, cy = sum(p[0] for p in isla) / len(isla), sum(p[1] for p in isla) / len(isla)
+DESTINO = (x0 + 1.0, y1 - 1.3)  # grados: mar Caribe al occidente de La Guajira y al norte de Urabá
+
+def recuadro(p):
+    return [DESTINO[0] + (p[0] - cx) * AUMENTO, DESTINO[1] + (p[1] - cy) * AUMENTO]
+
+for f in g["features"]:
+    if f["properties"]["DPTO_CCDGO"] == ISLA:
+        geo = f["geometry"]
+        if geo["type"] == "MultiPolygon": geo["coordinates"] = [[[recuadro(p) for p in r] for r in poly] for poly in geo["coordinates"]]
+        else: geo["coordinates"] = [[recuadro(p) for p in r] for r in geo["coordinates"]]
 X = lambda lon: round((lon - x0) * K * ESC, 1); Y = lambda lat: round((y1 - lat) * ESC, 1)
 out, W, H = {}, 0, 0
 for f in g["features"]:
-    d = []
+    d, tol = [], TOL / 3 if f["properties"]["DPTO_CCDGO"] == ISLA else TOL
     for r in anillos(f["geometry"]):
         r = r[:-1] if r[0] == r[-1] else r  # anillo cerrado: se simplifica abierto y se cierra con Z
         m = len(r) // 2
-        s = dp(r[:m + 1], TOL)[:-1] + dp(r[m:], TOL)
-        if len(s) < 4 and len(r) > 8: s = dp(r[:m + 1], TOL / 6)[:-1] + dp(r[m:], TOL / 6)  # islas pequeñas
+        s = dp(r[:m + 1], tol)[:-1] + dp(r[m:], tol)
+        if len(s) < 4 and len(r) > 8: s = dp(r[:m + 1], tol / 6)[:-1] + dp(r[m:], tol / 6)  # islas pequeñas
         if len(s) < 3: continue
         d.append("M" + "L".join(f"{X(a)} {Y(b)}" for a, b in s) + "Z")
         W = max(W, *(X(a) for a, _ in s)); H = max(H, *(Y(b) for _, b in s))

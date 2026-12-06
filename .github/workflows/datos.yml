@@ -31,3 +31,8 @@ jobs:
           git config user.name "datacolombia-bot"; git config user.email "actions@users.noreply.github.com"
           git add datos; git commit -q -m "Datos actualizados" || exit 0
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+  secop:
+    # Cubos del visualizador de contratación pública (meses recientes); no corre en los push de consultas.
+    if: github.event_name != 'push'
+    uses: ./.github/workflows/secop.yml
+    with: { alcance: reciente }

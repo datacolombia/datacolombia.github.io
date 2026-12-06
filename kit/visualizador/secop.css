@@ -9,9 +9,11 @@
 .filtros select{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--denim);border-radius:6px;background:#fff;color:var(--prusia);min-width:150px}
 .filtros .estado{margin-left:auto;font-size:13px;color:var(--pizarra)}
 .filtros .estado.error{color:var(--bermellon)}
-.limpiar{font:inherit;font-size:14px;background:none;border:1px solid var(--zafiro);color:var(--zafiro);border-radius:6px;padding:7px 12px;cursor:pointer}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:22px 0 0}
-.kpi{background:#fff;border:1px solid var(--denim);border-radius:10px;padding:16px 18px}
+.kpi{background:#fff;border:1px solid var(--denim);border-radius:10px;padding:16px 18px;font:inherit;text-align:left;color:inherit}
+button.kpi{cursor:pointer;transition:border-color .15s,box-shadow .15s}button.kpi:hover{border-color:var(--zafiro);box-shadow:0 4px 14px rgba(27,82,186,.12)}
+button.kpi.on{border:2px solid var(--bermellon);background:#fff7f6}.kpi .tip{font-size:11px;color:var(--zafiro);margin-top:6px;letter-spacing:.04em;text-transform:uppercase}
+.kpi .cmp{font-size:13px;color:var(--pizarra);margin-top:6px}
 .kpi .v{font-size:34px;font-weight:800;line-height:1.1;color:var(--prusia);font-variant-numeric:tabular-nums}
 .kpi .l{font-size:14px;color:var(--pizarra);margin-top:4px}
 .kpi.acento .v{color:var(--zafiro)}
@@ -43,3 +45,21 @@ table.datos td.n,table.datos th.n{text-align:right;font-variant-numeric:tabular-
 details.consultas{margin-top:12px;font-size:13px}details.consultas code{display:block;margin:4px 0}
 .metodo li{font-size:15px}
 @media(max-width:860px){.dos{grid-template-columns:1fr}.filtros{position:static}.filtros .estado{margin-left:0;width:100%}.ranking li{grid-template-columns:110px 1fr 60px}.vz-intro h1{font-size:30px}}
+
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.chip{font:inherit;font-size:13px;background:var(--prusia);color:#fff;border:0;border-radius:16px;padding:5px 11px;cursor:pointer}
+.chip span{opacity:.75;margin-left:3px}.chip:hover{background:var(--bermellon)}
+.chip.limpiar-todo{background:#fff;color:var(--prusia);border:1px solid var(--denim)}
+.boton-excel{font:inherit;font-size:14px;font-weight:600;background:#1D6F42;color:#fff;border:0;border-radius:6px;padding:9px 14px;cursor:pointer}
+.boton-excel:disabled{opacity:.5;cursor:default}.boton-excel:not(:disabled):hover{background:#155a35}
+.cab-panel{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.vistas{display:flex;border:1px solid var(--denim);border-radius:16px;overflow:hidden}
+.vistas button{font:inherit;font-size:13px;border:0;background:#fff;color:var(--prusia);padding:4px 12px;cursor:pointer}
+.vistas button.on{background:var(--prusia);color:#fff}
+.mapa3d{width:100%;min-height:320px;border-radius:8px;background:radial-gradient(ellipse at 50% 40%,#fff 0%,#f4f6f9 75%)}
+.mapa3d canvas{display:block;border-radius:8px}
+.grafica g.clic{cursor:pointer}.grafica g.clic:hover text.et{fill:var(--zafiro);font-weight:700}
+.grafica g.clic:hover rect[rx]{opacity:.85}.grafica g.clic.off{opacity:.38}.grafica g.clic.off:hover{opacity:.7}
+.grafica g.clic.on text.et{fill:var(--bermellon);font-weight:700}.grafica g.clic:focus{outline:none}.grafica g.clic:focus text.et{text-decoration:underline}
+.grafica text.val{fill:var(--prusia);font-weight:600}
+.ranking li:focus{outline:2px solid var(--zafiro)}
