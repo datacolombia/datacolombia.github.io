@@ -11,5 +11,10 @@
     "ciudad": "Bogotá D. C."
   },
   "hoja_registro": "https://docs.google.com/spreadsheets/d/1TFvTkV5pVcOHoIfRzvFwpv-uS3YUshH4R_bh2YS0_70/edit",
-  "proyecto_google_cloud": "data-colombia-516919"
+  "proyecto_google_cloud": "data-colombia-516919",
+  "avisos": {
+    "script": "Data Colombia - avisos (cuenta datacolombia.info, Apps Script)",
+    "bajas_url": "https://script.google.com/macros/s/AKfycbymI_00kg6z3V-75juzjJwPgUt0BW0bCyFHcsBPYcwi4DLh6wiPEecnA1_nA3NWU91ZMA/exec",
+    "envio": "lunes 7:00 America/Bogota"
+  }
 }
