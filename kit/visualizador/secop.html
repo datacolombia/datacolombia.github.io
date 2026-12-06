@@ -30,6 +30,16 @@
     <div id="r-buscar" class="r-buscar" aria-live="polite"></div>
   </section>
 
+  <section class="panel buscador" id="historial">
+    <h3>Historial de un contratista</h3>
+    <p class="nota">Escribe el NIT o el comienzo del nombre de una empresa u organización. Por privacidad no mostramos historiales de personas naturales. No depende de los filtros de la página.</p>
+    <form id="f-hist" class="fila-buscar" autocomplete="off">
+      <input id="q-hist" type="search" placeholder="NIT (p. ej. 900082143) o nombre (p. ej. GECELCA)" aria-label="NIT o nombre del contratista" maxlength="80">
+      <button type="submit">Ver historial</button>
+    </form>
+    <div id="r-hist" class="r-buscar" aria-live="polite"></div>
+  </section>
+
   <div class="dos">
     <section class="panel">
       <div class="cab-panel"><h3>Mapa por departamento</h3>
@@ -393,10 +403,10 @@ function cargarTablas() {
       const vistos = new Set(), unicos = [], natural = t => /c[ée]dula|persona natural|protecci/i.test(t || '');
       may.sort((x, y) => (+y.valor_contrato || 0) - (+x.valor_contrato || 0));
       for (const r of may) { const k = r.url_contrato || (r.nombre_de_la_entidad + r.valor_contrato); if (vistos.has(k)) continue; vistos.add(k); unicos.push(r); if (unicos.length === 25) break; }
-      tablas.mayores = unicos.map(r => ({entidad: r.nombre_de_la_entidad, objeto: r.objeto_a_contratar || '', contratista: natural(r.tipo_documento_proveedor) ? 'Persona natural' : (r.nom_raz_social_contratista || ''),
+      tablas.mayores = unicos.map(r => ({entidad: r.nombre_de_la_entidad, objeto: r.objeto_a_contratar || '', contratista: natural(r.tipo_documento_proveedor) ? 'Persona natural' : (r.nom_raz_social_contratista || ''), doc: natural(r.tipo_documento_proveedor) ? '' : (r.documento_proveedor || ''),
         valor: +r.valor_contrato, verificar: +r.valor_contrato >= 1e12, fecha: (r[FECHA] || '').slice(0, 10), url: r.url_contrato || ''}));
       $('t-mayores').innerHTML = '<tr><th>Entidad</th><th>Objeto</th><th>Contratista</th><th class="n">Valor</th><th>Firma</th></tr>' +
-        tablas.mayores.slice(0, 10).map(r => `<tr><td>${esc(r.entidad)}</td><td>${esc(r.objeto.slice(0, 140))}${r.objeto.length > 140 ? '…' : ''}</td><td>${r.contratista === 'Persona natural' ? '<i>Persona natural</i>' : esc(r.contratista)}</td>` +
+        tablas.mayores.slice(0, 10).map(r => `<tr><td>${esc(r.entidad)}</td><td>${esc(r.objeto.slice(0, 140))}${r.objeto.length > 140 ? '…' : ''}</td><td>${r.contratista === 'Persona natural' ? '<i>Persona natural</i>' : enlaceHistorial(r.contratista, r.doc)}</td>` +
           `<td class="n">${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${plata(r.valor)}</a>` : plata(r.valor)}${r.verificar ? '<span class="alerta">Por verificar</span>' : ''}</td><td>${esc(r.fecha)}</td></tr>`).join('');
       $('lista-consultas').innerHTML = `<p><b>Agregados precalculados</b><code>${esc(new URL(DATOS + estado.anio + '.json', location.href).href)}</code></p>` +
         consultas.map(([t, u]) => `<p><b>${esc(t)}</b><code>${esc(u)}</code></p>`).join('');
@@ -414,7 +424,7 @@ function consultaMayores(w, sig) {
   const R = agrupar(filas(estado.anio), C.r);
   let acum = 0, umbral = null;
   for (let i = 6; i >= 1; i--) { acum += R[i] || 0; if (acum >= 30) { umbral = acum <= 5000 ? PISO_RANGO[i] : null; break; } }
-  const sel = 'nombre_de_la_entidad, objeto_a_contratar, nom_raz_social_contratista, tipo_documento_proveedor, valor_contrato, url_contrato, ' + FECHA;
+  const sel = 'nombre_de_la_entidad, objeto_a_contratar, nom_raz_social_contratista, tipo_documento_proveedor, documento_proveedor, valor_contrato, url_contrato, ' + FECHA;
   if (umbral == null && acum >= 30) return q({$select: sel, $where: w, $order: 'valor_contrato desc', $limit: 60}, 'Contratos de mayor valor', sig);
   return q({$select: sel, $where: w + (umbral ? ` and valor_contrato >= ${umbral}` : ''), $limit: 5000}, 'Contratos de mayor valor (desde el umbral; se ordenan en la página)', sig);
 }
@@ -638,7 +648,7 @@ function informe() {
 window.__secopInforme = informe;  // para pruebas
 
 // ---------- buscador por número de contrato o de proceso ----------
-const CAMPOS_CONTRATO = 'numero_del_contrato, numero_de_proceso, nombre_de_la_entidad, departamento_entidad, municipio_entidad, modalidad_de_contrataci_n, tipo_de_contrato, estado_del_proceso, objeto_a_contratar, nom_raz_social_contratista, tipo_documento_proveedor, valor_contrato, ' + FECHA + ', fecha_inicio_ejecuci_n, fecha_fin_ejecuci_n, url_contrato, origen';
+const CAMPOS_CONTRATO = 'documento_proveedor, numero_del_contrato, numero_de_proceso, nombre_de_la_entidad, departamento_entidad, municipio_entidad, modalidad_de_contrataci_n, tipo_de_contrato, estado_del_proceso, objeto_a_contratar, nom_raz_social_contratista, tipo_documento_proveedor, valor_contrato, ' + FECHA + ', fecha_inicio_ejecuci_n, fecha_fin_ejecuci_n, url_contrato, origen';
 function fichaContrato(r, veces) {
   const natural = /c[ée]dula|persona natural|protecci/i.test(r.tipo_documento_proveedor || '');
   const f = x => (x || '').slice(0, 10) || '–';
@@ -646,7 +656,7 @@ function fichaContrato(r, veces) {
     `${r.numero_de_proceso ? ` · proceso <code>${esc(r.numero_de_proceso)}</code>` : ''}${veces > 1 ? ` · <span class="aviso">aparece ${veces} veces en la base</span>` : ''}</div>` +
     `<p class="obj">${esc((r.objeto_a_contratar || '').slice(0, 400))}${(r.objeto_a_contratar || '').length > 400 ? '…' : ''}</p>` +
     `<dl><dt>Entidad</dt><dd>${esc(r.nombre_de_la_entidad)}${r.municipio_entidad ? ` (${esc(r.municipio_entidad)}, ${esc(r.departamento_entidad)})` : ''}</dd>` +
-    `<dt>Contratista</dt><dd>${natural ? '<i>Persona natural</i>' : esc(r.nom_raz_social_contratista || '–')}</dd>` +
+    `<dt>Contratista</dt><dd>${natural ? '<i>Persona natural</i>' : enlaceHistorial(r.nom_raz_social_contratista || '–', r.documento_proveedor)}</dd>` +
     `<dt>Valor</dt><dd>${plata(+r.valor_contrato || 0)}${+r.valor_contrato >= 1e12 ? '<span class="alerta">Por verificar</span>' : ''}</dd>` +
     `<dt>Modalidad</dt><dd>${esc(r.modalidad_de_contrataci_n || '–')} · ${esc(r.tipo_de_contrato || '–')}</dd>` +
     `<dt>Fechas</dt><dd>Firma ${f(r[FECHA])} · ejecución ${f(r.fecha_inicio_ejecuci_n)} a ${f(r.fecha_fin_ejecuci_n)}</dd>` +
@@ -688,6 +698,123 @@ async function buscarContrato(e) {
   }
 }
 
+// ---------- historial por contratista (solo personas jurídicas) ----------
+function enlaceHistorial(nombre, doc) {
+  const v = variantesNit(doc || '');
+  return v.base && v.base.length >= 6 ? `<a href="#historial" class="ver-hist" data-nit="${esc(v.base)}" title="Ver el historial de este contratista">${esc(nombre)}</a>` : esc(nombre);
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('a.ver-hist'); if (!a) return;
+  e.preventDefault(); $('q-hist').value = a.dataset.nit; $('historial').scrollIntoView({behavior: 'smooth'}); buscarHistorial();
+});
+// El mismo NIT aparece escrito de varias formas (con o sin puntos y dígito de verificación): se consultan todas.
+function digitoVerificacion(n) {
+  const P = [3, 7, 13, 17, 19, 23, 29, 37, 41, 43, 47, 53, 59, 67, 71]; let s = 0;
+  [...n].reverse().forEach((d, i) => { s += +d * (P[i] || 0); });
+  s %= 11; return s > 1 ? 11 - s : s;
+}
+function variantesNit(t) {
+  let n = String(t).replace(/[^0-9-]/g, '');
+  if (/-\d$/.test(n)) n = n.slice(0, -2);
+  n = n.replace(/-/g, '');
+  if (n.length === 10 && digitoVerificacion(n.slice(0, 9)) === +n[9]) n = n.slice(0, 9);
+  const dv = digitoVerificacion(n), puntos = n.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  return {base: n, lista: [n, `${n}-${dv}`, `${n}${dv}`, puntos, `${puntos}-${dv}`]};
+}
+const FAM_SQL = `case(${MOD} like '%DIRECTA%','dir',${MOD} like '%ESPECIAL%','esp',${MOD} like '%NIMA CUANT%','min',${MOD} like '%LICITACI%','lic',${MOD} like '%CONCURSO%','con',${MOD} like '%SUBASTA%' or ${MOD} like '%ABREVIADA%' or ${MOD} like '%ACUERDO MARCO%','sel',true,'otr')`;
+let historial = null, buscandoH = null;
+async function buscarHistorial(e) {
+  if (e) e.preventDefault();
+  const texto = $('q-hist').value.trim();
+  if (texto.length < 3) { $('r-hist').innerHTML = '<p class="vacio">Escribe al menos 3 caracteres.</p>'; return; }
+  if (buscandoH) buscandoH.abort();
+  buscandoH = new AbortController(); const sig = buscandoH.signal;
+  $('r-hist').innerHTML = '<p class="nota">Buscando…</p>';
+  try {
+    if (/^[\d.\s-]+$/.test(texto)) return await cargarHistorial(variantesNit(texto), sig);
+    // nombre: coincidencia al comienzo (rápida); se prueba tal cual y en mayúsculas
+    const U = texto.toUpperCase().replace(/[%_']/g, ''), T = texto.replace(/[%_']/g, '');
+    const L = await q({$select: 'nom_raz_social_contratista, documento_proveedor, tipo_documento_proveedor, count(*) as n',
+      $where: `(nom_raz_social_contratista like ${lit(U + '%')} or nom_raz_social_contratista like ${lit(T + '%')}) and not ${NATURAL}`,
+      $group: 'nom_raz_social_contratista, documento_proveedor, tipo_documento_proveedor', $order: 'n desc', $limit: 200}, 'Buscar contratista por nombre', sig);
+    const porNit = new Map();
+    for (const r of L) {
+      const v = variantesNit(r.documento_proveedor || ''); if (!v.base || v.base.length < 6) continue;
+      const g = porNit.get(v.base) || {v, nombre: r.nom_raz_social_contratista, n: 0}; g.n += +r.n; porNit.set(v.base, g);
+    }
+    const G = [...porNit.values()].sort((a, b) => b.n - a.n).slice(0, 12);
+    if (!G.length) { $('r-hist').innerHTML = `<p class="vacio">No encontramos empresas cuyo nombre empiece por «${esc(texto)}». Prueba con el NIT o con otra forma del nombre (por ejemplo sin «S.A.S.»).</p>`; return; }
+    if (G.length === 1) return await cargarHistorial(G[0].v, sig);
+    $('r-hist').innerHTML = '<p class="nota">Elige el contratista:</p><ul class="candidatos">' + G.map((g, i) => `<li><button type="button" data-i="${i}"><b>${esc(g.nombre)}</b> · NIT ${esc(g.v.base)} · ${NF.format(g.n)} contratos</button></li>`).join('') + '</ul>';
+    $('r-hist').querySelectorAll('.candidatos button').forEach(b => b.addEventListener('click', () => { $('r-hist').innerHTML = '<p class="nota">Cargando historial…</p>'; cargarHistorial(G[+b.dataset.i].v, sig).catch(() => {}); }));
+  } catch (err) {
+    if (err.name !== 'AbortError') $('r-hist').innerHTML = `<p class="vacio">No se pudo consultar datos.gov.co (${esc(err.message)}).</p>`;
+  }
+}
+async function cargarHistorial(v, sig) {
+  const docs = `documento_proveedor in (${v.lista.map(lit).join(',')})`;
+  const [agg, recientes, tipos] = await Promise.all([
+    q({$select: `date_extract_y(${FECHA}) as y, nombre_de_la_entidad as e, departamento_entidad as d, ${FAM_SQL} as f, count(*) as n`, $where: docs + ` and not ${NATURAL}`, $group: 'y, e, d, f', $limit: 50000}, 'Historial del contratista', sig),
+    q({$select: CAMPOS_CONTRATO + ', documento_proveedor', $where: docs + ` and not ${NATURAL}`, $order: FECHA + ' desc', $limit: 60}, 'Contratos recientes del contratista', sig),
+    q({$select: 'tipo_documento_proveedor, nom_raz_social_contratista, count(*) as n', $where: docs, $group: 'tipo_documento_proveedor, nom_raz_social_contratista', $order: 'n desc', $limit: 20}, 'Tipo de documento del contratista', sig),
+  ]);
+  if (!agg.length) {
+    const natural = tipos.some(t => /c[ée]dula|persona natural|protecci/i.test(t.tipo_documento_proveedor || ''));
+    $('r-hist').innerHTML = natural ? '<p class="vacio">Ese número corresponde a una persona natural. Por privacidad no mostramos su historial.</p>' : `<p class="vacio">No encontramos contratos con el NIT ${esc(v.base)}.</p>`;
+    return;
+  }
+  const nombre = (tipos.find(t => !/c[ée]dula|persona natural|protecci/i.test(t.tipo_documento_proveedor || '')) || tipos[0]).nom_raz_social_contratista;
+  const total = agg.reduce((s, x) => s + +x.n, 0), porAnio = {}, porEnt = {}, porDep = {}, porFam = {};
+  for (const x of agg) {
+    const n = +x.n; if (x.y) porAnio[x.y] = (porAnio[x.y] || 0) + n;
+    porEnt[x.e] = (porEnt[x.e] || 0) + n; const c = porVariante[x.d] || '00'; porDep[c] = (porDep[c] || 0) + n; porFam[x.f] = (porFam[x.f] || 0) + n;
+  }
+  const anios = Object.keys(porAnio).map(Number).filter(a => a >= 2000 && a <= new Date().getFullYear()).sort();
+  const vistos = new Set(), lista = [];
+  for (const r of recientes) { const k = r.url_contrato || r.numero_del_contrato; if (vistos.has(k)) continue; vistos.add(k); lista.push(r); }
+  historial = {nombre, nit: v.base, total, porAnio, porEnt, porDep, porFam, lista};
+  const maxA = Math.max(1, ...anios.map(a => porAnio[a]));
+  const ents = Object.entries(porEnt).sort((a, b) => b[1] - a[1]);
+  const top = (o, f = k => k) => Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([k, n]) => `${esc(f(k))} (${NF.format(n)})`).join(' · ');
+  $('r-hist').innerHTML = `<div class="hist">
+    <div class="hist-cab"><div><div class="sobre">Contratista · NIT ${esc(v.base)}</div><h4>${esc(nombre)}</h4></div>
+      <div class="hist-botones"><button type="button" class="boton-excel" id="hist-excel">Descargar historial en Excel</button></div></div>
+    <div class="kpis mini">
+      <div class="kpi"><div class="v">${NF.format(total)}</div><div class="l">contratos en SECOP</div></div>
+      <div class="kpi"><div class="v">${anios.length ? anios[0] + '–' + anios[anios.length - 1] : '–'}</div><div class="l">años con contratos</div></div>
+      <div class="kpi"><div class="v">${NF.format(ents.length)}</div><div class="l">entidades contratantes</div></div>
+      <div class="kpi"><div class="v">${pct(porFam.dir || 0, total)}</div><div class="l">por contratación directa</div></div>
+    </div>
+    <h5>Contratos por año</h5>
+    <div class="anios">${anios.map(a => `<div class="anio" title="${a}: ${NF.format(porAnio[a])} contratos"><span class="b" style="height:${Math.max(3, 100 * porAnio[a] / maxA)}%"></span><span class="n">${NF.format(porAnio[a])}</span><span class="a">${String(a).slice(2)}</span></div>`).join('')}</div>
+    <p class="nota"><b>Entidades principales:</b> ${ents.slice(0, 5).map(([e, n]) => `${esc(e)} (${NF.format(n)}, ${pct(n, total)})`).join(' · ')}</p>
+    <p class="nota"><b>Departamentos:</b> ${top(porDep, c => nombres[c] || 'Sin departamento')}</p>
+    <p class="nota"><b>Modalidades:</b> ${top(porFam, k => IND.dimensiones.f[k] || k)}</p>
+    ${ents.length && ents[0][1] / total >= 0.5 && total >= 10 ? `<p class="aviso-hist">El ${pct(ents[0][1], total)} de sus contratos son con una sola entidad.</p>` : ''}
+    <h5>Contratos más recientes</h5>
+    <div class="tabla-scroll"><table class="datos"><tr><th>Firma</th><th>Entidad</th><th>Objeto</th><th class="n">Valor</th></tr>${lista.slice(0, 15).map(r => `<tr><td>${esc((r[FECHA] || '').slice(0, 10))}</td><td>${esc(r.nombre_de_la_entidad)}</td><td>${esc((r.objeto_a_contratar || '').slice(0, 120))}${(r.objeto_a_contratar || '').length > 120 ? '…' : ''}</td><td class="n">${r.url_contrato ? `<a href="${esc(r.url_contrato)}" target="_blank" rel="noopener">${plata(+r.valor_contrato || 0)}</a>` : plata(+r.valor_contrato || 0)}${+r.valor_contrato >= 1e12 ? '<span class="alerta">Por verificar</span>' : ''}</td></tr>`).join('')}</table></div>
+  </div>`;
+  $('hist-excel').addEventListener('click', excelHistorial);
+  const u = new URL(location.href); u.searchParams.set('nit', v.base); history.replaceState(null, '', u);
+}
+function excelHistorial() {
+  const h = historial; if (!h) return;
+  const H = s => ({v: s, t: 1}), fr = (p, t) => ({pct: true, v: t ? p / t : null});
+  const cab = t => [[{v: t, t: 2}], ['Contratista: ' + h.nombre + ' · NIT ' + h.nit], []];
+  const libro = XLSX.libro([
+    {nombre: 'Por año', filas: [...cab('Contratos por año'), [H('Año'), H('Contratos')], ...Object.entries(h.porAnio).sort().map(([a, n]) => [a, n])], anchos: [10, 14]},
+    {nombre: 'Entidades', filas: [...cab('Entidades contratantes'), [H('Entidad'), H('Contratos'), H('% del total')], ...Object.entries(h.porEnt).sort((a, b) => b[1] - a[1]).map(([e, n]) => [e, n, fr(n, h.total)])], anchos: [70, 14, 12]},
+    {nombre: 'Departamentos', filas: [...cab('Departamento de la entidad'), [H('Departamento'), H('Contratos')], ...Object.entries(h.porDep).sort((a, b) => b[1] - a[1]).map(([c, n]) => [nombres[c] || 'Sin departamento', n])], anchos: [30, 14]},
+    {nombre: 'Modalidades', filas: [...cab('Modalidades'), [H('Modalidad'), H('Contratos'), H('% del total')], ...Object.entries(h.porFam).sort((a, b) => b[1] - a[1]).map(([k, n]) => [IND.dimensiones.f[k] || k, n, fr(n, h.total)])], anchos: [34, 14, 12]},
+    {nombre: 'Recientes', filas: [...cab('Contratos más recientes (sin duplicados)'), [H('Firma'), H('Número'), H('Entidad'), H('Objeto'), H('Valor (pesos)'), H('Enlace SECOP')],
+      ...h.lista.map(r => [(r[FECHA] || '').slice(0, 10), r.numero_del_contrato || '', r.nombre_de_la_entidad, r.objeto_a_contratar || '', +r.valor_contrato || 0, r.url_contrato || ''])], anchos: [12, 22, 40, 70, 18, 60]},
+    {nombre: 'Notas', filas: [[{v: 'Fuente', t: 2}], ['Agencia Nacional de Contratación Pública – Colombia Compra Eficiente, SECOP Integrado (rpmr-utcd), datos abiertos en www.datos.gov.co.'],
+      ['El NIT se buscó en todas sus formas de escritura (con y sin puntos y dígito de verificación). Los valores desde $1 billón pueden ser errores de digitación.'], ['Generado: ' + new Date().toLocaleString('es-CO') + ' · ' + location.href]], anchos: [140]},
+  ]);
+  const a = document.createElement('a'); a.href = URL.createObjectURL(libro); a.download = `historial-contratista-${h.nit}.xlsx`;
+  document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 2000);
+}
+
 // ---------- arranque ----------
 async function cambiarAnio(a) {
   estado.anio = a;
@@ -726,6 +853,8 @@ async function iniciar() {
   $('vistas').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { vista = b.dataset.v; ponerVista(); }));
   $('excel').addEventListener('click', informe);
   $('f-buscar').addEventListener('submit', buscarContrato);
+  $('f-hist').addEventListener('submit', buscarHistorial);
+  if (u.searchParams.get('nit')) { $('q-hist').value = u.searchParams.get('nit'); buscarHistorial(); }
   if (u.searchParams.get('contrato')) { $('q-contrato').value = u.searchParams.get('contrato'); $('f-buscar').requestSubmit(); }
   ponerVista();
   let anchoPrevio = 0, t;
