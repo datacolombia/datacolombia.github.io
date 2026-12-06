@@ -755,7 +755,7 @@ async function cargarHistorial(v, sig) {
   const docs = `documento_proveedor in (${v.lista.map(lit).join(',')})`;
   const [agg, recientes, tipos] = await Promise.all([
     q({$select: `date_extract_y(${FECHA}) as y, nombre_de_la_entidad as e, departamento_entidad as d, ${FAM_SQL} as f, count(*) as n`, $where: docs + ` and not ${NATURAL}`, $group: 'y, e, d, f', $limit: 50000}, 'Historial del contratista', sig),
-    q({$select: CAMPOS_CONTRATO + ', documento_proveedor', $where: docs + ` and not ${NATURAL}`, $order: FECHA + ' desc', $limit: 60}, 'Contratos recientes del contratista', sig),
+    q({$select: CAMPOS_CONTRATO, $where: docs + ` and not ${NATURAL}`, $order: FECHA + ' desc', $limit: 60}, 'Contratos recientes del contratista', sig),
     q({$select: 'tipo_documento_proveedor, nom_raz_social_contratista, count(*) as n', $where: docs, $group: 'tipo_documento_proveedor, nom_raz_social_contratista', $order: 'n desc', $limit: 20}, 'Tipo de documento del contratista', sig),
   ]);
   if (!agg.length) {
