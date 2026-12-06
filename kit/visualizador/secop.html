@@ -20,6 +20,16 @@
     <button type="button" class="kpi" data-filtro="s" data-valor="1"><div class="v" id="k-servicios">–</div><div class="l">de prestación de servicios</div><div class="tip">Clic para filtrar</div></button>
   </div>
 
+  <section class="panel buscador">
+    <h3>Buscar un contrato</h3>
+    <p class="nota">Escribe el número del contrato o del proceso tal como aparece en SECOP (por ejemplo <code>CO1.PCCNTR.8614160</code>). No depende de los filtros de la página.</p>
+    <form id="f-buscar" class="fila-buscar" autocomplete="off">
+      <input id="q-contrato" type="search" placeholder="Número de contrato o de proceso" aria-label="Número de contrato o de proceso" maxlength="80">
+      <button type="submit">Buscar</button>
+    </form>
+    <div id="r-buscar" class="r-buscar" aria-live="polite"></div>
+  </section>
+
   <div class="dos">
     <section class="panel">
       <div class="cab-panel"><h3>Mapa por departamento</h3>
@@ -627,6 +637,57 @@ function informe() {
 }
 window.__secopInforme = informe;  // para pruebas
 
+// ---------- buscador por número de contrato o de proceso ----------
+const CAMPOS_CONTRATO = 'numero_del_contrato, numero_de_proceso, nombre_de_la_entidad, departamento_entidad, municipio_entidad, modalidad_de_contrataci_n, tipo_de_contrato, estado_del_proceso, objeto_a_contratar, nom_raz_social_contratista, tipo_documento_proveedor, valor_contrato, ' + FECHA + ', fecha_inicio_ejecuci_n, fecha_fin_ejecuci_n, url_contrato, origen';
+function fichaContrato(r, veces) {
+  const natural = /c[ée]dula|persona natural|protecci/i.test(r.tipo_documento_proveedor || '');
+  const f = x => (x || '').slice(0, 10) || '–';
+  return `<article class="ficha-contrato"><div class="cab"><span class="etq">${esc(r.origen === 'SECOPII' ? 'SECOP II' : 'SECOP I')}</span> <b>${esc(r.numero_del_contrato || '')}</b>` +
+    `${r.numero_de_proceso ? ` · proceso <code>${esc(r.numero_de_proceso)}</code>` : ''}${veces > 1 ? ` · <span class="aviso">aparece ${veces} veces en la base</span>` : ''}</div>` +
+    `<p class="obj">${esc((r.objeto_a_contratar || '').slice(0, 400))}${(r.objeto_a_contratar || '').length > 400 ? '…' : ''}</p>` +
+    `<dl><dt>Entidad</dt><dd>${esc(r.nombre_de_la_entidad)}${r.municipio_entidad ? ` (${esc(r.municipio_entidad)}, ${esc(r.departamento_entidad)})` : ''}</dd>` +
+    `<dt>Contratista</dt><dd>${natural ? '<i>Persona natural</i>' : esc(r.nom_raz_social_contratista || '–')}</dd>` +
+    `<dt>Valor</dt><dd>${plata(+r.valor_contrato || 0)}${+r.valor_contrato >= 1e12 ? '<span class="alerta">Por verificar</span>' : ''}</dd>` +
+    `<dt>Modalidad</dt><dd>${esc(r.modalidad_de_contrataci_n || '–')} · ${esc(r.tipo_de_contrato || '–')}</dd>` +
+    `<dt>Fechas</dt><dd>Firma ${f(r[FECHA])} · ejecución ${f(r.fecha_inicio_ejecuci_n)} a ${f(r.fecha_fin_ejecuci_n)}</dd>` +
+    `<dt>Estado</dt><dd>${esc(r.estado_del_proceso || '–')}</dd></dl>` +
+    `${r.url_contrato ? `<a class="boton borde" href="${esc(r.url_contrato)}" target="_blank" rel="noopener">Ver en SECOP</a>` : ''}</article>`;
+}
+function pintarResultados(L, texto) {
+  const grupos = new Map();
+  for (const r of L) { const k = r.url_contrato || r.numero_del_contrato + '|' + r.valor_contrato; const g = grupos.get(k); if (g) g.n++; else grupos.set(k, {r, n: 1}); }
+  const G = [...grupos.values()].slice(0, 20);
+  $('r-buscar').innerHTML = G.length ? `<p class="nota">${G.length} contrato${G.length > 1 ? 's' : ''} para «${esc(texto)}».</p>` + G.map(g => fichaContrato(g.r, g.n)).join('') : '';
+}
+let buscando = null;
+async function buscarContrato(e) {
+  e.preventDefault();
+  const texto = $('q-contrato').value.trim().replace(/\s+/g, '');
+  if (texto.length < 4) { $('r-buscar').innerHTML = '<p class="vacio">Escribe al menos 4 caracteres.</p>'; return; }
+  if (buscando) buscando.abort();
+  buscando = new AbortController();
+  const sig = buscando.signal, U = texto.toUpperCase();
+  const candidatos = [...new Set([texto, U, /^\d+$/.test(texto) ? 'CO1.PCCNTR.' + texto : null].filter(Boolean))];
+  $('r-buscar').innerHTML = '<p class="nota">Buscando…</p>';
+  try {
+    // 1) coincidencia exacta (rápida: menos de un segundo)
+    const lista = candidatos.map(lit).join(',');
+    const [a, b] = await Promise.all([
+      q({$select: CAMPOS_CONTRATO, $where: `numero_del_contrato in (${lista})`, $limit: 50}, 'Buscar contrato', sig),
+      q({$select: CAMPOS_CONTRATO, $where: `numero_de_proceso in (${lista})`, $limit: 50}, 'Buscar proceso', sig),
+    ]);
+    if (a.length || b.length) { pintarResultados([...a, ...b], texto); return; }
+    // 2) coincidencia parcial (lenta: unos 20 s)
+    $('r-buscar').innerHTML = `<p class="nota">No hay un contrato con ese número exacto. Buscando coincidencias parciales; puede tardar unos 20 segundos…</p>`;
+    const pat = lit('%' + U.replace(/[%_']/g, '') + '%');
+    const c = await q({$select: CAMPOS_CONTRATO, $where: `upper(numero_del_contrato) like ${pat} or upper(numero_de_proceso) like ${pat}`, $limit: 50}, 'Buscar coincidencias', sig);
+    if (c.length) pintarResultados(c, texto);
+    else $('r-buscar').innerHTML = `<p class="vacio">No encontramos contratos con «${esc(texto)}». Revisa el número en SECOP: en SECOP II los contratos empiezan por <code>CO1.PCCNTR.</code> y los procesos por <code>CO1.REQ.</code> o similares.</p>`;
+  } catch (err) {
+    if (err.name !== 'AbortError') $('r-buscar').innerHTML = `<p class="vacio">No se pudo consultar datos.gov.co (${esc(err.message)}).</p>`;
+  }
+}
+
 // ---------- arranque ----------
 async function cambiarAnio(a) {
   estado.anio = a;
@@ -664,6 +725,8 @@ async function iniciar() {
   }));
   $('vistas').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { vista = b.dataset.v; ponerVista(); }));
   $('excel').addEventListener('click', informe);
+  $('f-buscar').addEventListener('submit', buscarContrato);
+  if (u.searchParams.get('contrato')) { $('q-contrato').value = u.searchParams.get('contrato'); $('f-buscar').requestSubmit(); }
   ponerVista();
   let anchoPrevio = 0, t;
   new ResizeObserver(() => { const w = $('g-meses').clientWidth; if (Math.abs(w - anchoPrevio) > 30 && cubos[estado.anio]) { anchoPrevio = w; clearTimeout(t); t = setTimeout(redibujar, 150); } }).observe(document.querySelector('main'));

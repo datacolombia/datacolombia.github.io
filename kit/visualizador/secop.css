@@ -67,3 +67,12 @@ details.consultas{margin-top:12px;font-size:13px}details.consultas code{display:
 
 #t-entidades tr.fila-ent{cursor:pointer}#t-entidades tr.fila-ent:hover td{background:var(--tiza)}
 #t-entidades tr.fila-ent.sel td{background:#fdecea;font-weight:600}#t-entidades tr.fila-ent:focus{outline:2px solid var(--zafiro)}
+
+.buscador{margin-top:18px}.fila-buscar{display:flex;gap:8px;flex-wrap:wrap}
+.fila-buscar input{flex:1;min-width:220px;font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--denim);border-radius:6px}
+.fila-buscar input:focus{outline:2px solid var(--zafiro);border-color:var(--zafiro)}
+.fila-buscar button{font:inherit;font-size:15px;font-weight:600;background:var(--zafiro);color:#fff;border:0;border-radius:6px;padding:9px 18px;cursor:pointer}
+.r-buscar{margin-top:10px}.ficha-contrato{border:1px solid var(--denim);border-radius:8px;padding:14px 16px;margin-top:10px;background:#fbfcfe}
+.ficha-contrato .cab{font-size:14px}.ficha-contrato .etq{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--prusia);border-radius:8px;padding:1px 7px}
+.ficha-contrato .aviso{color:var(--bermellon)}.ficha-contrato .obj{margin:.5em 0;font-size:15px}
+.ficha-contrato dl{display:grid;grid-template-columns:110px 1fr;gap:4px 12px;margin:.5em 0 .8em;font-size:14px}.ficha-contrato dt{color:var(--pizarra)}.ficha-contrato dd{margin:0}
