@@ -1241,7 +1241,7 @@
    ],
    "pregunta": "¿Qué días y a qué horas mueren más personas en las vías?",
    "hallazgo_preliminar": "Por consultar: muertes en vías de noviembre (o del último mes con datos completos) por día de la semana y hora, y por departamento. Ventana de cierre: puede llevar el acumulado del año frente a 2025 como contexto (ene.–sep.: 6.855 frente a 5.526, por verificar).",
-   "estado_datos": "por verificar (consulta por hora)",
+   "estado_datos": "verificado 6 dic. (datos hasta octubre; se usa ene.–sep.)",
    "graficas": [
     {
      "escena": 1,
@@ -1302,7 +1302,8 @@
     ],
     "plazo": "2026-12-05 22:00"
    },
-   "cambio": "Carrusel del domingo con la foto del usuario en la portada; 3 fotos y 2 gráficas 3D (histograma y mapa)."
+   "cambio": "Carrusel del domingo con la foto del usuario en la portada; 3 fotos y 2 gráficas 3D (histograma y mapa). Producido como CR-006: la base no trae hora (solo fecha), así que el histograma 3D es mes × día de la semana (promedio por día) en lugar de día × hora; periodo enero–septiembre de 2026 (octubre preliminar; datos_recientes false). El +24 % frente a 2025 queda solo en el expediente como posible efecto de registro. 2 fotos (la tercera no llegó).",
+   "codigo": "CR-006"
   },
   {
    "fecha": "2026-12-06",

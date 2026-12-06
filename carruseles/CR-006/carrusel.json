@@ -1,0 +1,281 @@
+{
+ "codigo": "CR-006",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-06T10:40:00-05:00",
+ "seccion": "por_dentro",
+ "codigo_seccion": "TER",
+ "tema": "Muertes en las vías por día de la semana, enero a septiembre de 2026",
+ "enfoque": "dia_semana",
+ "territorio": "Colombia",
+ "sensible": false,
+ "datos_recientes": false,
+ "ultimo_dato": "2026-10-31",
+ "excepcion_fotos": "Llegaron dos fotos distintas para el 6 de diciembre (moto bajo una camioneta y tráfico nocturno; vias_noche_02.jpg es la misma vias_01.jpg del 3 dic.). La tercera (detalle de casco o señal) no llegó antes del plazo y el banco no tiene fotos de vías; carrusel con 2 fotos.",
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "uav5-b85g",
+   "nombre": "Homicidio en accidente de tránsito – muertes por día de la semana, enero a septiembre de 2025 y 2026",
+   "consulta": "datos/cr006_vias_dow_anio.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "uav5-b85g",
+   "nombre": "Homicidio en accidente de tránsito – muertes por mes y día de la semana, 2026",
+   "consulta": "datos/cr006_vias_mes_dow.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "uav5-b85g",
+   "nombre": "Homicidio en accidente de tránsito – muertes por departamento, enero a septiembre de 2025 y 2026",
+   "consulta": "datos/cr006_vias_depto_anio.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "uav5-b85g",
+   "nombre": "Homicidio en accidente de tránsito – serie mensual desde 2022",
+   "consulta": "datos/transito_homicidio_mensual.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "uav5-b85g",
+   "nombre": "Homicidio en accidente de tránsito – muertes por día, septiembre y octubre de 2026",
+   "consulta": "datos/cr006_vias_dia_2026.json"
+  }
+ ],
+ "texto_publicacion": "Entre enero y septiembre de 2026 hubo 1.396 muertes en accidentes de tránsito ocurridos en domingo, 1,9 veces las de los miércoles (737), según la base del Ministerio de Defensa Nacional. Sábado y domingo concentran el 37 % de las 6.855 muertes del periodo, el mismo patrón de 2025. Antioquia, Valle del Cauca y Bogotá suman un tercio. La base cuenta homicidios en accidente de tránsito por fecha del hecho; no trae la hora, y octubre aún es preliminar.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 6 dic. 2026.\n#DataColombia #SeguridadVial #DatosAbiertos",
+ "expediente": {
+  "pregunta": "¿Qué días de la semana mueren más personas en las vías de Colombia y dónde?",
+  "metodo": "La base «Homicidio en accidente de tránsito» del Ministerio de Defensa Nacional (Policía Nacional) registra cada caso con su fecha del hecho, departamento y municipio, y una columna de cantidad. Sumamos la cantidad por día de la semana (date_extract_dow), por mes y día de la semana, y por departamento, de enero a septiembre de 2025 y 2026. Ese periodo tiene 273 días, exactamente 39 semanas, así que cada día de la semana aparece 39 veces y los totales se comparan sin ajuste. Para el histograma por mes se divide cada total por el número de veces que ese día de la semana aparece en el mes (promedio por día). La base no trae hora: la consulta por hora devolvió solo la hora cero, por eso no hay análisis por franja horaria. Base actualizada el 17 de noviembre de 2026.",
+  "hallazgos": [
+   "Enero a septiembre de 2026: 6.855 muertes registradas; domingo 1.396 (20 %), sábado 1.164, lunes 987, viernes 906, jueves 848, martes 817 y miércoles 737.",
+   "Un domingo promedió 35,8 muertes y un miércoles 18,9: 1,9 veces. En 2025 la razón fue 1,84 (1.241 frente a 673).",
+   "Sábado y domingo suman 2.560 muertes, el 37,3 % del periodo (37,5 % en 2025).",
+   "El domingo tuvo el promedio diario más alto en los nueve meses de 2026; el máximo fue agosto, con 45 muertes por domingo.",
+   "Por departamento: Antioquia 1.023, Valle del Cauca 636, Bogotá 564 y Cundinamarca 559; los tres primeros suman el 32,4 %.",
+   "En esta base, enero a septiembre de 2026 suma 6.855 frente a 5.526 en 2025 (+24 %); el nivel sube desde marzo de 2026 (760 a 871 por mes, frente a 565 a 732 en 2025)."
+  ],
+  "limitaciones": [
+   "La base no trae la hora del hecho, así que no permite ver franjas horarias.",
+   "Octubre de 2026 (609) está muy por debajo de septiembre y de octubre de 2025: se trata como preliminar y se deja fuera.",
+   "El aumento de 2026 frente a 2025 en esta base podría reflejar cambios en el registro; el Observatorio Nacional de Seguridad Vial publica cifras con otra fuente (Medicina Legal) que pueden diferir. Por eso el carrusel se centra en el patrón semanal, que se repite en ambos años.",
+   "La fecha es la del hecho; los registros de los meses recientes pueden aumentar con el rezago.",
+   "Los totales por departamento no se ajustan por población ni por número de vehículos."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "¿Qué días mueren más personas en las vías?",
+   "subtitulo": "Muertes un domingo frente a un miércoles, enero a septiembre de 2026",
+   "cifra": "1,9 veces",
+   "foto": "fotos/entrantes/2026-12-06/vias_moto_01.jpg",
+   "lugar": "Colombia"
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Muertes por día, en promedio · 2026",
+   "texto": "El [domingo] fue el día más letal en los nueve meses",
+   "histograma3d": {
+    "filas": [
+     "Ene.",
+     "Feb.",
+     "Mar.",
+     "Abr.",
+     "May.",
+     "Jun.",
+     "Jul.",
+     "Ago.",
+     "Sep."
+    ],
+    "columnas": [
+     "Lun",
+     "Mar",
+     "Mié",
+     "Jue",
+     "Vie",
+     "Sáb",
+     "Dom"
+    ],
+    "valores": [
+     [
+      19.0,
+      20.0,
+      12.8,
+      23.2,
+      16.4,
+      24.2,
+      26.2
+     ],
+     [
+      22.0,
+      13.5,
+      14.2,
+      21.8,
+      21.2,
+      26.2,
+      31.0
+     ],
+     [
+      23.2,
+      19.6,
+      20.2,
+      19.5,
+      22.8,
+      31.0,
+      34.4
+     ],
+     [
+      25.5,
+      27.2,
+      22.8,
+      21.6,
+      26.5,
+      25.8,
+      37.8
+     ],
+     [
+      30.8,
+      20.8,
+      19.8,
+      21.8,
+      28.6,
+      35.2,
+      36.0
+     ],
+     [
+      26.0,
+      23.0,
+      17.0,
+      21.0,
+      23.5,
+      28.0,
+      38.0
+     ],
+     [
+      29.2,
+      21.0,
+      23.2,
+      22.6,
+      21.0,
+      30.5,
+      32.2
+     ],
+     [
+      26.8,
+      20.0,
+      18.0,
+      24.5,
+      22.8,
+      33.8,
+      45.0
+     ],
+     [
+      25.2,
+      22.8,
+      19.8,
+      19.2,
+      27.2,
+      33.0,
+      39.5
+     ]
+    ]
+   },
+   "dec": 1
+  },
+  {
+   "tipo": "foto",
+   "foto": "fotos/entrantes/2026-12-06/vias_noche_02.jpg",
+   "texto": "Sábado y domingo suman el [37 %] de las muertes registradas",
+   "lugar": "Colombia"
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Enero a septiembre de 2026",
+   "big": 1396,
+   "desc": "muertes en domingo; los miércoles fueron [737]",
+   "barras": [
+    [
+     "Lun",
+     987
+    ],
+    [
+     "Mar",
+     817
+    ],
+    [
+     "Mié",
+     737
+    ],
+    [
+     "Jue",
+     848
+    ],
+    [
+     "Vie",
+     906
+    ],
+    [
+     "Sáb",
+     1164
+    ],
+    [
+     "Dom",
+     1396
+    ]
+   ]
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Muertes por departamento · ene.–sep. 2026",
+   "texto": "Tres territorios suman [un tercio] de las 6.855 muertes",
+   "mapa3d": {
+    "ANTIOQUIA": 1023,
+    "VALLE DEL CAUCA": 636,
+    "CUNDINAMARCA": 559,
+    "SANTANDER": 357,
+    "NORTE DE SANTANDER": 352,
+    "HUILA": 306,
+    "BOLIVAR": 294,
+    "META": 291,
+    "CESAR": 260,
+    "CAUCA": 230,
+    "CORDOBA": 224,
+    "MAGDALENA": 214,
+    "ATLANTICO": 210,
+    "TOLIMA": 176,
+    "BOYACA": 152,
+    "QUINDIO": 132,
+    "SUCRE": 127,
+    "LA GUAJIRA": 122,
+    "RISARALDA": 113,
+    "NARIÑO": 110,
+    "CALDAS": 105,
+    "CASANARE": 96,
+    "PUTUMAYO": 55,
+    "CAQUETA": 52,
+    "ARAUCA": 47,
+    "CHOCO": 19,
+    "GUAVIARE": 10,
+    "SAN ANDRES ISLAS": 10,
+    "VICHADA": 6,
+    "AMAZONAS": 3,
+    "BOGOTA": 564
+   }
+  },
+  {
+   "tipo": "metodo",
+   "texto": "La base cuenta [homicidios en accidente de tránsito] registrados por la Policía, por fecha del hecho. No trae la hora. Octubre aún es preliminar. En 2025 el patrón fue el mismo: el domingo, 1,8 veces el miércoles."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Ministerio de Defensa Nacional",
+   "conjunto": "Homicidio en accidente de tránsito",
+   "consulta": "6 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
