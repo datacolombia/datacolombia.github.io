@@ -57,9 +57,13 @@ details.consultas{margin-top:12px;font-size:13px}details.consultas code{display:
 .vistas button{font:inherit;font-size:13px;border:0;background:#fff;color:var(--prusia);padding:4px 12px;cursor:pointer}
 .vistas button.on{background:var(--prusia);color:#fff}
 .mapa3d{width:100%;min-height:320px;border-radius:8px;background:radial-gradient(ellipse at 50% 40%,#fff 0%,#f4f6f9 75%)}
-.mapa3d canvas{display:block;border-radius:8px}
+.mapa3d canvas{display:block;border-radius:8px;width:100%!important;height:auto!important}
+.dos>*,.kpis>*{min-width:0}
 .grafica g.clic{cursor:pointer}.grafica g.clic:hover text.et{fill:var(--zafiro);font-weight:700}
 .grafica g.clic:hover rect[rx]{opacity:.85}.grafica g.clic.off{opacity:.38}.grafica g.clic.off:hover{opacity:.7}
 .grafica g.clic.on text.et{fill:var(--bermellon);font-weight:700}.grafica g.clic:focus{outline:none}.grafica g.clic:focus text.et{text-decoration:underline}
 .grafica text.val{fill:var(--prusia);font-weight:600}
 .ranking li:focus{outline:2px solid var(--zafiro)}
+
+#t-entidades tr.fila-ent{cursor:pointer}#t-entidades tr.fila-ent:hover td{background:var(--tiza)}
+#t-entidades tr.fila-ent.sel td{background:#fdecea;font-weight:600}#t-entidades tr.fila-ent:focus{outline:2px solid var(--zafiro)}

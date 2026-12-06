@@ -65,7 +65,7 @@
 
   <section class="panel">
     <h3>Entidades que más contratos firmaron</h3>
-    <p class="nota">Con los filtros activos. Se consulta en vivo en datos.gov.co y puede tardar unos segundos.</p>
+    <p class="nota">Con los filtros activos. Clic en una entidad para filtrar toda la página por ella. Se consulta en vivo en datos.gov.co y puede tardar unos segundos.</p>
     <div class="tabla-scroll" id="c-entidades"><table class="datos" id="t-entidades"></table></div>
   </section>
 
@@ -106,8 +106,8 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const lit = s => "'" + String(s).replace(/'/g, "''") + "'";
 const pct = (a, b) => b ? PF.format(100 * a / b) + ' %' : '–';
 
-let IND = null, GEO = null, nombres = {}, cubos = {}, metrica = 'total', vista = '3d';
-const estado = {anio: null, dpto: '', mes: '', f: '', n: '', s: '', r: ''};
+let IND = null, GEO = null, nombres = {}, cubos = {}, subcubos = {}, porVariante = {}, metrica = 'total', vista = '3d';
+const estado = {anio: null, dpto: '', mes: '', f: '', n: '', s: '', r: '', ent: ''};
 const consultas = [];
 let tablas = {entidades: [], mayores: []}, control = null;
 
@@ -118,11 +118,35 @@ async function cubo(a) {
   return cubos[a];
 }
 // Filas del año que cumplen todos los filtros salvo los de `sin` (cada gráfica ignora su propio filtro y resalta lo elegido).
+// Con una entidad elegida, las gráficas usan su desglose (consultado en vivo) en lugar del agregado nacional.
 function filas(a, sin = []) {
-  const cb = cubos[a]; if (!cb) return [];
+  const cb = estado.ent && !sin.includes('ent') ? subcubos[a + '|' + estado.ent] : cubos[a]; if (!cb) return [];
   const F = Object.entries({mes: estado.mes, dpto: estado.dpto, f: estado.f, n: estado.n, s: estado.s, r: estado.r})
     .filter(([k, v]) => v !== '' && !sin.includes(k)).map(([k, v]) => [C[k], k === 'dpto' || k === 'f' ? v : +v]);
   return cb.filas.filter(x => F.every(([i, v]) => x[i] === v));
+}
+const SELECT_CUBO = ['date_extract_m(' + 'fecha_de_firma_del_contrato) as m', 'departamento_entidad as d',
+  `case(${'upper(modalidad_de_contrataci_n)'} like '%DIRECTA%','dir',upper(modalidad_de_contrataci_n) like '%ESPECIAL%','esp',upper(modalidad_de_contrataci_n) like '%NIMA CUANT%','min',upper(modalidad_de_contrataci_n) like '%LICITACI%','lic',upper(modalidad_de_contrataci_n) like '%CONCURSO%','con',upper(modalidad_de_contrataci_n) like '%SUBASTA%' or upper(modalidad_de_contrataci_n) like '%ABREVIADA%' or upper(modalidad_de_contrataci_n) like '%ACUERDO MARCO%','sel',true,'otr') as f`,
+  "case(upper(tipo_documento_proveedor) like '%DULA%' or upper(tipo_documento_proveedor) like '%PERSONA NATURAL%' or upper(tipo_documento_proveedor) like '%PROTECCI%',1,true,0) as n",
+  "case(upper(tipo_de_contrato) like '%PRESTACI%',1,true,0) as s",
+  'case(valor_contrato is null or valor_contrato<=0,0,valor_contrato<10000000,1,valor_contrato<50000000,2,valor_contrato<200000000,3,valor_contrato<1000000000,4,valor_contrato<100000000000,5,true,6) as r',
+  'count(*) as c'].join(',');
+async function subcubo(a, ent) {
+  const k = a + '|' + ent;
+  if (subcubos[k] !== undefined) return subcubos[k];
+  try {
+    const L = await q({$select: SELECT_CUBO, $where: `${FECHA} between '${a}-01-01T00:00:00' and '${a}-12-31T23:59:59' and nombre_de_la_entidad = ${lit(ent)}`, $group: 'm,d,f,n,s,r', $limit: 50000}, 'Desglose de la entidad ' + a);
+    subcubos[k] = {anio: a, actualizado: new Date().toISOString(), filas: L.map(x => [+x.m, porVariante[x.d] || '00', x.f, +x.n, +x.s, +x.r, +x.c])};
+  } catch (e) { subcubos[k] = null; }
+  return subcubos[k];
+}
+async function asegurarEntidad() {
+  if (!estado.ent) return true;
+  const a = estado.anio;
+  if (subcubos[a + '|' + estado.ent] === undefined) { $('estado').className = 'estado'; $('estado').textContent = 'Consultando la entidad en datos.gov.co…'; }
+  const [act] = await Promise.all([subcubo(a, estado.ent), subcubo(a - 1, estado.ent)]);
+  $('estado').textContent = act ? `Datos al ${new Date(cubos[a].actualizado).toLocaleDateString('es-CO', {dateStyle: 'medium'})} · entidad consultada en vivo` : 'No se pudo consultar la entidad.';
+  return !!act;
 }
 const suma = L => L.reduce((t, x) => t + x[C.c], 0);
 function agrupar(L, col) { const o = {}; for (const x of L) o[x[col]] = (o[x[col]] || 0) + x[C.c]; return o; }
@@ -131,9 +155,10 @@ function agrupar(L, col) { const o = {}; for (const x of L) o[x[col]] = (o[x[col
 const ETIQ = {
   dpto: v => nombres[v] || v, mes: v => MESES_L[v - 1], f: v => IND.dimensiones.f[v],
   n: v => v === '1' ? 'Personas naturales' : 'Personas jurídicas y otros', s: v => v === '1' ? 'Prestación de servicios' : 'Otros tipos de contrato',
-  r: v => IND.dimensiones.r[v],
+  r: v => IND.dimensiones.r[v], ent: v => v.length > 42 ? v.slice(0, 40) + '…' : v,
 };
 function alternar(k, v) { v = String(v); estado[k] = estado[k] === v ? '' : v; pintar(); }
+async function elegirEntidad(nombre) { estado.ent = estado.ent === nombre ? '' : nombre; if (await asegurarEntidad()) pintar(); }
 function chips() {
   const act = Object.keys(ETIQ).filter(k => estado[k] !== '');
   $('chips').innerHTML = act.map(k => `<button type="button" class="chip" data-k="${k}" title="Quitar filtro">${esc(ETIQ[k](estado[k]))} <span aria-hidden="true">×</span></button>`).join('') +
@@ -164,7 +189,7 @@ const SERV = `upper(tipo_de_contrato) like '%PRESTACI%'`;
 const RANGOS = ['(valor_contrato is null or valor_contrato <= 0)', 'valor_contrato > 0 and valor_contrato < 10000000', 'valor_contrato >= 10000000 and valor_contrato < 50000000',
   'valor_contrato >= 50000000 and valor_contrato < 200000000', 'valor_contrato >= 200000000 and valor_contrato < 1000000000',
   'valor_contrato >= 1000000000 and valor_contrato < 100000000000', 'valor_contrato >= 100000000000'];
-function where() {
+function where(sin = []) {
   const a = estado.anio, m = estado.mes ? +estado.mes : null;
   const ini = m ? `${a}-${String(m).padStart(2, '0')}-01` : `${a}-01-01`;
   const fin = m ? new Date(Date.UTC(a, m, 0)).toISOString().slice(0, 10) : `${a}-12-31`;
@@ -174,6 +199,7 @@ function where() {
   if (estado.n) w.push(estado.n === '1' ? NATURAL : `not ${NATURAL}`);
   if (estado.s) w.push(estado.s === '1' ? SERV : `not (${SERV})`);
   if (estado.r) w.push('(' + RANGOS[+estado.r] + ')');
+  if (estado.ent && !sin.includes('ent')) w.push(`nombre_de_la_entidad = ${lit(estado.ent)}`);
   return w.join(' and ');
 }
 async function q(params, etiqueta, signal) {
@@ -241,12 +267,17 @@ function pintarRanking() {
   });
 }
 
+// Etiquetas cortas para pantallas angostas
+const CORTAS = {'Menos de $10 millones': '< $10 M', '$10 a $50 millones': '$10–50 M', '$50 a $200 millones': '$50–200 M', '$200 a $1.000 millones': '$200 M–1.000 M',
+  '$1.000 a $100.000 millones': '$1.000–100.000 M', 'Más de $100.000 millones': '> $100.000 M', 'Contratación directa': 'Directa', 'Régimen especial': 'Régimen especial',
+  'Selección abreviada y subasta': 'Selección abreviada', 'Licitación pública': 'Licitación', 'Concurso de méritos': 'Concurso de méritos'};
 // Barras horizontales clicables: filas = [[clave, etiqueta, valor]]
 function barras(el, filas, dim, color) {
-  const W = 560, alto = 34, H = filas.length * alto + 8, izq = 200, max = Math.max(1, ...filas.map(f => f[2]));
+  const W = Math.max(320, Math.min(640, el.clientWidth || 560)), angosto = W < 480, alto = 34, H = filas.length * alto + 8, izq = angosto ? 124 : 200, max = Math.max(1, ...filas.map(f => f[2]));
+  if (angosto) filas = filas.map(f => [f[0], CORTAS[f[1]] || f[1], f[2]]);
   const total = filas.reduce((s, f) => s + f[2], 0), sel = estado[dim];
   el.innerHTML = `<svg viewBox="0 0 ${W} ${H}">` + filas.map((f, i) => {
-    const w = (W - izq - 110) * f[2] / max, y = i * alto + 6, on = sel === String(f[0]), apagado = sel !== '' && !on;
+    const w = (W - izq - (angosto ? 120 : 110)) * f[2] / max, y = i * alto + 6, on = sel === String(f[0]), apagado = sel !== '' && !on;
     return `<g class="clic${on ? ' on' : ''}${apagado ? ' off' : ''}" data-v="${esc(f[0])}" tabindex="0" role="button" aria-label="Filtrar por ${esc(f[1])}">` +
       `<rect x="0" y="${y}" width="${W}" height="${alto - 2}" fill="transparent"/>` +
       `<text x="${izq - 10}" y="${y + 17}" text-anchor="end" class="et">${esc(f[1])}</text><rect x="${izq}" y="${y + 4}" width="${Math.max(1, w).toFixed(1)}" height="20" rx="3" fill="${on ? '#DC4A38' : color}"/>` +
@@ -259,13 +290,13 @@ function barras(el, filas, dim, color) {
 }
 
 function pintarMeses() {
-  const a = estado.anio, W = 1000, H = 300, iz = 64, ab = 34, ar = 18, an = (W - iz - 12) / 12;
+  const a = estado.anio, W = Math.max(330, Math.min(1000, $('g-meses').clientWidth || 1000)), H = W < 600 ? 240 : 300, iz = W < 600 ? 46 : 64, ab = 34, ar = 18, an = (W - iz - 12) / 12;
   const act = agrupar(filas(a, ['mes']), C.mes), prev = cubos[a - 1] ? agrupar(filas(a - 1, ['mes']), C.mes) : null;
   const A = MESES.map((_, i) => act[i + 1] || 0), P = prev ? MESES.map((_, i) => prev[i + 1] ?? null) : [];
   const max = Math.max(1, ...A, ...P.filter(v => v != null));
   const Y = v => H - ab - (H - ab - ar) * v / max, sel = estado.mes;
   let s = `<svg viewBox="0 0 ${W} ${H}">`;
-  if (GARANTIAS[a]) s += `<rect x="${iz + an}" y="${ar}" width="${an * 5}" height="${H - ab - ar}" fill="#FDECEA"/><text x="${iz + an + 8}" y="${ar + 16}" style="fill:#DC4A38;font-weight:600">${GARANTIAS[a]}</text>`;
+  if (GARANTIAS[a]) s += `<rect x="${iz + an}" y="${ar}" width="${an * 5}" height="${H - ab - ar}" fill="#FDECEA"/><text x="${iz + an + 6}" y="${ar + 16}" style="fill:#DC4A38;font-weight:600">${W < 600 ? 'Ley de Garantías' : GARANTIAS[a]}</text>`;
   for (let k = 0; k <= 4; k++) { const v = max * k / 4, y = Y(v); s += `<line x1="${iz}" x2="${W - 8}" y1="${y}" y2="${y}" stroke="#CBD5E1" stroke-width="${k ? 0.6 : 1}"/><text x="${iz - 8}" y="${y + 4}" text-anchor="end">${NF.format(Math.round(v))}</text>`; }
   A.forEach((v, i) => {
     const x = iz + i * an, y = Y(v), on = sel === String(i + 1), off = sel !== '' && !on;
@@ -302,6 +333,13 @@ function pintarKpis() {
   } else $('k-cmp').textContent = '';
 }
 
+function redibujar() {  // solo gráficas SVG, sin volver a consultar las tablas
+  pintarMeses();
+  barras($('g-rangos'), IND.dimensiones.r.map((t, i) => [i, t, agrupar(filas(estado.anio, ['r']), C.r)[i] || 0]).filter(x => x[2] > 0), 'r', '#1B52BA');
+  const F = agrupar(filas(estado.anio, ['f']), C.f);
+  barras($('g-modalidad'), FAMILIAS.map(k => [k, IND.dimensiones.f[k], F[k] || 0]).filter(x => x[2] > 0).sort((a, b) => b[2] - a[2]), 'f', '#0C1E3F');
+}
+
 function pintar() {
   if (!cubos[estado.anio]) return;
   $('f-dpto').value = estado.dpto;
@@ -311,7 +349,7 @@ function pintar() {
   const F = agrupar(filas(estado.anio, ['f']), C.f);
   barras($('g-modalidad'), FAMILIAS.map(k => [k, IND.dimensiones.f[k], F[k] || 0]).filter(x => x[2] > 0).sort((a, b) => b[2] - a[2]), 'f', '#0C1E3F');
   const u = new URL(location.href);
-  for (const k of ['anio', 'dpto', 'mes', 'f', 'n', 's', 'r']) { if (estado[k] !== '' && estado[k] != null) u.searchParams.set(k, estado[k]); else u.searchParams.delete(k); }
+  for (const k of ['anio', 'dpto', 'mes', 'f', 'n', 's', 'r', 'ent']) { if (estado[k] !== '' && estado[k] != null) u.searchParams.set(k, estado[k]); else u.searchParams.delete(k); }
   history.replaceState(null, '', u);
   cargarTablas();
 }
@@ -325,17 +363,25 @@ function cargarTablas() {
     if (control) control.abort();
     control = new AbortController();
     consultas.length = 0;
-    const w = where(), sig = control.signal;
+    const w = where(), wEnt = where(['ent']), sig = control.signal;
     try {
       const [ents, may] = await Promise.all([
-        q({$select: 'nombre_de_la_entidad, count(*) as n', $where: w, $group: 'nombre_de_la_entidad', $order: 'n desc', $limit: 50}, 'Entidades con más contratos', sig),
-        q({$select: 'nombre_de_la_entidad, objeto_a_contratar, nom_raz_social_contratista, tipo_documento_proveedor, valor_contrato, url_contrato, ' + FECHA, $where: w, $order: 'valor_contrato desc', $limit: 60}, 'Contratos de mayor valor', sig),
+        q({$select: 'nombre_de_la_entidad, count(*) as n', $where: wEnt, $group: 'nombre_de_la_entidad', $order: 'n desc', $limit: 50}, 'Entidades con más contratos', sig),
+        consultaMayores(w, sig),
       ]);
-      const T = suma(filas(estado.anio));
+      const T = suma(filas(estado.anio, ['ent']));
       tablas.entidades = ents.map(r => ({entidad: r.nombre_de_la_entidad, n: +r.n}));
+      const vis = tablas.entidades.slice(0, 10).map((r, i) => [r, i]);
+      const iSel = tablas.entidades.findIndex(r => r.entidad === estado.ent);
+      if (iSel >= 10) vis.push([tablas.entidades[iSel], iSel]);
       $('t-entidades').innerHTML = '<tr><th>#</th><th>Entidad</th><th class="n">Contratos</th><th class="n">% del total</th></tr>' +
-        tablas.entidades.slice(0, 10).map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.entidad)}</td><td class="n">${NF.format(r.n)}</td><td class="n">${pct(r.n, T)}</td></tr>`).join('');
+        vis.map(([r, i]) => `<tr class="fila-ent${r.entidad === estado.ent ? ' sel' : ''}" tabindex="0" data-i="${i}" title="Clic para filtrar por esta entidad"><td>${i + 1}</td><td>${esc(r.entidad)}</td><td class="n">${NF.format(r.n)}</td><td class="n">${pct(r.n, T)}</td></tr>`).join('');
+      $('t-entidades').querySelectorAll('tr.fila-ent').forEach(tr => {
+        const ir = () => elegirEntidad(tablas.entidades[+tr.dataset.i].entidad);
+        tr.addEventListener('click', ir); tr.addEventListener('keydown', e => { if (e.key === 'Enter') ir(); });
+      });
       const vistos = new Set(), unicos = [], natural = t => /c[ée]dula|persona natural|protecci/i.test(t || '');
+      may.sort((x, y) => (+y.valor_contrato || 0) - (+x.valor_contrato || 0));
       for (const r of may) { const k = r.url_contrato || (r.nombre_de_la_entidad + r.valor_contrato); if (vistos.has(k)) continue; vistos.add(k); unicos.push(r); if (unicos.length === 25) break; }
       tablas.mayores = unicos.map(r => ({entidad: r.nombre_de_la_entidad, objeto: r.objeto_a_contratar || '', contratista: natural(r.tipo_documento_proveedor) ? 'Persona natural' : (r.nom_raz_social_contratista || ''),
         valor: +r.valor_contrato, verificar: +r.valor_contrato >= 1e12, fecha: (r[FECHA] || '').slice(0, 10), url: r.url_contrato || ''}));
@@ -350,6 +396,17 @@ function cargarTablas() {
     }
     $('c-entidades').classList.remove('cargando'); $('c-mayores').classList.remove('cargando');
   }, 350);
+}
+// Ordenar por valor en la API es muy lento con filtros (más de 40 s para una entidad). Con los rangos de valor que ya
+// tenemos se elige un umbral que deje al menos 30 contratos, se piden sin ordenar y se ordenan en el navegador.
+const PISO_RANGO = [0, 1, 1e7, 5e7, 2e8, 1e9, 1e11];
+function consultaMayores(w, sig) {
+  const R = agrupar(filas(estado.anio), C.r);
+  let acum = 0, umbral = null;
+  for (let i = 6; i >= 1; i--) { acum += R[i] || 0; if (acum >= 30) { umbral = acum <= 5000 ? PISO_RANGO[i] : null; break; } }
+  const sel = 'nombre_de_la_entidad, objeto_a_contratar, nom_raz_social_contratista, tipo_documento_proveedor, valor_contrato, url_contrato, ' + FECHA;
+  if (umbral == null && acum >= 30) return q({$select: sel, $where: w, $order: 'valor_contrato desc', $limit: 60}, 'Contratos de mayor valor', sig);
+  return q({$select: sel, $where: w + (umbral ? ` and valor_contrato >= ${umbral}` : ''), $limit: 5000}, 'Contratos de mayor valor (desde el umbral; se ordenan en la página)', sig);
 }
 function plata(v) {
   if (v >= 1e12) return '$' + PF.format(v / 1e12) + ' billones';
@@ -396,7 +453,7 @@ async function iniciar3D() {
     // cámara orbital simple: arrastrar gira, rueda o pellizco acerca
     let giro = -0.1, incl = 0.72, dist = 16, animando = true;
     const ponerCam = () => { cam.position.set(Math.sin(giro) * Math.sin(incl) * dist, -Math.cos(giro) * Math.sin(incl) * dist, Math.cos(incl) * dist); cam.up.set(0, 0, 1); cam.lookAt(0, 0.35, 0.4); };
-    const tam = () => { const w = caja.clientWidth || 500, h = Math.max(320, Math.min(620, w * 1.05)); r.setSize(w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); animando = true; };
+    const tam = () => { const w = caja.clientWidth || 500, h = Math.max(320, Math.min(620, w * 1.05)); r.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); animando = true; };
     new ResizeObserver(tam).observe(caja); tam(); ponerCam();
     const ray = new T.Raycaster(), mouse = new T.Vector2();
     let sobre = null, resaltado = null, arrastre = null, movido = 0;
@@ -457,7 +514,8 @@ async function iniciar3D() {
   }
 }
 function ponerVista() {
-  $('mapa3d').hidden = vista !== '3d'; $('mapa').hidden = vista !== '2d';
+  $('mapa3d').style.display = vista === '3d' ? 'block' : 'none';
+  $('mapa').style.display = vista === '2d' ? 'block' : 'none';
   $('vistas').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.v === vista));
   $('n-mapa').textContent = vista === '3d' ? 'Altura y color según la medida elegida (en «Contratos», la altura usa raíz cuadrada para que Bogotá no tape al resto). Arrastra para girar, rueda o pellizco para acercar, clic para filtrar.' : 'Color según la medida elegida. Clic en un departamento para filtrar.';
   if (vista === '3d' && !M3.listo && !M3.iniciando) iniciar3D();
@@ -577,6 +635,7 @@ async function cambiarAnio(a) {
   if (!act) { $('estado').className = 'estado error'; $('estado').textContent = 'Los datos de ' + a + ' todavía no están disponibles.'; return; }
   $('estado').textContent = `Datos al ${new Date(act.actualizado).toLocaleDateString('es-CO', {dateStyle: 'medium'})}`;
   $('excel').disabled = false;
+  await asegurarEntidad();
   pintar();
 }
 
@@ -592,7 +651,8 @@ async function iniciar() {
   const sel = $('f-anio'), anios = [...IND.anios].sort((a, b) => b - a), hoy = new Date().getFullYear();
   sel.innerHTML = anios.map(a => `<option value="${a}">${a}${a === hoy ? ' (en curso)' : ''}</option>`).join('');
   $('f-dpto').innerHTML = '<option value="">Todo el país</option>' + Object.keys(GEO.departamentos).sort((x, y) => nombres[x].localeCompare(nombres[y], 'es')).map(c => `<option value="${c}">${esc(nombres[c])}</option>`).join('');
-  for (const k of ['dpto', 'mes', 'f', 'n', 's', 'r']) estado[k] = u.searchParams.get(k) || '';
+  for (const k of ['dpto', 'mes', 'f', 'n', 's', 'r', 'ent']) estado[k] = u.searchParams.get(k) || '';
+  for (const [c, vs] of Object.entries(IND.variantes || {})) for (const v of vs) porVariante[v] = c;
   const pedido = +u.searchParams.get('anio');
   const a = anios.includes(pedido) ? pedido : (anios.includes(hoy - 1) ? hoy - 1 : anios[0]);
   sel.value = a;
@@ -605,6 +665,8 @@ async function iniciar() {
   $('vistas').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { vista = b.dataset.v; ponerVista(); }));
   $('excel').addEventListener('click', informe);
   ponerVista();
+  let anchoPrevio = 0, t;
+  new ResizeObserver(() => { const w = $('g-meses').clientWidth; if (Math.abs(w - anchoPrevio) > 30 && cubos[estado.anio]) { anchoPrevio = w; clearTimeout(t); t = setTimeout(redibujar, 150); } }).observe(document.querySelector('main'));
   await cambiarAnio(a);
 }
 iniciar();
