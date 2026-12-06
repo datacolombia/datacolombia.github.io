@@ -69,7 +69,7 @@ function probarCon(correo) {
 
 // Prueba sin suscripción: envía a `correo` el aviso de un NIT con sus contratos de los últimos 120 días.
 function probarNit(correo, nit) {
-  correo = correo || Session.getEffectiveUser().getEmail(); nit = String(nit || '890903938');
+  correo = correo || 'datacolombia.info@gmail.com'; nit = String(nit || '890903938');
   const desde = Utilities.formatDate(new Date(Date.now() - 120 * 864e5), 'America/Bogota', "yyyy-MM-dd'T'00:00:00");
   const s = {correo, tipo: 'nit', valor: nit, nombre: 'NIT ' + nit}, n = contratosNuevos(s, desde);
   if (!n.length) return 'Sin contratos recientes para ese NIT.';
