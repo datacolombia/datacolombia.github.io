@@ -140,7 +140,7 @@ a.ver-hist{color:var(--zafiro);text-decoration:underline dotted}
 .modal label.check{flex-direction:row;align-items:flex-start;gap:8px}.modal label.check input{margin-top:3px}
 .gis-caja{position:relative;margin-top:14px;min-height:44px}.gis-tapa{position:absolute;inset:0;background:rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--pizarra);border:1px dashed var(--denim);border-radius:22px}
 .gis-caja.listo .gis-tapa{display:none}
-</style></head><body><header class='sitio'><div class='barra'><a class='marca' href='index.html#inicio'><img src='assets/logo-navy.png' alt='Data Colombia'></a><span class='lema'>Datos que cuentan</span><nav><a href='index.html#inicio'>Inicio</a><div class='grupo'><button type='button' class='' aria-haspopup='true'>Datos que cuentan <span aria-hidden='true'>&#9662;</span></button><div class='sub' role='menu'><a href='index.html#expedientes'>Expedientes</a><a href='index.html#videos'>Videos</a><a href='index.html#carruseles'>Carruseles</a></div></div><a href='secop.html' class=activo>Contratación pública</a></nav></div></header><script>window.VZ = {"google_client_id": "298381172752-4vf4stcu650asjubvji0q2sl8qegst4n.apps.googleusercontent.com", "registro_url": "https://script.google.com/macros/s/AKfycbya32fGzsyrUlI1douMx203h8kEG4SSkAyXVZXnasI_sUg5m57H5NmoX0YiowG3Sbsf/exec", "politica_version": "2026-12-06", "politica_url": "privacidad.html"};</script><section class="vz-intro"><div class="in">
+</style></head><body><header class='sitio'><div class='barra'><a class='marca' href='index.html#inicio'><img src='assets/logo-navy.png' alt='Data Colombia'></a><span class='lema'>Datos que cuentan</span><nav><a href='index.html#inicio'>Inicio</a><div class='grupo'><button type='button' class='' aria-haspopup='true'>Datos que cuentan <span aria-hidden='true'>&#9662;</span></button><div class='sub' role='menu'><a href='index.html#expedientes'>Expedientes</a><a href='index.html#videos'>Videos</a><a href='index.html#carruseles'>Carruseles</a></div></div><a href='secop.html' class=activo>Contratación pública</a></nav></div></header><script>window.VZ = {"google_client_id": "298381172752-4vf4stcu650asjubvji0q2sl8qegst4n.apps.googleusercontent.com", "registro_url": "https://script.google.com/macros/s/AKfycbya32fGzsyrUlI1douMx203h8kEG4SSkAyXVZXnasI_sUg5m57H5NmoX0YiowG3Sbsf/exec", "politica_version": "2026-12-06.2", "politica_url": "privacidad.html"};</script><section class="vz-intro"><div class="in">
   <div class="sobre">Contratación pública · Visualizador</div>
   <h1>¿Cómo contrata el Estado en tu región?</h1>
   <p>Contratos firmados por las entidades públicas, por año, departamento, mes, modalidad y valor. Haz clic en cualquier barra, etiqueta, departamento o indicador para filtrar toda la página, y descarga el informe en Excel con los filtros que elijas.</p>
@@ -983,13 +983,16 @@ function pintarSesion() {
   el.innerHTML = x ? `Sesión: ${esc(x.nombre || x.email)} · <a href="#" id="salir">cerrar</a>` : '';
   if (x) $('salir').addEventListener('click', e => { e.preventDefault(); sessionStorage.removeItem('vz_sesion'); try { google.accounts.id.disableAutoSelect(); } catch (_) {} pintarSesion(); });
 }
+const objetivoSeguimiento = informe => informe.startsWith('Historial') && historial ? historial.nombre : estado.ent || '';
 async function conRegistro(informe, accion) {
   if (!registroActivo()) return accion();
   const x = sesion();
-  if (x && await enviarRegistro(x, informe)) return accion();
+  // Con sesión iniciada: si hay algo que seguir, se pregunta de nuevo (sin volver a iniciar sesión); si no, se descarga directo.
+  if (x && objetivoSeguimiento(informe)) return abrirRegistro(informe, accion, x);
+  if (x && await enviarRegistro(Object.assign({}, x, {boletin: false}), informe)) return accion();
   abrirRegistro(informe, accion);
 }
-function abrirRegistro(informe, accion) {
+function abrirRegistro(informe, accion, conSesion) {
   let m = $('modal-registro');
   if (!m) {
     document.body.insertAdjacentHTML('beforeend', `<div class="modal-fondo" id="modal-registro" role="dialog" aria-modal="true" aria-labelledby="mr-t"><div class="modal">
@@ -997,8 +1000,9 @@ function abrirRegistro(informe, accion) {
       <h3 id="mr-t">Descarga el informe con tu cuenta de Google</h3>
       <p class="nota">Pedimos iniciar sesión solo para los informes en Excel. Google nos comparte tu nombre y correo; nunca vemos tu contraseña. Las gráficas, el buscador y los historiales siguen libres.</p>
       <label>¿Cuál es tu perfil? (opcional)<select id="mr-perfil"><option value="">Prefiero no decirlo</option>${PERFILES.map(p => `<option>${p}</option>`).join('')}</select></label>
-      <label class="check"><input type="checkbox" id="mr-boletin"> Quiero recibir el boletín de Data Colombia (opcional).</label>
-      <label class="check"><input type="checkbox" id="mr-acepto"> <span>Autorizo a Data Colombia a tratar mi nombre, correo, perfil y los filtros de mis descargas para las finalidades de la <a href="${esc(VZC.politica_url || 'privacidad.html')}" target="_blank" rel="noopener">política de tratamiento de datos</a> (Ley 1581 de 2012).</span></label>
+      <label class="check" id="mr-boletin-caja"><input type="checkbox" id="mr-boletin"> <span id="mr-boletin-txt"></span></label>
+      <label class="check"><input type="checkbox" id="mr-acepto"> <span>Autorizo a Data Colombia a tratar mi nombre, correo, perfil y los filtros de mis descargas (y, si lo marqué, a enviarme avisos de seguimiento) para las finalidades de la <a href="${esc(VZC.politica_url || 'privacidad.html')}" target="_blank" rel="noopener">política de tratamiento de datos</a> (Ley 1581 de 2012).</span></label>
+      <button type="button" class="boton-excel" id="mr-descargar" hidden>Descargar</button>
       <div class="gis-caja" id="mr-gis-caja"><div id="mr-gis"></div><div class="gis-tapa" id="mr-tapa">Marca la autorización para continuar</div></div>
       <p class="vacio" id="mr-error"></p>
     </div></div>`);
@@ -1008,6 +1012,20 @@ function abrirRegistro(informe, accion) {
     $('mr-acepto').addEventListener('change', e => { $('mr-gis-caja').classList.toggle('listo', e.target.checked); });
   }
   m.hidden = false; $('mr-error').textContent = '';
+  // La casilla ofrece seguir lo que se está descargando: el contratista del historial o la entidad filtrada.
+  const sigue = objetivoSeguimiento(informe);
+  $('mr-boletin-caja').hidden = !sigue; $('mr-boletin').checked = false;
+  $('mr-boletin-txt').textContent = sigue ? `Avísenme por correo cuando ${sigue} firme contratos nuevos en SECOP (un correo semanal solo si hay novedades; opcional).` : '';
+  // Modo con sesión: sin botón de Google, solo «Descargar».
+  $('mr-t').textContent = conSesion ? '¿Quieres seguir este caso?' : 'Descarga el informe con tu cuenta de Google';
+  $('mr-gis-caja').hidden = !!conSesion; $('mr-descargar').hidden = !conSesion;
+  $('mr-descargar').onclick = async () => {
+    if (!$('mr-acepto').checked) { $('mr-error').textContent = 'Marca la casilla de autorización para continuar.'; return; }
+    $('mr-error').textContent = 'Registrando…';
+    await enviarRegistro(Object.assign({}, conSesion, {perfil: $('mr-perfil').value || conSesion.perfil, boletin: $('mr-boletin').checked}), informe);
+    m.hidden = true; accion();
+  };
+  if (conSesion) return;
   m.dataset.informe = informe; M_ACCION = accion;
   const arrancar = () => {
     google.accounts.id.initialize({client_id: VZC.google_client_id, auto_select: false, context: 'signin', ux_mode: 'popup', callback: async resp => {
