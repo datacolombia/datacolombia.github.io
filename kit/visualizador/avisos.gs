@@ -67,6 +67,16 @@ function probarCon(correo) {
   return 'Prueba enviada a ' + correo;
 }
 
+// Prueba sin suscripción: envía a `correo` el aviso de un NIT con sus contratos de los últimos 120 días.
+function probarNit(correo, nit) {
+  correo = correo || Session.getEffectiveUser().getEmail(); nit = String(nit || '890903938');
+  const desde = Utilities.formatDate(new Date(Date.now() - 120 * 864e5), 'America/Bogota', "yyyy-MM-dd'T'00:00:00");
+  const s = {correo, tipo: 'nit', valor: nit, nombre: 'NIT ' + nit}, n = contratosNuevos(s, desde);
+  if (!n.length) return 'Sin contratos recientes para ese NIT.';
+  MailApp.sendEmail({to: correo, subject: '[Prueba] ' + asunto([{s: nombrar(s, n), nuevos: n}]), htmlBody: cuerpo(correo, [{s: nombrar(s, n), nuevos: n}]), name: 'Data Colombia', replyTo: 'datacolombia.info@gmail.com'});
+  return 'Prueba enviada a ' + correo + ' con ' + n.length + ' contratos.';
+}
+
 // Suscripciones vigentes: la última descarga de cada persona para cada contratista o entidad, con boletín = sí.
 function suscripciones() {
   const F = filas('Descargas'), cab = hoja('Descargas').getRange(1, 1, 1, hoja('Descargas').getLastColumn()).getValues()[0];
