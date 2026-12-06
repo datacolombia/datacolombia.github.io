@@ -367,7 +367,7 @@ function cargarTablas() {
     try {
       const [ents, may] = await Promise.all([
         q({$select: 'nombre_de_la_entidad, count(*) as n', $where: wEnt, $group: 'nombre_de_la_entidad', $order: 'n desc', $limit: 50}, 'Entidades con más contratos', sig),
-        q({$select: 'nombre_de_la_entidad, objeto_a_contratar, nom_raz_social_contratista, tipo_documento_proveedor, valor_contrato, url_contrato, ' + FECHA, $where: w, $order: 'valor_contrato desc', $limit: 60}, 'Contratos de mayor valor', sig),
+        consultaMayores(w, sig),
       ]);
       const T = suma(filas(estado.anio, ['ent']));
       tablas.entidades = ents.map(r => ({entidad: r.nombre_de_la_entidad, n: +r.n}));
@@ -381,6 +381,7 @@ function cargarTablas() {
         tr.addEventListener('click', ir); tr.addEventListener('keydown', e => { if (e.key === 'Enter') ir(); });
       });
       const vistos = new Set(), unicos = [], natural = t => /c[ée]dula|persona natural|protecci/i.test(t || '');
+      may.sort((x, y) => (+y.valor_contrato || 0) - (+x.valor_contrato || 0));
       for (const r of may) { const k = r.url_contrato || (r.nombre_de_la_entidad + r.valor_contrato); if (vistos.has(k)) continue; vistos.add(k); unicos.push(r); if (unicos.length === 25) break; }
       tablas.mayores = unicos.map(r => ({entidad: r.nombre_de_la_entidad, objeto: r.objeto_a_contratar || '', contratista: natural(r.tipo_documento_proveedor) ? 'Persona natural' : (r.nom_raz_social_contratista || ''),
         valor: +r.valor_contrato, verificar: +r.valor_contrato >= 1e12, fecha: (r[FECHA] || '').slice(0, 10), url: r.url_contrato || ''}));
@@ -395,6 +396,17 @@ function cargarTablas() {
     }
     $('c-entidades').classList.remove('cargando'); $('c-mayores').classList.remove('cargando');
   }, 350);
+}
+// Ordenar por valor en la API es muy lento con filtros (más de 40 s para una entidad). Con los rangos de valor que ya
+// tenemos se elige un umbral que deje al menos 30 contratos, se piden sin ordenar y se ordenan en el navegador.
+const PISO_RANGO = [0, 1, 1e7, 5e7, 2e8, 1e9, 1e11];
+function consultaMayores(w, sig) {
+  const R = agrupar(filas(estado.anio), C.r);
+  let acum = 0, umbral = null;
+  for (let i = 6; i >= 1; i--) { acum += R[i] || 0; if (acum >= 30) { umbral = acum <= 5000 ? PISO_RANGO[i] : null; break; } }
+  const sel = 'nombre_de_la_entidad, objeto_a_contratar, nom_raz_social_contratista, tipo_documento_proveedor, valor_contrato, url_contrato, ' + FECHA;
+  if (umbral == null && acum >= 30) return q({$select: sel, $where: w, $order: 'valor_contrato desc', $limit: 60}, 'Contratos de mayor valor', sig);
+  return q({$select: sel, $where: w + (umbral ? ` and valor_contrato >= ${umbral}` : ''), $limit: 5000}, 'Contratos de mayor valor (desde el umbral; se ordenan en la página)', sig);
 }
 function plata(v) {
   if (v >= 1e12) return '$' + PF.format(v / 1e12) + ' billones';
