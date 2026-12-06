@@ -1,0 +1,33 @@
+name: Cubos SECOP (visualizador)
+# Precalcula los agregados de SECOP Integrado que usa https://datacolombia.github.io/secop.html y los guarda en gh-pages.
+# Diario: lo lanza datos.yml (meses recientes). A mano: alcance=todo reconstruye 2016 en adelante (≈25 min).
+on:
+  workflow_dispatch:
+    inputs:
+      alcance: { description: "reciente | todo | lista de años (p. ej. 2025 2026)", default: "reciente" }
+  workflow_call:
+    inputs:
+      alcance: { type: string, default: "reciente" }
+concurrency: { group: secop, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  cubos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Calcular y publicar en gh-pages
+        env: { ALCANCE: "${{ inputs.alcance }}" }
+        run: |
+          git config user.name "datacolombia-bot"; git config user.email "actions@users.noreply.github.com"
+          git fetch -q origin gh-pages && git worktree add -q /tmp/pages origin/gh-pages
+          case "$ALCANCE" in
+            reciente|"") python pipeline/secop_cubo.py /tmp/pages ;;
+            todo) python pipeline/secop_cubo.py /tmp/pages --todo ;;
+            *) python pipeline/secop_cubo.py /tmp/pages --anios $ALCANCE ;;
+          esac
+          cd /tmp/pages && git checkout -q -B gh-pages && git add datos/secop
+          git commit -q -m "Cubos SECOP ($ALCANCE)" || { echo "sin cambios"; exit 0; }
+          for i in 1 2 3 4 5; do git pull -q --rebase origin gh-pages && git push -q origin HEAD:gh-pages && break; sleep 10; done
