@@ -41,4 +41,18 @@ Las solicitudes llegan al correo del responsable:
 - Consultas: 10 días hábiles.
 - Reclamos: 15 días hábiles.
 
-Para suprimir a alguien, borra sus filas de la hoja. Quien marcó «boletín» es el único que puede recibir correos.
+Para suprimir a alguien, borra sus filas de la hoja. Solo quien marcó la casilla de seguimiento (columna «boletin» = sí) recibe correos.
+
+## 4 · Avisos de seguimiento (`kit/visualizador/avisos.gs`)
+Quien descarga el historial de un contratista, o un informe filtrado por entidad, y marca la casilla de seguimiento recibe un correo los lunes a las 7:00. El correo solo sale si ese NIT o esa entidad firmó contratos nuevos en SECOP en los últimos 21 días que la persona no haya recibido antes.
+
+- **Cuenta:** el script corre en datacolombia.info@gmail.com, así que los correos salen desde ahí. La hoja de registro debe estar compartida con esa cuenta como editora.
+- **Instalación:**
+  1. En script.google.com, con datacolombia.info, crea un proyecto «Data Colombia - avisos» y pega `avisos.gs`.
+  2. Ejecuta `instalar()` y autoriza los permisos. Crea el disparador semanal y las pestañas «Avisos» y «Bajas».
+  3. Implementa como aplicación web (Ejecutar como: Yo · Quién tiene acceso: Cualquier persona). Esa URL atiende el enlace «Darme de baja» de cada correo.
+- **Prueba:** ejecuta `probarCon('correo@ejemplo.com')`. Envía a esa dirección el aviso de sus seguimientos con contratos de los últimos 120 días, aunque ya se hayan enviado.
+- **Registro:**
+  - Pestaña «Avisos»: qué contrato se avisó a quién, para no repetirlo.
+  - Pestaña «Bajas»: quién se dio de baja; nunca vuelve a recibir avisos.
+- **Límites:** MailApp permite unos 100 destinatarios al día en cuentas gratuitas. El script se detiene en 90; si hace falta más, pasar a Bird.
