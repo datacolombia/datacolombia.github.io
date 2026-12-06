@@ -295,9 +295,10 @@ function pintarKpis() {
   const a = estado.anio, cb = cubos[a], ca = cubos[a - 1];
   if (cb && ca && !estado.mes && cb.filas.length) {
     // en el año en curso se compara solo hasta el mes actual (la base trae algunas firmas con fecha futura)
-    const hoy = new Date(), ult = a === hoy.getFullYear() ? hoy.getMonth() + 1 : Math.max(...cb.filas.map(x => x[C.mes]));
-    const prev = suma(filas(a - 1).filter(x => x[C.mes] <= ult)), act = suma(L.filter(x => x[C.mes] <= ult));
-    $('k-cmp').textContent = prev ? `${act >= prev ? '+' : ''}${PF.format(100 * (act - prev) / prev)} % frente a ${ult < 12 ? 'ene.–' + MESES[ult - 1].toLowerCase() + '. de ' : ''}${a - 1}` : '';
+    const hoy = new Date(), ult = a === hoy.getFullYear() ? Math.max(1, hoy.getMonth()) : 12;  // año en curso: hasta el último mes cerrado
+    const prev = suma(filas(a - 1).filter(x => x[C.mes] <= ult)), act = suma(L.filter(x => x[C.mes] <= ult)), rango = ult < 12 ? `ene.–${MESES[ult - 1].toLowerCase()}. ` : '';
+    const d = prev ? `${act >= prev ? '+' : ''}${PF.format(100 * (act - prev) / prev)} %` : '';
+    $('k-cmp').textContent = !d ? '' : rango ? `${d} en ${rango}frente al mismo periodo de ${a - 1}` : `${d} frente a ${a - 1}`;
   } else $('k-cmp').textContent = '';
 }
 
@@ -393,7 +394,7 @@ async function iniciar3D() {
       grupo.add(m); M3.mallas[c] = m;
     }
     // cámara orbital simple: arrastrar gira, rueda o pellizco acerca
-    let giro = -0.18, incl = 0.78, dist = 21, animando = true;
+    let giro = -0.18, incl = 0.78, dist = 18.5, animando = true;
     const ponerCam = () => { cam.position.set(Math.sin(giro) * Math.sin(incl) * dist, -Math.cos(giro) * Math.sin(incl) * dist, Math.cos(incl) * dist); cam.up.set(0, 0, 1); cam.lookAt(0, 0.35, 0.4); };
     const tam = () => { const w = caja.clientWidth || 500, h = Math.max(320, Math.min(620, w * 1.05)); r.setSize(w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); animando = true; };
     new ResizeObserver(tam).observe(caja); tam(); ponerCam();
@@ -510,7 +511,7 @@ const XLSX = (() => {
       ['xl/styles.xml', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><numFmts count="1"><numFmt numFmtId="164" formatCode="0.0%"/></numFmts>' +
         '<fonts count="3"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font><font><b/><sz val="14"/><color rgb="FF0C1E3F"/><name val="Calibri"/></font></fonts>' +
         '<fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF0C1E3F"/></patternFill></fill></fills>' +
-        '<borders count="1"><border/></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="5"><xf/><xf fontId="1" fillId="2" applyFont="1" applyFill="1"/><xf numFmtId="164" applyNumberFormat="1"/><xf numFmtId="3" applyNumberFormat="1"/><xf fontId="2" applyFont="1"/></cellXfs></styleSheet>'],
+        '<borders count="1"><border/></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="5"><xf/><xf fontId="1" fillId="2" applyFont="1" applyFill="1"/><xf numFmtId="164" applyNumberFormat="1"/><xf numFmtId="3" applyNumberFormat="1"/><xf fontId="2" applyFont="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>'],
       ...hojas.map((h, i) => [`xl/worksheets/sheet${i + 1}.xml`, hoja(h.filas, h.anchos)])];
     return zip(A);
   }
