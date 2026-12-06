@@ -1,0 +1,107 @@
+{
+ "id": "s54a-sgyg",
+ "nombre": "Precipitación",
+ "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
+ "puntaje": 4.074,
+ "en_catalogo": true,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/s54a-sgyg",
+ "descripcion": "Contiene datos sobre la cantidad de lluvia registrada cada 10 minutos en diferentes estaciones meteorológicas ubicadas sobre el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (O",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 3752,
+ "categoria": "Ambiente y Desarrollo Sostenible",
+ "fechas": [
+  "fechaobservacion"
+ ],
+ "familia": "Ambiente y Desarrollo Sostenible",
+ "columnas": {
+  "descripcionsensor": "Text",
+  "codigoestacion": "Text",
+  "fechaobservacion": "Calendar date",
+  "valorobservado": "Number",
+  "municipio": "Text",
+  "unidadmedida": "Text",
+  "codigosensor": "Text",
+  "departamento": "Text",
+  "nombreestacion": "Text",
+  "latitud": "Number",
+  "longitud": "Number",
+  "zonahidrografica": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fechaobservacion",
+  "serie_mensual": {
+   "2024-11": 6716041,
+   "2024-12": 7149117,
+   "2025-01": 8020866,
+   "2025-02": 1117415,
+   "2025-03": 2845811,
+   "2025-04": 3445864,
+   "2025-05": 3313393,
+   "2025-06": 3120484,
+   "2025-07": 3382414,
+   "2025-08": 2953311,
+   "2025-09": 3655705,
+   "2025-10": 4698305,
+   "2025-11": 4866238,
+   "2025-12": 4449905,
+   "2026-01": 4964411,
+   "2026-02": 4316653,
+   "2026-03": 4478608,
+   "2026-04": 4097808,
+   "2026-05": 2778528,
+   "2026-06": 2971298,
+   "2026-07": 4115362,
+   "2026-08": 1344481,
+   "2026-09": 2261771,
+   "2026-10": 2565604,
+   "2026-11": 2213522,
+   "2026-12": 352183
+  },
+  "variacion_interanual_3m": -46.7,
+  "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
+  "mes_atipico": {
+   "mes": "2025-01",
+   "z": 2.57
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -92.1,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "departamento",
+  "top_12_meses": [
+   [
+    "BOGOTÁ",
+    12164111
+   ],
+   [
+    "ANTIOQUIA",
+    2289367
+   ],
+   [
+    "BOYACÁ",
+    1834002
+   ],
+   [
+    "CUNDINAMARCA",
+    1629192
+   ],
+   [
+    "SANTANDER",
+    1203827
+   ],
+   [
+    "TOLIMA",
+    1142546
+   ],
+   [
+    "Antioquia",
+    1029071
+   ],
+   [
+    "NARIÑO",
+    971323
+   ]
+  ],
+  "filas_total": 297911010
+ },
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
+}

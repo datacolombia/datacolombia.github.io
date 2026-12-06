@@ -2,13 +2,13 @@
  "id": "r6z2-wg4w",
  "nombre": "Pueba COVID Mayo 2020",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 5.947799999999999,
+ "puntaje": 5.9754,
  "en_catalogo": false,
  "busqueda": "SECOP II Contratos Electrónicos",
  "url": "https://www.datos.gov.co/d/r6z2-wg4w",
  "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 92,
+ "vistas_mes": 97,
  "categoria": "Gastos Gubernamentales",
  "fechas": [
   "fecha_de_firma",
@@ -17,25 +17,24 @@
  ],
  "familia": "SECOP II Contratos Electrónicos",
  "columnas": {
-  "justificacion_modalidad_de": "Text",
+  "modalidad_de_contratacion": "Text",
   "codigo_entidad": "Number",
   "referencia_del_contrato": "Text",
   "descripcion_del_proceso": "Text",
+  "nit_entidad": "Number",
+  "nombre_entidad": "Text",
+  "justificacion_modalidad_de": "Text",
+  "tipo_de_contrato": "Text",
   "fecha_de_firma": "Calendar date",
   "documento_proveedor": "Text",
   "proveedor_adjudicado": "Text",
   "valor_del_contrato": "Number",
   "fecha_inicio_liquidacion": "Calendar date",
-  "fecha_fin_liquidacion": "Calendar date",
-  "nit_entidad": "Number",
-  "nombre_entidad": "Text",
-  "modalidad_de_contratacion": "Text",
-  "tipo_de_contrato": "Text"
+  "fecha_fin_liquidacion": "Calendar date"
  },
  "perfil": {
   "columna_fecha": "fecha_de_firma",
   "serie_mensual": {
-   "2024-10": 26,
    "2024-11": 9,
    "2024-12": 9,
    "2025-01": 41,
@@ -62,11 +61,11 @@
    "2026-10": 7,
    "2026-11": 17
   },
-  "variacion_interanual_3m": -63.0,
-  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "variacion_interanual_3m": -53.9,
+  "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
   "mes_atipico": {
    "mes": "2026-01",
-   "z": 2.75
+   "z": 2.72
   },
   "ultimo_mes_vs_anio_anterior_pct": -39.3,
   "ultimo_mes_posible_preliminar": true,
@@ -74,11 +73,11 @@
   "top_12_meses": [
    [
     "Prestación de servicios",
-    128
+    125
    ],
    [
     "Decreto 092 de 2017",
-    47
+    36
    ],
    [
     "Compraventa",
@@ -91,5 +90,5 @@
   ],
   "filas_total": 17130
  },
- "extraido": "2026-11-29T18:45:00.897412+00:00"
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
 }

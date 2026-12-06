@@ -2,76 +2,73 @@
  "id": "qzsc-9esp",
  "nombre": "Tasas de interés activas por tipo de crédito – Últimos dos meses",
  "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
- "puntaje": 3.419,
+ "puntaje": 3.432,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/qzsc-9esp",
  "descripcion": "Este conjunto de datos contiene la información correspondiente a los últimos dos meses previos a la fecha de corte actual. Para consultar la información histórica ir al vínculo: https://www.datos.gov.co/Econom-a-y-Finanzas/Tasas-de-inter-s-activas-por-tipo-de-cr-dito/w9zh-vetq/about_data \n\nA partir ",
- "dias_desde_actualizacion": 2,
- "vistas_mes": 3319,
+ "dias_desde_actualizacion": 1,
+ "vistas_mes": 3517,
  "categoria": "Economía y Finanzas",
  "fechas": [
   "fecha_corte"
  ],
  "familia": "Economía y Finanzas",
  "columnas": {
+  "plazo_de_cr_dito": "Text",
+  "codigo_entidad": "Number",
   "codigo_municipio": "Text",
-  "grupo_etnico": "Text",
-  "antiguedad_de_la_empresa": "Text",
+  "fecha_corte": "Calendar date",
   "tipo_de_cr_dito": "Text",
-  "tipo_entidad": "Number",
+  "codigo_ciiu": "Text",
+  "tama_o_de_empresa": "Text",
+  "numero_de_creditos": "Number",
+  "tipo_de_persona": "Text",
+  "antiguedad_de_la_empresa": "Text",
+  "nombre_entidad": "Text",
+  "tipo_de_garant_a": "Text",
   "clase_deudor": "Text",
+  "rango_monto_desembolsado": "Text",
+  "tasa_efectiva_promedio": "Number",
+  "tipo_de_tasa": "Text",
+  "montos_desembolsados": "Number",
+  "tipo_entidad": "Number",
+  "sexo": "Text",
+  "grupo_etnico": "Text",
   "margen_adicional_a_la": "Number",
   "nombre_tipo_entidad": "Text",
-  "producto_de_cr_dito": "Text",
-  "montos_desembolsados": "Number",
-  "numero_de_creditos": "Number",
-  "sexo": "Text",
-  "tama_o_de_empresa": "Text",
-  "rango_monto_desembolsado": "Text",
-  "fecha_corte": "Calendar date",
-  "codigo_ciiu": "Text",
-  "nombre_entidad": "Text",
-  "codigo_entidad": "Number",
-  "tipo_de_persona": "Text",
-  "tipo_de_garant_a": "Text",
-  "plazo_de_cr_dito": "Text",
-  "tipo_de_tasa": "Text",
-  "tasa_efectiva_promedio": "Number"
+  "producto_de_cr_dito": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_corte",
   "serie_mensual": {
-   "2026-07": 4358197,
-   "2026-08": 3489587,
-   "2026-09": 3697177,
    "2026-10": 4742906,
-   "2026-11": 2818260
+   "2026-11": 3822336
   },
   "categoria": "sexo",
   "top_12_meses": [
    [
     "Masculino",
-    9251226
+    4145727
    ],
    [
     "Femenino",
-    8307815
+    3745787
    ],
    [
     "No aplica",
-    1509858
+    656196
    ],
    [
     "No binario",
-    37171
+    17452
    ],
    [
     "TransGenero",
-    57
+    80
    ]
   ],
-  "filas_total": 19106127
+  "filas_total": 8565242
  },
- "extraido": "2026-11-29T18:45:00.897412+00:00"
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
 }

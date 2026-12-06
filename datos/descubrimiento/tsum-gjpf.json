@@ -1,0 +1,50 @@
+{
+ "id": "tsum-gjpf",
+ "nombre": "CTOS_SUPERSERVICIOS_2024",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 5.8765,
+ "en_catalogo": false,
+ "busqueda": "SECOP II Contratos Electrónicos",
+ "url": "https://www.datos.gov.co/d/tsum-gjpf",
+ "descripcion": "CONTRATOS SECOP II SUPERSERVICIOS 2024",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 80,
+ "categoria": "Gastos Gubernamentales",
+ "fechas": [
+  "fecha_de_firma",
+  "fecha_de_fin_del_contrato",
+  "fecha_de_inicio_del_contrato"
+ ],
+ "familia": "SECOP II Contratos Electrónicos",
+ "columnas": {
+  "proceso_de_compra": "Text",
+  "tipodocproveedor": "Text",
+  "valor_pendiente_de_ejecucion": "Number",
+  "id_contrato": "Text",
+  "documento_proveedor": "Text",
+  "justificacion_modalidad_de": "Text",
+  "objeto_del_contrato": "Text",
+  "modalidad_de_contratacion": "Text",
+  "tipo_de_contrato": "Text",
+  "fecha_de_firma": "Calendar date",
+  "fecha_de_fin_del_contrato": "Calendar date",
+  "proveedor_adjudicado": "Text",
+  "urlproceso": "URL",
+  "valor_del_contrato": "Number",
+  "codigo_de_categoria_principal": "Text",
+  "estado_contrato": "Text",
+  "valor_facturado": "Number",
+  "valor_pendiente_de_pago": "Number",
+  "fecha_de_inicio_del_contrato": "Calendar date",
+  "referencia_del_contrato": "Text",
+  "valor_pagado": "Number"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_firma",
+  "serie_mensual": {},
+  "categoria": "tipodocproveedor",
+  "top_12_meses": [],
+  "filas_total": 320
+ },
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
+}

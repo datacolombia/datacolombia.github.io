@@ -2,32 +2,31 @@
  "id": "u8eq-92tb",
  "nombre": "MASACRES",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.764,
+ "puntaje": 3.202,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/u8eq-92tb",
  "descripcion": "No es un tipo penal, es una categoría especial para hacer un seguimiento al fenómeno. Se entiende por masacre el homicidio intencional y simultáneo de 3 o más personas en estado de indefensión en iguales circunstancias de tiempo, modo y lugar, por el mismo autor y que se distingue por la exposición ",
- "dias_desde_actualizacion": 11,
- "vistas_mes": 304,
+ "dias_desde_actualizacion": 18,
+ "vistas_mes": 325,
  "categoria": "Seguridad y Defensa",
  "fechas": [
   "fecha_hecho"
  ],
  "familia": "Seguridad y Defensa",
  "columnas": {
-  "casos": "Number",
-  "cod_depto": "Text",
-  "zona": "Text",
-  "cod_muni": "Text",
   "victimas": "Number",
   "fecha_hecho": "Calendar date",
+  "casos": "Number",
+  "zona": "Text",
+  "cod_muni": "Text",
+  "cod_depto": "Text",
   "municipio": "Text",
   "departamento": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
   "serie_mensual": {
-   "2024-10": 15,
    "2024-11": 8,
    "2024-12": 7,
    "2025-01": 11,
@@ -57,7 +56,7 @@
   "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
   "mes_atipico": {
    "mes": "2026-03",
-   "z": 2.2
+   "z": 2.43
   },
   "ultimo_mes_vs_anio_anterior_pct": 0.0,
   "ultimo_mes_posible_preliminar": false,
@@ -88,15 +87,15 @@
     5
    ],
    [
-    "CESAR",
-    5
+    "TOLIMA",
+    4
    ],
    [
-    "TOLIMA",
+    "CESAR",
     4
    ]
   ],
   "filas_total": 456
  },
- "extraido": "2026-11-29T18:45:00.897412+00:00"
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
 }

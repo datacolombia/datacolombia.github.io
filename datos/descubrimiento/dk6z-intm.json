@@ -1,0 +1,99 @@
+{
+ "id": "dk6z-intm",
+ "nombre": "NACIDOS VIVOS HOSPITAL SUSANA LOPEZ DE VALENCIA",
+ "entidad": "E.S.E. Hospital Susana López de Valencia de Popayán, Cauca",
+ "puntaje": 3.721,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/dk6z-intm",
+ "descripcion": "REGISTRO DE NACIDOS VIVOS POR PERIODO",
+ "dias_desde_actualizacion": 4,
+ "vistas_mes": 100,
+ "categoria": "Salud y Protección Social",
+ "fechas": [
+  "fecha_nacimiento"
+ ],
+ "familia": "Salud y Protección Social",
+ "columnas": {
+  "talla": "Number",
+  "sexo": "Text",
+  "peso": "Number",
+  "tiempo_gestaci_n": "Number",
+  "edad_padre": "Number",
+  "fecha_nacimiento": "Calendar date",
+  "tipo_parto": "Text",
+  "multiplicidad_embarazo": "Text",
+  "municipio_residencia": "Text",
+  "edad_madre": "Number"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_nacimiento",
+  "serie_mensual": {
+   "2024-11": 252,
+   "2024-12": 248,
+   "2025-01": 231,
+   "2025-02": 225,
+   "2025-03": 218,
+   "2025-04": 215,
+   "2025-05": 213,
+   "2025-06": 214,
+   "2025-07": 227,
+   "2025-08": 242,
+   "2025-09": 274,
+   "2025-10": 214,
+   "2025-11": 228,
+   "2025-12": 248,
+   "2026-01": 232,
+   "2026-02": 226,
+   "2026-03": 260,
+   "2026-04": 227,
+   "2026-05": 256,
+   "2026-06": 269
+  },
+  "variacion_interanual_3m": 17.1,
+  "periodo_variacion": "2026-04…2026-06 vs 2025-04…2025-06",
+  "mes_atipico": {
+   "mes": "2025-09",
+   "z": 2.3
+  },
+  "ultimo_mes_vs_anio_anterior_pct": 25.7,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "municipio_residencia",
+  "top_12_meses": [
+   [
+    "POPAYÁN",
+    738
+   ],
+   [
+    "EL TAMBO",
+    156
+   ],
+   [
+    "PATÍA",
+    130
+   ],
+   [
+    "CAJIBÍO",
+    110
+   ],
+   [
+    "TIMBÍO",
+    98
+   ],
+   [
+    "PIENDAMÓ - TUNÍA",
+    92
+   ],
+   [
+    "MORALES",
+    66
+   ],
+   [
+    "BOLÍVAR",
+    49
+   ]
+  ],
+  "filas_total": 10217
+ },
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
+}

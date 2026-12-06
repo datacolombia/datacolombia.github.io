@@ -1,0 +1,107 @@
+{
+ "id": "3hdv-smhz",
+ "nombre": "TVEC - Compras por item",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 3.206,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/3hdv-smhz",
+ "descripcion": "Registro de las compras hechas a través de la Tienda Virtual del Estado Colombiano por item",
+ "dias_desde_actualizacion": 1,
+ "vistas_mes": 1303,
+ "categoria": "Estadísticas Nacionales",
+ "fechas": [
+  "fecha"
+ ],
+ "familia": "Estadísticas Nacionales",
+ "columnas": {
+  "item": "Text",
+  "line_total": "Number",
+  "orden_de_compra": "Text",
+  "cdp": "Text",
+  "nit_entidad": "Text",
+  "entidad": "Text",
+  "qty": "Number",
+  "unidad_de_medida": "Text",
+  "nit_proveedor": "Text",
+  "price": "Number",
+  "provedor": "Text",
+  "fecha": "Calendar date"
+ },
+ "perfil": {
+  "columna_fecha": "fecha",
+  "serie_mensual": {
+   "2024-11": 18276,
+   "2024-12": 25574,
+   "2025-01": 5096,
+   "2025-02": 25721,
+   "2025-03": 20115,
+   "2025-04": 15279,
+   "2025-05": 15457,
+   "2025-06": 14154,
+   "2025-07": 15384,
+   "2025-08": 20727,
+   "2025-09": 28197,
+   "2025-10": 27112,
+   "2025-11": 25409,
+   "2025-12": 44941,
+   "2026-01": 7857,
+   "2026-02": 21392,
+   "2026-03": 26897,
+   "2026-04": 16814,
+   "2026-05": 13383,
+   "2026-06": 19111,
+   "2026-07": 18429,
+   "2026-08": 10226,
+   "2026-09": 13180,
+   "2026-10": 12026,
+   "2026-11": 25810,
+   "2026-12": 3639
+  },
+  "variacion_interanual_3m": -36.8,
+  "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
+  "mes_atipico": {
+   "mes": "2025-12",
+   "z": 3.14
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -91.9,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "entidad",
+  "top_12_meses": [
+   [
+    "SECRETARIA DE EDUCACION",
+    6588
+   ],
+   [
+    "DEPARTAMENTO ADMINISTRATIVO PARA LA PROSPERIDAD SOCIAL",
+    5814
+   ],
+   [
+    "No definido",
+    4618
+   ],
+   [
+    "SUPERINTENDENCIA DE NOTARIADO Y REGISTRO",
+    4553
+   ],
+   [
+    "INSTITUTO COLOMBIANO DE BIENESTAR FAMILIAR",
+    4177
+   ],
+   [
+    "INSTITUTO NACIONAL DE VIAS",
+    3125
+   ],
+   [
+    "MINISTERIO DE TRANSPORTE",
+    2894
+   ],
+   [
+    "MINISTERIO DEL TRABAJO",
+    2783
+   ]
+  ],
+  "filas_total": 1518009
+ },
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
+}

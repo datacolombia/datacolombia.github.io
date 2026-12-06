@@ -1,0 +1,124 @@
+{
+ "id": "kjs7-2ryw",
+ "nombre": "Nacimientos ocurridos en el Hospital General de Medellín",
+ "entidad": "E.S.E. Hospital General de Medellín, Antioquia",
+ "puntaje": 3.81,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/kjs7-2ryw",
+ "descripcion": "Publicación de los Nacimientos ocurridos en el Hospital General de Medellín por trimestre y por año.",
+ "dias_desde_actualizacion": 12,
+ "vistas_mes": 132,
+ "categoria": "Salud y Protección Social",
+ "fechas": [
+  "fecha_nacimiento"
+ ],
+ "familia": "Salud y Protección Social",
+ "columnas": {
+  "nivel_educativo_padre": "Text",
+  "numero_embarazos": "Number",
+  "factor_rh": "Text",
+  "edad_padre": "Number",
+  "pais_residencia": "Text",
+  "talla_centimetros": "Number",
+  "apgar2": "Number",
+  "grupo_sanguineo": "Text",
+  "fecha_nacimiento": "Calendar date",
+  "estado_conyugal_madre": "Text",
+  "departamento_residencia": "Text",
+  "profesion_certificador": "Text",
+  "apgar1": "Number",
+  "tiempo_de_gestacion": "Number",
+  "localidad": "Text",
+  "tipo_parto": "Text",
+  "ano": "Number",
+  "numero_hijos_nacidos_vivos": "Number",
+  "multiplicidad_embarazo": "Text",
+  "regimen_seguridad": "Text",
+  "nombre_administradora": "Text",
+  "municipio_residencia": "Text",
+  "area_residencia": "Text",
+  "sexo": "Text",
+  "parto_atendido_por": "Text",
+  "peso_gramos": "Number",
+  "periodo_de_reporte": "Number",
+  "nivel_educativo_madre": "Text",
+  "pertenencia_etnica": "Text",
+  "ultimo_ano_aprobado_madre": "Number",
+  "numero_consultas_prenatales": "Number",
+  "edad_madre": "Number"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_nacimiento",
+  "serie_mensual": {
+   "2024-11": 300,
+   "2024-12": 338,
+   "2025-01": 305,
+   "2025-02": 277,
+   "2025-03": 324,
+   "2025-04": 321,
+   "2025-05": 378,
+   "2025-06": 376,
+   "2025-07": 350,
+   "2025-08": 324,
+   "2025-09": 384,
+   "2025-10": 422,
+   "2025-11": 420,
+   "2025-12": 456,
+   "2026-01": 453,
+   "2026-02": 423,
+   "2026-03": 455,
+   "2026-04": 428,
+   "2026-05": 452,
+   "2026-06": 428,
+   "2026-07": 453,
+   "2026-08": 447,
+   "2026-09": 461
+  },
+  "variacion_interanual_3m": 28.6,
+  "periodo_variacion": "2026-07…2026-09 vs 2025-07…2025-09",
+  "mes_atipico": {
+   "mes": "2025-12",
+   "z": 1.18
+  },
+  "ultimo_mes_vs_anio_anterior_pct": 20.1,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "departamento_residencia",
+  "top_12_meses": [
+   [
+    "ANTIOQUIA",
+    4285
+   ],
+   [
+    "CHOCÓ",
+    67
+   ],
+   [
+    "CÓRDOBA",
+    9
+   ],
+   [
+    "SANTANDER",
+    3
+   ],
+   [
+    "CALDAS",
+    2
+   ],
+   [
+    "SUCRE",
+    2
+   ],
+   [
+    "CESAR",
+    1
+   ],
+   [
+    "PUTUMAYO",
+    1
+   ]
+  ],
+  "filas_total": 22234
+ },
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
+}

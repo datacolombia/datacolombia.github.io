@@ -2,40 +2,39 @@
  "id": "4n4q-k399",
  "nombre": "Multas y Sanciones SECOP I",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 9.76695,
+ "puntaje": 9.827899999999998,
  "en_catalogo": false,
  "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
  "url": "https://www.datos.gov.co/d/4n4q-k399",
  "descripcion": "Registro de las Multas y Sanciones generadas en la plataforma SECOP I",
- "dias_desde_actualizacion": 4,
- "vistas_mes": 1515,
+ "dias_desde_actualizacion": 11,
+ "vistas_mes": 1654,
  "categoria": "Estadísticas Nacionales",
  "fechas": [
-  "fecha_de_publicacion",
   "fecha_de_cargue",
-  "fecha_de_firmeza"
+  "fecha_de_firmeza",
+  "fecha_de_publicacion"
  ],
  "familia": "contratación",
  "columnas": {
-  "orden": "Text",
+  "nit_entidad": "Text",
   "ruta_de_proceso": "Text",
-  "fecha_de_publicacion": "Calendar date",
+  "valor_sancion": "Number",
+  "fecha_de_cargue": "Calendar date",
+  "orden": "Text",
+  "nombre_entidad": "Text",
+  "numero_de_contrato": "Text",
+  "nivel": "Text",
+  "nombre_contratista": "Text",
+  "fecha_de_firmeza": "Calendar date",
   "municipio": "Text",
   "numero_de_resolucion": "Text",
-  "nit_entidad": "Text",
-  "nombre_contratista": "Text",
-  "nivel": "Text",
-  "fecha_de_cargue": "Calendar date",
-  "valor_sancion": "Number",
-  "numero_de_contrato": "Text",
-  "fecha_de_firmeza": "Calendar date",
-  "documento_contratista": "Text",
-  "nombre_entidad": "Text"
+  "fecha_de_publicacion": "Calendar date",
+  "documento_contratista": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_de_publicacion",
   "serie_mensual": {
-   "2024-10": 3,
    "2024-11": 2,
    "2024-12": 3,
    "2025-01": 15,
@@ -54,11 +53,11 @@
    "2026-09": 3,
    "2026-11": 1
   },
-  "variacion_interanual_3m": 200.0,
-  "periodo_variacion": "2026-07…2026-09 vs 2025-07…2025-09",
+  "variacion_interanual_3m": 66.7,
+  "periodo_variacion": "2026-08…2026-11 vs 2025-08…2025-11",
   "mes_atipico": {
    "mes": "2025-01",
-   "z": 3.73
+   "z": 3.62
   },
   "ultimo_mes_vs_anio_anterior_pct": -50.0,
   "ultimo_mes_posible_preliminar": true,
@@ -83,5 +82,5 @@
   ],
   "filas_total": 1718
  },
- "extraido": "2026-11-29T18:45:00.897412+00:00"
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
 }

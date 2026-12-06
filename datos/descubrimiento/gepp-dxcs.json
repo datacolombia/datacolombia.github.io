@@ -2,31 +2,30 @@
  "id": "gepp-dxcs",
  "nombre": "VIOLENCIA INTRAFAMILIAR",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.781,
+ "puntaje": 3.18,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/gepp-dxcs",
  "descripcion": "Se define toda acción en la que se maltrate física o psicológicamente a cualquier miembro del núcleo familiar o, cuando la persona que realice el maltrato esté encargada del cuidado de uno o varios miembros de una familia en su domicilio o residencia. Se mide en víctimas.",
- "dias_desde_actualizacion": 11,
- "vistas_mes": 321,
+ "dias_desde_actualizacion": 18,
+ "vistas_mes": 298,
  "categoria": "Seguridad y Defensa",
  "fechas": [
   "fecha_hecho"
  ],
  "familia": "Seguridad y Defensa",
  "columnas": {
-  "fecha_hecho": "Calendar date",
-  "departamento": "Text",
-  "municipio": "Text",
+  "cantidad": "Number",
   "cod_depto": "Text",
   "cod_muni": "Text",
-  "cantidad": "Number",
-  "zona": "Text"
+  "departamento": "Text",
+  "zona": "Text",
+  "municipio": "Text",
+  "fecha_hecho": "Calendar date"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
   "serie_mensual": {
-   "2024-10": 4234,
    "2024-11": 3852,
    "2024-12": 2983,
    "2025-01": 3988,
@@ -56,7 +55,7 @@
   "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
   "mes_atipico": {
    "mes": "2026-05",
-   "z": 1.34
+   "z": 1.32
   },
   "ultimo_mes_vs_anio_anterior_pct": -11.7,
   "ultimo_mes_posible_preliminar": false,
@@ -64,38 +63,38 @@
   "top_12_meses": [
    [
     "ANTIOQUIA",
-    6477
+    6357
    ],
    [
     "CUNDINAMARCA",
-    5495
+    5412
    ],
    [
     "VALLE DEL CAUCA",
-    3724
+    3647
    ],
    [
     "SANTANDER",
-    2973
+    2929
    ],
    [
     "BOYACA",
-    2936
+    2894
    ],
    [
     "ATLANTICO",
-    2194
+    2158
    ],
    [
     "TOLIMA",
-    2041
+    2005
    ],
    [
     "HUILA",
-    1780
+    1756
    ]
   ],
   "filas_total": 679674
  },
- "extraido": "2026-11-29T18:45:00.897412+00:00"
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
 }

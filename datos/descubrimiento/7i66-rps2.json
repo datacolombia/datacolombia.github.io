@@ -2,81 +2,82 @@
  "id": "7i66-rps2",
  "nombre": "Estado de Vías",
  "entidad": "Policía Nacional",
- "puntaje": 3.145,
+ "puntaje": 3.175,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/7i66-rps2",
  "descripcion": "Reporte del estado de las vías nacionales por parte de la Dirección de Transito y Transporte de la Policía Nacional",
- "dias_desde_actualizacion": 2,
- "vistas_mes": 314,
+ "dias_desde_actualizacion": 5,
+ "vistas_mes": 355,
  "categoria": "Transporte",
  "fechas": [
   "fecha"
  ],
  "familia": "Transporte",
  "columnas": {
-  "siniestro_vial": "Text",
-  "corredor_vial_via_que_conduce": "Text",
-  "tipo_de_la_afectaci_n_vial": "Text",
-  "municipio": "Text",
-  "jurisdiccion_ditra": "Text",
-  "evento_presentado": "Text",
-  "fecha": "Calendar date",
-  "corredor_vial_por_donde_se": "Text",
-  "kilometros_de_represamiento": "Text",
-  "nombre_del_sector": "Text",
   "condici_n_climatica": "Text",
-  "v_a_alterna": "Text",
+  "municipio": "Text",
+  "corredor_vial_via_que_conduce": "Text",
+  "nombre_del_sector": "Text",
   "estado_de_reporte": "Text",
-  "quien_realiza_la_afectaci": "Text",
+  "fecha": "Calendar date",
   "motivo_de_la_afectaci_n_vial": "Text",
-  "departamento": "Text",
+  "siniestro_vial": "Text",
   "aforo_de_personas": "Number",
-  "zona": "Text"
+  "zona": "Text",
+  "quien_realiza_la_afectaci": "Text",
+  "jurisdiccion_ditra": "Text",
+  "departamento": "Text",
+  "kilometros_de_represamiento": "Text",
+  "corredor_vial_por_donde_se": "Text",
+  "evento_presentado": "Text",
+  "v_a_alterna": "Text",
+  "tipo_de_la_afectaci_n_vial": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha",
   "serie_mensual": {
-   "2026-08": 116,
-   "2026-09": 42,
-   "2026-10": 1
+   "2026-08": 233,
+   "2026-09": 85,
+   "2026-10": 42,
+   "2026-11": 63
   },
   "categoria": "departamento",
   "top_12_meses": [
    [
     "Quindío",
-    34
+    73
    ],
    [
     "Cundinamarca",
-    19
+    51
    ],
    [
     "Magdalena",
-    17
+    43
    ],
    [
     "Valle del Cauca",
-    12
-   ],
-   [
-    "La Guajira",
-    11
+    33
    ],
    [
     "Tolima",
-    10
+    27
+   ],
+   [
+    "La Guajira",
+    24
    ],
    [
     "Cauca",
-    7
+    22
    ],
    [
     "Córdoba",
-    7
+    18
    ]
   ],
-  "filas_total": 159
+  "filas_total": 423
  },
- "extraido": "2026-11-29T18:45:00.897412+00:00"
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
 }

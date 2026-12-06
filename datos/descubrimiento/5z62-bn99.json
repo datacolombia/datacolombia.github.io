@@ -1,0 +1,85 @@
+{
+ "id": "5z62-bn99",
+ "nombre": "Accidentes de Tránsito Ocurridos en la Cuidad de Cartagena de Indias.",
+ "entidad": "Alcaldia Mayor  de Cartagena",
+ "puntaje": 3.1578999999999997,
+ "en_catalogo": false,
+ "busqueda": "accidentes de tránsito",
+ "url": "https://www.datos.gov.co/d/5z62-bn99",
+ "descripcion": "Este conjunto de datos está basado en la georeferenciación de los accidentes ocurridos en el Municipio de Cartagena de Indias.",
+ "dias_desde_actualizacion": 52,
+ "vistas_mes": 215,
+ "categoria": "Transporte",
+ "fechas": [
+  "fecha",
+  "hora"
+ ],
+ "familia": "accidentes de tránsito",
+ "columnas": {
+  "longitud": "Number",
+  "via4": "Text",
+  "coordenadas": "Text",
+  "heridos": "Number",
+  "via6": "Text",
+  "ipat": "Number",
+  "fecha": "Calendar date",
+  "hora": "Calendar date",
+  "objeto_fijo": "Text",
+  "hipotesis_4": "Number",
+  "barrio": "Text",
+  "lugar": "Text",
+  "via1": "Text",
+  "via2": "Text",
+  "via3": "Text",
+  "latitud": "Number",
+  "localidad": "Number",
+  "gravedad": "Text",
+  "via5": "Text",
+  "hipotesis_2": "Number",
+  "hipotesis_1": "Number",
+  "clase_accidente": "Text",
+  "muertos": "Number",
+  "hipotesis_3": "Number",
+  "choque_con": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha",
+  "serie_mensual": {
+   "2024-11": 89,
+   "2024-12": 107,
+   "2025-01": 117,
+   "2025-02": 112,
+   "2025-03": 142,
+   "2025-04": 101,
+   "2025-05": 145,
+   "2025-06": 214,
+   "2025-07": 208,
+   "2025-08": 262,
+   "2025-09": 224,
+   "2025-10": 197,
+   "2025-11": 134,
+   "2025-12": 107
+  },
+  "categoria": "clase_accidente",
+  "top_12_meses": [
+   [
+    "Choque",
+    67
+   ],
+   [
+    "Atropello",
+    26
+   ],
+   [
+    "Caida Ocupante",
+    3
+   ],
+   [
+    "Volcamiento",
+    1
+   ]
+  ],
+  "filas_total": 8066
+ },
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
+}

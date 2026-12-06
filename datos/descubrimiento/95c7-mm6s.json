@@ -2,12 +2,12 @@
  "id": "95c7-mm6s",
  "nombre": "TRATA DE PERSONAS",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.917,
+ "puntaje": 3.314,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/95c7-mm6s",
  "descripcion": "Trata de personas: se incluyen dos delitos (tráfico de migrantes, trata de personas), comprendidos en el Título III del Capitulo quinto del Código penal. Estos delitos se consideraron debido a su relación con la autonomía personal, especialmente en las zonas de frontera.\n\n•\tTráfico de migrantes (Art",
- "dias_desde_actualizacion": 11,
+ "dias_desde_actualizacion": 18,
  "vistas_mes": 184,
  "categoria": "Seguridad y Defensa",
  "fechas": [
@@ -17,16 +17,15 @@
  "columnas": {
   "cod_depto": "Text",
   "municipio": "Text",
-  "fecha_hecho": "Calendar date",
-  "descripcion_conducta": "Text",
   "cantidad": "Number",
   "cod_muni": "Text",
-  "departamento": "Text"
+  "departamento": "Text",
+  "descripcion_conducta": "Text",
+  "fecha_hecho": "Calendar date"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
   "serie_mensual": {
-   "2024-10": 20,
    "2024-11": 20,
    "2024-12": 1,
    "2025-01": 29,
@@ -56,7 +55,7 @@
   "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
   "mes_atipico": {
    "mes": "2026-02",
-   "z": 2.14
+   "z": 2.09
   },
   "ultimo_mes_vs_anio_anterior_pct": -65.0,
   "ultimo_mes_posible_preliminar": true,
@@ -79,12 +78,12 @@
     21
    ],
    [
-    "BOLIVAR",
+    "CESAR",
     15
    ],
    [
-    "CESAR",
-    15
+    "BOLIVAR",
+    14
    ],
    [
     "SANTANDER",
@@ -97,5 +96,5 @@
   ],
   "filas_total": 5320
  },
- "extraido": "2026-11-29T18:45:00.897412+00:00"
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
 }

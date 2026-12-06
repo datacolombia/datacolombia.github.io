@@ -1,0 +1,118 @@
+{
+ "id": "hwwv-mhse",
+ "nombre": "Defunciones ocurridas en  en el Hospital General de Medellín",
+ "entidad": "E.S.E. Hospital General de Medellín, Antioquia",
+ "puntaje": 3.708,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/hwwv-mhse",
+ "descripcion": "Descripción de datos de las defunciones ocurridas en el Hospital General de Medellín que se publican de manera  trimestral",
+ "dias_desde_actualizacion": 12,
+ "vistas_mes": 96,
+ "categoria": "Salud y Protección Social",
+ "fechas": [
+  "fecha_defuncion"
+ ],
+ "familia": "Salud y Protección Social",
+ "columnas": {
+  "causa_directa": "Text",
+  "regimen_seguridad": "Text",
+  "nivel_educativo_fallecido": "Text",
+  "ultimo_ano_aprobado_fallecido": "Text",
+  "pais_residencia": "Text",
+  "probable_manera_muerte": "Text",
+  "causa_antecedentes_c": "Text",
+  "causa_antecedentes_b": "Text",
+  "trimestre": "Number",
+  "localidad": "Text",
+  "edad_fallecido": "Number",
+  "tipo_defuncion": "Text",
+  "sitio_defuncion": "Text",
+  "municipio_residencia": "Text",
+  "causa_antecedentes_d": "Text",
+  "nombre_administradora": "Text",
+  "ocupacion_fallecido": "Text",
+  "estados_patologicos": "Text",
+  "ano": "Number",
+  "estado_conyugal_fallecido": "Text",
+  "area_residencia": "Text",
+  "fecha_defuncion": "Calendar date",
+  "grupo_indigena": "Text",
+  "departamento_residencia": "Text",
+  "sexo_fallecido": "Text",
+  "pertenencia_etnica": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_defuncion",
+  "serie_mensual": {
+   "2024-11": 95,
+   "2024-12": 113,
+   "2025-01": 113,
+   "2025-02": 90,
+   "2025-03": 98,
+   "2025-04": 107,
+   "2025-05": 119,
+   "2025-06": 101,
+   "2025-07": 114,
+   "2025-08": 72,
+   "2025-09": 105,
+   "2025-10": 96,
+   "2025-11": 99,
+   "2025-12": 93,
+   "2026-01": 121,
+   "2026-02": 87,
+   "2026-03": 101,
+   "2026-04": 85,
+   "2026-05": 100,
+   "2026-06": 86,
+   "2026-07": 81,
+   "2026-08": 94,
+   "2026-09": 101
+  },
+  "variacion_interanual_3m": -5.2,
+  "periodo_variacion": "2026-07…2026-09 vs 2025-07…2025-09",
+  "mes_atipico": {
+   "mes": "2026-01",
+   "z": 1.82
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -3.8,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "departamento_residencia",
+  "top_12_meses": [
+   [
+    "ANTIOQUIA",
+    907
+   ],
+   [
+    "CHOCÓ",
+    16
+   ],
+   [
+    null,
+    8
+   ],
+   [
+    "SUCRE",
+    1
+   ],
+   [
+    "CESAR",
+    1
+   ],
+   [
+    "RISARALDA",
+    1
+   ],
+   [
+    "BOGOTÁ, D.C.",
+    1
+   ],
+   [
+    "CAUCA",
+    1
+   ]
+  ],
+  "filas_total": 5641
+ },
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
+}

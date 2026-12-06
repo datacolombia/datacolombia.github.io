@@ -1,0 +1,99 @@
+{
+ "id": "w9zh-vetq",
+ "nombre": "Tasas de interés activas por tipo de crédito – Histórico",
+ "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
+ "puntaje": 3.447,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/w9zh-vetq",
+ "descripcion": "Este conjunto de datos contiene la información histórica desde la fecha de inicio de la serie hasta dos meses antes de la fecha de corte actual. Para visualizar la información más reciente (últimos dos meses) ir al vínculo: https://www.datos.gov.co/Econom-a-y-Finanzas/Tasas-de-inter-s-activas-por-ti",
+ "dias_desde_actualizacion": 1,
+ "vistas_mes": 3754,
+ "categoria": "Economía y Finanzas",
+ "fechas": [
+  "fecha_corte"
+ ],
+ "familia": "Economía y Finanzas",
+ "columnas": {
+  "tipo_entidad": "Number",
+  "tipo_de_cr_dito": "Text",
+  "nombre_entidad": "Text",
+  "codigo_ciiu": "Text",
+  "producto_de_cr_dito": "Text",
+  "tama_o_de_empresa": "Text",
+  "nombre_tipo_entidad": "Text",
+  "codigo_municipio": "Text",
+  "grupo_etnico": "Text",
+  "tasa_efectiva_promedio": "Number",
+  "tipo_de_garant_a": "Text",
+  "margen_adicional_a_la": "Number",
+  "fecha_corte": "Calendar date",
+  "numero_de_creditos": "Number",
+  "sexo": "Text",
+  "clase_deudor": "Text",
+  "tipo_de_tasa": "Text",
+  "antiguedad_de_la_empresa": "Text",
+  "plazo_de_cr_dito": "Text",
+  "tipo_de_persona": "Text",
+  "codigo_entidad": "Number",
+  "rango_monto_desembolsado": "Text",
+  "montos_desembolsados": "Number"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_corte",
+  "serie_mensual": {
+   "2024-11": 2886839,
+   "2024-12": 2517488,
+   "2025-01": 2976306,
+   "2025-02": 2559073,
+   "2025-03": 2555284,
+   "2025-04": 2540895,
+   "2025-05": 3347542,
+   "2025-06": 2882197,
+   "2025-07": 2911434,
+   "2025-08": 3684669,
+   "2025-09": 3026714,
+   "2025-10": 3932454,
+   "2025-11": 3193384,
+   "2025-12": 3210748,
+   "2026-01": 3808353,
+   "2026-02": 3230342,
+   "2026-03": 3261834,
+   "2026-04": 3280632,
+   "2026-05": 4268884,
+   "2026-06": 3431336,
+   "2026-07": 4358197,
+   "2026-08": 3489587,
+   "2026-09": 3697177
+  },
+  "variacion_interanual_3m": 20.0,
+  "periodo_variacion": "2026-07…2026-09 vs 2025-07…2025-09",
+  "mes_atipico": {
+   "mes": "2026-07",
+   "z": 2.16
+  },
+  "ultimo_mes_vs_anio_anterior_pct": 22.2,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "sexo",
+  "top_12_meses": [
+   [
+    "Masculino",
+    16978608
+   ],
+   [
+    "Femenino",
+    15241184
+   ],
+   [
+    "No aplica",
+    2931588
+   ],
+   [
+    "No binario",
+    43239
+   ]
+  ],
+  "filas_total": 106860812
+ },
+ "extraido": "2026-12-06T07:54:08.273774+00:00"
+}
