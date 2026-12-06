@@ -1,0 +1,94 @@
+{
+ "consulta": {
+  "nombre": "cr006_vias_dow_anio",
+  "dataset": "uav5-b85g",
+  "params": {
+   "$select": "date_extract_y(fecha_hecho) as anio, date_extract_dow(fecha_hecho) as dia, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2025-01-01T00:00:00' and date_extract_m(fecha_hecho) <= 9",
+   "$group": "anio, dia",
+   "$order": "anio, dia",
+   "$limit": 100
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/uav5-b85g.json?%24select=date_extract_y%28fecha_hecho%29+as+anio%2C+date_extract_dow%28fecha_hecho%29+as+dia%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272025-01-01T00%3A00%3A00%27+and+date_extract_m%28fecha_hecho%29+%3C%3D+9&%24group=anio%2C+dia&%24order=anio%2C+dia&%24limit=100",
+ "extraido": "2026-12-06T07:55:21.936306+00:00",
+ "meta": {
+  "id": "uav5-b85g",
+  "nombre": "HOMICIDIO EN ACCIDENTE DE TRÁNSITO",
+  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "actualizado": "2026-11-17T21:26:32+00:00",
+  "url": "https://www.datos.gov.co/d/uav5-b85g"
+ },
+ "filas": [
+  {
+   "anio": "2025",
+   "dia": "0",
+   "casos": "1241"
+  },
+  {
+   "anio": "2025",
+   "dia": "1",
+   "casos": "887"
+  },
+  {
+   "anio": "2025",
+   "dia": "2",
+   "casos": "594"
+  },
+  {
+   "anio": "2025",
+   "dia": "3",
+   "casos": "673"
+  },
+  {
+   "anio": "2025",
+   "dia": "4",
+   "casos": "643"
+  },
+  {
+   "anio": "2025",
+   "dia": "5",
+   "casos": "656"
+  },
+  {
+   "anio": "2025",
+   "dia": "6",
+   "casos": "832"
+  },
+  {
+   "anio": "2026",
+   "dia": "0",
+   "casos": "1396"
+  },
+  {
+   "anio": "2026",
+   "dia": "1",
+   "casos": "987"
+  },
+  {
+   "anio": "2026",
+   "dia": "2",
+   "casos": "817"
+  },
+  {
+   "anio": "2026",
+   "dia": "3",
+   "casos": "737"
+  },
+  {
+   "anio": "2026",
+   "dia": "4",
+   "casos": "848"
+  },
+  {
+   "anio": "2026",
+   "dia": "5",
+   "casos": "906"
+  },
+  {
+   "anio": "2026",
+   "dia": "6",
+   "casos": "1164"
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "consulta": {
+  "nombre": "cr006_vias_mes_dow",
+  "dataset": "uav5-b85g",
+  "params": {
+   "$select": "date_extract_m(fecha_hecho) as mes, date_extract_dow(fecha_hecho) as dia, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2026-01-01T00:00:00' and fecha_hecho < '2026-11-01T00:00:00'",
+   "$group": "mes, dia",
+   "$order": "mes, dia",
+   "$limit": 200
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/uav5-b85g.json?%24select=date_extract_m%28fecha_hecho%29+as+mes%2C+date_extract_dow%28fecha_hecho%29+as+dia%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272026-01-01T00%3A00%3A00%27+and+fecha_hecho+%3C+%272026-11-01T00%3A00%3A00%27&%24group=mes%2C+dia&%24order=mes%2C+dia&%24limit=200",
+ "extraido": "2026-12-06T07:55:11.704345+00:00",
+ "meta": {
+  "id": "uav5-b85g",
+  "nombre": "HOMICIDIO EN ACCIDENTE DE TRÁNSITO",
+  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "actualizado": "2026-11-17T21:26:32+00:00",
+  "url": "https://www.datos.gov.co/d/uav5-b85g"
+ },
+ "filas": [
+  {
+   "mes": "1",
+   "dia": "0",
+   "casos": "105"
+  },
+  {
+   "mes": "1",
+   "dia": "1",
+   "casos": "76"
+  },
+  {
+   "mes": "1",
+   "dia": "2",
+   "casos": "80"
+  },
+  {
+   "mes": "1",
+   "dia": "3",
+   "casos": "51"
+  },
+  {
+   "mes": "1",
+   "dia": "4",
+   "casos": "116"
+  },
+  {
+   "mes": "1",
+   "dia": "5",
+   "casos": "82"
+  },
+  {
+   "mes": "1",
+   "dia": "6",
+   "casos": "121"
+  },
+  {
+   "mes": "2",
+   "dia": "0",
+   "casos": "124"
+  },
+  {
+   "mes": "2",
+   "dia": "1",
+   "casos": "88"
+  },
+  {
+   "mes": "2",
+   "dia": "2",
+   "casos": "54"
+  },
+  {
+   "mes": "2",
+   "dia": "3",
+   "casos": "57"
+  },
+  {
+   "mes": "2",
+   "dia": "4",
+   "casos": "87"
+  },
+  {
+   "mes": "2",
+   "dia": "5",
+   "casos": "85"
+  },
+  {
+   "mes": "2",
+   "dia": "6",
+   "casos": "105"
+  },
+  {
+   "mes": "3",
+   "dia": "0",
+   "casos": "172"
+  },
+  {
+   "mes": "3",
+   "dia": "1",
+   "casos": "116"
+  },
+  {
+   "mes": "3",
+   "dia": "2",
+   "casos": "98"
+  },
+  {
+   "mes": "3",
+   "dia": "3",
+   "casos": "81"
+  },
+  {
+   "mes": "3",
+   "dia": "4",
+   "casos": "78"
+  },
+  {
+   "mes": "3",
+   "dia": "5",
+   "casos": "91"
+  },
+  {
+   "mes": "3",
+   "dia": "6",
+   "casos": "124"
+  },
+  {
+   "mes": "4",
+   "dia": "0",
+   "casos": "151"
+  },
+  {
+   "mes": "4",
+   "dia": "1",
+   "casos": "102"
+  },
+  {
+   "mes": "4",
+   "dia": "2",
+   "casos": "109"
+  },
+  {
+   "mes": "4",
+   "dia": "3",
+   "casos": "114"
+  },
+  {
+   "mes": "4",
+   "dia": "4",
+   "casos": "108"
+  },
+  {
+   "mes": "4",
+   "dia": "5",
+   "casos": "106"
+  },
+  {
+   "mes": "4",
+   "dia": "6",
+   "casos": "103"
+  },
+  {
+   "mes": "5",
+   "dia": "0",
+   "casos": "180"
+  },
+  {
+   "mes": "5",
+   "dia": "1",
+   "casos": "123"
+  },
+  {
+   "mes": "5",
+   "dia": "2",
+   "casos": "83"
+  },
+  {
+   "mes": "5",
+   "dia": "3",
+   "casos": "79"
+  },
+  {
+   "mes": "5",
+   "dia": "4",
+   "casos": "87"
+  },
+  {
+   "mes": "5",
+   "dia": "5",
+   "casos": "143"
+  },
+  {
+   "mes": "5",
+   "dia": "6",
+   "casos": "176"
+  },
+  {
+   "mes": "6",
+   "dia": "0",
+   "casos": "152"
+  },
+  {
+   "mes": "6",
+   "dia": "1",
+   "casos": "130"
+  },
+  {
+   "mes": "6",
+   "dia": "2",
+   "casos": "115"
+  },
+  {
+   "mes": "6",
+   "dia": "3",
+   "casos": "68"
+  },
+  {
+   "mes": "6",
+   "dia": "4",
+   "casos": "84"
+  },
+  {
+   "mes": "6",
+   "dia": "5",
+   "casos": "94"
+  },
+  {
+   "mes": "6",
+   "dia": "6",
+   "casos": "112"
+  },
+  {
+   "mes": "7",
+   "dia": "0",
+   "casos": "129"
+  },
+  {
+   "mes": "7",
+   "dia": "1",
+   "casos": "117"
+  },
+  {
+   "mes": "7",
+   "dia": "2",
+   "casos": "84"
+  },
+  {
+   "mes": "7",
+   "dia": "3",
+   "casos": "116"
+  },
+  {
+   "mes": "7",
+   "dia": "4",
+   "casos": "113"
+  },
+  {
+   "mes": "7",
+   "dia": "5",
+   "casos": "105"
+  },
+  {
+   "mes": "7",
+   "dia": "6",
+   "casos": "122"
+  },
+  {
+   "mes": "8",
+   "dia": "0",
+   "casos": "225"
+  },
+  {
+   "mes": "8",
+   "dia": "1",
+   "casos": "134"
+  },
+  {
+   "mes": "8",
+   "dia": "2",
+   "casos": "80"
+  },
+  {
+   "mes": "8",
+   "dia": "3",
+   "casos": "72"
+  },
+  {
+   "mes": "8",
+   "dia": "4",
+   "casos": "98"
+  },
+  {
+   "mes": "8",
+   "dia": "5",
+   "casos": "91"
+  },
+  {
+   "mes": "8",
+   "dia": "6",
+   "casos": "169"
+  },
+  {
+   "mes": "9",
+   "dia": "0",
+   "casos": "158"
+  },
+  {
+   "mes": "9",
+   "dia": "1",
+   "casos": "101"
+  },
+  {
+   "mes": "9",
+   "dia": "2",
+   "casos": "114"
+  },
+  {
+   "mes": "9",
+   "dia": "3",
+   "casos": "99"
+  },
+  {
+   "mes": "9",
+   "dia": "4",
+   "casos": "77"
+  },
+  {
+   "mes": "9",
+   "dia": "5",
+   "casos": "109"
+  },
+  {
+   "mes": "9",
+   "dia": "6",
+   "casos": "132"
+  },
+  {
+   "mes": "10",
+   "dia": "0",
+   "casos": "123"
+  },
+  {
+   "mes": "10",
+   "dia": "1",
+   "casos": "77"
+  },
+  {
+   "mes": "10",
+   "dia": "2",
+   "casos": "49"
+  },
+  {
+   "mes": "10",
+   "dia": "3",
+   "casos": "52"
+  },
+  {
+   "mes": "10",
+   "dia": "4",
+   "casos": "75"
+  },
+  {
+   "mes": "10",
+   "dia": "5",
+   "casos": "97"
+  },
+  {
+   "mes": "10",
+   "dia": "6",
+   "casos": "136"
+  }
+ ]
+}

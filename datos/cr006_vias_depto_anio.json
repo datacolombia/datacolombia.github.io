@@ -1,0 +1,339 @@
+{
+ "consulta": {
+  "nombre": "cr006_vias_depto_anio",
+  "dataset": "uav5-b85g",
+  "params": {
+   "$select": "departamento, date_extract_y(fecha_hecho) as anio, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2025-01-01T00:00:00' and date_extract_m(fecha_hecho) <= 9",
+   "$group": "departamento, anio",
+   "$order": "anio, casos desc",
+   "$limit": 500
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/uav5-b85g.json?%24select=departamento%2C+date_extract_y%28fecha_hecho%29+as+anio%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272025-01-01T00%3A00%3A00%27+and+date_extract_m%28fecha_hecho%29+%3C%3D+9&%24group=departamento%2C+anio&%24order=anio%2C+casos+desc&%24limit=500",
+ "extraido": "2026-12-06T07:55:21.269380+00:00",
+ "meta": {
+  "id": "uav5-b85g",
+  "nombre": "HOMICIDIO EN ACCIDENTE DE TRÁNSITO",
+  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "actualizado": "2026-11-17T21:26:32+00:00",
+  "url": "https://www.datos.gov.co/d/uav5-b85g"
+ },
+ "filas": [
+  {
+   "departamento": "ANTIOQUIA",
+   "anio": "2025",
+   "casos": "927"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025",
+   "casos": "476"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "anio": "2025",
+   "casos": "451"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025",
+   "casos": "383"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2025",
+   "casos": "286"
+  },
+  {
+   "departamento": "SANTANDER",
+   "anio": "2025",
+   "casos": "285"
+  },
+  {
+   "departamento": "HUILA",
+   "anio": "2025",
+   "casos": "256"
+  },
+  {
+   "departamento": "CORDOBA",
+   "anio": "2025",
+   "casos": "217"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "anio": "2025",
+   "casos": "211"
+  },
+  {
+   "departamento": "TOLIMA",
+   "anio": "2025",
+   "casos": "195"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "anio": "2025",
+   "casos": "193"
+  },
+  {
+   "departamento": "CAUCA",
+   "anio": "2025",
+   "casos": "188"
+  },
+  {
+   "departamento": "CESAR",
+   "anio": "2025",
+   "casos": "185"
+  },
+  {
+   "departamento": "META",
+   "anio": "2025",
+   "casos": "169"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "anio": "2025",
+   "casos": "144"
+  },
+  {
+   "departamento": "BOYACA",
+   "anio": "2025",
+   "casos": "131"
+  },
+  {
+   "departamento": "QUINDIO",
+   "anio": "2025",
+   "casos": "117"
+  },
+  {
+   "departamento": "NARIÑO",
+   "anio": "2025",
+   "casos": "107"
+  },
+  {
+   "departamento": "RISARALDA",
+   "anio": "2025",
+   "casos": "104"
+  },
+  {
+   "departamento": "CALDAS",
+   "anio": "2025",
+   "casos": "98"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "anio": "2025",
+   "casos": "96"
+  },
+  {
+   "departamento": "SUCRE",
+   "anio": "2025",
+   "casos": "70"
+  },
+  {
+   "departamento": "CASANARE",
+   "anio": "2025",
+   "casos": "65"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "anio": "2025",
+   "casos": "54"
+  },
+  {
+   "departamento": "ARAUCA",
+   "anio": "2025",
+   "casos": "48"
+  },
+  {
+   "departamento": "CAQUETA",
+   "anio": "2025",
+   "casos": "29"
+  },
+  {
+   "departamento": "CHOCO",
+   "anio": "2025",
+   "casos": "21"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "anio": "2025",
+   "casos": "9"
+  },
+  {
+   "departamento": "VICHADA",
+   "anio": "2025",
+   "casos": "6"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "anio": "2025",
+   "casos": "2"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "anio": "2025",
+   "casos": "2"
+  },
+  {
+   "departamento": "GUAINIA",
+   "anio": "2025",
+   "casos": "1"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "anio": "2026",
+   "casos": "1023"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026",
+   "casos": "636"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "anio": "2026",
+   "casos": "564"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026",
+   "casos": "559"
+  },
+  {
+   "departamento": "SANTANDER",
+   "anio": "2026",
+   "casos": "357"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2026",
+   "casos": "352"
+  },
+  {
+   "departamento": "HUILA",
+   "anio": "2026",
+   "casos": "306"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "anio": "2026",
+   "casos": "294"
+  },
+  {
+   "departamento": "META",
+   "anio": "2026",
+   "casos": "291"
+  },
+  {
+   "departamento": "CESAR",
+   "anio": "2026",
+   "casos": "260"
+  },
+  {
+   "departamento": "CAUCA",
+   "anio": "2026",
+   "casos": "230"
+  },
+  {
+   "departamento": "CORDOBA",
+   "anio": "2026",
+   "casos": "224"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "anio": "2026",
+   "casos": "214"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "anio": "2026",
+   "casos": "210"
+  },
+  {
+   "departamento": "TOLIMA",
+   "anio": "2026",
+   "casos": "176"
+  },
+  {
+   "departamento": "BOYACA",
+   "anio": "2026",
+   "casos": "152"
+  },
+  {
+   "departamento": "QUINDIO",
+   "anio": "2026",
+   "casos": "132"
+  },
+  {
+   "departamento": "SUCRE",
+   "anio": "2026",
+   "casos": "127"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "anio": "2026",
+   "casos": "122"
+  },
+  {
+   "departamento": "RISARALDA",
+   "anio": "2026",
+   "casos": "113"
+  },
+  {
+   "departamento": "NARIÑO",
+   "anio": "2026",
+   "casos": "110"
+  },
+  {
+   "departamento": "CALDAS",
+   "anio": "2026",
+   "casos": "105"
+  },
+  {
+   "departamento": "CASANARE",
+   "anio": "2026",
+   "casos": "96"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "anio": "2026",
+   "casos": "55"
+  },
+  {
+   "departamento": "CAQUETA",
+   "anio": "2026",
+   "casos": "52"
+  },
+  {
+   "departamento": "ARAUCA",
+   "anio": "2026",
+   "casos": "47"
+  },
+  {
+   "departamento": "CHOCO",
+   "anio": "2026",
+   "casos": "19"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "anio": "2026",
+   "casos": "10"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "anio": "2026",
+   "casos": "10"
+  },
+  {
+   "departamento": "VICHADA",
+   "anio": "2026",
+   "casos": "6"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "anio": "2026",
+   "casos": "3"
+  }
+ ]
+}

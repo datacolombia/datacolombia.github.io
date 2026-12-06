@@ -1,0 +1,59 @@
+{
+ "consulta": {
+  "nombre": "cr006_vias_dow_hora",
+  "dataset": "uav5-b85g",
+  "params": {
+   "$select": "date_extract_dow(fecha_hecho) as dia, date_extract_hh(fecha_hecho) as hora, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2026-01-01T00:00:00' and fecha_hecho < '2026-10-01T00:00:00'",
+   "$group": "dia, hora",
+   "$order": "dia, hora",
+   "$limit": 500
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/uav5-b85g.json?%24select=date_extract_dow%28fecha_hecho%29+as+dia%2C+date_extract_hh%28fecha_hecho%29+as+hora%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272026-01-01T00%3A00%3A00%27+and+fecha_hecho+%3C+%272026-10-01T00%3A00%3A00%27&%24group=dia%2C+hora&%24order=dia%2C+hora&%24limit=500",
+ "extraido": "2026-12-06T07:55:12.380504+00:00",
+ "meta": {
+  "id": "uav5-b85g",
+  "nombre": "HOMICIDIO EN ACCIDENTE DE TRÁNSITO",
+  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "actualizado": "2026-11-17T21:26:32+00:00",
+  "url": "https://www.datos.gov.co/d/uav5-b85g"
+ },
+ "filas": [
+  {
+   "dia": "0",
+   "hora": "0",
+   "casos": "1396"
+  },
+  {
+   "dia": "1",
+   "hora": "0",
+   "casos": "987"
+  },
+  {
+   "dia": "2",
+   "hora": "0",
+   "casos": "817"
+  },
+  {
+   "dia": "3",
+   "hora": "0",
+   "casos": "737"
+  },
+  {
+   "dia": "4",
+   "hora": "0",
+   "casos": "848"
+  },
+  {
+   "dia": "5",
+   "hora": "0",
+   "casos": "906"
+  },
+  {
+   "dia": "6",
+   "hora": "0",
+   "casos": "1164"
+  }
+ ]
+}
