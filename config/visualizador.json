@@ -1,0 +1,7 @@
+{
+  "_nota": "Inicio de sesión con Google para descargar los Excel del visualizador (secop.html). Si google_client_id o registro_url están vacíos, las descargas siguen libres y sin registro. El ID de cliente no es secreto. Ver kit/visualizador/REGISTRO.md.",
+  "google_client_id": "",
+  "registro_url": "",
+  "politica_version": "2026-12-06",
+  "responsable": {"nombre": "", "documento": "", "correo": "", "ciudad": "Colombia"}
+}
