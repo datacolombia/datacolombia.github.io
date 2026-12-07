@@ -1,0 +1,11 @@
+[
+ {"nombre": "w50_medicamentos_vigencia", "dataset": "nauz-qkjw",
+  "params": {"$select": "circular_cnpmdm, fecha_de_inicio_vigencia_precio_maximo_de_venta as vigencia, count(*) as presentaciones",
+             "$group": "circular_cnpmdm, vigencia", "$order": "vigencia", "$limit": 200}},
+ {"nombre": "w50_medicamentos_mercado", "dataset": "nauz-qkjw",
+  "params": {"$select": "mercado_relevante, count(*) as presentaciones",
+             "$group": "mercado_relevante", "$order": "presentaciones desc", "$limit": 3000}},
+ {"nombre": "w50_medicamentos_muestra_precios", "dataset": "nauz-qkjw",
+  "params": {"$select": "medicamento, unidad_de_medida, cantidad_por_unidad_de_medida, precio_maximo_de_venta_transaccion_final_comercial, precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial, mercado_relevante",
+             "$order": "no", "$limit": 40}}
+]

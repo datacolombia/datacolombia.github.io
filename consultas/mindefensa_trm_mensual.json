@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "trm_mensual",
+  "dataset": "32sa-8pi3",
+  "params": {
+   "$select": "date_trunc_ym(vigenciadesde) as mes, avg(valor) as promedio, min(valor) as minimo, max(valor) as maximo, count(*) as dias",
+   "$where": "vigenciadesde >= '2023-01-01T00:00:00'",
+   "$group": "mes",
+   "$order": "mes",
+   "$limit": 200
+  }
+ },
+ {
+  "nombre": "homicidio_mensual",
+  "dataset": "m8fd-ahd9",
+  "params": {
+   "$select": "date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2023-01-01T00:00:00'",
+   "$group": "mes",
+   "$order": "mes",
+   "$limit": 200
+  }
+ },
+ {
+  "nombre": "informaticos_mensual",
+  "dataset": "4v6r-wu98",
+  "params": {
+   "$select": "date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2024-01-01T00:00:00'",
+   "$group": "mes",
+   "$order": "mes",
+   "$limit": 200
+  }
+ },
+ {
+  "nombre": "transito_homicidio_mensual",
+  "dataset": "uav5-b85g",
+  "params": {
+   "$select": "date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2022-01-01T00:00:00'",
+   "$group": "mes",
+   "$order": "mes",
+   "$limit": 200
+  }
+ }
+]
