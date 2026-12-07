@@ -1,6 +1,22 @@
 {
- "estado": "cancelado",
- "buffer": {},
+ "estado": "programado",
+ "buffer": {
+  "threads": {
+   "id": "6b166abe66486dea50b5f790",
+   "dueAt": "2026-12-07T17:40:00.000Z",
+   "canal": "datosquecuentan"
+  },
+  "tiktok": {
+   "id": "6b166abe66486dea50b5f7bb",
+   "dueAt": "2026-12-07T17:40:00.000Z",
+   "canal": "datacol"
+  },
+  "instagram": {
+   "id": "6b166abf171fd13e2f7d4683",
+   "dueAt": "2026-12-07T17:40:00.000Z",
+   "canal": "datosquecuentan"
+  }
+ },
  "video_url": "https://datacolombia.github.io/videos/DC-017.mp4",
  "buffer_firma": "317c859526fca50f"
 }
