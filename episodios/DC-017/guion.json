@@ -1,0 +1,101 @@
+{
+ "codigo": "DC-017",
+ "estado": "listo",
+ "publicar_en": "2026-12-07T12:40:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Lluvia de noviembre de 2026 frente a noviembre de 2025",
+ "enfoque": "clima_mensual",
+ "territorio": "Colombia",
+ "seccion": "ambiente",
+ "codigo_seccion": "AMB",
+ "formato": "H",
+ "apertura": "portada",
+ "sonido": "piano",
+ "duracion": "media",
+ "fondo": "marfil",
+ "transicion": "fundido",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "histograma3d",
+   "contenido": "Histograma 3D: lluvia diaria promedio por estación (filas: noviembre de 2025 y de 2026; columnas: 1–7, 8–14, 19–25 y 26–30 de noviembre), con foco en el 8 al 14 de noviembre de 2026"
+  },
+  {
+   "escena": 2,
+   "tipo": "comparar",
+   "contenido": "Antes y ahora: 141,1 mm (nov. 2025) frente a 95,4 mm (nov. 2026) por estación; delta −32 %"
+  },
+  {
+   "escena": 3,
+   "tipo": "frase",
+   "contenido": "147 de 227 estaciones midieron menos lluvia que en noviembre de 2025"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+   "dataset": "s54a-sgyg",
+   "nombre": "Precipitación (noviembre de 2026)",
+   "consulta": "datos/w50_lluvia_nov2026_estacion_dia.json"
+  },
+  {
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+   "dataset": "s54a-sgyg",
+   "nombre": "Precipitación (noviembre de 2025)",
+   "consulta": "datos/w50_lluvia_nov2025_estacion_dia.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "¿Llovió menos",
+   "en noviembre?"
+  ],
+  "tema": "Lluvia de noviembre",
+  "hallazgo_num": "−32 %",
+  "hallazgo_txt": "lluvia por estación frente a noviembre de 2025",
+  "periodo": "Noviembre de 2026 (26 días publicados)",
+  "fecha": "7 dic. 2026",
+  "lectura": "Estaciones automáticas; faltan del 15 al 18.",
+  "entidades": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+  "grafica": 0
+ },
+ "escenas": [
+  {
+   "narracion": "¿Llovió menos este noviembre? La primera semana llovió más que hace un año; desde el día ocho, mucho menos.",
+   "min": 6.0
+  },
+  {
+   "narracion": "Por estación, la lluvia acumulada bajó casi un tercio.",
+   "min": 4.5
+  },
+  {
+   "narracion": "Casi dos de cada tres estaciones midieron menos lluvia. Es lluvia medida, no el promedio histórico.",
+   "min": 6.0
+  }
+ ],
+ "cierre": 2.0,
+ "hashtags": [
+  "#DataColombia",
+  "#Lluvias",
+  "#DatosAbiertos"
+ ],
+ "texto_publicacion": "En noviembre de 2026 llovió 32 % menos que en noviembre de 2025, según 227 estaciones automáticas: 95,4 milímetros acumulados por estación frente a 141,1. La primera semana fue más lluviosa; desde el 8 de noviembre, 16 de 19 días quedaron por debajo de 2025. 147 estaciones midieron menos lluvia; las mayores caídas, en Cesar, Bogotá y Bolívar. Es lluvia medida, no la comparación con la normal climatológica, y la base no trae del 15 al 18 de noviembre: esos días se excluyen en ambos años.\nFuente: Instituto de Hidrología, Meteorología y Estudios Ambientales, datos abiertos en www.datos.gov.co. Consulta: 7 dic. 2026.\n#DataColombia #Lluvias #DatosAbiertos",
+ "expediente": {
+  "pregunta": "¿Llovió menos en noviembre de 2026 que en noviembre de 2025?",
+  "metodo": "Suma diaria de la precipitación registrada por cada estación automática del IDEAM en el conjunto Precipitación (s54a-sgyg), sensor 0240 (0257 solo si la estación no tiene el 0240). Se comparan los mismos 26 días en los dos años (1 al 14 y 19 al 30 de noviembre; la base no trae datos del 15 al 18 de noviembre de 2026). Control de calidad, igual que en DC-014: se descartan las estaciones con algún día de más de 250 mm, con menos del 80 % de sus lecturas habituales en algún día comparado, sin datos en alguno de los 26 días o con lluvia cero en todo el periodo de uno de los dos años (posible sensor sin registro). Quedan 227 estaciones con datos completos en ambos años. Se calcula la lluvia acumulada por estación, su promedio nacional, el promedio diario por bloques de días y el promedio por departamento entre los que tienen al menos 5 estaciones. Cálculo con código sobre las consultas del 7 de diciembre de 2026.",
+  "hallazgos": [
+   "Lluvia acumulada en los 26 días comparables, promedio por estación: 141,1 mm en noviembre de 2025 y 95,4 mm en noviembre de 2026 (−32,4 %; 227 estaciones).",
+   "147 de 227 estaciones (65 %) midieron menos lluvia que en noviembre de 2025.",
+   "Del 1 al 7 de noviembre llovió más que en 2025 (46,2 frente a 33,9 mm por estación; pico el 7 de noviembre, 10,9 mm en promedio). Del 8 al 30 (19 días publicados) la lluvia bajó de 107,3 a 49,2 mm (−54 %), y 16 de esos 19 días quedaron por debajo de 2025.",
+   "Promedio diario por estación (2025 frente a 2026): 1 al 7, 4,8 y 6,6 mm; 8 al 14, 6,3 y 2,1 mm; 19 al 25, 5,3 y 2,8 mm; 26 al 30, 5,2 y 3,0 mm.",
+   "Departamentos con al menos 5 estaciones: las mayores caídas, Cesar (−84 %), Bogotá (−71 %) y Bolívar (−65 %); subieron La Guajira (+148 %), Boyacá (+32 %) y Atlántico (+16 %)."
+  ],
+  "limitaciones": [
+   "Compara lluvia medida por estaciones automáticas entre dos años; no es la comparación con la normal climatológica que publica el IDEAM en sus boletines.",
+   "La base no trae datos del 15 al 18 de noviembre de 2026; esos cuatro días se excluyen en los dos años.",
+   "Las estaciones automáticas no cubren el territorio de forma pareja; en departamentos con pocas estaciones el promedio es menos representativo, y los que tienen menos de 5 quedan fuera del ranking.",
+   "Los datos describen la lluvia medida; no explican sus causas."
+  ]
+ }
+}
