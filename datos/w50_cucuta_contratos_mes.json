@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/s23i-szqb.json?%24select=date_trunc_ym%28fecha_de_firma%29+as+mes%2C+tipo_de_contrato%2C+modalidad_de_contratacion%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272025-01-01T00%3A00%3A00%27&%24group=mes%2C+tipo_de_contrato%2C+modalidad_de_contratacion&%24order=mes%2C+contratos+desc&%24limit=3000",
- "extraido": "2026-12-07T07:59:49.041560+00:00",
+ "extraido": "2026-12-07T19:43:01.222636+00:00",
  "meta": {
   "id": "s23i-szqb",
   "nombre": "Contratos Electronicos Alcaldía de Cúcuta",
