@@ -1,0 +1,2839 @@
+{
+ "consulta": {
+  "nombre": "w50_medicamentos_mercado",
+  "dataset": "nauz-qkjw",
+  "params": {
+   "$select": "mercado_relevante, count(*) as presentaciones",
+   "$group": "mercado_relevante",
+   "$order": "presentaciones desc",
+   "$limit": 3000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/nauz-qkjw.json?%24select=mercado_relevante%2C+count%28%2A%29+as+presentaciones&%24group=mercado_relevante&%24order=presentaciones+desc&%24limit=3000",
+ "extraido": "2026-12-07T00:18:15.320444+00:00",
+ "meta": {
+  "id": "nauz-qkjw",
+  "nombre": "Precio máximo de venta de los medicamentos por presentación comercial",
+  "entidad": "Ministerio de salud y protección social",
+  "actualizado": "2026-11-17T21:20:49+00:00",
+  "url": "https://www.datos.gov.co/d/nauz-qkjw"
+ },
+ "filas": [
+  {
+   "mercado_relevante": "PREGABALINA - Sólido - Oral",
+   "presentaciones": "1071"
+  },
+  {
+   "mercado_relevante": "MONTELUKAST - Sólido - Oral (Tableta o Capsula)",
+   "presentaciones": "1016"
+  },
+  {
+   "mercado_relevante": "QUETIAPINA - Sólido - Oral de liberación no modificada",
+   "presentaciones": "854"
+  },
+  {
+   "mercado_relevante": "LAMOTRIGINA - Sólido - Oral",
+   "presentaciones": "765"
+  },
+  {
+   "mercado_relevante": "ENOXAPARINA DE SODIO - Líquido/Sólido - Inyectable",
+   "presentaciones": "730"
+  },
+  {
+   "mercado_relevante": "TELMISARTAN - Sólido - Oral",
+   "presentaciones": "644"
+  },
+  {
+   "mercado_relevante": "LEVETIRACETAM - Sólido - Oral",
+   "presentaciones": "640"
+  },
+  {
+   "mercado_relevante": "VALSARTAN - Sólido - Oral",
+   "presentaciones": "622"
+  },
+  {
+   "mercado_relevante": "ORLISTAT - Sólido - Oral",
+   "presentaciones": "541"
+  },
+  {
+   "mercado_relevante": "AMLODIPINO + VALSARTAN - Sólido - Oral",
+   "presentaciones": "516"
+  },
+  {
+   "mercado_relevante": "CARVEDILOL - Sólido - Oral",
+   "presentaciones": "435"
+  },
+  {
+   "mercado_relevante": "IRBESARTAN - Sólido - Oral",
+   "presentaciones": "429"
+  },
+  {
+   "mercado_relevante": "HIDROCLOROTIAZIDA + IRBESARTAN - Sólido - Oral",
+   "presentaciones": "424"
+  },
+  {
+   "mercado_relevante": "ESZOPICLONA - Sólido - Oral",
+   "presentaciones": "423"
+  },
+  {
+   "mercado_relevante": "VENLAFAXINA - Sólido - Oral de liberación modificada",
+   "presentaciones": "412"
+  },
+  {
+   "mercado_relevante": "CANDESARTAN - Sólido - Oral",
+   "presentaciones": "411"
+  },
+  {
+   "mercado_relevante": "MEMANTINA - Sólido - Oral",
+   "presentaciones": "407"
+  },
+  {
+   "mercado_relevante": "DESVENLAFAXINA - Sólido - Oral de liberación modificada",
+   "presentaciones": "382"
+  },
+  {
+   "mercado_relevante": "ARIPIPRAZOL - Sólido - Oral",
+   "presentaciones": "374"
+  },
+  {
+   "mercado_relevante": "METOPROLOL - Sólido - Oral de liberación no modificada",
+   "presentaciones": "374"
+  },
+  {
+   "mercado_relevante": "EZETIMIBA + ROSUVASTATINA - Sólido - Oral",
+   "presentaciones": "362"
+  },
+  {
+   "mercado_relevante": "AMLODIPINO + HIDROCLOROTIAZIDA + VALSARTAN - Sólido - Oral",
+   "presentaciones": "351"
+  },
+  {
+   "mercado_relevante": "BISOPROLOL - Sólido - Oral",
+   "presentaciones": "350"
+  },
+  {
+   "mercado_relevante": "VERAPAMILO - Sólido - Oral de liberación no modificada",
+   "presentaciones": "333"
+  },
+  {
+   "mercado_relevante": "CLOPIDOGREL - Sólido - Oral",
+   "presentaciones": "330"
+  },
+  {
+   "mercado_relevante": "EZETIMIBA + SIMVASTATINA - Sólido - Oral",
+   "presentaciones": "320"
+  },
+  {
+   "mercado_relevante": "ATOMOXETINA - Sólido - Oral",
+   "presentaciones": "318"
+  },
+  {
+   "mercado_relevante": "DONEPEZILO - Sólido - Oral",
+   "presentaciones": "313"
+  },
+  {
+   "mercado_relevante": "LACOSAMIDA - Sólido - Oral",
+   "presentaciones": "313"
+  },
+  {
+   "mercado_relevante": "QUETIAPINA - Sólido - Oral de liberación modificada",
+   "presentaciones": "309"
+  },
+  {
+   "mercado_relevante": "MIRTAZAPINA - Sólido - Oral",
+   "presentaciones": "308"
+  },
+  {
+   "mercado_relevante": "ACIDO VALPROICO - Sólido - Oral de liberación no modificada",
+   "presentaciones": "306"
+  },
+  {
+   "mercado_relevante": "OLMESARTAN MEDOXOMILO - Sólido - Oral",
+   "presentaciones": "301"
+  },
+  {
+   "mercado_relevante": "MEROPENEM - Líquido/Sólido - Inyectable",
+   "presentaciones": "297"
+  },
+  {
+   "mercado_relevante": "AMLODIPINO + TELMISARTAN - Sólido - Oral",
+   "presentaciones": "287"
+  },
+  {
+   "mercado_relevante": "RISPERIDONA - Sólido - Oral",
+   "presentaciones": "275"
+  },
+  {
+   "mercado_relevante": "GABAPENTINA - Sólido - Oral",
+   "presentaciones": "269"
+  },
+  {
+   "mercado_relevante": "DROSPIRENONA + ETINILESTRADIOL - Sólido - Oral",
+   "presentaciones": "261"
+  },
+  {
+   "mercado_relevante": "HIDROCLOROTIAZIDA + TELMISARTAN - Sólido - Oral",
+   "presentaciones": "256"
+  },
+  {
+   "mercado_relevante": "RIVASTIGMINA - Sólido - Transdérmica",
+   "presentaciones": "221"
+  },
+  {
+   "mercado_relevante": "APIXABAN - Sólido - Oral",
+   "presentaciones": "218"
+  },
+  {
+   "mercado_relevante": "LEVONORGESTREL - Sólido - Oral (Anticonceptivo de emergencia)",
+   "presentaciones": "206"
+  },
+  {
+   "mercado_relevante": "TOPIRAMATO - Sólido - Oral",
+   "presentaciones": "205"
+  },
+  {
+   "mercado_relevante": "DULOXETINA - Sólido - Oral de liberación no modificada",
+   "presentaciones": "205"
+  },
+  {
+   "mercado_relevante": "ATORVASTATINA + EZETIMIBA - Sólido - Oral",
+   "presentaciones": "200"
+  },
+  {
+   "mercado_relevante": "ETINILESTRADIOL + LEVONORGESTREL (Anticonceptivo) - Sólido - Oral",
+   "presentaciones": "193"
+  },
+  {
+   "mercado_relevante": "Omeprazol - Sólido - Oral de liberación modificada",
+   "presentaciones": "192"
+  },
+  {
+   "mercado_relevante": "MOXIFLOXACINO - Sólido - Oral",
+   "presentaciones": "189"
+  },
+  {
+   "mercado_relevante": "LANSOPRAZOL - Sólido - Oral de liberación no modificada",
+   "presentaciones": "188"
+  },
+  {
+   "mercado_relevante": "METOPROLOL - Sólido - Oral de liberación modificada",
+   "presentaciones": "182"
+  },
+  {
+   "mercado_relevante": "DULOXETINA - Sólido - Oral de liberación modificada",
+   "presentaciones": "175"
+  },
+  {
+   "mercado_relevante": "OLANZAPINA - Sólido - Oral",
+   "presentaciones": "173"
+  },
+  {
+   "mercado_relevante": "SITAGLIPTINA - Sólido - Oral",
+   "presentaciones": "169"
+  },
+  {
+   "mercado_relevante": "NEBIVOLOL - Sólido - Oral",
+   "presentaciones": "169"
+  },
+  {
+   "mercado_relevante": "TEMOZOLOMIDA - Sólido - Oral",
+   "presentaciones": "169"
+  },
+  {
+   "mercado_relevante": "CINACALCET - Sólido - Oral",
+   "presentaciones": "164"
+  },
+  {
+   "mercado_relevante": "CILOSTAZOL - Sólido - Oral",
+   "presentaciones": "161"
+  },
+  {
+   "mercado_relevante": "INMUNOGLOBULINA HUMANA NORMAL (admin. intravascular) (con proporción de IgG mayor al 95%) - Líquido/Sólido - Inyectable",
+   "presentaciones": "159"
+  },
+  {
+   "mercado_relevante": "OXCARBAZEPINA - Sólido  - Oral",
+   "presentaciones": "159"
+  },
+  {
+   "mercado_relevante": "CONDROITINA + GLUCOSAMINA - Sólido - Oral",
+   "presentaciones": "158"
+  },
+  {
+   "mercado_relevante": "CAPECITABINA - Sólido - Oral de liberación no modificada",
+   "presentaciones": "157"
+  },
+  {
+   "mercado_relevante": "ACIDO MICOFENOLICO - Sólido - Oral de liberación no modificada",
+   "presentaciones": "154"
+  },
+  {
+   "mercado_relevante": "DASATINIB - Sólido - Oral",
+   "presentaciones": "148"
+  },
+  {
+   "mercado_relevante": "ERITROPOYETINA - Líquido - Inyectable",
+   "presentaciones": "146"
+  },
+  {
+   "mercado_relevante": "CELECOXIB - Sólido - Oral",
+   "presentaciones": "145"
+  },
+  {
+   "mercado_relevante": "PACLITAXEL - Líquido/Sólido - Inyectable",
+   "presentaciones": "144"
+  },
+  {
+   "mercado_relevante": "DIOSMINA + HESPERIDINA - Sólido - Oral",
+   "presentaciones": "143"
+  },
+  {
+   "mercado_relevante": "LANSOPRAZOL - Sólido - Oral de liberación modificada",
+   "presentaciones": "139"
+  },
+  {
+   "mercado_relevante": "EFAVIRENZ - Sólido - Oral",
+   "presentaciones": "134"
+  },
+  {
+   "mercado_relevante": "AMLODIPINO + IRBESARTAN - Sólido - Oral",
+   "presentaciones": "134"
+  },
+  {
+   "mercado_relevante": "TIMOLOL - Líquido - Oftálmica",
+   "presentaciones": "128"
+  },
+  {
+   "mercado_relevante": "ACIDO RISEDRONICO - Sólido - Oral",
+   "presentaciones": "127"
+  },
+  {
+   "mercado_relevante": "BILASTINA - Sólido - Oral",
+   "presentaciones": "123"
+  },
+  {
+   "mercado_relevante": "DEFLAZACORT - Sólido - Oral",
+   "presentaciones": "121"
+  },
+  {
+   "mercado_relevante": "METFORMINA + VILDAGLIPTINA - Sólido - Oral",
+   "presentaciones": "120"
+  },
+  {
+   "mercado_relevante": "ATAZANAVIR - Sólido - Oral",
+   "presentaciones": "120"
+  },
+  {
+   "mercado_relevante": "FLUTICASONA (250 mcg) + SALMETEROL - Sólido - Inhalatoria",
+   "presentaciones": "118"
+  },
+  {
+   "mercado_relevante": "ACIDO VALPROICO - Sólido - Oral de liberación modificada",
+   "presentaciones": "117"
+  },
+  {
+   "mercado_relevante": "METFORMINA + SITAGLIPTINA (50 mg) - Sólido - Oral de liberación no modificada",
+   "presentaciones": "116"
+  },
+  {
+   "mercado_relevante": "GEMCITABINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "112"
+  },
+  {
+   "mercado_relevante": "PRAMIPEXOL - Sólido - Oral de liberación no modificada",
+   "presentaciones": "111"
+  },
+  {
+   "mercado_relevante": "OXALIPLATINO - Líquido/Sólido - Inyectable",
+   "presentaciones": "111"
+  },
+  {
+   "mercado_relevante": "CIPROTERONA + ETINILESTRADIOL  - Sólido - Oral",
+   "presentaciones": "109"
+  },
+  {
+   "mercado_relevante": "DARUNAVIR - Sólido - Oral",
+   "presentaciones": "108"
+  },
+  {
+   "mercado_relevante": "VORTIOXETINA - Sólido - Oral",
+   "presentaciones": "108"
+  },
+  {
+   "mercado_relevante": "RIVAROXABAN 20 mg - Sólido - Oral",
+   "presentaciones": "107"
+  },
+  {
+   "mercado_relevante": "DOCETAXEL - Líquido/Sólido - Inyectable",
+   "presentaciones": "107"
+  },
+  {
+   "mercado_relevante": "CARBAMAZEPINA  - Sólido - Oral de liberación no modificada",
+   "presentaciones": "107"
+  },
+  {
+   "mercado_relevante": "LETROZOL - Sólido - Oral",
+   "presentaciones": "105"
+  },
+  {
+   "mercado_relevante": "MESALAZINA - Sólido - Oral (Tableta)",
+   "presentaciones": "104"
+  },
+  {
+   "mercado_relevante": "BICALUTAMIDA - Sólido - Oral",
+   "presentaciones": "104"
+  },
+  {
+   "mercado_relevante": "CABERGOLINA - Sólido - Oral",
+   "presentaciones": "104"
+  },
+  {
+   "mercado_relevante": "VALERATO ESTRADIOL + NORETISTERONA (Anticonceptivo) - Líquido/Sólido - Inyectable",
+   "presentaciones": "103"
+  },
+  {
+   "mercado_relevante": "CIPROFIBRATO - Sólido - Oral",
+   "presentaciones": "102"
+  },
+  {
+   "mercado_relevante": "BOSENTAN (125 mg) - Sólido - Oral",
+   "presentaciones": "102"
+  },
+  {
+   "mercado_relevante": "DEFERASIROX - Sólido - Oral",
+   "presentaciones": "102"
+  },
+  {
+   "mercado_relevante": "VILDAGLIPTINA - Sólido - Oral",
+   "presentaciones": "102"
+  },
+  {
+   "mercado_relevante": "METFORMINA + SITAGLIPTINA (50 mg) - Sólido - Oral de liberación modificada",
+   "presentaciones": "99"
+  },
+  {
+   "mercado_relevante": "VORICONAZOL - Sólido - Oral",
+   "presentaciones": "99"
+  },
+  {
+   "mercado_relevante": "ETANERCEPT - Líquido/Sólido - Inyectable",
+   "presentaciones": "97"
+  },
+  {
+   "mercado_relevante": "BOSENTAN (62.5 mg) - Sólido - Oral",
+   "presentaciones": "96"
+  },
+  {
+   "mercado_relevante": "SOLIFENACINA - Sólido - Oral",
+   "presentaciones": "96"
+  },
+  {
+   "mercado_relevante": "RIVAROXABAN 15 mg - Sólido - Oral",
+   "presentaciones": "96"
+  },
+  {
+   "mercado_relevante": "PILOCARPINA - Sólido - Oral",
+   "presentaciones": "94"
+  },
+  {
+   "mercado_relevante": "DIACEREINA - Sólido - Oral",
+   "presentaciones": "92"
+  },
+  {
+   "mercado_relevante": "ADALIMUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "91"
+  },
+  {
+   "mercado_relevante": "LINAGLIPTINA + METFORMINA - Sólido - Oral",
+   "presentaciones": "90"
+  },
+  {
+   "mercado_relevante": "ANASTROZOL - Sólido - Oral",
+   "presentaciones": "89"
+  },
+  {
+   "mercado_relevante": "EPLERENONA - Sólido - Oral",
+   "presentaciones": "86"
+  },
+  {
+   "mercado_relevante": "DEXMEDETOMIDINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "86"
+  },
+  {
+   "mercado_relevante": "CASPOFUNGINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "85"
+  },
+  {
+   "mercado_relevante": "LEFLUNOMIDA - Sólido - Oral",
+   "presentaciones": "84"
+  },
+  {
+   "mercado_relevante": "TRIMETAZIDINA - Sólido - Oral de liberación modificada",
+   "presentaciones": "84"
+  },
+  {
+   "mercado_relevante": "RASAGILINA - Sólido - Oral",
+   "presentaciones": "84"
+  },
+  {
+   "mercado_relevante": "DORZOLAMIDA + TIMOLOL - Líquido - Oftálmica",
+   "presentaciones": "83"
+  },
+  {
+   "mercado_relevante": "ITRACONAZOL - Sólido - Oral",
+   "presentaciones": "82"
+  },
+  {
+   "mercado_relevante": "CILASTATINA + IMIPENEM - Líquido/Sólido - Inyectable",
+   "presentaciones": "81"
+  },
+  {
+   "mercado_relevante": "AXITINIB - Sólido - Oral",
+   "presentaciones": "81"
+  },
+  {
+   "mercado_relevante": "ACIDO ZOLEDRONICO - Líquido/Sólido - Inyectable",
+   "presentaciones": "81"
+  },
+  {
+   "mercado_relevante": "FENOFIBRATO - Sólido - Oral",
+   "presentaciones": "80"
+  },
+  {
+   "mercado_relevante": "EZETIMIBA - Sólido - Oral",
+   "presentaciones": "80"
+  },
+  {
+   "mercado_relevante": "MOMETASONA - Líquido - Inhalatoria/Nasal",
+   "presentaciones": "79"
+  },
+  {
+   "mercado_relevante": "VERAPAMILO - Sólido - Oral de liberación modificada",
+   "presentaciones": "79"
+  },
+  {
+   "mercado_relevante": "FACTOR VIII (Plasmatico) - Líquido/Sólido - Inyectable",
+   "presentaciones": "78"
+  },
+  {
+   "mercado_relevante": "TOLTERODINA - Sólido - Oral de liberación modificada",
+   "presentaciones": "78"
+  },
+  {
+   "mercado_relevante": "BROMURO DE TIOTROPIO - Sólido - Inhalatoria",
+   "presentaciones": "77"
+  },
+  {
+   "mercado_relevante": "RIVAROXABAN 10 mg - Sólido - Oral",
+   "presentaciones": "77"
+  },
+  {
+   "mercado_relevante": "VENLAFAXINA - Sólido - Oral de liberación no modificada",
+   "presentaciones": "77"
+  },
+  {
+   "mercado_relevante": "METOTREXATO - Líquido/Sólido - Inyectable",
+   "presentaciones": "75"
+  },
+  {
+   "mercado_relevante": "ERITROPOYETINA - Sólido - Inyectable",
+   "presentaciones": "75"
+  },
+  {
+   "mercado_relevante": "PRAMIPEXOL - Sólido - Oral de liberación modificada",
+   "presentaciones": "74"
+  },
+  {
+   "mercado_relevante": "DOMPERIDONA - Sólido - Oral",
+   "presentaciones": "74"
+  },
+  {
+   "mercado_relevante": "PACLITAXEL (Nano Partículas) - Líquido/Sólido - Inyectable",
+   "presentaciones": "74"
+  },
+  {
+   "mercado_relevante": "SILODOSINA - Sólido - Oral",
+   "presentaciones": "74"
+  },
+  {
+   "mercado_relevante": "IRINOTECAN - Líquido/Sólido - Inyectable",
+   "presentaciones": "73"
+  },
+  {
+   "mercado_relevante": "TAPENTADOL - Sólido - Oral de liberación modificada",
+   "presentaciones": "73"
+  },
+  {
+   "mercado_relevante": "IOVERSOL - Líquido/Sólido - Inyectable",
+   "presentaciones": "73"
+  },
+  {
+   "mercado_relevante": "METILPREDNISOLONA - Líquido/Sólido - Inyectable",
+   "presentaciones": "73"
+  },
+  {
+   "mercado_relevante": "TACROLIMUS - Sólido - Oral de liberación no modificada",
+   "presentaciones": "72"
+  },
+  {
+   "mercado_relevante": "PEMETREXED - Líquido/Sólido - Inyectable",
+   "presentaciones": "72"
+  },
+  {
+   "mercado_relevante": "INSULINA GLARGINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "71"
+  },
+  {
+   "mercado_relevante": "METILFENIDATO - Sólido - Oral de liberación modificada",
+   "presentaciones": "70"
+  },
+  {
+   "mercado_relevante": "AMBRISENTAN - Sólido - Oral",
+   "presentaciones": "70"
+  },
+  {
+   "mercado_relevante": "ACIDO TIOCTICO - Sólido - Oral",
+   "presentaciones": "70"
+  },
+  {
+   "mercado_relevante": "LINAGLIPTINA - Sólido - Oral",
+   "presentaciones": "70"
+  },
+  {
+   "mercado_relevante": "FLUVOXAMINA - Sólido - Oral",
+   "presentaciones": "69"
+  },
+  {
+   "mercado_relevante": "FENOFIBRATO DE COLINA - Sólido - Oral de liberación modificada",
+   "presentaciones": "67"
+  },
+  {
+   "mercado_relevante": "LINEZOLID - Sólido - Oral",
+   "presentaciones": "67"
+  },
+  {
+   "mercado_relevante": "ESOMEPRAZOL - Líquido/Sólido - Inyectable",
+   "presentaciones": "66"
+  },
+  {
+   "mercado_relevante": "CARBIDOPA + ENTACAPONA + LEVODOPA - Sólido - Oral",
+   "presentaciones": "65"
+  },
+  {
+   "mercado_relevante": "CITARABINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "64"
+  },
+  {
+   "mercado_relevante": "FLUTICASONA (500) mcg + SALMETEROL - Sólido - Inhalatoria",
+   "presentaciones": "64"
+  },
+  {
+   "mercado_relevante": "BUPRENORFINA - Sólido - Transdérmica",
+   "presentaciones": "63"
+  },
+  {
+   "mercado_relevante": "DIENOGEST - Sólido - Oral",
+   "presentaciones": "62"
+  },
+  {
+   "mercado_relevante": "ENTECAVIR - Sólido - Oral",
+   "presentaciones": "61"
+  },
+  {
+   "mercado_relevante": "SUNITINIB - Sólido - Oral",
+   "presentaciones": "61"
+  },
+  {
+   "mercado_relevante": "DABIGATRAN ETEXILATO - Sólido - Oral",
+   "presentaciones": "60"
+  },
+  {
+   "mercado_relevante": "SIROLIMUS - Sólido - Oral",
+   "presentaciones": "60"
+  },
+  {
+   "mercado_relevante": "LATANOPROST - Líquido - Oftálmica",
+   "presentaciones": "60"
+  },
+  {
+   "mercado_relevante": "CRIZOTINIB - Sólido - Oral",
+   "presentaciones": "60"
+  },
+  {
+   "mercado_relevante": "PIRFENIDONA - Sólido - Oral",
+   "presentaciones": "59"
+  },
+  {
+   "mercado_relevante": "ABIRATERONA - Sólido - Oral",
+   "presentaciones": "59"
+  },
+  {
+   "mercado_relevante": "GLICLAZIDA - Sólido - Oral de liberación modificada",
+   "presentaciones": "58"
+  },
+  {
+   "mercado_relevante": "PARECOXIB - Líquido/Sólido - Inyectable",
+   "presentaciones": "58"
+  },
+  {
+   "mercado_relevante": "ACIDO IBANDRONICO - Líquido/Sólido - Inyectable",
+   "presentaciones": "58"
+  },
+  {
+   "mercado_relevante": "TICAGRELOR - Sólido - Oral",
+   "presentaciones": "58"
+  },
+  {
+   "mercado_relevante": "FINGOLIMOD - Sólido - Oral",
+   "presentaciones": "57"
+  },
+  {
+   "mercado_relevante": "DOXORUBICINA (Liposomal) - Líquido/Sólido - Inyectable",
+   "presentaciones": "57"
+  },
+  {
+   "mercado_relevante": "FLUTICASONA (100 mcg) + SALMETEROL - Sólido - Inhalatoria",
+   "presentaciones": "57"
+  },
+  {
+   "mercado_relevante": "FILGRASTIM - Líquido/Sólido - Inyectable",
+   "presentaciones": "57"
+  },
+  {
+   "mercado_relevante": "PALBOCICLIB - Sólido - Oral",
+   "presentaciones": "56"
+  },
+  {
+   "mercado_relevante": "LINEZOLID - Líquido/Sólido - Inyectable",
+   "presentaciones": "55"
+  },
+  {
+   "mercado_relevante": "FENTANILO - Sólido - Transdérmica",
+   "presentaciones": "54"
+  },
+  {
+   "mercado_relevante": "TALIDOMIDA - Sólido - Oral",
+   "presentaciones": "54"
+  },
+  {
+   "mercado_relevante": "DARIFENACINA - Sólido - Oral de liberación modificada",
+   "presentaciones": "54"
+  },
+  {
+   "mercado_relevante": "FLUTICASONA  PROPIONATO - Líquido - Inhalatoria",
+   "presentaciones": "53"
+  },
+  {
+   "mercado_relevante": "ETINILESTRADIOL + GESTODENO (Anticonceptivo) - Sólido - Oral",
+   "presentaciones": "53"
+  },
+  {
+   "mercado_relevante": "BUDESONIDA + FORMOTEROL - Sólido - Inhalatoria",
+   "presentaciones": "52"
+  },
+  {
+   "mercado_relevante": "TOLTERODINA - Sólido - Oral de liberación no modificada",
+   "presentaciones": "52"
+  },
+  {
+   "mercado_relevante": "DESOGESTREL (Anticonceptivo) - Sólido - Oral",
+   "presentaciones": "52"
+  },
+  {
+   "mercado_relevante": "FACTOR VIII (Recombinante SHL) - Líquido/Sólido - Inyectable",
+   "presentaciones": "51"
+  },
+  {
+   "mercado_relevante": "AMLODIPINO + LOSARTAN - Sólido - Oral",
+   "presentaciones": "51"
+  },
+  {
+   "mercado_relevante": "CONDROITINA + GLUCOSAMINA + METILSULFONILMETANO - Sólido - Oral",
+   "presentaciones": "51"
+  },
+  {
+   "mercado_relevante": "ESTROGENOS CONJUGADOS - Semisólido - Vaginal",
+   "presentaciones": "51"
+  },
+  {
+   "mercado_relevante": "CICLOSPORINA - Sólido - Oral",
+   "presentaciones": "51"
+  },
+  {
+   "mercado_relevante": "BORTEZOMIB - Líquido/Sólido - Inyectable",
+   "presentaciones": "50"
+  },
+  {
+   "mercado_relevante": "SOMATROPINA - Sólido - Inyectable",
+   "presentaciones": "50"
+  },
+  {
+   "mercado_relevante": "TOXINA BOTULÍNICA CLOSTRIDIUM TIPO A - Líquido/Sólido - Inyectable",
+   "presentaciones": "50"
+  },
+  {
+   "mercado_relevante": "ERLOTINIB - Sólido - Oral",
+   "presentaciones": "49"
+  },
+  {
+   "mercado_relevante": "CARBAMAZEPINA - Sólido - Oral de liberación modificada",
+   "presentaciones": "49"
+  },
+  {
+   "mercado_relevante": "LISDEXANFETAMINA - Sólido - Oral",
+   "presentaciones": "49"
+  },
+  {
+   "mercado_relevante": "ROTIGOTINA - Sólido - Transdérmica",
+   "presentaciones": "48"
+  },
+  {
+   "mercado_relevante": "EVEROLIMUS (Oncologíco) - Sólido - Oral",
+   "presentaciones": "48"
+  },
+  {
+   "mercado_relevante": "CEFUROXIMA - Líquido/Sólido - Inyectable",
+   "presentaciones": "48"
+  },
+  {
+   "mercado_relevante": "IVABRADINA - Sólido - Oral",
+   "presentaciones": "48"
+  },
+  {
+   "mercado_relevante": "LENALIDOMIDA (10 mg) - Sólido - Oral",
+   "presentaciones": "48"
+  },
+  {
+   "mercado_relevante": "METFORMINA + SITAGLIPTINA 100 mg - Sólido - Oral",
+   "presentaciones": "47"
+  },
+  {
+   "mercado_relevante": "CISATRACURIO - Líquido/Sólido - Inyectable",
+   "presentaciones": "47"
+  },
+  {
+   "mercado_relevante": "CLORMADINONA + ETINILESTRADIOL (Anticonceptivo) - Sólido - Oral",
+   "presentaciones": "47"
+  },
+  {
+   "mercado_relevante": "INMUNOGLOBULINA HUMANA NORMAL (admin. extravascular) - Líquido/Sólido - Inyectable",
+   "presentaciones": "47"
+  },
+  {
+   "mercado_relevante": "MENOTROPINA (Gonadotropina menopausica humana) - Líquido/Sólido - Inyectable",
+   "presentaciones": "46"
+  },
+  {
+   "mercado_relevante": "BOSUTINIB - Sólido - Oral",
+   "presentaciones": "46"
+  },
+  {
+   "mercado_relevante": "EXEMESTANO - Sólido - Oral",
+   "presentaciones": "45"
+  },
+  {
+   "mercado_relevante": "DUTASTERIDA + TAMSULOSINA - Sólido - Oral",
+   "presentaciones": "45"
+  },
+  {
+   "mercado_relevante": "PAZOPANIB - Sólido - Oral",
+   "presentaciones": "45"
+  },
+  {
+   "mercado_relevante": "RITONAVIR - Sólido - Oral",
+   "presentaciones": "45"
+  },
+  {
+   "mercado_relevante": "DIENOGEST + ESTRADIOL (Anticonceptivo) - Sólido - Oral",
+   "presentaciones": "45"
+  },
+  {
+   "mercado_relevante": "TREPROSTINILO - Líquido/Sólido - Inyectable",
+   "presentaciones": "44"
+  },
+  {
+   "mercado_relevante": "ANFOTERICINA B (Liposomal) - Líquido/Sólido - Inyectable",
+   "presentaciones": "44"
+  },
+  {
+   "mercado_relevante": "TIBOLONA - Sólido - Oral",
+   "presentaciones": "44"
+  },
+  {
+   "mercado_relevante": "MIRABEGRON - Sólido - Oral de liberación modificada",
+   "presentaciones": "44"
+  },
+  {
+   "mercado_relevante": "MESALAZINA - Sólido - Oral (Granulos)",
+   "presentaciones": "44"
+  },
+  {
+   "mercado_relevante": "DIENOGEST + ETINILESTRADIOL (Anticonceptivo) - Sólido - Oral",
+   "presentaciones": "43"
+  },
+  {
+   "mercado_relevante": "DOXORUBICINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "42"
+  },
+  {
+   "mercado_relevante": "LENALIDOMIDA (15 mg) - Sólido - Oral",
+   "presentaciones": "42"
+  },
+  {
+   "mercado_relevante": "RIOCIGUAT - Sólido - Oral",
+   "presentaciones": "42"
+  },
+  {
+   "mercado_relevante": "CIPROTERONA - Sólido - Oral",
+   "presentaciones": "42"
+  },
+  {
+   "mercado_relevante": "INDAPAMIDA + PERINDOPRIL - Sólido - Oral",
+   "presentaciones": "42"
+  },
+  {
+   "mercado_relevante": "FOSFOMICINA - Sólido - Oral",
+   "presentaciones": "42"
+  },
+  {
+   "mercado_relevante": "CEFUROXIMA (Tableta o Capsula) - Sólido - Oral",
+   "presentaciones": "42"
+  },
+  {
+   "mercado_relevante": "BRIMONIDINA - Líquido - Oftálmica",
+   "presentaciones": "41"
+  },
+  {
+   "mercado_relevante": "IBRUTINIB - Sólido - Oral",
+   "presentaciones": "41"
+  },
+  {
+   "mercado_relevante": "FACTOR IX  (Recombinante SHL) - Líquido/Sólido - Inyectable",
+   "presentaciones": "41"
+  },
+  {
+   "mercado_relevante": "LENALIDOMIDA (25 mg) - Sólido - Oral",
+   "presentaciones": "41"
+  },
+  {
+   "mercado_relevante": "ESTRIOL - Semisólido - Vaginal",
+   "presentaciones": "40"
+  },
+  {
+   "mercado_relevante": "TOFACITINIB - Sólido - Oral de liberación no modificada",
+   "presentaciones": "40"
+  },
+  {
+   "mercado_relevante": "FENOFIBRATO DE COLINA - Sólido - Oral de liberación no modificada",
+   "presentaciones": "40"
+  },
+  {
+   "mercado_relevante": "MOXIFLOXACINO - Líquido - Oftálmica",
+   "presentaciones": "39"
+  },
+  {
+   "mercado_relevante": "LEUPRORELINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "39"
+  },
+  {
+   "mercado_relevante": "SACUBITRILO + VALSARTAN - Sólido - Oral",
+   "presentaciones": "38"
+  },
+  {
+   "mercado_relevante": "FACTOR IX  (Plasmatico) - Líquido/Sólido - Inyectable",
+   "presentaciones": "38"
+  },
+  {
+   "mercado_relevante": "NILOTINIB - Sólido - Oral",
+   "presentaciones": "37"
+  },
+  {
+   "mercado_relevante": "CAFEINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "37"
+  },
+  {
+   "mercado_relevante": "ESTRADIOL + MEDROXIPROGESTERONA (Anticonceptivo) - Líquido/Sólido - Inyectable",
+   "presentaciones": "37"
+  },
+  {
+   "mercado_relevante": "DARBEPOETINA ALFA - Líquido/Sólido - Inyectable",
+   "presentaciones": "37"
+  },
+  {
+   "mercado_relevante": "FOLITROPINA ALFA - Líquido/Sólido - Inyectable",
+   "presentaciones": "37"
+  },
+  {
+   "mercado_relevante": "TIGECICLINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "37"
+  },
+  {
+   "mercado_relevante": "VALGANCICLOVIR - Sólido - Oral (tableta o cápsula)",
+   "presentaciones": "37"
+  },
+  {
+   "mercado_relevante": "DUTASTERIDA - Sólido - Oral",
+   "presentaciones": "36"
+  },
+  {
+   "mercado_relevante": "BROMURO DE IPRATROPIO - Líquido - Inhalatoria",
+   "presentaciones": "36"
+  },
+  {
+   "mercado_relevante": "LEVETIRACETAM - Líquido - Oral",
+   "presentaciones": "36"
+  },
+  {
+   "mercado_relevante": "GLIMEPIRIDA (2mg) + METFORMINA - Sólido - Oral de liberación modificada",
+   "presentaciones": "36"
+  },
+  {
+   "mercado_relevante": "LENALIDOMIDA (5 mg) - Sólido - Oral",
+   "presentaciones": "36"
+  },
+  {
+   "mercado_relevante": "TERIPARATIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "36"
+  },
+  {
+   "mercado_relevante": "AMLODIPINO + INDAPAMIDA + PERINDOPRIL - Sólido - Oral",
+   "presentaciones": "35"
+  },
+  {
+   "mercado_relevante": "DORIPENEM - Líquido/Sólido - Inyectable",
+   "presentaciones": "35"
+  },
+  {
+   "mercado_relevante": "INSULINA GLULISINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "35"
+  },
+  {
+   "mercado_relevante": "BEVACIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "34"
+  },
+  {
+   "mercado_relevante": "INDAPAMIDA - Sólido - Oral de liberación modificada",
+   "presentaciones": "34"
+  },
+  {
+   "mercado_relevante": "POMALIDOMIDA - Sólido - Oral",
+   "presentaciones": "34"
+  },
+  {
+   "mercado_relevante": "BENDAMUSTINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "33"
+  },
+  {
+   "mercado_relevante": "ESTROGENOS CONJUGADOS - Sólido - Oral de liberación no modificada",
+   "presentaciones": "33"
+  },
+  {
+   "mercado_relevante": "IDARUBICINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "32"
+  },
+  {
+   "mercado_relevante": "OXIBUTININA - Sólido - Oral de liberación modificada",
+   "presentaciones": "32"
+  },
+  {
+   "mercado_relevante": "PROGESTERONA - Semisólido - Vaginal",
+   "presentaciones": "32"
+  },
+  {
+   "mercado_relevante": "INSULINA LISPRO - Líquido/Sólido - Inyectable",
+   "presentaciones": "32"
+  },
+  {
+   "mercado_relevante": "BUDESONIDA + FORMOTEROL - Líquido - Inhalatoria",
+   "presentaciones": "32"
+  },
+  {
+   "mercado_relevante": "APOMORFINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "31"
+  },
+  {
+   "mercado_relevante": "BIMATOPROST - Líquido - Oftálmica",
+   "presentaciones": "31"
+  },
+  {
+   "mercado_relevante": "RITUXIMAB  (Intravenosa) - Líquido/Sólido - Inyectable",
+   "presentaciones": "31"
+  },
+  {
+   "mercado_relevante": "ELTROMBOPAG - Sólido - Oral",
+   "presentaciones": "31"
+  },
+  {
+   "mercado_relevante": "DALTEPARINA DE SODIO - Líquido/Sólido - Inyectable",
+   "presentaciones": "30"
+  },
+  {
+   "mercado_relevante": "FLUDARABINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "30"
+  },
+  {
+   "mercado_relevante": "INMUNOGLOBULINA ANTIHEPATITIS B - Líquido/Sólido - Inyectable",
+   "presentaciones": "30"
+  },
+  {
+   "mercado_relevante": "EMPAGLIFLOZINA - Sólido - Oral",
+   "presentaciones": "30"
+  },
+  {
+   "mercado_relevante": "FLUMAZENIL - Líquido/Sólido - Inyectable",
+   "presentaciones": "29"
+  },
+  {
+   "mercado_relevante": "DIMETILFUMARATO - Sólido - Oral",
+   "presentaciones": "29"
+  },
+  {
+   "mercado_relevante": "ACICLOVIR - Líquido/Sólido - Inyectable",
+   "presentaciones": "29"
+  },
+  {
+   "mercado_relevante": "BRIMONIDINA + TIMOLOL - Líquido - Oftálmica",
+   "presentaciones": "29"
+  },
+  {
+   "mercado_relevante": "ACIDO HIALURONICO - Líquido/Sólido - Inyectable",
+   "presentaciones": "29"
+  },
+  {
+   "mercado_relevante": "VINORELBINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "29"
+  },
+  {
+   "mercado_relevante": "SOMATROPINA - Líquido - Inyectable",
+   "presentaciones": "29"
+  },
+  {
+   "mercado_relevante": "GANCICLOVIR - Líquido/Sólido - Inyectable",
+   "presentaciones": "29"
+  },
+  {
+   "mercado_relevante": "LEVONORGESTREL (Anticonceptivo) - Líquido/Sólido - Inyectable (implante)",
+   "presentaciones": "28"
+  },
+  {
+   "mercado_relevante": "LABETALOL - Líquido/Sólido - Inyectable",
+   "presentaciones": "28"
+  },
+  {
+   "mercado_relevante": "ALGESTONA + ESTRADIOL (Anticonceptivo)  - Líquido/Sólido - Inyectable",
+   "presentaciones": "28"
+  },
+  {
+   "mercado_relevante": "MACITENTAN - Sólido - Oral",
+   "presentaciones": "28"
+  },
+  {
+   "mercado_relevante": "EMPAGLIFLOZINA + METFORMINA - Sólido - Oral",
+   "presentaciones": "28"
+  },
+  {
+   "mercado_relevante": "RISPERIDONA - Líquido - Oral",
+   "presentaciones": "28"
+  },
+  {
+   "mercado_relevante": "DAPAGLIFLOZINA  - Sólido  - Oral",
+   "presentaciones": "28"
+  },
+  {
+   "mercado_relevante": "INSULINA ASPARTA - Líquido/Sólido - Inyectable",
+   "presentaciones": "28"
+  },
+  {
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral",
+   "presentaciones": "28"
+  },
+  {
+   "mercado_relevante": "OCTREOTIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "27"
+  },
+  {
+   "mercado_relevante": "EVEROLIMUS (Inmunosupresor) - Sólido - Oral",
+   "presentaciones": "27"
+  },
+  {
+   "mercado_relevante": "PRUCALOPRIDA - Sólido - Oral",
+   "presentaciones": "27"
+  },
+  {
+   "mercado_relevante": "AZACITIDINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "27"
+  },
+  {
+   "mercado_relevante": "MEDROXIPROGESTERONA (Anticonceptivo y Terapia Horamonal) - Líquido/Sólido - Inyectable",
+   "presentaciones": "27"
+  },
+  {
+   "mercado_relevante": "ESTRADIOL + NOMEGESTROL (Anticonceptivo) - Sólido - Oral",
+   "presentaciones": "27"
+  },
+  {
+   "mercado_relevante": "GALANTAMINA - Sólido - Oral de liberación modificada",
+   "presentaciones": "27"
+  },
+  {
+   "mercado_relevante": "PALIPERIDONA - Líquido/Sólido - Inyectable",
+   "presentaciones": "27"
+  },
+  {
+   "mercado_relevante": "SUGAMMADEX - Líquido/Sólido - Inyectable",
+   "presentaciones": "27"
+  },
+  {
+   "mercado_relevante": "MEDROXIPROGESTERONA (Anticonceptivo y Terapia Hormonal) - Sólido - Oral",
+   "presentaciones": "27"
+  },
+  {
+   "mercado_relevante": "AMLODIPINO + PERINDOPRIL - Sólido - Oral",
+   "presentaciones": "27"
+  },
+  {
+   "mercado_relevante": "INTERFERON BETA-1A (Avonex) - Líquido/Sólido - Inyectable",
+   "presentaciones": "26"
+  },
+  {
+   "mercado_relevante": "COLISTIMETATO DE SODIO - Líquido/Sólido - Inyectable/Inhalatoria",
+   "presentaciones": "26"
+  },
+  {
+   "mercado_relevante": "ICATIBANTO - Líquido/Sólido - Inyectable",
+   "presentaciones": "26"
+  },
+  {
+   "mercado_relevante": "EMTRICITABINA + TENOFOVIR  DISOPROXIL - Sólido - Oral",
+   "presentaciones": "26"
+  },
+  {
+   "mercado_relevante": "FACTOR VIII + FACTOR VON WILLEBRAND (Con proporción de Factor VW superior a la de Factor VIII) - Líquido/Sólido - Inyectable",
+   "presentaciones": "26"
+  },
+  {
+   "mercado_relevante": "TENOFOVIR DISOPROXIL - Sólido - Oral",
+   "presentaciones": "26"
+  },
+  {
+   "mercado_relevante": "DAPTOMICINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "26"
+  },
+  {
+   "mercado_relevante": "FULVESTRANT - Líquido/Sólido - Inyectable",
+   "presentaciones": "26"
+  },
+  {
+   "mercado_relevante": "DORZOLAMIDA - Líquido - Oftálmica",
+   "presentaciones": "25"
+  },
+  {
+   "mercado_relevante": "ADENOSINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "25"
+  },
+  {
+   "mercado_relevante": "TOBRAMICINA - Líquido - Inhalatoria",
+   "presentaciones": "25"
+  },
+  {
+   "mercado_relevante": "INMUNOGLOBULINA ANTID-RH - Líquido/Sólido - Inyectable",
+   "presentaciones": "24"
+  },
+  {
+   "mercado_relevante": "EFAVIRENZ + EMTRICITABINA + TENOFOVIR DISOPROXIL- Sólido - Oral",
+   "presentaciones": "24"
+  },
+  {
+   "mercado_relevante": "BRIVARACETAM - Sólido - Oral",
+   "presentaciones": "24"
+  },
+  {
+   "mercado_relevante": "RILUZOL - Sólido - Oral",
+   "presentaciones": "24"
+  },
+  {
+   "mercado_relevante": "FLUTICASONA (250mcg) + SALMETEROL - Líquido - Inhalatoria",
+   "presentaciones": "24"
+  },
+  {
+   "mercado_relevante": "TAPENTADOL - Sólido - Oral de liberación no modificada",
+   "presentaciones": "23"
+  },
+  {
+   "mercado_relevante": "LANREOTIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "23"
+  },
+  {
+   "mercado_relevante": "DAPAGLIFLOZINA + METFORMINA - Sólido - Oral",
+   "presentaciones": "23"
+  },
+  {
+   "mercado_relevante": "FLUTICASONA (125mcg) + SALMETEROL - Líquido - Inhalatoria",
+   "presentaciones": "23"
+  },
+  {
+   "mercado_relevante": "ESTRIOL - Sólido - Vaginal",
+   "presentaciones": "23"
+  },
+  {
+   "mercado_relevante": "DESMOPRESINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "23"
+  },
+  {
+   "mercado_relevante": "LEVONORGESTREL  (Anticonceptivo) - Sólido - Oral",
+   "presentaciones": "23"
+  },
+  {
+   "mercado_relevante": "SALBUTAMOL - Líquido - Oral",
+   "presentaciones": "23"
+  },
+  {
+   "mercado_relevante": "RIVASTIGMINA - Sólido - Oral",
+   "presentaciones": "23"
+  },
+  {
+   "mercado_relevante": "SELLANTE DE FIBRINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "22"
+  },
+  {
+   "mercado_relevante": "TACROLIMUS - Sólido - Oral de liberación modificada",
+   "presentaciones": "22"
+  },
+  {
+   "mercado_relevante": "NEPAFENACO - Líquido - Oftálmica",
+   "presentaciones": "22"
+  },
+  {
+   "mercado_relevante": "CARBAMAZEPINA - Líquido - Oral",
+   "presentaciones": "22"
+  },
+  {
+   "mercado_relevante": "PRASUGREL - Sólido - Oral",
+   "presentaciones": "22"
+  },
+  {
+   "mercado_relevante": "NEVIRAPINA - Sólido - Oral",
+   "presentaciones": "22"
+  },
+  {
+   "mercado_relevante": "OXIBUTININA - Sólido - Oral de liberación no modificada",
+   "presentaciones": "22"
+  },
+  {
+   "mercado_relevante": "MITOMICINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "22"
+  },
+  {
+   "mercado_relevante": "BUPROPION - Sólido - Oral",
+   "presentaciones": "22"
+  },
+  {
+   "mercado_relevante": "BUDESONIDA (gastrointestinal)  - Sólido - Oral",
+   "presentaciones": "21"
+  },
+  {
+   "mercado_relevante": "TRAVOPROST - Líquido - Oftálmica",
+   "presentaciones": "21"
+  },
+  {
+   "mercado_relevante": "DIENOGEST + VALERATO DE ESTRADIOL - Sólido - Oral",
+   "presentaciones": "21"
+  },
+  {
+   "mercado_relevante": "AGOMELATINA - Sólido - Oral",
+   "presentaciones": "21"
+  },
+  {
+   "mercado_relevante": "BACLOFENO - Sólido - Oral",
+   "presentaciones": "21"
+  },
+  {
+   "mercado_relevante": "LOMITAPIDA - Sólido - Oral",
+   "presentaciones": "20"
+  },
+  {
+   "mercado_relevante": "MESALAZINA - Líquido - Rectal (suspensión rectal o enema)",
+   "presentaciones": "20"
+  },
+  {
+   "mercado_relevante": "VORICONAZOL - Líquido/Sólido - Inyectable",
+   "presentaciones": "20"
+  },
+  {
+   "mercado_relevante": "LATANOPROST + TIMOLOL - Líquido - Oftálmica",
+   "presentaciones": "20"
+  },
+  {
+   "mercado_relevante": "EPROSARTAN + HIDROCLOROTIAZIDA - Sólido - Oral",
+   "presentaciones": "20"
+  },
+  {
+   "mercado_relevante": "MESALAZINA - Sólido - Rectal",
+   "presentaciones": "20"
+  },
+  {
+   "mercado_relevante": "FOSFOLIPIDOS NATURALES - Líquido/Sólido - Inyectable",
+   "presentaciones": "19"
+  },
+  {
+   "mercado_relevante": "ENZALUTAMIDA - Sólido - Oral",
+   "presentaciones": "19"
+  },
+  {
+   "mercado_relevante": "SOMATOSTATINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "19"
+  },
+  {
+   "mercado_relevante": "Imatinib - Sólido - Oral",
+   "presentaciones": "19"
+  },
+  {
+   "mercado_relevante": "MITOXANTRONA - Líquido/Sólido - Inyectable",
+   "presentaciones": "19"
+  },
+  {
+   "mercado_relevante": "USTEKINUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "19"
+  },
+  {
+   "mercado_relevante": "ESTRADIOL - Semisólido - Tópica",
+   "presentaciones": "19"
+  },
+  {
+   "mercado_relevante": "GADOPENTETATO DE DIMEGLUMINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "19"
+  },
+  {
+   "mercado_relevante": "ACIDO VALPROICO - Líquido/Sólido - Inyectable",
+   "presentaciones": "19"
+  },
+  {
+   "mercado_relevante": "TACROLIMUS - Semisólido - Tópica",
+   "presentaciones": "19"
+  },
+  {
+   "mercado_relevante": "FONDAPARINUX SODICO - Líquido/Sólido - Inyectable",
+   "presentaciones": "19"
+  },
+  {
+   "mercado_relevante": "FACTOR VIII (Recombinante EHL) - Líquido/Sólido - Inyectable",
+   "presentaciones": "18"
+  },
+  {
+   "mercado_relevante": "CABAZITAXEL - Líquido/Sólido - Inyectable",
+   "presentaciones": "18"
+  },
+  {
+   "mercado_relevante": "FLUTAMIDA - Sólido - Oral",
+   "presentaciones": "18"
+  },
+  {
+   "mercado_relevante": "GADOBUTROL - Líquido/Sólido - Inyectable",
+   "presentaciones": "18"
+  },
+  {
+   "mercado_relevante": "ALPROSTADIL 20 mcg (cardiovascular) - Líquido/Sólido - Inyectable",
+   "presentaciones": "18"
+  },
+  {
+   "mercado_relevante": "IBUPROFENO - Líquido/Sólido - Inyectable",
+   "presentaciones": "18"
+  },
+  {
+   "mercado_relevante": "AMLODIPINO + INDAPAMIDA - Sólido - Oral de liberación modificada",
+   "presentaciones": "18"
+  },
+  {
+   "mercado_relevante": "BRIMONIDINA + DORZOLAMIDA + TIMOLOL - Líquido - Oftálmica",
+   "presentaciones": "18"
+  },
+  {
+   "mercado_relevante": "PALIPERIDONA - Sólido - Oral",
+   "presentaciones": "18"
+  },
+  {
+   "mercado_relevante": "DUPILUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "18"
+  },
+  {
+   "mercado_relevante": "OXIDO NITRICO - Gas - Inhalatoria",
+   "presentaciones": "18"
+  },
+  {
+   "mercado_relevante": "TOPOTECAN - Líquido/Sólido - Inyectable",
+   "presentaciones": "17"
+  },
+  {
+   "mercado_relevante": "SAFINAMIDA - Sólido - Oral",
+   "presentaciones": "17"
+  },
+  {
+   "mercado_relevante": "FLUTICASONA PROPIONATO  - Líquido - Nasal",
+   "presentaciones": "17"
+  },
+  {
+   "mercado_relevante": "PASIREOTIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "17"
+  },
+  {
+   "mercado_relevante": "BROMURO DE IPRATROPIO - Líquido - Nasal",
+   "presentaciones": "17"
+  },
+  {
+   "mercado_relevante": "ANIDULAFUNGINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "16"
+  },
+  {
+   "mercado_relevante": "SEVOFLURANO - Líquido - Inhalatoria",
+   "presentaciones": "16"
+  },
+  {
+   "mercado_relevante": "RALOXIFENO - Sólido - Oral",
+   "presentaciones": "16"
+  },
+  {
+   "mercado_relevante": "MIDOSTAURINA - Sólido - Oral",
+   "presentaciones": "16"
+  },
+  {
+   "mercado_relevante": "IOPROMIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "16"
+  },
+  {
+   "mercado_relevante": "DESMOPRESINA - Sólido - Oral",
+   "presentaciones": "16"
+  },
+  {
+   "mercado_relevante": "TRASTUZUMAB - Sólido - Inyectable",
+   "presentaciones": "16"
+  },
+  {
+   "mercado_relevante": "AFLIBERCEPT - Líquido/Sólido - Inyectable",
+   "presentaciones": "16"
+  },
+  {
+   "mercado_relevante": "DROSPIRENONA + ESTRADIOL (Terapia hormonal)  - Sólido - Oral",
+   "presentaciones": "15"
+  },
+  {
+   "mercado_relevante": "NINTEDANIB - Sólido - Oral",
+   "presentaciones": "15"
+  },
+  {
+   "mercado_relevante": "RUXOLITINIB - Sólido - Oral",
+   "presentaciones": "15"
+  },
+  {
+   "mercado_relevante": "TERIFLUNOMIDA - Sólido - Oral",
+   "presentaciones": "15"
+  },
+  {
+   "mercado_relevante": "PERINDOPRIL - Sólido - Oral",
+   "presentaciones": "15"
+  },
+  {
+   "mercado_relevante": "METOXIPOLIETILENGLICOL EPOETIN BETA - Líquido/Sólido - Inyectable",
+   "presentaciones": "15"
+  },
+  {
+   "mercado_relevante": "FLUTICASONA (50mcg) + SALMETEROL - Líquido - Inhalatoria",
+   "presentaciones": "15"
+  },
+  {
+   "mercado_relevante": "AMINOACIDOS - Sólido - Oral",
+   "presentaciones": "15"
+  },
+  {
+   "mercado_relevante": "CLOFARABINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "15"
+  },
+  {
+   "mercado_relevante": "INFLIXIMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "15"
+  },
+  {
+   "mercado_relevante": "ANFOTERICINA B - Líquido/Sólido - Inyectable",
+   "presentaciones": "15"
+  },
+  {
+   "mercado_relevante": "ABEMACICLIB - Sólido - Oral",
+   "presentaciones": "14"
+  },
+  {
+   "mercado_relevante": "DEGARELIX - Líquido/Sólido - Inyectable",
+   "presentaciones": "14"
+  },
+  {
+   "mercado_relevante": "ACIDO HIALURONICO + CONDROITINA - Líquido - Oftálmica",
+   "presentaciones": "14"
+  },
+  {
+   "mercado_relevante": "SEMAGLUTIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "14"
+  },
+  {
+   "mercado_relevante": "ACETOFENIDO DE DIHIDROXIPROGESTERONA + ESTROGENO (Anticonceptivo) - Líquido/Sólido - Inyectable",
+   "presentaciones": "14"
+  },
+  {
+   "mercado_relevante": "BIMATOPROST + TIMOLOL - Líquido - Oftálmica",
+   "presentaciones": "14"
+  },
+  {
+   "mercado_relevante": "ERTAPENEM - Líquido/Sólido - Inyectable",
+   "presentaciones": "14"
+  },
+  {
+   "mercado_relevante": "DOLUTEGRAVIR - Sólido - Oral",
+   "presentaciones": "14"
+  },
+  {
+   "mercado_relevante": "PEGFILGRASTIM - Líquido/Sólido - Inyectable",
+   "presentaciones": "14"
+  },
+  {
+   "mercado_relevante": "INSULINA DETEMIR - Líquido/Sólido - Inyectable",
+   "presentaciones": "14"
+  },
+  {
+   "mercado_relevante": "OMALIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "14"
+  },
+  {
+   "mercado_relevante": "MELFALAN - Líquido/Sólido - Inyectable",
+   "presentaciones": "14"
+  },
+  {
+   "mercado_relevante": "DIOSMINA - Sólido - Oral",
+   "presentaciones": "14"
+  },
+  {
+   "mercado_relevante": "CARFILZOMIB - Líquido/Sólido - Inyectable",
+   "presentaciones": "13"
+  },
+  {
+   "mercado_relevante": "GOSERELINA - Líquido/Sólido - Inyectable (implante)",
+   "presentaciones": "13"
+  },
+  {
+   "mercado_relevante": "ROFLUMILAST - Sólido - Oral",
+   "presentaciones": "13"
+  },
+  {
+   "mercado_relevante": "DESMOPRESINA - Líquido - Nasal",
+   "presentaciones": "13"
+  },
+  {
+   "mercado_relevante": "AMISULPRIDA - Sólido - Oral",
+   "presentaciones": "13"
+  },
+  {
+   "mercado_relevante": "RIVAROXABAN 2.5 mg - Sólido - Oral",
+   "presentaciones": "13"
+  },
+  {
+   "mercado_relevante": "TERLIPRESINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "13"
+  },
+  {
+   "mercado_relevante": "GLIMEPIRIDA (2mg) + METFORMINA - Sólido - Oral de liberación no modificada",
+   "presentaciones": "13"
+  },
+  {
+   "mercado_relevante": "ALPROSTADIL 500 mcg (cardiovascular) - Líquido/Sólido - Inyectable",
+   "presentaciones": "13"
+  },
+  {
+   "mercado_relevante": "ACIDO CARGLUMICO - Sólido - Oral",
+   "presentaciones": "13"
+  },
+  {
+   "mercado_relevante": "INSULINA LISPRO + PROTAMINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "13"
+  },
+  {
+   "mercado_relevante": "FOSAPREPITANT - Líquido/Sólido - Inyectable",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "FACTOR IX  (Recombinante EHL) - Líquido/Sólido - Inyectable",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "BARICITINIB - Sólido - Oral",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "TRIENTINA - Sólido - Oral",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "LAPATINIB - Sólido - Oral",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "SORAFENIB - Sólido - Oral",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "TRANDOLAPRIL + VERAPAMILO - Sólido - Oral de liberación modificada",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "BRIMONIDINA + BRINZOLAMIDA - Líquido - Oftálmica",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "COMPLEJO DE PROTROMBINA HUMANA - Líquido/Sólido - Inyectable",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "ELEXACAFTOR - TEZACAFTOR - IVACAFTOR  +  IVACAFTOR - Sólido - Oral",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "DULAGLUTIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "AFATINIB - Sólido - Oral",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "RIBOCICLIB - Sólido - Oral",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "CANAGLIFLOZINA - Sólido - Oral",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "DECITABINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "IXEKIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "12"
+  },
+  {
+   "mercado_relevante": "DARUNAVIR + RITONAVIR - Sólido - Oral",
+   "presentaciones": "11"
+  },
+  {
+   "mercado_relevante": "NARATRIPTAN - Sólido - Oral",
+   "presentaciones": "11"
+  },
+  {
+   "mercado_relevante": "SECUKINUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "11"
+  },
+  {
+   "mercado_relevante": "TRIPTORELINA - Sólido - Inyectable",
+   "presentaciones": "11"
+  },
+  {
+   "mercado_relevante": "INSULINA DEGLUDEC - Líquido/Sólido - Inyectable",
+   "presentaciones": "11"
+  },
+  {
+   "mercado_relevante": "EMICIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "11"
+  },
+  {
+   "mercado_relevante": "ULIPRISTAL - Sólido - Oral",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "NEUMOCOCO, ANTIGENO CONJUGADO DE POLISACARIDOS PURIFICADOS (13 serotipos) - Líquido/Sólido - Inyectable",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "TOFACITINIB - Sólido - Oral de liberación modificada",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "DROSPIRENONA  (Anticonceptivo) - Sólido - Oral",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "PROMESTRIENO - Semisólido - Vaginal",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "LIRAGLUTIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "FUROATO DE FLUTICASONA - Líquido - Nasal",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "BELIMUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "ETRAVIRINA - Sólido - Oral",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "VENETOCLAX - Sólido - Oral",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "NEVIRAPINA - Líquido - Oral",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "GLIMEPIRIDA (4mg) + METFORMINA  - Sólido  - Oral de liberación modificada",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "FACTOR VIII (Inhibidor Activado por Bypass) - Líquido/Sólido - Inyectable",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "GLATIRAMERO - Líquido/Sólido - Inyectable",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "VITAMINA A + VITAMINA D2 + VITAMINA E + VITAMINA K1 -  Líquido/Sólido - Inyectable",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "LANADELUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "ACIDO GADOXETICO - Líquido/Sólido - Inyectable",
+   "presentaciones": "10"
+  },
+  {
+   "mercado_relevante": "DESOGESTREL + ETINILESTRADIOL (Anticonceptivo) - Sólido - Oral",
+   "presentaciones": "9"
+  },
+  {
+   "mercado_relevante": "DIDROGESTERONA + ESTRADIOL  - Sólido - Oral",
+   "presentaciones": "9"
+  },
+  {
+   "mercado_relevante": "EMPAGLIFLOZINA + LINAGLIPTINA - Sólido - Oral",
+   "presentaciones": "9"
+  },
+  {
+   "mercado_relevante": "LIDOCAINA - Sólido - Transdérmica",
+   "presentaciones": "9"
+  },
+  {
+   "mercado_relevante": "LEVETIRACETAM - Líquido/Sólido - Inyectable",
+   "presentaciones": "9"
+  },
+  {
+   "mercado_relevante": "PALIVIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "9"
+  },
+  {
+   "mercado_relevante": "ACIDO GADOTERICO - Líquido/Sólido - Inyectable",
+   "presentaciones": "9"
+  },
+  {
+   "mercado_relevante": "TIMOLOL + TRAVOPROST - Líquido - Oftálmica",
+   "presentaciones": "9"
+  },
+  {
+   "mercado_relevante": "TOXINA HEMAGLUTININA DE TOXINA TIPO A Y OTRAS TOXINAS TIPO A - Líquido/Sólido - Inyectable",
+   "presentaciones": "9"
+  },
+  {
+   "mercado_relevante": "METFORMINA + SAXAGLIPTINA - Sólido - Oral",
+   "presentaciones": "9"
+  },
+  {
+   "mercado_relevante": "METILFENIDATO - Sólido - Oral de liberación no modificada",
+   "presentaciones": "9"
+  },
+  {
+   "mercado_relevante": "CARMUSTINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "9"
+  },
+  {
+   "mercado_relevante": "BROMFENACO - Líquido - Oftálmica",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "ALPROSTADIL 10 mcg y 20 mcg (Genitourinario) - Líquido/Sólido - Inyectable",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "ACIDO COLICO - Sólido - Oral",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "GEFITINIB - Sólido - Oral",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "ALIROCUMAB - Líquido/Sólido - Inyectable (150mg/1ml)",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "MOXIFLOXACINO - Líquido/Sólido - Inyectable",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "TRABECTEDINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "ASPARAGINASA - Líquido/Sólido - Inyectable",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "LEVONORGESTREL  (Anticoceptivo) - Sólido - Vaginal (52 mg - Implante Intrauterino)",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "GOLIMUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "TAFAMIDIS - Sólido - Oral",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "INDACATEROL - Sólido - Inhalatoria",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "OLAPARIB - Sólido - Oral",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "EPOPROSTENOL - Líquido/Sólido - Inyectable",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "RISPERIDONA - Líquido/Sólido - Inyectable",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "CARBETOCINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "TALIGLUCERASA ALFA - Líquido/Sólido - Inyectable",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "MERCAPTOPURINA - Sólido - Oral",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "L-ORNITINA L-ASPARTATO - Sólido - Oral",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "METRELEPTINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "COLAGENASA - Semisólido - Tópica",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "ATOSIBAN - Líquido/Sólido - Inyectable",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "CANNABIDIOL + TETRAHIDROCANNABINOL - Líquido - Bucal",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "VEDOLIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "FAMPRIDINA - Sólido - Oral de liberación modificada",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "EXENATIDA - Líquido/Sólido - Inyectable de liberación no modificada",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "HIDROSMINA - Sólido - Oral",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "NEUMOCOCO, ANTIGENO DE POLISACARIDOS PURIFICADOS - Líquido/Sólido - Inyectable",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "GLIMEPIRIDA (4mg) + METFORMINA - Sólido - Oral de liberación no modificada",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "PALONOSETRON - Líquido/Sólido - Inyectable",
+   "presentaciones": "8"
+  },
+  {
+   "mercado_relevante": "DEXRAZOXANO - Líquido/Sólido - Inyectable",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "FORMOTEROL - Sólido - Inhalatoria",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "TIROFIBAN - Líquido/Sólido - Inyectable",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "MERCAPTAMINA - Sólido - Oral",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "BROMURO DE GLICOPIRRONIO - Sólido - Inhalatoria",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "DIAZOXIDO - Líquido - Oral",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "VIGABATRINA - Sólido - Oral",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "ILOPROST - Líquido - Inhalatoria",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "ETINILESTRADIOL + NORELGESTROMINA (Anticonceptivo) - Sólido - Transdérmica",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "REGORAFENIB - Sólido - Oral",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "TETRABENAZINA - Sólido - Oral",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "BROMURO DE TIOTROPIO - Líquido - Inhalatoria",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "TOCILIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "INHIBIDOR DE C1 (Humano) - Líquido/Sólido - Inyectable",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "NEUMOCOCO, ANTIGENO CONJUGADO DE POLISACARIDOS PURIFICADOS (10 serotipos) - Líquido/Sólido - Inyectable",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "EVOLOCUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "BEPOTASTINA - Líquido - Oftálmica",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "APREPITANT - Sólido - Oral",
+   "presentaciones": "7"
+  },
+  {
+   "mercado_relevante": "TENECTEPLASA - Líquido/Sólido - Inyectable",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "OXCARBAZEPINA - Líquido  - Oral",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "CABOZANTINIB - Sólido - Oral",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "INSULINA GLARGINA + LIXISENATIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "FACTOR VIII + FACTOR VON WILLEBRAND (Con proporción de Factor VIII superior a la de Factor VW) - Líquido/Sólido - Inyectable",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "MIFAMURTIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "LEVOSIMENDAN - Líquido/Sólido - Inyectable",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "BROMURO DE IPRATROPIO + FENOTEROL - Líquido - Inhalatoria",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "FACTOR VIII + FACTOR VON WILLEBRAND (Con proporción de Factor VW igual a la de Factor VIII) - Líquido/Sólido - Inyectable",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "CARBOXIMALTOSA FERRICA - Líquido/Sólido - Inyectable",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "ALFUZOSINA - Sólido -  Oral de liberación modificada",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "EFAVIRENZ + LAMIVUDINA + TENOFOVIR DISOPROXIL - Sólido - Oral",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "IXAZOMIB - Sólido - Oral",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "PARICALCITOL - Sólido - Oral",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "CICLESONIDA - Líquido - Nasal",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "ALIROCUMAB - Líquido/Sólido - Inyectable (75mg/1ml)",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "INMUNOGLOBULINA HUMANA NORMAL (admin. intravascular) (IgG, IgM, IgA) - Líquido/Sólido - Inyectable",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "PEGINTERFERON BETA-1A - Líquido/Sólido - Inyectable",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "UPADACITINIB - Sólido - Oral de liberación modificada",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "TRAMETINIB - Sólido - Oral",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "MARAVIROC - Sólido - Oral",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "ETIL ÉSTERES DE ÁCIDOS GRASOS YODADOS - Líquido/Sólido - Inyectable",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "EMTRICITABINA + TENOFOVIR ALAFENAMIDA - Sólido - Oral",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "SAXAGLIPTINA - Sólido - Oral",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "INMUNOGLOBULINA ANTITIMOCITICA CONEJO - Líquido/Sólido - Inyectable",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "APALUTAMIDA - Sólido - Oral",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "MEPOLIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "OLANZAPINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "6"
+  },
+  {
+   "mercado_relevante": "IXABEPILONA - Líquido/Sólido - Inyectable",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "METILERGOMETRINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "ITRACONAZOL - Líquido - Oral",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "BROMURO DE GLICOPIRRONIO + INDACATEROL - Sólido - Inhalatoria",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "FLUTICASONA PROPIONATO + FORMOTEROL FUMARATO  - Líquido  - Inhalatoria",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "ABATACEPT - Líquido/Sólido - Inyectable",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "INMUNOGLOBULINA HUMANA NORMAL (admin. extravascular) con Hialuronidasa - Líquido/Sólido - Inyectable",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "MIGLUSTAT - Sólido - Oral",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "DESFLURANO - Líquido - Inhalatoria",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "ALFA 1 ANTITRIPSINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "RALTEGRAVIR - Sólido - Oral (Tableta o Cápsula)",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "ASFOTASA ALFA - Líquido/Sólido - Inyectable",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "DABRAFENIB - Sólido - Oral",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "CETUXIMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "ETINILESTRADIOL + NORETISTERONA - Sólido - Oral",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "ELIGLUSTAT - Sólido - Oral",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "PLERIXAFOR - Líquido/Sólido - Inyectable",
+   "presentaciones": "5"
+  },
+  {
+   "mercado_relevante": "BRINZOLAMIDA - Líquido - Oftálmica",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "BIMATOPROST + BRIMONIDINA + TIMOLOL - Líquido - Oftálmica",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "GUSELKUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "EPTACOG ALFA (ACTIVADO - Coagulacion Factor VIIA Recombinante) - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "AGALSIDASA ALFA - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "ACALABRUTINIB - Sólido - Oral",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "COBICISTAT + DARUNAVIR - Sólido - Oral",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "ACLIDINIO  - Sólido  - Inhalatoria",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "ESTRADIOL - Sólido - Transdérmica",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "PANITUMUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "CERTOLIZUMAB PEGOL - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "MEDROXIPROGESTERONA + ETINILESTRADIOL  - Líquido/Sólido  - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "EMTRICITABINA + RILPIVIRINA + TENOFOVIR DISOPROXIL - Sólido - Oral",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "TRASTUZUMAB EMTANSINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "EXENATIDA - Líquido/Sólido - Inyectable de liberación modificada",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "TRIPTORELINA - Líquido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "RAMUCIRUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "INSULINA DEGLUDEC + LIRAGLUTIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "DARATUMUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "IMIGLUCERASA - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "ALTEPLASA - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "OSIMERTINIB - Sólido - Oral",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "FORMOTEROL FUMARATO + MOMETASONA FUROATO  - Líquido  - Inhalatoria",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "NIVOLUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "DENOSUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "BENRALIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "DURVALUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "NATAMICINA - Líquido - Oftálmica",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "ACIDO MICOFENOLICO - Sólido - Oral de liberación modificada",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "DEXAMETASONA - Sólido - Oftálmica",
+   "presentaciones": "4"
+  },
+  {
+   "mercado_relevante": "FUROATO DE FLUTICASONA (100 mcg) + VILANTEROL - Sólido - Inhalatoria",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "ECULIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "ROMIPLOSTIM - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "RISDIPLAM - Sólido - Oral",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "Lopinavir + Ritonavir - Sólido - Oral",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "LEVONORGESTREL (Anticonceptivo) - Sólido - Vaginal (13,5 mg - Implante Intrauterino)",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "IDURSULFASA - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "ETEPLIRSEN - Líquido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "BROMURO DE UMECLIDINIO + VILANTEROL - Sólido - Inhalatoria",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "PONATINIB - Sólido - Oral",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "CAPROATO DE HIDROXIPROGESTERONA  (Tratamiento hormonal) - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "RANIBIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "LENVATINIB - Sólido - Oral",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "INTERFERON BETA-1B - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "ATEZOLIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "CLADRIBINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "PEGASPARGASA - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "DINOPROSTONA - Sólido - Vaginal",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "GADODIAMIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "BROMURO DE UMECLIDINIO - Sólido - Inhalatoria",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "ALEMTUZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "BASILIXIMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "CEFUROXIMA (Gránulos)  - Sólido - Oral",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "HEMINA HUMANA - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "VOSORITIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "INTERFERON GAMMA 1B  - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "ESTRADIOL + PRASTERONA (Terapia Hormonal) - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "FUROATO DE FLUTICASONA (200 mcg) + VILANTEROL - Sólido - Inhalatoria",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "FOSFOMICINA CALCICA - Sólido - Oral",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "BRENTUXIMAB VEDOTINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "BUROSUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "CANAKINUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "3"
+  },
+  {
+   "mercado_relevante": "OSILODROSTAT - Sólido - Oral",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "DIDROGESTERONA - Sólido - Oral",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "ACIDO RETINOICO (Tretinoina) - Sólido - Oral",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "GALSULFASA - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "MESALAZINA - Líquido - Rectal (espuma rectal)",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "POSACONAZOL - Líquido - Oral",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "COBICISTAT + ELVITEGRAVIR + EMTRICITABINA + TENOFOVIR DISOPROXIL - Sólido - Oral",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "BROMURO DE TIOTROPIO + OLODATEROL - Líquido - Inhalatoria",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "TAFLUPROST - Líquido - Oftálmica",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "AGALSIDASA BETA - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "ROMOSOZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "SATRALIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "ALECTINIB - Sólido - Oral",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "CEFTAROLINA FOSAMILO - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "PERTUZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "OBINUTUZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "DOLUTEGRAVIR + LAMIVUDINA - Sólido - Oral",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "NATALIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "DACLATASVIR - Sólido - Oral",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "RITUXIMAB (Subcutánea) - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "COBIMETINIB - Sólido - Oral",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "ESTROGENOS CONJUGADOS - Sólido - Oral de liberación modificada",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "VOLANESORSEN - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "BUSULFÁN  - Sólido  - Oral",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "ULIPRISTAL - Sólido - Oral (Anticonceptivo de emergencia)",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "LEVONORGESTREL  (Anticoceptivo) - Sólido - Vaginal (19,5 mg - Implante Intrauterino)",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "RILPIVIRINA - Sólido - Oral",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "FACTOR DE CRECIMIENTO EPIDERMAL HUMANO RECOMBINATE FCE-HR (Nepidermina) - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "RASBURICASA - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "ESTROGENO + NORGESTREL  - Sólido - Oral",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "IPILIMUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "BRINZOLAMIDA + TIMOLOL - Líquido - Oftálmica",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "PEMBROLIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "TRASTUZUMAB - Líquido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "NIMOTUZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "OCRELIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "CAPLACIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "INOTERSEN - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "RISANKIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "ABACAVIR + DOLUTEGRAVIR + LAMIVUDINA - Sólido - Oral",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "BELATACEPT - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "BLINATUMOMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "VELAGLUCERASA ALFA - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "MICAFUNGINA SODICA  - Líquido/Sólido  - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "TEDUGLUTIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "INOTUZUMAB OZOGAMICINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "VISMODEGIB - Sólido - Oral",
+   "presentaciones": "2"
+  },
+  {
+   "mercado_relevante": "CASIMERSEN - Líquido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "ISAVUCONAZOL - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "SEBELIPASA ALFA - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "DORNASA ALFA - Líquido - Inhalatoria",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "SOFOSBUVIR + VELPATASVIR - Sólido - Oral",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "ECALANTIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "SODIO FENILBUTIRATO - Sólido - Oral",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "ELBASVIR + GRAZOPREVIR - Sólido - Oral",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "INTERFERON BETA-1A (subcutanea) - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "EMTRICITABINA + RILPIVIRINA + TENOFOVIR ALAFENAMIDA - Sólido - Oral",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "ALGLUCOSIDASA ALFA - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "CERLIPONASA ALFA - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "PROGESTERONA - Semisólido - Tópica",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "MERCAPTAMINA - Líquido - Oftálmica",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "VALERATO DE ESTRADIOL - Sólido - Oral",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "PRALATREXATO - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "DEFEROXAMINA - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "ENFUVIRTIDA - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "CONESTAT ALFA  - Líquido/Sólido  - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "AVIBACTAM + CEFTAZIDIMA - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "IDARUCIZUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "LEDIPASVIR + SOFOSBUVIR - Sólido - Oral",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "GOLODIRSEN - Líquido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "VEMURAFENIB - Sólido - Oral",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "Lopinavir + Ritonavir - Líquido - oral",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "VORINOSTAT  - Sólido  - Oral",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "CEFTOLOZANO + TAZOBACTAM - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "LARONIDASA - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "ISAVUCONAZOL - Sólido - Oral",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "AVELUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "NUSINERSEN - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "BENSERAZIDA + LEVODOPA - Sólido - Oral",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "OFATUMUMAB - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "CAPECITABINA - Sólido - Oral de liberación modificada",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "ELOSULFASA ALFA - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "FOSAMPRENAVIR - Sólido - Oral",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "ETONOGESTREL (Anticonceptivo) - Líquido/Sólido - Inyectable (Implante)",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "ASPARAGINASA ERWINIA - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "MIGALASTAT - Sólido - Oral",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "INMUNOGLOBULINA ANTITIMOCITICA EQUINA  - Líquido/Sólido  - Inyectable",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "VALGANCICLOVIR - Sólido - Oral (polvo para reconstituir)",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "BETAINA - Sólido - Oral",
+   "presentaciones": "1"
+  },
+  {
+   "mercado_relevante": "TIROTROPINA ALFA - Líquido/Sólido - Inyectable",
+   "presentaciones": "1"
+  }
+ ]
+}

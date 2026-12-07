@@ -1,0 +1,325 @@
+{
+ "consulta": {
+  "nombre": "w50_medicamentos_muestra_precios",
+  "dataset": "nauz-qkjw",
+  "params": {
+   "$select": "medicamento, unidad_de_medida, cantidad_por_unidad_de_medida, precio_maximo_de_venta_transaccion_final_comercial, precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial, mercado_relevante",
+   "$order": "no",
+   "$limit": 40
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/nauz-qkjw.json?%24select=medicamento%2C+unidad_de_medida%2C+cantidad_por_unidad_de_medida%2C+precio_maximo_de_venta_transaccion_final_comercial%2C+precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial%2C+mercado_relevante&%24order=no&%24limit=40",
+ "extraido": "2026-12-07T00:18:15.968698+00:00",
+ "meta": {
+  "id": "nauz-qkjw",
+  "nombre": "Precio máximo de venta de los medicamentos por presentación comercial",
+  "entidad": "Ministerio de salud y protección social",
+  "actualizado": "2026-11-17T21:20:49+00:00",
+  "url": "https://www.datos.gov.co/d/nauz-qkjw"
+ },
+ "filas": [
+  {
+   "medicamento": "KALETRA - Lopinavir 1280mg/160ml (80mg/1ml) + Ritonavir 3200mg/160ml (20mg/1ml) - Líquido - Oral x 1",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "1280",
+   "precio_maximo_de_venta_transaccion_final_comercial": "56916",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "56916",
+   "mercado_relevante": "Lopinavir + Ritonavir - Líquido - oral"
+  },
+  {
+   "medicamento": "KALETRA - Lopinavir 200 mg + Ritonavir 50 mg - Sólido - Oral x 120 - ABBOTT / ABBVIE",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "24000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "108048",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "108048",
+   "mercado_relevante": "Lopinavir + Ritonavir - Sólido - Oral"
+  },
+  {
+   "medicamento": "KALETRA - Lopinavir 200 mg + Ritonavir 50 mg - Sólido - Oral x 120 - ABBOTT / ABBVIE",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "24000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "108048",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "108048",
+   "mercado_relevante": "Lopinavir + Ritonavir - Sólido - Oral"
+  },
+  {
+   "medicamento": "KALETRA - Lopinavir 100 mg + Ritonavir 25 mg - Sólido - Oral x 60 - ABBOTT / ABBVIE",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "6000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "27982",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "27982",
+   "mercado_relevante": "Lopinavir + Ritonavir - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 400 mg - Sólido - Oral x 30 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "12000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "2477040",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 400 mg - Sólido - Oral x 60 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "24000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "4954080",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 400 mg - Sólido - Oral x 60 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "24000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "4954080",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 400 mg - Sólido - Oral x 120 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "48000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "9908160",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 400 mg - Sólido - Oral x 180 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "72000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "14862240",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 400 mg - Sólido - Oral x 30 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "12000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "2477040",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 400 mg - Sólido - Oral x 60 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "24000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "4954080",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 400 mg - Sólido - Oral x 120 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "48000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "9908160",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 400 mg - Sólido - Oral x 180 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "72000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "14862240",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 100 mg - Sólido - Oral x 30 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "3000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "619260",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 100 mg - Sólido - Oral x 180 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "3715560",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 100 mg - Sólido - Oral x 60 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "6000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "1238520",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 100 mg - Sólido - Oral x 120 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "12000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "2477040",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 100 mg - Sólido - Oral x 180 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "3715560",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 100 mg - Sólido - Oral x 30 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "3000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "619260",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 100 mg - Sólido - Oral x 60 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "6000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "1238520",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 100 mg - Sólido - Oral x 120 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "12000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "2477040",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 100 mg - Sólido - Oral x 180 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "3715560",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "GLIVEC - Imatinib 100 mg - Sólido - Oral x 180 - NOVARTIS",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_final_comercial": "No regulado",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "3715560",
+   "mercado_relevante": "Imatinib - Sólido - Oral"
+  },
+  {
+   "medicamento": "TRIUMEQ - Abacavir 600mg/1U + Dolutegravir 50mg/1U + Lamivudina 300mg/1U - Sólido - Oral x 30 - GLAXOSMITHKLINE",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "395640",
+   "mercado_relevante": "ABACAVIR + DOLUTEGRAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "TRIUMEQ - Abacavir 600mg/1U + Dolutegravir 50mg/1U + Lamivudina 300mg/1U - Sólido - Oral x 30 - GLAXOSMITHKLINE",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "395640",
+   "mercado_relevante": "ABACAVIR + DOLUTEGRAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "KIVEXA - Lamivudina 300mg/1U + Abacavir 600mg/1U - Sólido - Oral x 30 - GLAXOSMITHKLINE",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "KIVEXA - Lamivudina 300mg/1U + Abacavir 600mg/1U - Sólido - Oral x 30 - GLAXOSMITHKLINE",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "KIVEXA - Lamivudina 300mg/1U + Abacavir 600mg/1U - Sólido - Oral x 30 - GLAXOSMITHKLINE",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "DIVIRAL - Lamivudina 300mg/1U + Abacavir 600mg/1U - Sólido - Oral x 30 - LEGRAND",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "DIVIRAL - Lamivudina 300mg/1U + Abacavir 600mg/1U - Sólido - Oral x 60 - LEGRAND",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "36000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "DIVIRAL - Lamivudina 300mg/1U + Abacavir 600mg/1U - Sólido - Oral x 30 - LEGRAND",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "DIVIRAL - Lamivudina 300mg/1U + Abacavir 600mg/1U - Sólido - Oral x 60 - LEGRAND",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "36000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "ABACAVIR/LAMIVUDINA - Lamivudina 300mg/1U + Abacavir 600mg/1U - Sólido - Oral x 30 - AUROBINDO",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "ABACAVIR/LAMIVUDINA - Lamivudina 300mg/1U + Abacavir 600mg/1U - Sólido - Oral x 30 - AUROBINDO",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "LAMCAVIR - Abacavir 600mg/1U + Lamivudina 300mg/1U - Sólido - Oral x 30 - HUMAX",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "LAMCAVIR - Abacavir 600mg/1U + Lamivudina 300mg/1U - Sólido - Oral x 60 - HUMAX",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "36000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "ABACAVIR + LAMIVUDINA - Lamivudina 300mg/1U + Abacavir 600mg/1U - Sólido - Oral x 30 - SALUS PHARMA",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "ALBAVIR PED - Lamivudina 30mg/1U + Abacavir 60mg/1U - Sólido - Oral x 30 - MYLAN",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "1800",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "ALBAVIR PED - Lamivudina 30mg/1U + Abacavir 60mg/1U - Sólido - Oral x 60 - MYLAN",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "3600",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  },
+  {
+   "medicamento": "ALBAVIR - Abacavir 600mg/1U + Lamivudina 300mg/1U - Sólido - Oral x 30 - MYLAN",
+   "unidad_de_medida": "mg",
+   "cantidad_por_unidad_de_medida": "18000",
+   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "No Regulado",
+   "mercado_relevante": "ABACAVIR + LAMIVUDINA - Sólido - Oral"
+  }
+ ]
+}

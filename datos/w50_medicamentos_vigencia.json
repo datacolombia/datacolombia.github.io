@@ -1,0 +1,38 @@
+{
+ "consulta": {
+  "nombre": "w50_medicamentos_vigencia",
+  "dataset": "nauz-qkjw",
+  "params": {
+   "$select": "circular_cnpmdm, fecha_de_inicio_vigencia_precio_maximo_de_venta as vigencia, count(*) as presentaciones",
+   "$group": "circular_cnpmdm, vigencia",
+   "$order": "vigencia",
+   "$limit": 200
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/nauz-qkjw.json?%24select=circular_cnpmdm%2C+fecha_de_inicio_vigencia_precio_maximo_de_venta+as+vigencia%2C+count%28%2A%29+as+presentaciones&%24group=circular_cnpmdm%2C+vigencia&%24order=vigencia&%24limit=200",
+ "extraido": "2026-12-07T00:18:14.553698+00:00",
+ "meta": {
+  "id": "nauz-qkjw",
+  "nombre": "Precio máximo de venta de los medicamentos por presentación comercial",
+  "entidad": "Ministerio de salud y protección social",
+  "actualizado": "2026-11-17T21:20:49+00:00",
+  "url": "https://www.datos.gov.co/d/nauz-qkjw"
+ },
+ "filas": [
+  {
+   "circular_cnpmdm": "Circular 06 de 2013",
+   "vigencia": "2013-10-03T00:00:00.000",
+   "presentaciones": "4"
+  },
+  {
+   "circular_cnpmdm": "Circular 04 de 2016",
+   "vigencia": "2017-01-22T00:00:00.000",
+   "presentaciones": "19"
+  },
+  {
+   "circular_cnpmdm": "Circular 22 de 2026",
+   "vigencia": "2026-08-19T00:00:00.000",
+   "presentaciones": "39435"
+  }
+ ]
+}
