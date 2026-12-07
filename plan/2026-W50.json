@@ -1,0 +1,585 @@
+{
+ "semana": "2026-W50",
+ "desde": "2026-12-07",
+ "hasta": "2026-12-13",
+ "generado": "2026-12-06T20:00:00-05:00",
+ "fase": 1,
+ "nota": "Plan con datos consultados el 6 dic. 2026 (consultas/plan_w50.json y plan_w50_medicamentos.json). Una pieza al día con el patrón semanal (lun, mié y vie reel 12:40; mar y jue carrusel 07:40; sáb y dom carrusel 10:40). Lunes 7 en la ventana de cierre: balance de noviembre (lluvia). Primera entrega de la serie «Lo que los datos no cuentan» (miércoles 9). Temas del descubrimiento: carbón y regalías × TRM (jueves, cruce) y medicamentos con precio máximo (sábado). Las cifras «por verificar» se confirman el día de producción.",
+ "dias": [
+  {
+   "fecha": "2026-12-07",
+   "dia": "lunes",
+   "hora": "12:40",
+   "pieza": "video",
+   "formato": "H",
+   "seccion": "ambiente",
+   "codigo_seccion": "AMB",
+   "tema": "Lluvia de noviembre frente a noviembre de 2025",
+   "enfoque": "clima_mensual",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+     "dataset": "s54a-sgyg",
+     "consulta": "datos/w50_lluvia_nov2026_estacion_dia.json"
+    },
+    {
+     "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+     "dataset": "s54a-sgyg",
+     "consulta": "datos/w50_lluvia_nov2025_estacion_dia.json"
+    }
+   ],
+   "pregunta": "¿Llovió menos en noviembre de 2026 que en noviembre de 2025?",
+   "periodo": "Noviembre de 2026 (26 días publicados) frente a los mismos días de noviembre de 2025 · ventana de cierre: balance del mes",
+   "hallazgo_preliminar": "En las 227 estaciones automáticas con datos completos en los dos años (sensor 0240, mismo control de calidad que DC-014), la lluvia acumulada en los 26 días publicados de noviembre bajó de 141,1 mm a 95,4 mm por estación (−32 %); 147 de 227 estaciones registraron menos lluvia. La primera semana de noviembre de 2026 fue más lluviosa que la de 2025 (pico el 7 de noviembre: 10,9 mm en promedio por estación); desde el 9 de noviembre, casi todos los días quedaron por debajo de 2025. Mayores caídas entre departamentos con al menos 5 estaciones: Cesar (−84 %), Bogotá (−71 %), Bolívar (−65 %); subieron La Guajira, Boyacá y Atlántico.",
+   "estado_datos": "verificado 6 dic. con datos consultados (227 estaciones comparables); la base no trae del 15 al 18 de noviembre de 2026 (se excluyen esos días en ambos años)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "histograma3d",
+     "contenido": "Histograma 3D: lluvia diaria promedio por estación (filas: noviembre de 2025 y de 2026; columnas: los 26 días publicados), con foco en el 7 de noviembre de 2026 y el tramo seco desde el 9"
+    },
+    {
+     "escena": 2,
+     "tipo": "comparar",
+     "contenido": "Antes y ahora: 141,1 mm (nov. 2025) frente a 95,4 mm (nov. 2026) por estación; delta −32 %"
+    },
+    {
+     "escena": 3,
+     "tipo": "frase",
+     "contenido": "Lectura: 147 de 227 estaciones con menos lluvia; son estaciones automáticas, no el promedio climatológico del IDEAM"
+    }
+   ],
+   "histograma3d_foco": [
+    "2026",
+    "7 nov."
+   ],
+   "sonido": "piano",
+   "duracion": "media",
+   "fondo": "marfil",
+   "transicion": "fundido",
+   "apertura": "portada",
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Lluvias",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "Comparación entre estaciones automáticas, no frente a la normal climatológica; faltan 4 días de noviembre de 2026 en la base. Si el lunes la base ya trae del 15 al 18, recalcular con los 30 días.",
+   "alternativa": "Temperatura de noviembre de 2026 frente a 2025 (sbwg-7ju4), mismo formato.",
+   "foto": {
+    "opcional": true,
+    "minimo": 1,
+    "lista": [
+     "Portada: cielo despejado o parcialmente nublado sobre cerros, o una quebrada con poco caudal (plano general, vertical)"
+    ],
+    "plazo": "2026-12-06 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-08",
+   "dia": "martes",
+   "hora": "07:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "sociedad",
+   "codigo_seccion": "SEG",
+   "tema": "Carrusel: homicidios en octubre de 2026",
+   "enfoque": "ultimo_mes",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "m8fd-ahd9",
+     "consulta": "datos/w50_homicidio_depto_oct.json"
+    },
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "m8fd-ahd9",
+     "consulta": "datos/homicidio_mensual.json"
+    },
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "m8fd-ahd9",
+     "consulta": "datos/w50_homicidio_arma_sexo_oct.json"
+    }
+   ],
+   "pregunta": "¿Cuántos homicidios se registraron en octubre, el último mes publicado, y dónde?",
+   "periodo": "Octubre de 2026, último mes publicado (actualización del 17 nov.), frente a octubre de 2025",
+   "hallazgo_preliminar": "Octubre de 2026: 1.053 homicidios, 5,3 % menos que en octubre de 2025 (1.112). 854 (81 %) con arma de fuego. Valle del Cauca (183) y Antioquia (144) concentran el 31 %. Atlántico sube de 51 a 72 (+41 %); Bogotá baja de 99 a 78 y Magdalena de 45 a 28. Sábados y domingos suman 371 (35 %).",
+   "estado_datos": "verificado 6 dic. con datos consultados (octubre preliminar: comparar con la actualización de diciembre si llega antes del martes)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Portada con foto: 1.053 homicidios en octubre"
+    },
+    {
+     "escena": 2,
+     "tipo": "mapa3d",
+     "contenido": "Mapa 3D: homicidios de octubre de 2026 por departamento (leyenda: Valle, Antioquia, Bogotá)"
+    },
+    {
+     "escena": 3,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 4,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: homicidios por mes, noviembre de 2025 a octubre de 2026 (12 meses), marca en octubre"
+    },
+    {
+     "escena": 5,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 6,
+     "tipo": "barras",
+     "contenido": "Barras 3D: departamentos con mayor cambio frente a octubre de 2025 (Atlántico +21, Bogotá −21, Magdalena −17)"
+    },
+    {
+     "escena": 7,
+     "tipo": "metodo",
+     "contenido": "Víctimas registradas por fecha del hecho; el último mes puede cambiar"
+    },
+    {
+     "escena": 8,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 9,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Homicidios",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "Tema duro: fotos sin personas, armas ni lugares de hechos; lenguaje sobrio. Octubre puede crecer con el rezago de registro.",
+   "alternativa": "Hurto a personas en octubre por modalidad (4rxi-8m8d), con la advertencia del mes preliminar.",
+   "foto": {
+    "opcional": false,
+    "minimo": 3,
+    "lista": [
+     "Portada: calle de barrio de noche con alumbrado público (plano general, sin personas identificables)",
+     "Cámara de vigilancia en un poste o esquina (detalle, contra el cielo)",
+     "Fachada de una estación de policía o CAI por fuera, sin personas en primer plano"
+    ],
+    "plazo": "2026-12-07 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-09",
+   "dia": "miércoles",
+   "hora": "12:40",
+   "pieza": "video",
+   "formato": "E",
+   "seccion": "detras",
+   "codigo_seccion": "MET",
+   "serie": "no-cuentan",
+   "tema": "Lo que los datos no cuentan: el último mes siempre parece mejor",
+   "enfoque": "ultimo_mes",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "4v6r-wu98",
+     "consulta": "datos/informaticos_mensual.json"
+    },
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "4v6r-wu98",
+     "consulta": "datos/w50_informaticos_conducta_mes.json"
+    },
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "4rxi-8m8d",
+     "consulta": "datos/hurto_mensual.json"
+    }
+   ],
+   "pregunta": "¿Bajaron los delitos informáticos en octubre o el dato todavía no está completo?",
+   "periodo": "Octubre de 2026, último mes publicado, frente a octubre de 2025 y a los meses anteriores de 2026",
+   "hallazgo_preliminar": "La base registra 5.657 delitos informáticos en octubre de 2026: 16 % menos que en octubre de 2025 (6.699) y 37 % menos que en agosto de 2026 (8.989). En 2025, octubre no cayó frente a septiembre (6.699 frente a 6.563). El hurto por medios informáticos pasa de 5.119 (agosto) a 3.016 (octubre). En hurto a personas pasa lo mismo: octubre de 2026 baja 17 % frente a septiembre (17.522 frente a 21.020), mientras que en 2025 octubre había subido 14 %. Lectura: las bases cuentan casos por fecha del hecho y las denuncias llegan con rezago, así que el último mes suele crecer en las actualizaciones siguientes.",
+   "estado_datos": "por verificar: el rezago se demuestra comparando octubre en dos versiones de la base. La consulta recurrente consultas/mindefensa_trm_mensual.json guarda cada versión en el historial de git; si el Ministerio actualiza antes del miércoles, se usa la cifra revisada como ejemplo verificado",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: delitos informáticos por mes, enero de 2025 a octubre de 2026, con marca en octubre de 2026 («último mes publicado»)"
+    },
+    {
+     "escena": 2,
+     "tipo": "comparar",
+     "contenido": "Antes y ahora: octubre de 2025 (6.699) frente a octubre de 2026 (5.657), delta −16 %"
+    },
+    {
+     "escena": 3,
+     "tipo": "frase",
+     "contenido": "Qué no cuenta la base: casos por fecha del hecho; la denuncia puede llegar semanas después"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Cómo leerlo: comparar meses cerrados o esperar la siguiente actualización"
+    }
+   ],
+   "sonido": "pulso",
+   "duracion": "larga",
+   "fondo": "navy",
+   "transicion": "barrido",
+   "apertura": "portada",
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#DelitosInformáticos",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "No afirmar que los delitos bajaron ni que subirán: explicar el límite y mostrar la evidencia disponible. Si no hay una segunda versión de la base, decirlo como patrón observado («en 2025 octubre no cayó») y no como prueba.",
+   "alternativa": "Serie con el ejemplo ya verificado de CR-005: en la base del Invima, las filas no son registros (el +170 % del descubrimiento era en filas). Si ninguna sostiene la serie, pasa al viernes y el miércoles va un reel de economía (TRM de noviembre).",
+   "foto": {
+    "opcional": true,
+    "minimo": 1,
+    "lista": [
+     "Portada: celular con un mensaje de texto sospechoso o la pantalla de denuncia virtual (sin datos personales legibles)"
+    ],
+    "plazo": "2026-12-08 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-10",
+   "dia": "jueves",
+   "hora": "07:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "cifras",
+   "codigo_seccion": "ECO",
+   "tema": "Carrusel: cuánto vale el carbón para las regalías (precio base y dólar)",
+   "enfoque": "cruce",
+   "territorio": "Colombia",
+   "datos_recientes": false,
+   "ultimo_dato": "2026-09-30",
+   "fuentes": [
+    {
+     "entidad": "Unidad de Planeación Minero Energética",
+     "dataset": "ni93-8mm5",
+     "consulta": "datos/w50_minerales_precio_base.json"
+    },
+    {
+     "entidad": "Superintendencia Financiera de Colombia",
+     "dataset": "32sa-8pi3",
+     "consulta": "datos/trm_mensual.json"
+    }
+   ],
+   "pregunta": "¿Cuánto bajó el precio base del carbón para liquidar regalías y cuánto de esa caída se explica por el dólar?",
+   "periodo": "Trimestre julio–septiembre de 2026, el último publicado (no hay resolución del cuarto trimestre en la base): año corrido ene.–sep. 2026 frente a 2025, con contexto desde 2023",
+   "hallazgo_preliminar": "Carbón térmico de La Guajira: 259.917 pesos por tonelada en julio–septiembre de 2026 frente a 339.724 en el mismo trimestre de 2024 (−23 %); en dólares (TRM promedio del trimestre: 3.194 frente a 4.097) pasa de 82,9 a 81,4 (−2 %). Carbón metalúrgico de Norte de Santander: 840.666 → 361.102 pesos (−57 %). Desde el pico de 2023 (1,30 millones de pesos por tonelada en La Guajira), el precio base cayó 80 %.",
+   "estado_datos": "por verificar: la base trae un valor atípico en julio–septiembre de 2025 (36 millones por tonelada, al parecer sin el separador decimal) y periodos con fecha final mal digitada; se excluyen y se explica en el método. Confirmar la resolución vigente de la UPME para octubre–diciembre de 2026",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Portada con foto: −23 % en pesos, −2 % en dólares"
+    },
+    {
+     "escena": 2,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: precio base del carbón térmico de La Guajira por trimestre, 2023–2026, en pesos (con la serie en dólares como segunda marca)"
+    },
+    {
+     "escena": 3,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 4,
+     "tipo": "barras",
+     "contenido": "Barras 3D: cambio del precio base por tipo de carbón, julio–septiembre de 2026 frente a 2024"
+    },
+    {
+     "escena": 5,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 6,
+     "tipo": "metodo",
+     "contenido": "Qué es el precio base para liquidar regalías y cómo se pasa a dólares con la TRM promedio del trimestre"
+    },
+    {
+     "escena": 7,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 8,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Economía",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "Cruce: si la UPME fija el precio en dólares y lo convierte con la TRM, la serie en dólares no es independiente; decirlo en el método. No interpretar regalías totales (la base no trae volúmenes).",
+   "alternativa": "Carrusel de precios máximos de medicamentos (nauz-qkjw) y el sábado el de estado de vías (7i66-rps2).",
+   "foto": {
+    "opcional": false,
+    "minimo": 3,
+    "lista": [
+     "Portada: tractocamión cargado de carbón en una vía de Norte de Santander (plano general, placa no legible)",
+     "Detalle: trozos de carbón en la mano o en un patio de acopio",
+     "Casa de cambio o tablero con la tasa del dólar (sin personas identificables)"
+    ],
+    "plazo": "2026-12-09 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-11",
+   "dia": "viernes",
+   "hora": "12:40",
+   "pieza": "video",
+   "formato": "G",
+   "seccion": "por_dentro",
+   "codigo_seccion": "TER",
+   "tema": "Contratación de la Alcaldía de Cúcuta en noviembre",
+   "enfoque": "contratacion",
+   "territorio": "Cúcuta",
+   "fuentes": [
+    {
+     "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+     "dataset": "esjx-krut",
+     "consulta": "datos/w50_cucuta_nov_modalidad.json"
+    },
+    {
+     "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+     "dataset": "esjx-krut",
+     "consulta": "datos/w50_cucuta_mayores_oct_nov.json"
+    }
+   ],
+   "pregunta": "¿Cuántos procesos publicó la Alcaldía de Cúcuta en noviembre y de qué forma contrató?",
+   "periodo": "Noviembre de 2026, último mes cerrado, frente a noviembre de 2025",
+   "hallazgo_preliminar": "371 procesos publicados en noviembre de 2026, la mitad que en noviembre de 2025 (751). 310 (84 %) por contratación directa (86 % en 2025). El proceso de mayor precio base: licitación pública «Programa de permanencia escolar», 166.580 millones de pesos, publicada el 26 de octubre y en presentación de ofertas en noviembre. Contratos firmados en noviembre (Contratos Electrónicos): 315 frente a 678 en 2025.",
+   "estado_datos": "verificado 6 dic. (procesos); valor por verificar: el mismo proceso aparece en varias fases, así que el valor del mes no se suma (se cuenta por proceso único)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "barras3d",
+     "contenido": "Barras 3D: procesos publicados por mes, julio a noviembre de 2026 (482, 903, 568, 849, 371)"
+    },
+    {
+     "escena": 2,
+     "tipo": "item",
+     "contenido": "1 · 84 % por contratación directa"
+    },
+    {
+     "escena": 3,
+     "tipo": "item",
+     "contenido": "2 · La mitad que en noviembre de 2025 · 3 · El proceso más grande: 166.580 millones para permanencia escolar"
+    }
+   ],
+   "sonido": "pad",
+   "duracion": "corta",
+   "fondo": "marfil",
+   "transicion": "corte",
+   "apertura": "portada",
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#SECOP",
+    "#Cúcuta"
+   ],
+   "riesgos": "Lectura política: lenguaje descriptivo, sin juicios. No sumar valores de procesos repetidos por fase. Enlazar el visualizador de contratación del sitio en el expediente.",
+   "alternativa": "Procesos por modalidad en noviembre sin el valor; o ranking nacional de departamentos con la base de contratos (jbjy-vk9h).",
+   "foto": {
+    "opcional": true,
+    "minimo": 1,
+    "lista": [
+     "Portada: fachada del Palacio Municipal de Cúcuta (plano general, sin personas en primer plano)"
+    ],
+    "plazo": "2026-12-10 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-12",
+   "dia": "sábado",
+   "hora": "10:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "sociedad",
+   "codigo_seccion": "SOC",
+   "tema": "Carrusel: medicamentos con precio máximo de venta",
+   "enfoque": "modalidad",
+   "territorio": "Colombia",
+   "datos_recientes": false,
+   "ultimo_dato": "2026-08-19",
+   "fuentes": [
+    {
+     "entidad": "Ministerio de Salud y Protección Social",
+     "dataset": "nauz-qkjw",
+     "consulta": "datos/w50_medicamentos_mercado.json"
+    }
+   ],
+   "pregunta": "¿Cuántos medicamentos tienen un precio máximo fijado por el Gobierno y cuánto varía entre presentaciones de un mismo medicamento?",
+   "periodo": "Circular 22 de 2026, vigente desde el 19 de agosto de 2026 (última publicada en la base)",
+   "hallazgo_preliminar": "La base trae 39.435 presentaciones comerciales con precio máximo de la Circular 22 de 2026, en 704 mercados relevantes. Los mercados con más presentaciones: pregabalina oral (1.071), montelukast (1.016), quetiapina (854), lamotrigina (765) y enoxaparina inyectable (730). Por consultar: diferencia entre el precio máximo más bajo y el más alto dentro de un mismo mercado.",
+   "estado_datos": "por verificar: los precios vienen como texto; la consulta del viernes los convierte a número y revisa unidades (precio por presentación, no por miligramo)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Portada con foto: 39.435 presentaciones con precio máximo"
+    },
+    {
+     "escena": 2,
+     "tipo": "barras",
+     "contenido": "Barras 3D: los 6 mercados con más presentaciones reguladas"
+    },
+    {
+     "escena": 3,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 4,
+     "tipo": "histograma3d",
+     "contenido": "Histograma 3D: presentaciones por rango de precio máximo (filas: forma farmacéutica sólida, líquida e inyectable; columnas: rangos de precio)"
+    },
+    {
+     "escena": 5,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 6,
+     "tipo": "metodo",
+     "contenido": "Qué es un mercado relevante y qué significa el precio máximo de venta"
+    },
+    {
+     "escena": 7,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 8,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Salud",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "No dar consejos de compra ni nombrar marcas; precio máximo no es precio de venta. Base con una sola circular vigente: no hay serie en el tiempo.",
+   "alternativa": "Estado de las vías nacionales (Policía Nacional, 7i66-rps2): cierres por motivo y departamento, agosto–noviembre de 2026, deduplicando filas repetidas (manifestaciones por falta de energía y deslizamientos).",
+   "foto": {
+    "opcional": false,
+    "minimo": 3,
+    "lista": [
+     "Portada: estante de una droguería (plano general, sin marcas dominantes ni personas)",
+     "Detalle: cajas de medicamentos genéricos con el precio marcado en el estante",
+     "Mano sosteniendo una caja de medicamento o la factura de una droguería (sin datos personales)"
+    ],
+    "plazo": "2026-12-11 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-13",
+   "dia": "domingo",
+   "hora": "10:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "por_dentro",
+   "codigo_seccion": "TER",
+   "tema": "Carrusel: qué contrata la Alcaldía de Cúcuta",
+   "enfoque": "modalidad",
+   "territorio": "Cúcuta",
+   "amplia": "reel del viernes 11 (contratación de la Alcaldía de Cúcuta)",
+   "fuentes": [
+    {
+     "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+     "dataset": "s23i-szqb",
+     "consulta": "datos/w50_cucuta_contratos_mes.json"
+    },
+    {
+     "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+     "dataset": "esjx-krut",
+     "consulta": "datos/w50_cucuta_nov_modalidad.json"
+    }
+   ],
+   "pregunta": "¿Qué tipo de contratos firmó la Alcaldía de Cúcuta en noviembre y cómo se compara con los últimos 12 meses?",
+   "periodo": "Noviembre de 2026 (último mes cerrado), con la serie mensual de diciembre de 2025 a noviembre de 2026 como contexto",
+   "hallazgo_preliminar": "Contratos firmados por la Alcaldía en noviembre de 2026: 315 (678 en noviembre de 2025). En el año, enero concentra 4.153 contratos; de febrero a junio se firmaron entre 13 y 32 por mes (periodo electoral: confirmar en fuente oficial las fechas de la Ley de Garantías) y desde julio se retomó (454 a 853 por mes). Por consultar: participación de la prestación de servicios en noviembre y 2–3 cifras nuevas frente al reel.",
+   "estado_datos": "verificado 6 dic. (número de contratos); valor por verificar (montos atípicos posibles en la base de contratos)",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Portada con foto: 315 contratos firmados en noviembre"
+    },
+    {
+     "escena": 2,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: contratos firmados por mes, diciembre de 2025 a noviembre de 2026"
+    },
+    {
+     "escena": 3,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 4,
+     "tipo": "barras",
+     "contenido": "Barras 3D: contratos de noviembre por tipo (prestación de servicios, suministro, obra, otros)"
+    },
+    {
+     "escena": 5,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 6,
+     "tipo": "metodo",
+     "contenido": "Proceso publicado frente a contrato firmado; Ley de Garantías citada de fuente oficial"
+    },
+    {
+     "escena": 7,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 8,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#SECOP",
+    "#Cúcuta"
+   ],
+   "riesgos": "No nombrar contratistas personas naturales. Lenguaje descriptivo. Las fechas de la Ley de Garantías solo de fuente oficial (.gov.co).",
+   "alternativa": "Ampliación del reel del lunes: dónde llovió menos en noviembre por departamento (mapa 3D) y la primera semana de diciembre (s54a-sgyg).",
+   "foto": {
+    "opcional": false,
+    "minimo": 3,
+    "lista": [
+     "Portada: obra pública en Cúcuta con su valla informativa de contrato visible (plano general)",
+     "Otra toma del Palacio Municipal o de una sede de la Alcaldía (distinta de la del viernes)",
+     "Colegio público por fuera (fachada, sin estudiantes identificables)"
+    ],
+    "plazo": "2026-12-12 22:00"
+   }
+  }
+ ]
+}
