@@ -1,6 +1,64 @@
 {
- "descargado": "2026-12-06T02:54-05:00",
+ "descargado": "2026-12-06T20:10-05:00",
  "publicaciones": [
+  {
+   "id": "6b15ece403ebfe097c6ea4d5",
+   "channelService": "instagram",
+   "sentAt": "2026-12-06T15:40:59.000Z",
+   "dueAt": "2026-12-06T15:40:59.000Z",
+   "text": "Entre enero y septiembre de 2026 hubo 1.396 muertes en accidentes de tránsito ocurridos en domingo, 1,9 veces las de los miércoles (737), según la base del Ministerio de Defensa Nacional. Sábado y domingo concentran el 37 % de las 6.855 muertes del periodo, el mismo patrón de 2025. Antioquia, Valle del Cauca y Bogotá suman un tercio. La base cuenta homicidios en accidente de tránsito por fecha del hecho; no trae la hora, y octubre aún es preliminar.\nGuarda esta publicación y compártela con quien le sirva.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 6 dic. 2026.\nExpediente con datos y método: https://datacolombia.github.io/CR-006.html\n#DataColombia #SeguridadVial #DatosAbiertos",
+   "externalLink": "https://www.instagram.com/p/DgnMr-qIIKf/",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.338Z",
+   "m": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 3,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "reach": 0
+   },
+   "codigo": null
+  },
+  {
+   "id": "6b1516291835e1e9e92ac0f9",
+   "channelService": "tiktok",
+   "sentAt": "2026-12-06T15:41:48.378Z",
+   "dueAt": "2026-12-06T15:40:00.000Z",
+   "text": "Entre enero y septiembre de 2026 hubo 1.396 muertes en accidentes de tránsito ocurridos en domingo, 1,9 veces las de los miércoles (737), según la base del Ministerio de Defensa Nacional. Sábado y domingo concentran el 37 % de las 6.855 muertes del periodo, el mismo patrón de 2025. Antioquia, Valle del Cauca y Bogotá suman un tercio. La base cuenta homicidios en accidente de tránsito por fecha del hecho; no trae la hora, y octubre aún es preliminar.\nSíguenos para entender Colombia con datos.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 6 dic. 2026.\nExpediente con datos y método: https://datacolombia.github.io/CR-006.html\n#DataColombia #SeguridadVial #DatosAbiertos",
+   "externalLink": "https://tiktok.com/@datacol/video/7716216275306958098",
+   "metricsUpdatedAt": "2026-12-06T17:24:46.624Z",
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 4.76,
+    "views": 21,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 8.12,
+    "averageTimeWatched": 22.14
+   },
+   "codigo": null
+  },
+  {
+   "id": "6b1516281c202fc1dc66e325",
+   "channelService": "threads",
+   "sentAt": "2026-12-06T15:40:47.978Z",
+   "dueAt": "2026-12-06T15:40:00.000Z",
+   "text": "Entre enero y septiembre de 2026 hubo 1.396 muertes en accidentes de tránsito ocurridos en domingo, 1,9 veces las de los miércoles (737), según la base del Ministerio de Defensa Nacional. Sábado y domingo concentran el 37 % de las 6.855 muertes del periodo, el mismo patrón de 2025.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 6 dic. 2026.\nExpediente: https://datacolombia.github.io/CR-006.html\nDataColombia #SeguridadVial #DatosAbiertos",
+   "externalLink": "https://www.threads.com/@datosquecuentan/post/DgnMs2GIKGD",
+   "metricsUpdatedAt": "2026-12-06T17:24:07.546Z",
+   "m": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 13,
+    "quotes": 0,
+    "reposts": 0
+   },
+   "codigo": null
+  },
   {
    "id": "6b13c4a4a9e9f3efc013c7ee",
    "channelService": "instagram",
@@ -8,12 +66,12 @@
    "dueAt": "2026-12-05T15:40:00.000Z",
    "text": "En noviembre de 2026 vencieron 168 registros sanitarios de dispositivos médicos y reactivos de diagnóstico en Colombia, según la base del Instituto Nacional de Vigilancia de Medicamentos y Alimentos. Un año antes fueron 105, y ningún mes desde enero de 2023 tuvo tantos. De diciembre de 2026 a noviembre de 2027 vencerán 1.873, frente a 1.225 en los doce meses anteriores. La base cuenta permisos con su fecha de vencimiento, no autorizaciones nuevas, y repite cada registro por producto y por empresa: aquí se cuentan registros distintos.\nGuarda esta publicación y compártela con quien le sirva.\nFuente: Instituto Nacional de Vigilancia de Medicamentos y Alimentos, datos abiertos en www.datos.gov.co. Consulta: 5 dic. 2026.\nExpediente con datos y método: https://datacolombia.github.io/CR-005.html\n#DataColombia #Salud #DatosAbiertos",
    "externalLink": "https://www.instagram.com/p/Dgkn5TzlZAF/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.727Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.342Z",
    "m": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 1,
+    "views": 4,
     "shares": 0,
     "saves": 0,
     "follows": 0,
@@ -28,16 +86,16 @@
    "dueAt": "2026-12-05T15:40:00.000Z",
    "text": "En noviembre de 2026 vencieron 168 registros sanitarios de dispositivos médicos y reactivos de diagnóstico en Colombia, según la base del Instituto Nacional de Vigilancia de Medicamentos y Alimentos. Un año antes fueron 105, y ningún mes desde enero de 2023 tuvo tantos. De diciembre de 2026 a noviembre de 2027 vencerán 1.873, frente a 1.225 en los doce meses anteriores. La base cuenta permisos con su fecha de vencimiento, no autorizaciones nuevas, y repite cada registro por producto y por empresa: aquí se cuentan registros distintos.\nSíguenos para entender Colombia con datos.\nFuente: Instituto Nacional de Vigilancia de Medicamentos y Alimentos, datos abiertos en www.datos.gov.co. Consulta: 5 dic. 2026.\nExpediente con datos y método: https://datacolombia.github.io/CR-005.html\n#DataColombia #Salud #DatosAbiertos",
    "externalLink": "https://tiktok.com/@datacol/video/7715844845570444545",
-   "metricsUpdatedAt": "2026-12-05T18:23:46.509Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:46.625Z",
    "m": {
-    "reactions": 0,
+    "reactions": 2,
     "comments": 0,
-    "engagementRate": 0,
-    "views": 30,
+    "engagementRate": 1.29,
+    "views": 155,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 0.93,
-    "averageTimeWatched": 2.69
+    "totalTimeWatched": 26,
+    "averageTimeWatched": 8.21
    },
    "codigo": null
   },
@@ -48,12 +106,12 @@
    "dueAt": "2026-12-05T15:40:00.000Z",
    "text": "En noviembre de 2026 vencieron 168 registros sanitarios de dispositivos médicos y reactivos de diagnóstico en Colombia, según la base del Instituto Nacional de Vigilancia de Medicamentos y Alimentos. Un año antes fueron 105, y ningún mes desde enero de 2023 tuvo tantos.\nFuente: Instituto Nacional de Vigilancia de Medicamentos y Alimentos, datos abiertos en www.datos.gov.co. Consulta: 5 dic. 2026.\nExpediente: https://datacolombia.github.io/CR-005.html\nDataColombia #Salud #DatosAbiertos",
    "externalLink": "https://www.threads.com/@datosquecuentan/post/Dgkn6iJlncW",
-   "metricsUpdatedAt": "2026-12-05T18:23:07.601Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:07.546Z",
    "m": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 3,
+    "views": 4,
     "quotes": 0,
     "reposts": 0
    },
@@ -66,16 +124,16 @@
    "dueAt": "2026-12-04T17:40:00.000Z",
    "text": "En noviembre de 2026, las entidades públicas publicaron 130.823 procesos de contratación en el SECOP II, 12,4 % menos que en octubre (149.295). El 89 % fueron contratación directa (34,2 %) o de régimen especial (54,8 %), la modalidad de hospitales públicos, universidades y empresas del Estado con reglas propias. Por licitación pública salieron 734 procesos (0,6 %). En noviembre de 2025 la proporción fue similar (90 %). Son procesos publicados, no contratos firmados ni pagos; el valor no se suma porque la base tiene montos atípicos.\nGuarda esta publicación y compártela con quien le sirva.\nFuente: Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, datos abiertos en www.datos.gov.co. Consulta: 4 dic. 2026.\nExpediente con datos y método: https://datacolombia.github.io/DC-016.html\n#DataColombia #ContrataciónPública #SECOP",
    "externalLink": "https://www.instagram.com/reel/DgiQyXOhmGE/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.760Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.361Z",
    "m": {
-    "reactions": 0,
+    "reactions": 1,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0,
+    "views": 1,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0,
+    "totalTimeWatched": 0.3,
+    "averageTimeWatched": 17.8,
     "reach": 0
    },
    "codigo": null
@@ -87,16 +145,16 @@
    "dueAt": "2026-12-04T17:40:00.000Z",
    "text": "En noviembre de 2026, las entidades públicas publicaron 130.823 procesos de contratación en el SECOP II, 12,4 % menos que en octubre (149.295). El 89 % fueron contratación directa (34,2 %) o de régimen especial (54,8 %), la modalidad de hospitales públicos, universidades y empresas del Estado con reglas propias. Por licitación pública salieron 734 procesos (0,6 %). En noviembre de 2025 la proporción fue similar (90 %). Son procesos publicados, no contratos firmados ni pagos; el valor no se suma porque la base tiene montos atípicos. Síguenos para entender Colombia con datos. Fuente: Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, datos abiertos en www.datos.gov.co. Consulta: 4 dic. 2026. Expediente con datos y método: https://datacolombia.github.io/DC-016.html #DataColombia #ContrataciónPública #SECOP",
    "externalLink": "https://www.tiktok.com/@datosquecuentan/video/7715505077871561992?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-05T18:23:46.509Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:46.625Z",
    "m": {
     "reactions": 6,
     "comments": 0,
-    "engagementRate": 4.05,
-    "views": 148,
+    "engagementRate": 4.03,
+    "views": 149,
     "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 12.68,
-    "averageTimeWatched": 4.23
+    "reach": 71,
+    "totalTimeWatched": 12.78,
+    "averageTimeWatched": 4.2
    },
    "codigo": null
   },
@@ -107,7 +165,7 @@
    "dueAt": "2026-12-04T17:40:00.000Z",
    "text": "En noviembre de 2026, las entidades públicas publicaron 130.823 procesos de contratación en el SECOP II, 12,4 % menos que en octubre (149.295).\nFuente: Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, datos abiertos en www.datos.gov.co. Consulta: 4 dic. 2026.\nExpediente: https://datacolombia.github.io/DC-016.html\nDataColombia #ContrataciónPública #SECOP",
    "externalLink": "https://www.threads.com/@datosquecuentan/post/DgiQyp0y1WG",
-   "metricsUpdatedAt": "2026-12-05T18:23:07.601Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:07.546Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -142,12 +200,12 @@
    "dueAt": "2026-12-03T15:40:00.000Z",
    "text": "En la semana con corte al 20 de noviembre de 2026, los créditos de consumo se otorgaron en Colombia a una tasa efectiva anual promedio de 20,3 %, frente a 17,9 % en la misma semana de 2025. Con tarjeta de crédito, quien gana hasta dos salarios mínimos pagó 21,7 %, y quien gana más, 17,9 %: una diferencia de 3,8 puntos que hace un año era de 1,8. Son tasas pactadas en los créditos nuevos, promediadas según el monto desembolsado.\nGuarda esta publicación y compártela con quien le sirva.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 3 dic. 2026.\nExpediente con datos y método: https://datacolombia.github.io/CR-004.html\n#DataColombia #Crédito #DatosAbiertos",
    "externalLink": "https://www.instagram.com/p/DgfeTyPlGYr/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.721Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.352Z",
    "m": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0,
+    "views": 2,
     "shares": 0,
     "saves": 0,
     "follows": 0,
@@ -162,16 +220,16 @@
    "dueAt": "2026-12-03T15:40:00.000Z",
    "text": "En la semana con corte al 20 de noviembre de 2026, los créditos de consumo se otorgaron en Colombia a una tasa efectiva anual promedio de 20,3 %, frente a 17,9 % en la misma semana de 2025. Con tarjeta de crédito, quien gana hasta dos salarios mínimos pagó 21,7 %, y quien gana más, 17,9 %: una diferencia de 3,8 puntos que hace un año era de 1,8. Son tasas pactadas en los créditos nuevos, promediadas según el monto desembolsado. Síguenos para entender Colombia con datos. Fuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 3 dic. 2026. Expediente con datos y método: https://datacolombia.github.io/CR-004.html #DataColombia #Crédito #DatosAbiertos",
    "externalLink": "https://www.tiktok.com/@datosquecuentan/video/7715103024926051591?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-05T18:23:46.509Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:46.625Z",
    "m": {
     "reactions": 2,
     "comments": 0,
     "engagementRate": 1.21,
     "views": 165,
     "shares": 0,
-    "reach": 110,
-    "totalTimeWatched": 34.15,
-    "averageTimeWatched": 10.25
+    "reach": 163,
+    "totalTimeWatched": 34.42,
+    "averageTimeWatched": 10.27
    },
    "codigo": null
   },
@@ -182,7 +240,7 @@
    "dueAt": "2026-12-03T15:40:00.000Z",
    "text": "En la semana con corte al 20 de noviembre de 2026, los créditos de consumo se otorgaron en Colombia a una tasa efectiva anual promedio de 20,3 %, frente a 17,9 % en la misma semana de 2025.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 3 dic. 2026.\nExpediente: https://datacolombia.github.io/CR-004.html\nDataColombia #Crédito #DatosAbiertos",
    "externalLink": "https://www.threads.com/@datosquecuentan/post/DgfeUPllYh7",
-   "metricsUpdatedAt": "2026-12-05T18:23:07.601Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:07.546Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -217,7 +275,7 @@
    "dueAt": "2026-12-02T17:30:00.000Z",
    "text": "En septiembre de 2026 se retiraron 21,26 billones de pesos en efectivo con tarjetas débito, casi lo mismo que se pagó en compras con tarjeta en el país: 11,46 billones con débito y 10,47 billones con crédito.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 2 dic. 2026.\nExpediente: https://datacolombia.github.io/DC-015.html\nDataColombia #Finanzas #DatosAbiertos",
    "externalLink": "https://www.threads.com/@datosquecuentan/post/DgdGLMlThpE",
-   "metricsUpdatedAt": "2026-12-05T18:23:07.601Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:07.546Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -235,7 +293,7 @@
    "dueAt": "2026-12-02T17:30:00.000Z",
    "text": "En septiembre de 2026 se retiraron 21,26 billones de pesos en efectivo con tarjetas débito, casi lo mismo que se pagó en compras con tarjeta en el país: 11,46 billones con débito y 10,47 billones con crédito. Siete de cada diez compras se hicieron con débito (137,9 millones), pero la compra promedio con crédito fue de 175.398 pesos, más del doble que con débito (83.128 pesos). Son reportes de los establecimientos de crédito que emiten tarjetas; no incluyen transferencias.\nGuarda esta publicación y compártela con quien le sirva.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 2 dic. 2026.\nExpediente con datos y método: https://datacolombia.github.io/DC-015.html\n#DataColombia #Finanzas #DatosAbiertos",
    "externalLink": "https://www.instagram.com/reel/DgdGMs8hEX2/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.735Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.347Z",
    "m": {
     "reactions": 1,
     "comments": 0,
@@ -256,7 +314,7 @@
    "dueAt": "2026-12-02T17:30:00.000Z",
    "text": "En septiembre de 2026 se retiraron 21,26 billones de pesos en efectivo con tarjetas débito, casi lo mismo que se pagó en compras con tarjeta en el país: 11,46 billones con débito y 10,47 billones con crédito. Siete de cada diez compras se hicieron con débito (137,9 millones), pero la compra promedio con crédito fue de 175.398 pesos, más del doble que con débito (83.128 pesos). Son reportes de los establecimientos de crédito que emiten tarjetas; no incluyen transferencias. Síguenos para entender Colombia con datos. Fuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 2 dic. 2026. Expediente con datos y método: https://datacolombia.github.io/DC-015.html #DataColombia #Finanzas #DatosAbiertos",
    "externalLink": "https://www.tiktok.com/@datosquecuentan/video/7714760593676274950?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-05T18:23:46.509Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:46.625Z",
    "m": {
     "reactions": 2,
     "comments": 0,
@@ -325,7 +383,7 @@
    "dueAt": "2026-11-30T23:40:00.000Z",
    "text": "Entre enero y septiembre de 2026 se registraron en Colombia 201.943 hurtos a personas, 8,2 % menos que en el mismo periodo de 2025 (220.035). Bogotá concentra el 78 % de esa reducción: 14.171 casos menos (−14,2 %). Sin Bogotá, la baja es de 3,3 %, y Antioquia sumó 3.077 casos más (+12,5 %). Son denuncias registradas por fecha del hecho; los meses recientes pueden aumentar con registros tardíos y algunas ciudades muestran posible subregistro a comienzos de 2026.\nGuarda esta publicación y compártela con quien le sirva.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 30 nov. 2026.\n#DataColombia #Hurto #DatosAbiertos",
    "externalLink": "https://www.instagram.com/p/DgYm2NAGUzS/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.745Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.344Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -345,7 +403,7 @@
    "dueAt": "2026-11-30T23:40:00.000Z",
    "text": "Entre enero y septiembre de 2026 se registraron en Colombia 201.943 hurtos a personas, 8,2 % menos que en el mismo periodo de 2025 (220.035). Bogotá concentra el 78 % de esa reducción: 14.171 casos menos (−14,2 %). Sin Bogotá, la baja es de 3,3 %, y Antioquia sumó 3.077 casos más (+12,5 %). Son denuncias registradas por fecha del hecho; los meses recientes pueden aumentar con registros tardíos y algunas ciudades muestran posible subregistro a comienzos de 2026. Síguenos para entender Colombia con datos. Fuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 30 nov. 2026. #DataColombia #Hurto #DatosAbiertos",
    "externalLink": "https://www.tiktok.com/@datosquecuentan/video/7714112501775994113?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-05T18:23:46.509Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:46.625Z",
    "m": {
     "reactions": 1,
     "comments": 0,
@@ -365,7 +423,7 @@
    "dueAt": "2026-11-30T23:40:00.000Z",
    "text": "Entre enero y septiembre de 2026 se registraron en Colombia 201.943 hurtos a personas, 8,2 % menos que en el mismo periodo de 2025 (220.035). Bogotá concentra el 78 % de esa reducción: 14.171 casos menos (−14,2 %). Sin Bogotá, la baja es de 3,3 %, y Antioquia sumó 3.077 casos más (+12,5 %).\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 30 nov. 2026.\nDataColombia #Hurto #DatosAbiertos",
    "externalLink": "https://www.threads.com/@datosquecuentan/post/DgYm3KrESm5",
-   "metricsUpdatedAt": "2026-12-05T18:23:07.601Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:07.546Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -400,7 +458,7 @@
    "dueAt": "2026-11-29T16:40:00.000Z",
    "text": "En noviembre de 2026 el dólar tuvo en Colombia la mayor diferencia mensual del año: 410 pesos entre su tasa más baja, 3.221,19 el 5 de noviembre, y la más alta, 3.630,89 el 26. El promedio del mes, 3.366 pesos, quedó 11 % por debajo del de noviembre de 2025. La tasa vigente del 28 al 30 bajó a 3.498,46, la mayor caída entre dos tasas seguidas en 2026. Son tasas representativas del mercado según su fecha de vigencia.\nGuarda esta publicación y compártela con quien le sirva.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 29 nov. 2026.\n#DataColombia #Dólar #DatosAbiertos",
    "externalLink": "https://www.instagram.com/p/DgVR--Kkf-U/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.737Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.340Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -420,7 +478,7 @@
    "dueAt": "2026-11-29T16:40:00.000Z",
    "text": "En noviembre de 2026 el dólar tuvo en Colombia la mayor diferencia mensual del año: 410 pesos entre su tasa más baja, 3.221,19 el 5 de noviembre, y la más alta, 3.630,89 el 26. El promedio del mes, 3.366 pesos, quedó 11 % por debajo del de noviembre de 2025. La tasa vigente del 28 al 30 bajó a 3.498,46, la mayor caída entre dos tasas seguidas en 2026. Son tasas representativas del mercado según su fecha de vigencia. Síguenos para entender Colombia con datos. Fuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 29 nov. 2026. #DataColombia #Dólar #DatosAbiertos",
    "externalLink": "https://www.tiktok.com/@datosquecuentan/video/7713634153668807956?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-05T18:23:46.509Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:46.625Z",
    "m": {
     "reactions": 3,
     "comments": 0,
@@ -428,8 +486,8 @@
     "views": 150,
     "shares": 0,
     "reach": 150,
-    "totalTimeWatched": 17.28,
-    "averageTimeWatched": 5.58
+    "totalTimeWatched": 17.3,
+    "averageTimeWatched": 5.55
    },
    "codigo": null
   },
@@ -440,7 +498,7 @@
    "dueAt": "2026-11-29T16:40:00.000Z",
    "text": "En noviembre de 2026 el dólar tuvo en Colombia la mayor diferencia mensual del año: 410 pesos entre su tasa más baja, 3.221,19 el 5 de noviembre, y la más alta, 3.630,89 el 26. El promedio del mes, 3.366 pesos, quedó 11 % por debajo del de noviembre de 2025. La tasa vigente del 28 al 30 bajó a 3.498,46, la mayor caída entre dos tasas seguidas en 2026.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 29 nov. 2026.\nDataColombia #Dólar #DatosAbiertos",
    "externalLink": "https://www.threads.com/@datosquecuentan/post/DgVR_x0m362",
-   "metricsUpdatedAt": "2026-12-05T18:23:07.601Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:07.546Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -458,7 +516,7 @@
    "dueAt": "2026-11-28T23:40:00.000Z",
    "text": "Entre enero y septiembre de 2026 se registraron 75.679 denuncias por delitos informáticos en Colombia, 41 % más que en el mismo periodo de 2025 (53.619). El hurto por medios informáticos reúne el 58 % de los casos y las transferencias no consentidas de activos pasaron de 2.273 a 4.982, más del doble. Bogotá concentra uno de cada tres casos. Las cifras son denuncias registradas según la fecha del hecho, no el total de víctimas; octubre se excluye porque aún puede crecer. Síguenos para entender Colombia con datos. Fuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 28 nov. 2026. #DataColombia #DelitosInformáticos #DatosAbiertos",
    "externalLink": "https://www.tiktok.com/@datosquecuentan/video/7713370654568942854?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-05T18:23:46.509Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:46.625Z",
    "m": {
     "reactions": 2,
     "comments": 0,
@@ -478,7 +536,7 @@
    "dueAt": "2026-11-29T00:18:09.010Z",
    "text": "Entre enero y septiembre de 2026 se registraron 75.679 denuncias por delitos informáticos en Colombia, 41 % más que en el mismo periodo de 2025 (53.619). El hurto por medios informáticos reúne el 58 % de los casos y las transferencias no consentidas de activos pasaron de 2.273 a 4.982, más del doble. Bogotá concentra uno de cada tres casos. Las cifras son denuncias registradas según la fecha del hecho, no el total de víctimas; octubre se excluye porque aún puede crecer.\nGuarda esta publicación y compártela con quien le sirva.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 28 nov. 2026.\n#DataColombia #DelitosInformáticos #DatosAbiertos",
    "externalLink": "https://www.instagram.com/p/DgThnKPESil/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.771Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.349Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -498,7 +556,7 @@
    "dueAt": "2026-11-29T00:25:01.963Z",
    "text": "Entre enero y septiembre de 2026 se registraron 75.679 denuncias por delitos informáticos en Colombia, 41 % más que en el mismo periodo de 2025 (53.619). El hurto por medios informáticos reúne el 58 % de los casos y las transferencias no consentidas de activos pasaron de 2.273 a 4.982, más del doble. Bogotá concentra uno de cada tres casos.\nFuente: Ministerio de Defensa Nacional, datos abiertos en https://www.datos.gov.co. Consulta: 28 nov. 2026.\nDataColombia #DelitosInformáticos #DatosAbiertos",
    "externalLink": "https://www.threads.com/@datosquecuentan/post/DgTiaSymo4H",
-   "metricsUpdatedAt": "2026-12-05T18:23:07.602Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:07.546Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -516,7 +574,7 @@
    "dueAt": "2026-11-28T11:57:07.658Z",
    "text": "El precio promedio del dólar en Colombia bajó 15,3 % entre enero y agosto de 2026, de 3.693 a 3.127 pesos, según la tasa representativa del mercado (TRM). En noviembre volvió a subir: promedió 3.366 pesos, 5,2 % más que en octubre, y el 26 de noviembre la tasa llegó a 3.630,89 pesos, el valor más alto desde finales de mayo. Las cifras son promedios mensuales de las tasas diarias publicadas; noviembre incluye la tasa vigente hasta el día 30.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 28 nov. 2026.\n#DataColombia #Dólar #DatosAbiertos",
    "externalLink": "https://www.instagram.com/reel/DgSMw3Wzf59/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.726Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.336Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -537,7 +595,7 @@
    "dueAt": "2026-11-28T11:56:57.171Z",
    "text": "El precio promedio del dólar en Colombia bajó 15,3 % entre enero y agosto de 2026, de 3.693 a 3.127 pesos, según la tasa representativa del mercado (TRM). En noviembre volvió a subir: promedió 3.366 pesos, 5,2 % más que en octubre, y el 26 de noviembre la tasa llegó a 3.630,89 pesos, el valor más alto desde finales de mayo. Las cifras son promedios mensuales de las tasas diarias publicadas; noviembre incluye la tasa vigente hasta el día 30. Fuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 28 nov. 2026. #DataColombia #Dólar #DatosAbiertos",
    "externalLink": "https://www.tiktok.com/@datosquecuentan/video/7713190112149933319?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-05T18:23:46.509Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:46.625Z",
    "m": {
     "reactions": 5,
     "comments": 0,
@@ -557,7 +615,7 @@
    "dueAt": "2026-11-28T11:56:46.672Z",
    "text": "El precio promedio del dólar en Colombia bajó 15,3 % entre enero y agosto de 2026, de 3.693 a 3.127 pesos, según la tasa representativa del mercado (TRM). En noviembre volvió a subir: promedió 3.366 pesos, 5,2 % más que en octubre, y el 26 de noviembre la tasa llegó a 3.630,89 pesos, el valor más alto desde finales de mayo.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 28 nov. 2026.\nDataColombia #Dólar #DatosAbiertos",
    "externalLink": "https://www.threads.com/@datosquecuentan/post/DgSMudyKY80",
-   "metricsUpdatedAt": "2026-12-05T18:23:07.602Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:07.547Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -575,7 +633,7 @@
    "dueAt": "2026-11-28T04:48:51.346Z",
    "text": "Entre enero y agosto de 2026 se denunciaron 180.923 hurtos a personas en Colombia, 7,2 % menos que en el mismo periodo de 2025 y 31,2 % menos que en 2023. Son casos denunciados; septiembre y octubre aún son preliminares y algunas ciudades muestran posible subregistro entre enero y mayo.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 27 nov. 2026.\nDataColombia #Hurto #DatosAbiertos",
    "externalLink": "https://www.threads.com/@datosquecuentan/post/DgRbwJpMZ2g",
-   "metricsUpdatedAt": "2026-12-05T18:23:07.602Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:07.547Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -593,7 +651,7 @@
    "dueAt": "2026-11-28T04:46:49.817Z",
    "text": "Entre enero y agosto de 2026 se denunciaron 180.923 hurtos a personas en Colombia, 7,2 % menos que en el mismo periodo de 2025. Frente a 2023, cuando se registraron 262.895 denuncias, la reducción es de 31,2 %. Las cifras corresponden a casos denunciados: no todos los robos se denuncian. Septiembre y octubre quedan por fuera porque aún son preliminares, y en algunas ciudades la base muestra un posible subregistro entre enero y mayo de 2026.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 27 nov. 2026.\n#DataColombia #Hurto #DatosAbiertos",
    "externalLink": "https://www.instagram.com/reel/DgRbnaeKW_D/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.769Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.331Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -614,14 +672,14 @@
    "dueAt": "2026-11-28T04:46:39.424Z",
    "text": "Entre enero y agosto de 2026 se denunciaron 180.923 hurtos a personas en Colombia, 7,2 % menos que en el mismo periodo de 2025. Frente a 2023, cuando se registraron 262.895 denuncias, la reducción es de 31,2 %. Las cifras corresponden a casos denunciados: no todos los robos se denuncian. Septiembre y octubre quedan por fuera porque aún son preliminares, y en algunas ciudades la base muestra un posible subregistro entre enero y mayo de 2026. Fuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 27 nov. 2026. #DataColombia #Hurto #DatosAbiertos",
    "externalLink": "https://www.tiktok.com/@datosquecuentan/video/7713079222130052404?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-05T18:23:46.509Z",
+   "metricsUpdatedAt": "2026-12-06T17:24:46.625Z",
    "m": {
     "reactions": 3,
     "comments": 0,
     "engagementRate": 1.06,
-    "views": 282,
+    "views": 283,
     "shares": 0,
-    "reach": 279,
+    "reach": 280,
     "totalTimeWatched": 57.9,
     "averageTimeWatched": 8.39
    },
@@ -790,7 +848,7 @@
    "dueAt": "2026-11-02T20:17:35.000Z",
    "text": "En agosto de 2026, las cinco ciudades con más hurtos a personas registraron 14.084 casos: Bogotá 9.012, Medellín 2.076, Cali 1.276, Barranquilla 921 y Cartagena 799. En conjunto, los domingos y festivos tuvieron 27 % menos casos que un día hábil (345 frente a 475 por día). Bogotá concentró el 39 % de los casos del país. \nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 2 nov. 2026.\n#Colombia #DataColombia #Seguridad",
    "externalLink": "https://www.instagram.com/reel/DfQJSkxPUL-/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.758Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.366Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -811,7 +869,7 @@
    "dueAt": "2026-11-03T11:14:15.000Z",
    "text": "Un sismo de magnitud 5,6 se registró a las 4:13 a. m. de este 3 de noviembre en Chaparral, Tolima, a 19 km de profundidad. El epicentro quedó a 17 km de Roncesvalles y de San Antonio, y a 22 km de Chaparral. Hasta las 5:30 a. m. hubo 5 réplicas; la mayor, de magnitud 3,5. La zona registra actividad desde septiembre: 26 sismos de magnitud 4 o más desde el día 20, ninguno por encima de 4,5. Cifras del boletín actualizado, sujetas a revisión.\nFuente: Servicio Geológico Colombiano en www.sgc.gov.co/sismos. Consulta: 3 nov. 2026, 5:51 a. m.\n#Colombia #DataColombia #Sismo #Tolima",
    "externalLink": "https://www.instagram.com/reel/DfRv7_6OUY1/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.732Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.335Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -832,7 +890,7 @@
    "dueAt": "2026-11-04T15:00:16.000Z",
    "text": "En el primer semestre de 2026 se registraron 17.493 víctimas de delitos sexuales en Colombia, 3 % más que en 2025 y la cifra más alta desde 2019. El 82 % fueron mujeres. En los homicidios del mismo periodo, el 92 % de las víctimas fueron hombres: por cada mujer asesinada, 27 mujeres fueron víctimas de delitos sexuales. Desde 2015, los hombres víctimas de delitos sexuales pasaron de 1.533 a 2.853 en el primer semestre. \n\nLíneas de atención: 155 (orientación a mujeres), 141 (ICBF, niñas, niños y adolescentes), 122 (Fiscalía).\n\nFuente: Ministerio de Defensa Nacional en www.datos.gov.co. Consulta: 1 nov. 2026.\n#datosabiertos #colombian #data #violenciadegénero",
    "externalLink": "https://www.instagram.com/reel/DfUumN8hmLz/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.723Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.368Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -853,7 +911,7 @@
    "dueAt": "2026-11-04T13:05:37.000Z",
    "text": "En la medición de 2021, el 32,6 % de los grupos de investigación reconocidos con ciudad registrada tenía sede en Bogotá; en 2013 era el 37,8 %. Fuera de Bogotá, Medellín y Cali están el 48,3 % (40,7 % en 2013). La Universidad Nacional avala 626 grupos; la Universidad de Antioquia, 270. Un grupo con aval compartido cuenta para cada institución. \nFuente: Ministerio de Ciencia, Tecnología e Innovación, datos abiertos en www.datos.gov.co. Consulta: 4 nov. 2026.\n#datosabiertos #colombian #database #investigación #ciencia #rankinguniversidades",
    "externalLink": "https://www.instagram.com/reel/DfUheiOhbZu/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.730Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.363Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -874,7 +932,7 @@
    "dueAt": "2026-11-03T17:01:52.000Z",
    "text": "Al corte del 9 de octubre de 2026 había 28.733 colombianos detenidos en el exterior, la cifra más alta desde 2018, cuando comienza el registro. Frente a octubre de 2025, los casos aumentaron en Chile (+18 %), México (+27 %) y Brasil (+65 %), y disminuyeron en Ecuador (−35 %). España sigue siendo el país con más connacionales detenidos: 5.586. El país corresponde al consulado que atiende cada caso, y las cifras de Venezuela no se han incluído.\nFuente: Ministerio de Relaciones Exteriores, www.datos.gov.co. Consulta: 1 de noviembre de 2026.",
    "externalLink": "https://www.instagram.com/reel/DfSXuE2uPo5/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.739Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.333Z",
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -895,7 +953,7 @@
    "dueAt": "2026-11-02T18:59:56.000Z",
    "text": "Entre el 1 y el 30 de octubre de 2026 cayó 20 % menos lluvia en Colombia que en el mismo periodo de 2025, según 341 puestos de control automáticos con datos comparables. Seis de cada 10 registraron menos precipitación. Tolima (−42 %), Valle del Cauca (−37 %) y Cundinamarca (−30 %) tuvieron las mayores reducciones; Córdoba, en cambio, recibió 21 % más. Además, 229 de 234 puestos marcaron una temperatura media más alta que hace un año. Fuente: Instituto de Hidrología, Meteorología y Estudios Ambientales (IDEAM), datos abiertos en www.datos.gov.co. Consulta: 1 de noviembre de 2026. #Colombia #DataColombia #Clima #Lluvia",
    "externalLink": "https://www.instagram.com/reel/DfQAbwauPFi/",
-   "metricsUpdatedAt": "2026-12-05T23:16:41.743Z",
+   "metricsUpdatedAt": "2026-12-06T23:16:52.365Z",
    "m": {
     "reactions": 0,
     "comments": 0,
