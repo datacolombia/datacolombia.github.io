@@ -3,22 +3,54 @@
  "transicion": "fundido",
  "tarjetas": [
   {
-   "ov": "Lluvia diaria por estación · mm",
+   "ov": "Lluvia diaria por estación · mm · noviembre",
    "frase": "¿Llovió menos [este noviembre]?",
    "fondo": "marfil",
    "dec": 1,
    "histograma3d": {
-    "filas": ["2025", "2026"],
-    "columnas": ["1–7 nov.", "8–14 nov.", "19–25 nov.", "26–30 nov."],
-    "valores": [[4.84, 6.34, 5.3, 5.15], [6.6, 2.07, 2.81, 3.0]]
+    "filas": [
+     "2025",
+     "2026"
+    ],
+    "columnas": [
+     "1–7",
+     "8–14",
+     "19–25",
+     "26–30"
+    ],
+    "valores": [
+     [
+      4.84,
+      6.34,
+      5.3,
+      5.15
+     ],
+     [
+      6.6,
+      2.07,
+      2.81,
+      3.0
+     ]
+    ]
    },
-   "histograma3d_foco": [1, 1]
+   "histograma3d_foco": [
+    1,
+    1
+   ]
   },
   {
    "ov": "Lluvia acumulada por estación",
    "comparar": {
-    "a": {"etiqueta": "Nov. 2025", "valor": 141.1, "sub": "milímetros"},
-    "b": {"etiqueta": "Nov. 2026", "valor": 95.4, "sub": "milímetros"},
+    "a": {
+     "etiqueta": "Nov. 2025",
+     "valor": 141.1,
+     "sub": "milímetros"
+    },
+    "b": {
+     "etiqueta": "Nov. 2026",
+     "valor": 95.4,
+     "sub": "milímetros"
+    },
     "delta": "−32 %"
    },
    "dec": 1,
