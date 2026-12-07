@@ -398,6 +398,50 @@
     "camara": "cortes",
     "sonido": "pad"
    }
+  },
+  {
+   "codigo": "DC-017",
+   "fecha": "2026-12-07",
+   "tema": "Lluvia de noviembre de 2026 frente a noviembre de 2025",
+   "datasets": [
+    "s54a-sgyg"
+   ],
+   "enfoque": "clima_mensual",
+   "territorio": "Colombia",
+   "periodo": "Noviembre de 2026 (26 días publicados)",
+   "hallazgo": "−32 % lluvia por estación frente a noviembre de 2025",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "histograma3d",
+     "contenido": "Histograma 3D: lluvia diaria promedio por estación (filas: noviembre de 2025 y de 2026; columnas: 1–7, 8–14, 19–25 y 26–30 de noviembre), con foco en el 8 al 14 de noviembre de 2026"
+    },
+    {
+     "escena": 2,
+     "tipo": "comparar",
+     "contenido": "Antes y ahora: 141,1 mm (nov. 2025) frente a 95,4 mm (nov. 2026) por estación; delta −32 %"
+    },
+    {
+     "escena": 3,
+     "tipo": "frase",
+     "contenido": "147 de 227 estaciones midieron menos lluvia que en noviembre de 2025"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "ambiente",
+   "huella": {
+    "formato": "H",
+    "grafica": "histograma3d",
+    "apertura": "portada",
+    "duracion": "media",
+    "escenas": "pocas",
+    "fondo": "marfil",
+    "camara": "fija",
+    "sonido": "piano"
+   }
   }
  ]
 }
