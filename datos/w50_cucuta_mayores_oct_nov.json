@@ -1,0 +1,173 @@
+{
+ "consulta": {
+  "nombre": "w50_cucuta_mayores_oct_nov",
+  "dataset": "esjx-krut",
+  "params": {
+   "$select": "id_del_proceso, nombre_del_procedimiento, modalidad_de_contratacion, tipo_de_contrato, fase, estado_del_procedimiento, fecha_de_publicacion_del, precio_base",
+   "$where": "fecha_de_publicacion_del >= '2026-10-01T00:00:00' and fecha_de_publicacion_del < '2026-12-01T00:00:00'",
+   "$order": "precio_base desc",
+   "$limit": 15
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/esjx-krut.json?%24select=id_del_proceso%2C+nombre_del_procedimiento%2C+modalidad_de_contratacion%2C+tipo_de_contrato%2C+fase%2C+estado_del_procedimiento%2C+fecha_de_publicacion_del%2C+precio_base&%24where=fecha_de_publicacion_del+%3E%3D+%272026-10-01T00%3A00%3A00%27+and+fecha_de_publicacion_del+%3C+%272026-12-01T00%3A00%3A00%27&%24order=precio_base+desc&%24limit=15",
+ "extraido": "2026-12-07T00:16:16.151787+00:00",
+ "meta": {
+  "id": "esjx-krut",
+  "nombre": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-06T17:34:58+00:00",
+  "url": "https://www.datos.gov.co/d/esjx-krut"
+ },
+ "filas": [
+  {
+   "id_del_proceso": "CO1.REQ.11362258",
+   "nombre_del_procedimiento": "PROGRAMA DE PERMANENCIA ESCOLAR  (Presentación de oferta)",
+   "modalidad_de_contratacion": "Licitación pública",
+   "tipo_de_contrato": "Prestación de servicios",
+   "fase": "Presentación de oferta",
+   "estado_del_procedimiento": "Abierto",
+   "fecha_de_publicacion_del": "2026-11-11T18:20:39.610",
+   "precio_base": "166584451194"
+  },
+  {
+   "id_del_proceso": "CO1.REQ.11270434",
+   "nombre_del_procedimiento": "PROGRAMA DE PERMANENCIA ESCOLAR",
+   "modalidad_de_contratacion": "Licitación pública",
+   "tipo_de_contrato": "Prestación de servicios",
+   "fase": "Presentación de observaciones",
+   "estado_del_procedimiento": "Evaluación",
+   "fecha_de_publicacion_del": "2026-10-26T19:26:58.266",
+   "precio_base": "166584451194"
+  },
+  {
+   "id_del_proceso": "CO1.REQ.11371765",
+   "nombre_del_procedimiento": "CONTRATO EMPRÉSTITO BBVA COLOMBIA",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "tipo_de_contrato": "Servicios financieros",
+   "fase": "Presentación de oferta",
+   "estado_del_procedimiento": "Evaluación",
+   "fecha_de_publicacion_del": "2026-11-13T10:50:16.875",
+   "precio_base": "30000000000"
+  },
+  {
+   "id_del_proceso": "CO1.REQ.11440494",
+   "nombre_del_procedimiento": "CONCURO DE MERITOS",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "tipo_de_contrato": "Interventoría",
+   "fase": "Presentación de observaciones",
+   "estado_del_procedimiento": "Publicado",
+   "fecha_de_publicacion_del": "2026-11-27T17:34:46.609",
+   "precio_base": "13545851247"
+  },
+  {
+   "id_del_proceso": "CO1.REQ.11449372",
+   "nombre_del_procedimiento": "AREAS ESTRATEGICAS",
+   "modalidad_de_contratacion": "Contratación directa",
+   "tipo_de_contrato": "Otro",
+   "fase": "Presentación de oferta",
+   "estado_del_procedimiento": "Seleccionado",
+   "fecha_de_publicacion_del": "2026-11-30T14:33:53.907",
+   "precio_base": "4443097710"
+  },
+  {
+   "id_del_proceso": "CO1.REQ.11453147",
+   "nombre_del_procedimiento": "FORTALECIMIENTO INSTITUCIONAL",
+   "modalidad_de_contratacion": "Contratación directa",
+   "tipo_de_contrato": "Otro",
+   "fase": "Presentación de oferta",
+   "estado_del_procedimiento": "Seleccionado",
+   "fecha_de_publicacion_del": "2026-11-30T22:13:35.500",
+   "precio_base": "2000000000"
+  },
+  {
+   "id_del_proceso": "CO1.REQ.11452570",
+   "nombre_del_procedimiento": "FORTALECIMIENTO INSTITUCIONAL",
+   "modalidad_de_contratacion": "Contratación directa",
+   "tipo_de_contrato": "Otro",
+   "fase": "Fase de ofertas",
+   "estado_del_procedimiento": "Seleccionado",
+   "fecha_de_publicacion_del": "2026-11-30T20:28:30.404",
+   "precio_base": "2000000000"
+  },
+  {
+   "id_del_proceso": "CO1.REQ.11150075",
+   "nombre_del_procedimiento": "ESTRATEGIA INTEGRAL DE POSICIONAMIENTO Y PROMOCIÓN DE CIUDAD TEMPORADA NAVIDEÑA",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "tipo_de_contrato": "Otro",
+   "fase": "Presentación de oferta",
+   "estado_del_procedimiento": "Seleccionado",
+   "fecha_de_publicacion_del": "2026-10-02T20:47:37.148",
+   "precio_base": "1984370660"
+  },
+  {
+   "id_del_proceso": "CO1.REQ.11395032",
+   "nombre_del_procedimiento": "2026-656 AUNAR ESFUERZOS PARA ELABORAR LOS ESTUDIOS DE SOPORTE A LA MODIFICACIÓN EXCEPCIONAL DEL POT DE SAN JOSÉ DE CÚCUTA PARA EL PUERTO SECO MULTIMODAL; INCLUYENDO LOS ESTUDIOS",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "fase": "Presentación de oferta",
+   "estado_del_procedimiento": "Seleccionado",
+   "fecha_de_publicacion_del": "2026-11-19T10:22:06.371",
+   "precio_base": "1465000000"
+  },
+  {
+   "id_del_proceso": "CO1.REQ.11191038",
+   "nombre_del_procedimiento": "OPC-CI-002-2026",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "tipo_de_contrato": "Otro",
+   "fase": "Presentación de oferta",
+   "estado_del_procedimiento": "Seleccionado",
+   "fecha_de_publicacion_del": "2026-10-09T18:03:11.838",
+   "precio_base": "1440000000"
+  },
+  {
+   "id_del_proceso": "CO1.REQ.11174301",
+   "nombre_del_procedimiento": "EJECUTAR ACTIVIDADES DE INTERVENCIÓN Y MANTENIMIENTO EN ESTRUCTURAS DE DRENAJE Y CANALES NATURALES EN EL MUNICIPIO DE SAN JOSE DE CUCUTA; NORTE DE SANTANDER",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "tipo_de_contrato": "Obra",
+   "fase": "Presentación de observaciones",
+   "estado_del_procedimiento": "Evaluación",
+   "fecha_de_publicacion_del": "2026-10-08T11:48:20.391",
+   "precio_base": "1244985525"
+  },
+  {
+   "id_del_proceso": "CO1.REQ.11239420",
+   "nombre_del_procedimiento": "EJECUTAR ACTIVIDADES DE INTERVENCIÓN Y MANTENIMIENTO EN ESTRUCTURAS DE DRENAJE Y CANALES NATURALES EN EL MUNICIPIO DE SAN JOSE DE CUCUTA; NORTE DE SANTANDER (Manifestación de interés (Menor Cuantía))",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "tipo_de_contrato": "Obra",
+   "fase": "Manifestación de interés (Menor Cuantía)",
+   "estado_del_procedimiento": "Evaluación",
+   "fecha_de_publicacion_del": "2026-10-20T17:36:27.473",
+   "precio_base": "1244985525"
+  },
+  {
+   "id_del_proceso": "CO1.REQ.11293077",
+   "nombre_del_procedimiento": "EJECUTAR ACTIVIDADES DE INTERVENCIÓN Y MANTENIMIENTO EN ESTRUCTURAS DE DRENAJE Y CANALES NATURALES EN EL MUNICIPIO DE SAN JOSE DE CUCUTA; NORTE DE SANTANDER (Manifestación de interés (Menor Cuantía))",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "tipo_de_contrato": "Obra",
+   "fase": "Presentación de oferta",
+   "estado_del_procedimiento": "Seleccionado",
+   "fecha_de_publicacion_del": "2026-10-29T18:04:39.893",
+   "precio_base": "1244985525"
+  },
+  {
+   "id_del_proceso": "CO1.REQ.11392049",
+   "nombre_del_procedimiento": "TOMA DE INFORMACIÓN; PROCESAMIENTO Y GENERACIÓN DE UN PRODUCTO CARTOGRÁFICO GEORREFERENCIADO TIPO GEMELO DIGITAL (DIGITAL TWIN)",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "tipo_de_contrato": "Prestación de servicios",
+   "fase": "Presentación de observaciones",
+   "estado_del_procedimiento": "Evaluación",
+   "fecha_de_publicacion_del": "2026-11-18T21:40:16.443",
+   "precio_base": "1069316813"
+  },
+  {
+   "id_del_proceso": "CO1.REQ.11365772",
+   "nombre_del_procedimiento": "DESARROLLO CONJUNTO DE CAMPAÑAS ESTRATÉGICAS DE SEGURIDAD VIAL EN LAS DISTINTAS VÍAS URBANAS DEL MUNICIPIO DE SAN JOSÉ DE CÚCUTA",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "fase": "Presentación de oferta",
+   "estado_del_procedimiento": "Seleccionado",
+   "fecha_de_publicacion_del": "2026-11-12T12:01:53.887",
+   "precio_base": "1000000000"
+  }
+ ]
+}

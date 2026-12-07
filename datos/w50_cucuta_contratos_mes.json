@@ -1,0 +1,1935 @@
+{
+ "consulta": {
+  "nombre": "w50_cucuta_contratos_mes",
+  "dataset": "s23i-szqb",
+  "params": {
+   "$select": "date_trunc_ym(fecha_de_firma) as mes, tipo_de_contrato, modalidad_de_contratacion, count(*) as contratos, sum(valor_del_contrato) as valor",
+   "$where": "fecha_de_firma >= '2025-01-01T00:00:00'",
+   "$group": "mes, tipo_de_contrato, modalidad_de_contratacion",
+   "$order": "mes, contratos desc",
+   "$limit": 3000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/s23i-szqb.json?%24select=date_trunc_ym%28fecha_de_firma%29+as+mes%2C+tipo_de_contrato%2C+modalidad_de_contratacion%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272025-01-01T00%3A00%3A00%27&%24group=mes%2C+tipo_de_contrato%2C+modalidad_de_contratacion&%24order=mes%2C+contratos+desc&%24limit=3000",
+ "extraido": "2026-12-07T00:16:27.840984+00:00",
+ "meta": {
+  "id": "s23i-szqb",
+  "nombre": "Contratos Electronicos Alcaldía de Cúcuta",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-06T09:46:48+00:00",
+  "url": "https://www.datos.gov.co/d/s23i-szqb"
+ },
+ "filas": [
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "264",
+   "valor": "28896352219.18"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "tipo_de_contrato": "Arrendamiento de inmuebles",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "6",
+   "valor": "1151727687.98"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "tipo_de_contrato": "Consultoría",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "1",
+   "valor": "498871800"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "26756522"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "801",
+   "valor": "31805543246.98"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "5",
+   "valor": "40158374702"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "tipo_de_contrato": "Arrendamiento de inmuebles",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "4",
+   "valor": "1089756616"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "2",
+   "valor": "1205070655.58"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "2",
+   "valor": "2079075885"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "10185770979"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "210000000"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "211345029"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "625",
+   "valor": "17142179234.50"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "6",
+   "valor": "9335343084.2"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "5",
+   "valor": "496452865"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_contrato": "Consultoría",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "244800100"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "2",
+   "valor": "3101256196"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "2",
+   "valor": "10932317462"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "284413631"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "1",
+   "valor": "28470000"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_contrato": "Arrendamiento de inmuebles",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "84850310"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "1548862815"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "146286863"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_contrato": "Venta muebles",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "contratos": "1",
+   "valor": "72696540"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "327",
+   "valor": "7414292660.32"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "3",
+   "valor": "1514285714"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "276598490"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "2",
+   "valor": "1913000000"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "2",
+   "valor": "8774619341.2"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "237350000"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "1",
+   "valor": "2348000000"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "300000000"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "450000000"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_contrato": "Seguros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "17997675"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "1",
+   "valor": "602841687"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_contrato": "Seguros",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "1376883547"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "471",
+   "valor": "9159625881.45"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "5",
+   "valor": "535740000"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "3",
+   "valor": "468729427"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "3",
+   "valor": "304002324"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "2",
+   "valor": "3313870000"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "2",
+   "valor": "6450217669"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "334800000"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "2275865550"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "738590625"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "79856438"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Consultoría",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "88294334"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Interventoría",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "1",
+   "valor": "172609500"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "499024110"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "400000000"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "250",
+   "valor": "7168734231.62"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "7",
+   "valor": "645995473"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "5",
+   "valor": "1845394000"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "5",
+   "valor": "794075398"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "3",
+   "valor": "4098714286"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "2",
+   "valor": "93960600000"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "2",
+   "valor": "647643391.92"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "522050000"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Arrendamiento de inmuebles",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "922647474"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Asociación Público Privada",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "563134078"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "1",
+   "valor": "4700000000"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "17842444"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "499560000"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Consultoría",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "1",
+   "valor": "1730000000"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Consultoría",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "128390485.68"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "1864537000"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "940660000"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "361",
+   "valor": "7447028018.33"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "8",
+   "valor": "4085109747"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "6",
+   "valor": "740073333.33"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "3",
+   "valor": "1129771300"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "97438541"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "2",
+   "valor": "943828807"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "189332300"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "3168750000"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "441000000"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "968000000"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Comodato",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "910000000"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "1500000000"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "179577536"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "1",
+   "valor": "800000000"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "60000000"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "375000000"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "213000000"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "352",
+   "valor": "6153535546.91"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "6",
+   "valor": "488886254"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "4",
+   "valor": "4212037500"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "4",
+   "valor": "6860441104"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "3",
+   "valor": "211771620"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "3",
+   "valor": "891428711"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "3",
+   "valor": "295810700"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "1364209529"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "80000000"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Consultoría",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "1",
+   "valor": "816935000"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "529156340"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "608128000"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Seguros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "170574719"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "532679000"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "1",
+   "valor": "1000000000"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "370",
+   "valor": "4893873326.16"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "4",
+   "valor": "155200000"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "4",
+   "valor": "324663368"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "3",
+   "valor": "1929321600"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "tipo_de_contrato": "Consultoría",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "3",
+   "valor": "880000000"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "150000000"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "1410283875"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "2681296569.63"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "tipo_de_contrato": "Interventoría",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "1",
+   "valor": "300000000"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "103924090"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "338432000"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "622",
+   "valor": "6139830821.81"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "5",
+   "valor": "1467117034.34"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "3",
+   "valor": "6445900000"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "3",
+   "valor": "126037000"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "3",
+   "valor": "52910891585.41"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "3",
+   "valor": "3043641079"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_contrato": "Consultoría",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "2",
+   "valor": "799974200"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_contrato": "Arrendamiento de inmuebles",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "2",
+   "valor": "20230000"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "306336000"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "280000000"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "248587794"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_contrato": "Consultoría",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "31400000"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "624",
+   "valor": "3087943341.27"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "13",
+   "valor": "3652607193"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "12",
+   "valor": "1027992146"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "5",
+   "valor": "62551691365.2"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "5",
+   "valor": "312145040"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "3",
+   "valor": "1465024450"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Consultoría",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "3",
+   "valor": "352669510.19"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "2",
+   "valor": "96605750"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "2",
+   "valor": "2298014080"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "241550000"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "530083386"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Arrendamiento de inmuebles",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "43174080"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "1420481627"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "9077357220"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "2246064836"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "1",
+   "valor": "349800000"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "35",
+   "valor": "300893831.67"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "9",
+   "valor": "827000000"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "7",
+   "valor": "482061630"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "3",
+   "valor": "641115340"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "2",
+   "valor": "1162849997.83"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "2",
+   "valor": "540670529"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "2",
+   "valor": "603142362.6"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "140845306"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "400000000"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "83408106210"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "36200000"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "67995310"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "186294300"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "11070000"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "200000000"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_contrato": "Seguros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "111954328"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "4116",
+   "valor": "90228536999.94"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_contrato": "Arrendamiento de inmuebles",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "12",
+   "valor": "4003385303"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "9",
+   "valor": "10561038038.24"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "7",
+   "valor": "7403985789"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "2",
+   "valor": "6536673791"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "500000000"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "500000000"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "35199624340"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "11968824188"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "167734500"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "198657000"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "690000000"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "4",
+   "valor": "652945280.5"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "4",
+   "valor": "900587685"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "2",
+   "valor": "706946895"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "2",
+   "valor": "525456144"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "443046069"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "461857553"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "2497987500"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "684000000"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "225000000"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "382440666.94"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "10",
+   "valor": "2139969984"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "7",
+   "valor": "1006500000"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "5",
+   "valor": "5053502780"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "150398000"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "214893120"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "173219976"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "tipo_de_contrato": "Seguros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "110993400"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "tipo_de_contrato": "Comodato",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "18615650000"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "5980413951"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "558000000"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "tipo_de_contrato": "Consultoría",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "1",
+   "valor": "380993375"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "3",
+   "valor": "416275122"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "204358580"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "2",
+   "valor": "3153670586"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "2",
+   "valor": "1315267600"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "tipo_de_contrato": "Seguros",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "1727077223"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "tipo_de_contrato": "Consultoría",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "1",
+   "valor": "2010000000"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "tipo_de_contrato": "Interventoría",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "1",
+   "valor": "495617150"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "tipo_de_contrato": "Negocio fiduciario",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "187521925"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "99879000"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "1199998080"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "2000000000"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "6",
+   "valor": "702845220"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "4",
+   "valor": "3075330172"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "156790000"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "254000000"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "169452000"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "4",
+   "valor": "461159747"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "4",
+   "valor": "782815519"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "tipo_de_contrato": "Venta muebles",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "contratos": "1",
+   "valor": "6389301"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "tipo_de_contrato": "Arrendamiento de muebles",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "738342759"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "277773426"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "500000000"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "0.01"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "1061000000"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "593000000"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "438",
+   "valor": "9877114470.60"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "4",
+   "valor": "6087221621.7"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "140000000"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "330000000"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "400000000"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "900000000"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_contrato": "Seguros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "112644000.1"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "349169000"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_contrato": "Arrendamiento de inmuebles",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "115562137"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_contrato": "Consultoría",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "1",
+   "valor": "249999900"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "2200000000"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "104174548"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "841",
+   "valor": "12716146839.11"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "3",
+   "valor": "1671528339"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "2",
+   "valor": "2577732095"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "367843179"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "2",
+   "valor": "2275062530"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "1730000000"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "75480794.43"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "80000000"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "516",
+   "valor": "5379427975.93"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "4",
+   "valor": "330996590"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "3",
+   "valor": "1204600000"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "tipo_de_contrato": "Consultoría",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "3",
+   "valor": "292471000"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "289900020"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "2",
+   "valor": "3045000000"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "2",
+   "valor": "2036189240"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "352912700"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "2000443860"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "1",
+   "valor": "1397587848"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "19982970"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "768",
+   "valor": "6041841790.77"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "5",
+   "valor": "505648767"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "3",
+   "valor": "4334370660"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "200000000"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "tipo_de_contrato": "Comodato",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "2",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "25533770"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "452300000"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "595000000"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "275000000"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "tipo_de_contrato": "Seguros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "29812094"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "99757688"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "289",
+   "valor": "1853413658.91"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "5",
+   "valor": "2757042858"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "4",
+   "valor": "6573097709.5"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "4",
+   "valor": "417378707"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "3",
+   "valor": "1766610643"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_contrato": "Arrendamiento de inmuebles",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "2",
+   "valor": "66524017.7"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_contrato": "Suministros",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "346000000"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_contrato": "Obra",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "157201309"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_contrato": "Otro",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "1",
+   "valor": "150000000"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_contrato": "Comodato",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "1080000000"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "500000000"
+  },
+  {
+   "mes": "2026-12-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "37",
+   "valor": "221075133.00"
+  },
+  {
+   "mes": "2026-12-01T00:00:00.000",
+   "tipo_de_contrato": "Prestación de servicios",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "2",
+   "valor": "568000000"
+  },
+  {
+   "mes": "2026-12-01T00:00:00.000",
+   "tipo_de_contrato": "Compraventa",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "490000000"
+  }
+ ]
+}

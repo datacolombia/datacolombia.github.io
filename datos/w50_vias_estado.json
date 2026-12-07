@@ -1,0 +1,1981 @@
+{
+ "consulta": {
+  "nombre": "w50_vias_estado",
+  "dataset": "7i66-rps2",
+  "params": {
+   "$select": "departamento, motivo_de_la_afectaci_n_vial, tipo_de_la_afectaci_n_vial, evento_presentado, date_trunc_ym(fecha) as mes, count(*) as reportes",
+   "$group": "departamento, motivo_de_la_afectaci_n_vial, tipo_de_la_afectaci_n_vial, evento_presentado, mes",
+   "$order": "mes, reportes desc",
+   "$limit": 2000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/7i66-rps2.json?%24select=departamento%2C+motivo_de_la_afectaci_n_vial%2C+tipo_de_la_afectaci_n_vial%2C+evento_presentado%2C+date_trunc_ym%28fecha%29+as+mes%2C+count%28%2A%29+as+reportes&%24group=departamento%2C+motivo_de_la_afectaci_n_vial%2C+tipo_de_la_afectaci_n_vial%2C+evento_presentado%2C+mes&%24order=mes%2C+reportes+desc&%24limit=2000",
+ "extraido": "2026-12-07T00:16:29.007379+00:00",
+ "meta": {
+  "id": "7i66-rps2",
+  "nombre": "Estado de Vías",
+  "entidad": "Policía Nacional",
+  "actualizado": "2026-11-30T22:59:29+00:00",
+  "url": "https://www.datos.gov.co/d/7i66-rps2"
+ },
+ "filas": [
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "FALTA DE FLUIDO ELECTRICO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "12"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "SISMO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "10"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Deslizamiento de tierra",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "10"
+  },
+  {
+   "departamento": "Huila",
+   "motivo_de_la_afectaci_n_vial": "EVENTO CILISTICO \"VUELTA COLOMBIA SISTECREDITO 2026\"",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "6"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE TIERRA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "4"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Deslizamiento de tierra y caída de árboles",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "4"
+  },
+  {
+   "departamento": "Boyacá",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE LODO Y TIERRA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "4"
+  },
+  {
+   "departamento": "La Guajira",
+   "motivo_de_la_afectaci_n_vial": "Falta de fluido eléctrico y apagones continuo",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "4"
+  },
+  {
+   "departamento": "Córdoba",
+   "motivo_de_la_afectaci_n_vial": "BLOQUEO DE PERSONAS POR FALTA DE FLUIDO ELECTRICO EN LA VEREDA EL OBLIGADO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "FALTA DE AGUA POTABLE",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Huila",
+   "motivo_de_la_afectaci_n_vial": "VALIDA CICLISTICA",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "Caía de material rocoso sobre la via POR SISMO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "La Guajira",
+   "motivo_de_la_afectaci_n_vial": "Transporte escolar",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Chocó",
+   "motivo_de_la_afectaci_n_vial": "POR COBROS EXCESIVOS MAL SERVICIO Y FALTA DE MANTENIMIENTO EN LAS REDES POR PARTE DE LA ELECTRIFICADORA DISPAC",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cesar",
+   "motivo_de_la_afectaci_n_vial": "Falta de agua potable",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE LODO Y TIERRA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Córdoba",
+   "motivo_de_la_afectaci_n_vial": "POSIBLE DESALOJO DE RESIDENTES DE LA ZONA COSTERA",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "La Guajira",
+   "motivo_de_la_afectaci_n_vial": "Falta de fluido eléctrico y apagones constante",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "CHOQUE DE TRACTOCAMION CON ESTRUCTURA DEL DEPRIMIDO",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "La Guajira",
+   "motivo_de_la_afectaci_n_vial": "Inconformidad en la presentación del servicio de Energía de la empresa Ai-res",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "Estudiantes del Sena manisfestando inconformismo",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "La Guajira",
+   "motivo_de_la_afectaci_n_vial": "Motivo por el fluido eléctrico",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "FALTA FLUIDO ELECTRICO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "Siniestro Vial",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Bolívar",
+   "motivo_de_la_afectaci_n_vial": "Por fluido eléctrico",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "SINIESTRO VIAL MULTIPLE",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "La Guajira",
+   "motivo_de_la_afectaci_n_vial": "Por falta de energia",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "Falla en fluido eléctrico",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "Obras metro",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE LODO Y TIERRA. POR SISMO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Limpieza de material tierra (sismo)",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Remisión de tierra",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "Privatización",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CONCENTRACIÓN",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "POR VERIFICACION DEL POSIBLE CILINDRO ABANDONADO SOBRE LA VIA",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "CARGA EXPLOSICA COSTRUCION DE NUEVO PEAJE MONDOMO",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Sucre",
+   "motivo_de_la_afectaci_n_vial": "FALTA DE SUMINISTRO DE AGUA POTABLE",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Derrame de combustible",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "Deslizamiento de tierra",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Deslizamiento de tierra",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cesar",
+   "motivo_de_la_afectaci_n_vial": "Falta de energía",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Sucre",
+   "motivo_de_la_afectaci_n_vial": "EXIGENCIA DE REDUCTORES DE VELOCIDAD POR ACCIDENTALIDAD EN EL SECTOR",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Santander",
+   "motivo_de_la_afectaci_n_vial": "APERTURA TOTAL DE LA VÍA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Remoción de material de tierra",
+   "tipo_de_la_afectaci_n_vial": "MANTENIMIENTO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Caída de árboles y derumbe",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "MOVILIZACIÓN",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Bolívar",
+   "motivo_de_la_afectaci_n_vial": "Sin energia",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Córdoba",
+   "motivo_de_la_afectaci_n_vial": "INCONFORMISMO POR AUSENCIA DE AYUDAS HUMANITARIAS",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "SE PRESENTA CAIDA DE MATERIAL ROCOSO SOBRE EL CARRIL DEL SENTIDO VILLAVICENCIO BOGOTÁ",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Limpieza de tierra",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE LODO Y PIEDRAS POR SISMO, DIA INTERMITENTE Y EN LA NOCHE CIERRE TOTAL",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "Sismo presentado el día 10/08/2026 -deslizamiento de rocas y tierra",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "Falta de servicio de agua en el sector",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CONCENTRACIÓN",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "INCENDIO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cesar",
+   "motivo_de_la_afectaci_n_vial": "FALTA DE FLUIDO ELECTRICO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Caída de árboles y derrumbe",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "MOVILIZACIÓN",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "FALTA DE PROFESORES EN EL COLEGIO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "CAIDA PUENTE VEHICULAR QUE COMUNICA LOS MUNICIPIOS DE LA UNIÓN Y LA VICTORIA POR TERREMOTO POR SISMO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Apertura de la vía",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "POR LA FALTA DE FLUIDO ELECTRICO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Deslizamiento",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "CIERRE CALZADA TRASMILENIO EN AMBOS SENTIDOS",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CONCENTRACIÓN",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "Deslizamiento de piedra",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "CIERRE INTERMITENTE POR FALTA DE AGUA",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CONCENTRACIÓN",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Antioquia",
+   "motivo_de_la_afectaci_n_vial": "LA COMUNIDAD QUIENES SOLICITAN A LA ADMINISTRACIÓN MUNICIPAL Y DEPARTAMENTAL LA INSTALACIÓN DE SERVICIOS PÚBLICOS",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "La Guajira",
+   "motivo_de_la_afectaci_n_vial": "Falta de fluido electrico",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "VEHICULO INCINERADO Y DERRAMAMIENTO DE COMBUSTIBLE",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE MATERIAL POR SISMO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Bolívar",
+   "motivo_de_la_afectaci_n_vial": "Inundaciones por lluvias",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "Deslizamiento POR SISMO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "MARCHA",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "MARCHA",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "La Guajira",
+   "motivo_de_la_afectaci_n_vial": "Comunidad se encuentra realizando cierre Total por la mala prestación del servicio de Energía por parte de la empresa Aires",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Apertura de la vía Armenia-Alcala",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE TIERRA Y CAÍDA DE ÁRBOLES",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "MOVILIZACIÓN",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "SOLICITAN PRECENCIA DE ENTES GUBERNAMENTALES PARA ARREGLO DE ACUDUCTO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "DERRUMBE Y CAÍDA DE ARBOLES",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Sucre",
+   "motivo_de_la_afectaci_n_vial": "MANIFESTACIÓN POR PARTE DE LA COMUNIDAD POR FALTA DE FLUIDO ELECTICO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "POR SISMO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "DESGANCHE DE REMOLQUE",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Caldas",
+   "motivo_de_la_afectaci_n_vial": "POR SISMO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO POR SISMO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "La Guajira",
+   "motivo_de_la_afectaci_n_vial": "Falta de fluido eléctrico",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE TIERRA POR SISMO CON AFECTACION A LA VIA Y A UN USUARIO VIAL",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "FALTA DE FLUIDO ELECTRICO Y AGUA",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "MANIFESTACION POR EL AGUA DEL PUEBLO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Chocó",
+   "motivo_de_la_afectaci_n_vial": "POR INCONFORMISMO DEL MAL SERVICIO PRESTADO DE LA ELECTRIFICADORA DISPAC",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Volcamiento de tractocamión",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Se da apertura a la vía sin novedad",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Atlántico",
+   "motivo_de_la_afectaci_n_vial": "No",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Bolívar",
+   "motivo_de_la_afectaci_n_vial": "Falta de fluido eléctrico",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "PASOS ALTERNOS. SOBRE LA CALZADA  BOGOTÁ A VILLAVICENCIO , LA CALZADA VILLAVICENCIO. BOGOTÁ. ESTÁ CERRADA DEBIDO AL VOLCAMIENTO",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Antioquia",
+   "motivo_de_la_afectaci_n_vial": "debido al derrame de un producto hidrocarburo (ACPM) por parte de un vehículo tipo tractocamión cisterna, el cual transitaba arrojando dicho producto, al parecer, por fallas en el sistema de salida del mismo",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Santander",
+   "motivo_de_la_afectaci_n_vial": "CAÍDA DE ARBOL",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Sucre",
+   "motivo_de_la_afectaci_n_vial": "FALTA DE FLUIDO ELECTRICO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE TIERRA Y CAÍDA DE ÁRB",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Santander",
+   "motivo_de_la_afectaci_n_vial": "INCUMPLIMIENTO de la administración municipal",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE TIERRA Y CAÍDA DE ÁRBOLES",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "HABITANTES DEL SECTOR INCONFORMES POR INCUMPLIMIENTOS CON LAS OBRAS DEL METRO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "SISMO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cesar",
+   "motivo_de_la_afectaci_n_vial": "inconformidad por el servicio de energía",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-08-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "Actos culturales",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cesar",
+   "motivo_de_la_afectaci_n_vial": "Problema de la energía o fluido eléctrico",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cesar",
+   "motivo_de_la_afectaci_n_vial": "ENERGÍA",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "FALTA DE FLUIDO ELECTRICO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Casanare",
+   "motivo_de_la_afectaci_n_vial": "Afectaciones ocasionadas por el desbordamiento del rio Casanare.",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "Caida de árbol",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Sucre",
+   "motivo_de_la_afectaci_n_vial": "POR FALTA DE FLUIDO ELECTRICO HACE DOS (02) DÍAS",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Huila",
+   "motivo_de_la_afectaci_n_vial": "ADECUACIÓN DE LA MARCA ASFALTICA ALREDEDORES Y EL PUENTE MAGDALENA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Chocó",
+   "motivo_de_la_afectaci_n_vial": "El motivo de la manifestación pública, es buscar una respuesta positiva al traslado de la paciente Yaritza Mosquera Perea a un hospital de mayor complejidad.",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Bolívar",
+   "motivo_de_la_afectaci_n_vial": "Falta de suministro electrico",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "POSIBLES OPERATIVOS Y BOMBARDEOS DESARROLLADO EN LA PARTE ALTA DE LA SIERRA CONTRA GRUPO ARMADO ILEGAL.",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "DEMORAS INSPECCIÓNES DE LOS VEHICULOS, DEMORAS EN ENTURNAMIENTO, DEMORAS EN CITAS CON LAS NAVIERAS",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Córdoba",
+   "motivo_de_la_afectaci_n_vial": "CAIDA DE GRANDES ARBOLES SOBRE LA VIA POR FUERTES LLUVIAS EN EL SECTOR",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Norte de Santander",
+   "motivo_de_la_afectaci_n_vial": "CIERRE TOTAL DE LA VIA, POR PARTE DEL PERSONAL DEL EJÉRCITO NACIONAL, MEDIDAS DE SEGURIDAD TRAS ATAQUE TERRORISTA A ESTA UNIDAD MILITAR",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Caldas",
+   "motivo_de_la_afectaci_n_vial": "Manifestaciones de mineros",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Chocó",
+   "motivo_de_la_afectaci_n_vial": "Deslizamiento de tierra",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Córdoba",
+   "motivo_de_la_afectaci_n_vial": "CAIDA DE ARBOLES POR FUERTES LLUVIAS EN EL DEPARTAMENTO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "DEMORAS EN LAS INSPECCIONES Y CITAS CON LAS NAVIERAS",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "ACTIVACION DE VEHICULO CON RAMPLAS CONTRA INSTALACIONES DEL BATALLON DE INSTRUCCION BITER ENEL ESTRECHO CAUCA",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "Caida de arboles",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "LOS ESTUDIANTES SE ENCUENTRAN SENTADOS SOBRE LA VIA",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Bolívar",
+   "motivo_de_la_afectaci_n_vial": "Problemática asociada a los contadores de afinia",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Córdoba",
+   "motivo_de_la_afectaci_n_vial": "POR FALTA DE FLUIDO ELECTRICO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "VOLCAMIENTO TOTAL",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "SINIESTRO VIAL PASO UN CARRIL",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Antioquia",
+   "motivo_de_la_afectaci_n_vial": "VOLCAMIENTO LATERAL DE VEHICULO",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "INCONFORMISMO POR LOS INCENDIOS",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Incendio forestal",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "PRESENCIA DE ARTEFACTO EXPLISIVO IMPREVISADO (AEI)",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Bolívar",
+   "motivo_de_la_afectaci_n_vial": "Falta de suministro de energia",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "INCENDIO FORESTAL PASO A UN CARRIL",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "VOLCAMIENNTO LATERAL DERECHO DE VEHICULO TIPO TRACTOCAMION",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "Estudiante haciendo expresiones culturales",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CONCENTRACIÓN",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Córdoba",
+   "motivo_de_la_afectaci_n_vial": "INCONFORMISMO POR SINIESTRALIDAD VIAL PRESENTADA EN EL SITIO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Antioquia",
+   "motivo_de_la_afectaci_n_vial": "SE PRESENTO CIERRE TOTAL DE LA VIA POR OPERATIVOS DEL EJERCITO EN LA ZONA",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "SINIESTRO VIAL CON VOLCAMIENTO",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Santander",
+   "motivo_de_la_afectaci_n_vial": "CIERRE MANIFESTANTES",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Meta",
+   "motivo_de_la_afectaci_n_vial": "BLOQUEO DE LA COMUNIDAD DEPIPIRAL CON INCUMPLIMIENTOS DE LA CONSECCION POR NO COLOCOR REDUCTORES",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "CAIDA DE MATERIAL ROCOSO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "La Guajira",
+   "motivo_de_la_afectaci_n_vial": "Bloqueo por parte de la comunidad los cuales reclaman la reactivación del servicio de energía.",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "FISTAS PATRONALES DEL MUNICIPIO DE DIFICIL MAGDALENA",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Atlántico",
+   "motivo_de_la_afectaci_n_vial": "Mal Estado Polideportivo Institución Educativa Arroyo Begro",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-09-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "Deslizamiento POR SISMO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "2"
+  },
+  {
+   "departamento": "Córdoba",
+   "motivo_de_la_afectaci_n_vial": "por el mal estado del paso urbano del municipio de Lorica.",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE TIERRA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "Por demolición controlada del bloque desquinche y limpieza de la calzada",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Huila",
+   "motivo_de_la_afectaci_n_vial": "Deslizamiento de lodo y tierra por lluvia",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "MATERIAL ROCOSO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "Árbol caído ocupando un carril",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Casanare",
+   "motivo_de_la_afectaci_n_vial": "DESBORDAMIENTO DE LA QUEBRADA AGUA CLARITA POR LLUVIAS.",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Norte de Santander",
+   "motivo_de_la_afectaci_n_vial": "Deslizamiento de lodo",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cesar",
+   "motivo_de_la_afectaci_n_vial": "VOLCAMIENTO LATERAL IZQUIERDO DE 01 VEHICULO TRACTOCAMION QUE TRANSPORTA CARBON",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "COMUNIDAD QUE SE VE AFECTADA POR LA LUZ",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Casanare",
+   "motivo_de_la_afectaci_n_vial": "novedad con artefacto explosivo en el peaje san pedro.",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Sucre",
+   "motivo_de_la_afectaci_n_vial": "LLEVAN VARIOS DIAS SIN FLUIDO ELECTRICO NI AGUA",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Chocó",
+   "motivo_de_la_afectaci_n_vial": "INTEGRANTES DEL ELN INCINERAN UN VEHÍCULO CAMION Y PINTAN CON AEROSOL 10 VEHÍCULOS",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Caldas",
+   "motivo_de_la_afectaci_n_vial": "Deslizamiento en varios puntos del sector de lodo y tierra",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Norte de Santander",
+   "motivo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "FALTA DE FLUIDO ELECTRICO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "DEMOLICION CONTROLADA POR PARTE DE LA CONCESIÓN ALTO MAGDALENA DE BLOQUE DE ROCA DE DESQUINCHE Y LIMPIEZA DE LA CALZADA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "La Guajira",
+   "motivo_de_la_afectaci_n_vial": "Desalojo",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "CAIDA DE ARBOL POR FUERTES LLUVIAS",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Casanare",
+   "motivo_de_la_afectaci_n_vial": "AFECTACIÓN A LA INFRAESTRUCTURA DEL PEAJE SAN PEDRO",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Huila",
+   "motivo_de_la_afectaci_n_vial": "VALIDA DE TRIATLON CHALLENGUE 111",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "FALTA DE AGUA POTABLE",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "VEHICULO ACONDICIONADO CON EXPLOSIVOS",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Antioquia",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE TIERRA Y PIERDAS",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Arauca",
+   "motivo_de_la_afectaci_n_vial": "AFECTACION DE LA SEXTA LUZ DEL PUENTE POR CRECIENTE SUBITA DEL RIO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Sucre",
+   "motivo_de_la_afectaci_n_vial": "falta de fluido eléctrico",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "MENIFESTACION PUBLICA",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Norte de Santander",
+   "motivo_de_la_afectaci_n_vial": "Abandono de cilindro de colores negro,naranja, amarillo letreros alusivo EPL ubicado sobre uno de los carriles de la via sentido oriente-occidente comunica Abrego-ocaña",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Sucre",
+   "motivo_de_la_afectaci_n_vial": "FALTA DE FLUIDO ELECTRICO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Antioquia",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE TIERRA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Córdoba",
+   "motivo_de_la_afectaci_n_vial": "POR FALTA DEL SERVICIO DEL FLUIDO ELECTRICO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "MANIFESTACION EN EN CONTRA DE REFORMAS POR PARTE DEL GOBIERNO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "DETONACION MEDIANTE ADECUACION DE MOTOCICLETA CON EXPLOSIVO",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "CAIDA DE MATERIAL ROCOSO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Bolívar",
+   "motivo_de_la_afectaci_n_vial": "Mantenimiento y arreglos al puente Guataca con paso intermitente a un carril",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "Derrame sustancia peligrosa",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "PASO A UN CARRIL POR UN VOLCAMIENTO",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Putumayo",
+   "motivo_de_la_afectaci_n_vial": "DESPLAZAMIENTO DE 02 VEHICULOS TIPO ESCALERA CON COMUNIDAD INDIGENA, DON DIRECCION A CALDONO CAUCA A ASISTIR A LA CUMBRE INDIGIGENA, APROXIMADAMENTE 77 INDIGENAS",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "MOVILIZACIÓN",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "INCONFORMISMOS POR DETERIORO DE LA MAYA VIAL",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "SE REALIZA APERTURA TOTAL DE LA VIA",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Bolívar",
+   "motivo_de_la_afectaci_n_vial": "Falta de fluido electrico",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Santander",
+   "motivo_de_la_afectaci_n_vial": "MAL ESTADO DE LA VIA",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "POR EVENTO CICLISTICO DE 05:00 A 12:00 HORAS",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "SINIESTRO VIAL CON PERSONAS FALLECIDAS",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "VOLCAMIENTO DE CISTERNA",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "MANIFESTACION DE GREMIO DE COMERCIANTES",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "PARO NACIONAL",
+   "tipo_de_la_afectaci_n_vial": "PARO NACIONAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "POSIBLE CARRO CON  ARTEFACTOS EXPLOSIVOS",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "CIERRE TOTAL POR CARRO BOMBA",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Meta",
+   "motivo_de_la_afectaci_n_vial": "MANIFESTACION DE ESTUDIANTES PROFESORES Y PADRES DE FAMILIA POR PRIVATIZACION DE LA EDUCACION.",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "POR SINIESTRO VIAL TIPO VOLCAMIENTO",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "CIERRE TOTAL POR SINIESTRO VIAL",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Meta",
+   "motivo_de_la_afectaci_n_vial": "VOLCAMIENTO LATERAL VEHICULO DE CARGA SIN LESIONADOS.",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "PASO REGULADO",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cesar",
+   "motivo_de_la_afectaci_n_vial": "Falta de fluido eléctrico (Servicio público)",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "desacuerdo politicas del gobierno",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "MOVILIZACIÓN",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Nariño",
+   "motivo_de_la_afectaci_n_vial": "ARTEFACTOS EXPLOSIVO",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Huila",
+   "motivo_de_la_afectaci_n_vial": "Detonacion de vehículo acondicionado con explosivos peaje Neiva Huila, hasta el momento solo daños materiales, no hay personas lesionadas.",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "SOLICITAN PRESENCIA DE LOS FUNCIONARIOS DE LA ALCALDIA POR DECRETO CIERRE DEL BALNEARIO RIO FRIO.",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Córdoba",
+   "motivo_de_la_afectaci_n_vial": "DERRUMBE DE TIERRA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "cierre por parte de las comunidades indígenas",
+   "tipo_de_la_afectaci_n_vial": "PARO NACIONAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Chocó",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE LODO Y TIERRA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "MANIFESTACION",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Meta",
+   "motivo_de_la_afectaci_n_vial": "INCONFORMISMO FRENTE A LAS FALENCIAS EN LOS SERVICIOS PUBLICOS DE LOS CORREGIMIENTOS ALEDAÑOS,",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Huila",
+   "motivo_de_la_afectaci_n_vial": "Peaje se encuentra cerrado debido a que un vehículo fue abandonado en el peaje y tiene explosivos",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "MANTENIMIENTO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Bolívar",
+   "motivo_de_la_afectaci_n_vial": "CHOQUE",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Meta",
+   "motivo_de_la_afectaci_n_vial": "SINIESTRO VIAL CON 1 PERSONA LESIONADA.",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Meta",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE LODO Y TIERRA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Bolívar",
+   "motivo_de_la_afectaci_n_vial": "Apertura de vía nacional",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE LODO Y TIERRA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Boyacá",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE LODO Y TIERRA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Antioquia",
+   "motivo_de_la_afectaci_n_vial": "DESPLOME DE LA INFRAESTRUCTURA DEL PUENTE VEHICULAR",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "marcha por la paz",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "MANIFESTACION PUBLICA",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "FALTA DE FLUIDO ELECTRICO",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "DESLIZAMIENTO DE ROCA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Tolima",
+   "motivo_de_la_afectaci_n_vial": "DESENGANCHE TRAILER",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "Caída de árbol",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "inconformes por no tener viás de acceso",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Córdoba",
+   "motivo_de_la_afectaci_n_vial": "por no tener el servicio de agua",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Sucre",
+   "motivo_de_la_afectaci_n_vial": "POR FALTA DE SERVICIO PÚBLICO, AGUA POTABLE",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Sucre",
+   "motivo_de_la_afectaci_n_vial": "SINIESTRO VIAL VEHÍCULO TIPO CAMIÓN",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Sucre",
+   "motivo_de_la_afectaci_n_vial": "EXIGEN SERVICIO DE AGUA POTABLE",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "DESPRENDIMIENTO DE PARTE DE LA MONTAÑA ROCOSA",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cauca",
+   "motivo_de_la_afectaci_n_vial": "MATERIAL ROCOSO",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "La Guajira",
+   "motivo_de_la_afectaci_n_vial": "Contratación alimentación escolar 2027",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Paso a un carril por volcamiento lateral de tractocamión que transporta un contenedor paso a un carril",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Chocó",
+   "motivo_de_la_afectaci_n_vial": "Indígenas Embera de los resguardos Embera, La Puria y Sabaneta",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "motivo_de_la_afectaci_n_vial": "VEHICULO VARADO POR FALLAS MECANICAS COMPROMETIENDO CARRIL DERECHO DE LA CALZADA",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "POR UN SINIESTRO VIAL TIPO CHOQUE CON FALLECIDO",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Huila",
+   "motivo_de_la_afectaci_n_vial": "Siniestro vial tipo choque con cierre de vía un carril paso intermitente",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "Volcamiento lateral de camión con aguacate paso a un carril",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Meta",
+   "motivo_de_la_afectaci_n_vial": "PARA DESCARTAR OTRO TIPO DE EXPLOSIVOS",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Atlántico",
+   "motivo_de_la_afectaci_n_vial": "MANIFESTANDO NO TENER FLUIDO ELECTRICO EN EL MUNICIPIO DE SANTA LUCÍA - ATLANTICO HACE VARIOS DIAS",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Magdalena",
+   "motivo_de_la_afectaci_n_vial": "DERRAME DE COBUSTIBLE (GASOLINA)",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Chocó",
+   "motivo_de_la_afectaci_n_vial": "Bloqueo de la vía por solicitud de traslado de paciente a hospital de mayor nivel",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Quindío",
+   "motivo_de_la_afectaci_n_vial": "SINIESTRO VIAL POR CHOQUE DE VEHICULO EN COSTADO DE TUNEL LOS OCELOTES",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Huila",
+   "motivo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "tipo_de_la_afectaci_n_vial": "SINIESTRO VIAL",
+   "evento_presentado": "CIERRE INTERMITENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "motivo_de_la_afectaci_n_vial": "Respaldo al paro nacional convocado para el día de hoy",
+   "tipo_de_la_afectaci_n_vial": "MANIFESTACIÓN PÚBLICA",
+   "evento_presentado": "CONCENTRACIÓN",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Risaralda",
+   "motivo_de_la_afectaci_n_vial": "CAÍDA DE ÁRBOL",
+   "tipo_de_la_afectaci_n_vial": "CONDICIÓN CLIMATICA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  },
+  {
+   "departamento": "Chocó",
+   "motivo_de_la_afectaci_n_vial": "El 16/11/2026, en la vía Ánimas - Santa Cecilia, ruta 50-02, corregimiento de Playa de Oro, municipio de Tadó, sector El Tabor, km 40, habría sido acondicionado un cilindro con elementos alusivos al ELN.",
+   "tipo_de_la_afectaci_n_vial": "ACCIÓN TERRORISTA",
+   "evento_presentado": "CIERRE TOTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "reportes": "1"
+  }
+ ]
+}
