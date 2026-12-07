@@ -74,7 +74,9 @@
      "Portada: cielo despejado o parcialmente nublado sobre cerros, o una quebrada con poco caudal (plano general, vertical)"
     ],
     "plazo": "2026-12-06 22:00"
-   }
+   },
+   "hecho": "DC-017",
+   "cambio": "Histograma 3D por bloques de días (1–7, 8–14, 19–25, 26–30) en lugar de 26 columnas diarias, para que se lea en vertical; foco en el 8–14 de 2026. La base sigue sin datos del 15 al 18 de noviembre (consulta del 7 dic.)."
   },
   {
    "fecha": "2026-12-08",
