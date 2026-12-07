@@ -10,7 +10,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/esjx-krut.json?%24select=id_del_proceso%2C+nombre_del_procedimiento%2C+modalidad_de_contratacion%2C+tipo_de_contrato%2C+fase%2C+estado_del_procedimiento%2C+fecha_de_publicacion_del%2C+precio_base&%24where=fecha_de_publicacion_del+%3E%3D+%272026-10-01T00%3A00%3A00%27+and+fecha_de_publicacion_del+%3C+%272026-12-01T00%3A00%3A00%27&%24order=precio_base+desc&%24limit=15",
- "extraido": "2026-12-07T00:16:16.151787+00:00",
+ "extraido": "2026-12-07T07:59:36.431173+00:00",
  "meta": {
   "id": "esjx-krut",
   "nombre": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
