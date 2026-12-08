@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/s54a-sgyg.json?%24select=codigoestacion%2C+codigosensor%2C+departamento%2C+date_trunc_ymd%28fechaobservacion%29+as+dia%2C+sum%28valorobservado%29+as+mm%2C+count%28%2A%29+as+lecturas&%24where=fechaobservacion+%3E%3D+%272025-11-01T00%3A00%3A00%27+and+fechaobservacion+%3C+%272025-12-01T00%3A00%3A00%27&%24group=codigoestacion%2C+codigosensor%2C+departamento%2C+dia&%24order=dia%2C+codigoestacion&%24limit=60000",
- "extraido": "2026-12-08T07:55:22.343767+00:00",
+ "extraido": "2026-12-08T18:33:38.854479+00:00",
  "meta": {
   "id": "s54a-sgyg",
   "nombre": "Precipitación",
