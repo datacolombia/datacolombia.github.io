@@ -1,0 +1,212 @@
+{
+ "codigo": "CR-007",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-08T07:40:00-05:00",
+ "seccion": "sociedad",
+ "codigo_seccion": "SEG",
+ "tema": "Homicidios en octubre de 2026",
+ "enfoque": "ultimo_mes",
+ "territorio": "Colombia",
+ "sensible": false,
+ "periodo": "Octubre de 2026, último mes publicado",
+ "excepcion_fotos": "No llegaron fotos para el 8 de diciembre (plazo: 7 dic., 22:00) y el banco solo tiene una foto de cifras (datáfono) que no corresponde al tema; carrusel sin fotos, con diapositivas de texto en su lugar.",
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "m8fd-ahd9",
+   "nombre": "Homicidio – homicidios por departamento, octubre de 2025 y 2026",
+   "consulta": "datos/w50_homicidio_depto_oct.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "m8fd-ahd9",
+   "nombre": "Homicidio – serie mensual desde 2023",
+   "consulta": "datos/homicidio_mensual.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "m8fd-ahd9",
+   "nombre": "Homicidio – por arma o medio y sexo, octubre de 2025 y 2026",
+   "consulta": "datos/w50_homicidio_arma_sexo_oct.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "m8fd-ahd9",
+   "nombre": "Homicidio – homicidios por día desde agosto de 2026",
+   "consulta": "datos/w50_homicidio_dia_oct2026.json"
+  }
+ ],
+ "texto_publicacion": "En octubre de 2026, el último mes publicado, se registraron 1.053 homicidios en Colombia, 5,3 % menos que en octubre de 2025 (1.112), según el Ministerio de Defensa Nacional. Valle del Cauca (183) y Antioquia (144) suman el 31 %. Atlántico subió de 51 a 72 y Bogotá bajó de 99 a 78. El 81 % fue con arma de fuego. La base cuenta homicidios registrados por la Policía según la fecha del hecho; octubre es preliminar y puede aumentar con el rezago de registro.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 8 dic. 2026.\n#DataColombia #Homicidios #DatosAbiertos",
+ "expediente": {
+  "pregunta": "¿Cuántos homicidios se registraron en octubre de 2026, el último mes publicado, y dónde?",
+  "metodo": "La base «Homicidio» del Ministerio de Defensa Nacional (Policía Nacional) registra cada hecho con su fecha, departamento, municipio, arma o medio, sexo de la víctima y una columna de cantidad. Sumamos la cantidad de octubre de 2026 y de octubre de 2025 por departamento, por arma o medio y por sexo; la serie mensual desde noviembre de 2025, y los totales por día de octubre de 2026 para ver el día de la semana. Base actualizada el 17 de noviembre de 2026; octubre es el último mes publicado. Cifras recalculadas con código el 8 de diciembre de 2026.",
+  "hallazgos": [
+   "Octubre de 2026: 1.053 homicidios registrados, 5,3 % menos que en octubre de 2025 (1.112).",
+   "Valle del Cauca (183) y Antioquia (144) suman 327, el 31 % del país; siguen Bogotá (78), Atlántico (72) y Norte de Santander (54).",
+   "Frente a octubre de 2025, Atlántico pasó de 51 a 72 (+21), Putumayo de 4 a 16 y Caquetá de 10 a 19; Bogotá bajó de 99 a 78 (−21), Magdalena de 45 a 28 y Valle del Cauca de 199 a 183.",
+   "854 homicidios (81 %) fueron con arma de fuego, 154 con arma blanca o cortopunzante, 29 con objetos contundentes y 16 con explosivos (14 artefactos y 2 drones; 6 en octubre de 2025).",
+   "80 de las víctimas fueron mujeres (7,6 %); en octubre de 2025, 81.",
+   "Sábados y domingos (9 de los 31 días) sumaron 371 homicidios, el 35 % del mes; el promedio de un domingo fue 46,8 y el de un martes o un miércoles, 28."
+  ],
+  "limitaciones": [
+   "Octubre es el último mes publicado y es preliminar: los registros por fecha del hecho pueden aumentar con el rezago.",
+   "Septiembre de 2026 (982) quedó 19 % por debajo de septiembre de 2025 (1.213), una caída mayor que la de los demás meses; podría reflejar un rezago de registro y se revisará con la próxima actualización.",
+   "Los totales por departamento no se ajustan por población.",
+   "La base cuenta homicidios registrados por la Policía; otras fuentes, como Medicina Legal, pueden dar cifras distintas."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "¿Cuántos homicidios hubo en octubre?",
+   "subtitulo": "Octubre de 2026, el último mes publicado",
+   "cifra": "1.053"
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Homicidios por departamento · octubre de 2026",
+   "texto": "Valle del Cauca y Antioquia suman el [31 %] del país",
+   "mapa3d": {
+    "VALLE DEL CAUCA": 183,
+    "ANTIOQUIA": 144,
+    "BOGOTA D.C.": 78,
+    "ATLANTICO": 72,
+    "NORTE DE SANTANDER": 54,
+    "CAUCA": 51,
+    "BOLIVAR": 48,
+    "SANTANDER": 39,
+    "TOLIMA": 39,
+    "HUILA": 39,
+    "LA GUAJIRA": 32,
+    "CUNDINAMARCA": 31,
+    "MAGDALENA": 28,
+    "CESAR": 26,
+    "META": 22,
+    "RISARALDA": 20,
+    "NARIÑO": 20,
+    "CORDOBA": 19,
+    "CAQUETA": 19,
+    "PUTUMAYO": 16,
+    "CHOCO": 16,
+    "QUINDIO": 14,
+    "SUCRE": 12,
+    "CALDAS": 7,
+    "ARAUCA": 6,
+    "CASANARE": 5,
+    "BOYACA": 5,
+    "SAN ANDRES ISLAS": 4,
+    "GUAVIARE": 3,
+    "VICHADA": 1
+   }
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Homicidios por mes · nov. 2025 a oct. 2026",
+   "texto": "Octubre quedó [5 %] por debajo de octubre de 2025 (1.112)",
+   "linea3d": [
+    [
+     "Nov. 2025",
+     1194
+    ],
+    [
+     "Dic.",
+     1263
+    ],
+    [
+     "Ene.",
+     1207
+    ],
+    [
+     "Feb.",
+     1094
+    ],
+    [
+     "Mar.",
+     1188
+    ],
+    [
+     "Abr.",
+     1171
+    ],
+    [
+     "May.",
+     1230
+    ],
+    [
+     "Jun.",
+     1149
+    ],
+    [
+     "Jul.",
+     1260
+    ],
+    [
+     "Ago.",
+     1203
+    ],
+    [
+     "Sep.",
+     982
+    ],
+    [
+     "Oct. 2026",
+     1053
+    ]
+   ],
+   "linea3d_marcas": [
+    0,
+    8,
+    11
+   ]
+  },
+  {
+   "tipo": "texto",
+   "ov": "Frente a octubre de 2025",
+   "texto": "[Atlántico] pasó de 51 a 72 homicidios. Bogotá bajó de 99 a 78 y Magdalena, de 45 a 28."
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Octubre de 2026 · por arma o medio",
+   "big": 854,
+   "desc": "con arma de fuego: el [81 %] del mes",
+   "barras": [
+    [
+     "Fuego",
+     854
+    ],
+    [
+     "Blanca",
+     154
+    ],
+    [
+     "Contund.",
+     29
+    ],
+    [
+     "Explosivo",
+     16
+    ]
+   ],
+   "resaltar": 0
+  },
+  {
+   "tipo": "texto",
+   "ov": "Por día de la semana",
+   "texto": "Sábados y domingos, 9 de los 31 días, sumaron [371] homicidios: el 35 % del mes."
+  },
+  {
+   "tipo": "metodo",
+   "texto": "La base cuenta [homicidios registrados] por la Policía, por fecha del hecho. Octubre es el último mes publicado y puede crecer con el rezago. Septiembre (982) quedó 19 % por debajo de 2025: se revisará con la próxima actualización."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Ministerio de Defensa Nacional",
+   "conjunto": "Homicidio",
+   "consulta": "8 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
