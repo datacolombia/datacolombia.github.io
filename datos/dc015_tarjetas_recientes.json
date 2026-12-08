@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/h2jg-r3zg.json?%24select=fechacorte%2C+descripcion%2C+tipoentidad%2C+nombre_uca%2C+sum%28total_tarjetas%29+as+valor%2C+count%28%2A%29+as+filas&%24where=fechacorte+%3E%3D+%272026-07-01T00%3A00%3A00%27&%24group=fechacorte%2C+descripcion%2C+tipoentidad%2C+nombre_uca&%24order=fechacorte%2C+descripcion&%24limit=20000",
- "extraido": "2026-12-07T19:39:40.390732+00:00",
+ "extraido": "2026-12-08T07:54:10.259128+00:00",
  "meta": {
   "id": "h2jg-r3zg",
   "nombre": "Tarjetas de crédito y débito",

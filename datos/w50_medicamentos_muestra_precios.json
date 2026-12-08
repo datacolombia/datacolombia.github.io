@@ -9,7 +9,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/nauz-qkjw.json?%24select=medicamento%2C+unidad_de_medida%2C+cantidad_por_unidad_de_medida%2C+precio_maximo_de_venta_transaccion_final_comercial%2C+precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial%2C+mercado_relevante&%24order=no&%24limit=40",
- "extraido": "2026-12-07T19:43:24.138450+00:00",
+ "extraido": "2026-12-08T07:56:05.456807+00:00",
  "meta": {
   "id": "nauz-qkjw",
   "nombre": "Precio máximo de venta de los medicamentos por presentación comercial",
