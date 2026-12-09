@@ -1,0 +1,128 @@
+{
+ "codigo": "DC-018",
+ "duracion": 42.56,
+ "T": [
+  0.0,
+  7.61,
+  17.88,
+  31.5,
+  39.31
+ ],
+ "caps": [
+  [
+   0.25,
+   2.25,
+   "En octubre, la base registra"
+  ],
+  [
+   2.25,
+   4.23,
+   "menos delitos informáticos."
+  ],
+  [
+   4.23,
+   5.74,
+   "¿Bajaron, o el dato"
+  ],
+  [
+   5.74,
+   7.45,
+   "todavía no está completo?"
+  ],
+  [
+   7.89,
+   11.27,
+   "Son casi 5.700 casos, 16"
+  ],
+  [
+   11.27,
+   13.43,
+   "% menos que hace un año."
+  ],
+  [
+   13.43,
+   15.95,
+   "En 2025, octubre no había"
+  ],
+  [
+   15.95,
+   17.7,
+   "bajado frente a septiembre."
+  ],
+  [
+   18.3,
+   20.23,
+   "La base cuenta cada caso en la"
+  ],
+  [
+   20.23,
+   22.11,
+   "fecha del hecho, y la denuncia"
+  ],
+  [
+   22.11,
+   24.25,
+   "puede llegar semanas después."
+  ],
+  [
+   24.25,
+   26.31,
+   "En hurto a personas, agosto"
+  ],
+  [
+   26.31,
+   29.28,
+   "en Bogotá sumó más de 600 casos"
+  ],
+  [
+   29.28,
+   31.33,
+   "entre dos versiones de la base."
+  ],
+  [
+   31.79,
+   34.24,
+   "El último mes no es definitivo:"
+  ],
+  [
+   34.24,
+   36.52,
+   "conviene comparar meses cerrados"
+  ],
+  [
+   36.52,
+   39.13,
+   "o esperar la siguiente versión."
+  ]
+ ],
+ "variante_musical": "Do menor · i-v-VI-IV · 58 BPM · arpegio lento · seno",
+ "texto_hablado": [
+  "En octubre, la base registra menos delitos informáticos. ¿Bajaron, o el dato todavía no está completo?",
+  "Son casi cinco mil setecientos casos, dieciséis por ciento menos que hace un año. En dos mil veinticinco, octubre no había bajado frente a septiembre.",
+  "La base cuenta cada caso en la fecha del hecho, y la denuncia puede llegar semanas después. En hurto a personas, agosto en Bogotá sumó más de seiscientos casos entre dos versiones de la base.",
+  "El último mes no es definitivo: conviene comparar meses cerrados o esperar la siguiente versión."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-MET-018",
+ "huella": {
+  "formato": "E",
+  "grafica": "linea3d",
+  "apertura": "portada",
+  "duracion": "larga",
+  "escenas": "cortes",
+  "fondo": "navy",
+  "camara": "cortes",
+  "sonido": "pulso"
+ },
+ "miniatura_ms": 700,
+ "caracteres_voz": 542,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 42.56,
+  "lufs": -16.0,
+  "pico_dbfs": -3.3
+ },
+ "firma_video": 40.86
+}

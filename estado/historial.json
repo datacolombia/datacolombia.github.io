@@ -442,6 +442,56 @@
     "camara": "fija",
     "sonido": "piano"
    }
+  },
+  {
+   "codigo": "DC-018",
+   "fecha": "2026-12-09",
+   "tema": "Lo que los datos no cuentan: el último mes todavía no está completo",
+   "datasets": [
+    "4rxi-8m8d",
+    "4v6r-wu98"
+   ],
+   "enfoque": "ultimo_mes",
+   "territorio": "Colombia",
+   "periodo": "Octubre de 2026, último mes publicado",
+   "hallazgo": "−16 % casos en octubre frente a octubre de 2025",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: delitos informáticos por mes, enero de 2025 a octubre de 2026, con marcas en octubre de 2025, agosto de 2026 y octubre de 2026 (último mes publicado)"
+    },
+    {
+     "escena": 2,
+     "tipo": "comparar",
+     "contenido": "Antes y ahora: octubre de 2025 (6.699) frente a octubre de 2026 (5.657, preliminar); delta −16 %"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "+641 casos de hurto a personas de agosto de 2026 en Bogotá entre la versión de la base de octubre (9.012) y la de noviembre (9.653)"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "El último mes es preliminar: mejor comparar meses cerrados"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "detras",
+   "huella": {
+    "formato": "E",
+    "grafica": "linea3d",
+    "apertura": "portada",
+    "duracion": "larga",
+    "escenas": "cortes",
+    "fondo": "navy",
+    "camara": "cortes",
+    "sonido": "pulso"
+   }
   }
  ]
 }

@@ -160,5 +160,14 @@
   "textura": "arpegio_lento",
   "timbre": "vidrio",
   "nombre": "Do menor · i-III-VII-iv · 83 BPM · arpegio lento · vidrio"
+ },
+ "DC-018": {
+  "tonica": 0,
+  "modo": "menor",
+  "prog": "i-v-VI-IV",
+  "bpm": 58,
+  "textura": "arpegio_lento",
+  "timbre": "seno",
+  "nombre": "Do menor · i-v-VI-IV · 58 BPM · arpegio lento · seno"
  }
 }
