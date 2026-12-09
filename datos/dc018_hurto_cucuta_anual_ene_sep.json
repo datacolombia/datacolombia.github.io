@@ -1,0 +1,36 @@
+{
+ "consulta": {
+  "nombre": "dc018_hurto_cucuta_anual_ene_sep",
+  "dataset": "4rxi-8m8d",
+  "params": {
+   "$select": "date_extract_y(fecha_hecho) as anio, sum(cantidad) as casos",
+   "$where": "cod_muni = '54001' and fecha_hecho >= '2024-01-01T00:00:00' and date_extract_m(fecha_hecho) <= 9",
+   "$group": "anio",
+   "$order": "anio",
+   "$limit": 10
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/4rxi-8m8d.json?%24select=date_extract_y%28fecha_hecho%29+as+anio%2C+sum%28cantidad%29+as+casos&%24where=cod_muni+%3D+%2754001%27+and+fecha_hecho+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+date_extract_m%28fecha_hecho%29+%3C%3D+9&%24group=anio&%24order=anio&%24limit=10",
+ "extraido": "2026-12-09T07:57:25.108771+00:00",
+ "meta": {
+  "id": "4rxi-8m8d",
+  "nombre": "HURTO PERSONAS",
+  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "actualizado": "2026-11-17T20:50:26+00:00",
+  "url": "https://www.datos.gov.co/d/4rxi-8m8d"
+ },
+ "filas": [
+  {
+   "anio": "2024",
+   "casos": "2155"
+  },
+  {
+   "anio": "2025",
+   "casos": "1770"
+  },
+  {
+   "anio": "2026",
+   "casos": "1644"
+  }
+ ]
+}

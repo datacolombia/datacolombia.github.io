@@ -1,0 +1,49 @@
+{
+ "consulta": {
+  "nombre": "dc018_hurto_ciudades_ago",
+  "dataset": "4rxi-8m8d",
+  "params": {
+   "$select": "cod_muni, municipio, sum(cantidad) as casos",
+   "$where": "cod_muni in ('11001','05001','76001','08001','13001') and fecha_hecho >= '2026-08-01T00:00:00' and fecha_hecho < '2026-09-01T00:00:00'",
+   "$group": "cod_muni, municipio",
+   "$order": "casos desc",
+   "$limit": 50
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/4rxi-8m8d.json?%24select=cod_muni%2C+municipio%2C+sum%28cantidad%29+as+casos&%24where=cod_muni+in+%28%2711001%27%2C%2705001%27%2C%2776001%27%2C%2708001%27%2C%2713001%27%29+and+fecha_hecho+%3E%3D+%272026-08-01T00%3A00%3A00%27+and+fecha_hecho+%3C+%272026-09-01T00%3A00%3A00%27&%24group=cod_muni%2C+municipio&%24order=casos+desc&%24limit=50",
+ "extraido": "2026-12-09T07:57:24.763360+00:00",
+ "meta": {
+  "id": "4rxi-8m8d",
+  "nombre": "HURTO PERSONAS",
+  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "actualizado": "2026-11-17T20:50:26+00:00",
+  "url": "https://www.datos.gov.co/d/4rxi-8m8d"
+ },
+ "filas": [
+  {
+   "cod_muni": "11001",
+   "municipio": "BOGOTA D.C.",
+   "casos": "9653"
+  },
+  {
+   "cod_muni": "05001",
+   "municipio": "MEDELLIN",
+   "casos": "2260"
+  },
+  {
+   "cod_muni": "76001",
+   "municipio": "CALI",
+   "casos": "1052"
+  },
+  {
+   "cod_muni": "08001",
+   "municipio": "BARRANQUILLA",
+   "casos": "864"
+  },
+  {
+   "cod_muni": "13001",
+   "municipio": "CARTAGENA DE INDIAS",
+   "casos": "301"
+  }
+ ]
+}

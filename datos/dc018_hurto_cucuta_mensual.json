@@ -1,0 +1,64 @@
+{
+ "consulta": {
+  "nombre": "dc018_hurto_cucuta_mensual",
+  "dataset": "4rxi-8m8d",
+  "params": {
+   "$select": "date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos",
+   "$where": "cod_muni = '54001' and fecha_hecho >= '2026-01-01T00:00:00'",
+   "$group": "mes",
+   "$order": "mes",
+   "$limit": 50
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/4rxi-8m8d.json?%24select=date_trunc_ym%28fecha_hecho%29+as+mes%2C+sum%28cantidad%29+as+casos&%24where=cod_muni+%3D+%2754001%27+and+fecha_hecho+%3E%3D+%272026-01-01T00%3A00%3A00%27&%24group=mes&%24order=mes&%24limit=50",
+ "extraido": "2026-12-09T07:57:24.386314+00:00",
+ "meta": {
+  "id": "4rxi-8m8d",
+  "nombre": "HURTO PERSONAS",
+  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "actualizado": "2026-11-17T20:50:26+00:00",
+  "url": "https://www.datos.gov.co/d/4rxi-8m8d"
+ },
+ "filas": [
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "144"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "143"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "164"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "130"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "152"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "209"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "221"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "202"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "279"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "281"
+  }
+ ]
+}
