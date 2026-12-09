@@ -272,8 +272,8 @@
         const ET = marcas.map((j) => ({ j, e: E.etiqueta(fmt(pts[j][1], c.dec_linea || 0), "l3", j === n - 1 ? (E.oscuro ? "#8fb8ff" : "#1f6fe0") : E.col), x: E.etiqueta(pts[j][0], "x3", E.sub) }));
         const P = { v: 0 };
         const draw = (k) => { orbita(E.cam, k, -34, -6, 20, 12, 14.5, 12.8, [0, 1.5, 0]); corte.constant = -Wd / 2 + (Wd + 0.2) * P.v; E.R.render(E.S, E.cam);
-          ET.forEach((t) => { const x0 = X(t.j), vis = P.v * (Wd + 0.2) - Wd / 2 >= x0 - 0.01; const [x, y] = E.proy(x0, Y(pts[t.j][1]) + 0.2, 0.25);
-            Object.assign(t.e.style, { left: x + "px", top: y + "px", opacity: vis ? 1 : 0 }); const [x2, y2] = E.proy(x0, 0, 0.5); Object.assign(t.x.style, { left: x2 + "px", top: (y2 + 8) + "px", opacity: vis ? 1 : 0 }); }); };
+          ET.forEach((t) => { const x0 = X(t.j), vis = P.v * (Wd + 0.2) - Wd / 2 >= x0 - 0.01; const [x, y] = E.proy(x0, Y(pts[t.j][1]) + (t.j === n - 1 ? 0.75 : 0.2), 0.25);
+            Object.assign(t.e.style, { left: x + "px", top: y + "px", opacity: vis ? 1 : 0, textShadow: E.oscuro ? "0 0 6px #14264a, 0 0 3px #14264a" : "0 0 6px #f2f4f8, 0 0 3px #f2f4f8, 0 0 2px #f2f4f8" }); const [x2, y2] = E.proy(x0, 0, 0.5); Object.assign(t.x.style, { left: x2 + "px", top: (y2 + 8) + "px", opacity: vis ? 1 : 0 }); }); };
         animar3d(i, t0, t1, E, draw, [[P, 0.5, Math.min(2.6, (t1 - t0) * 0.55)]]);
       }
       // Histograma 3D: "histograma3d": {"filas": [...], "columnas": [...], "valores": [[...], ...]} (p. ej. día × hora o año × mes)
