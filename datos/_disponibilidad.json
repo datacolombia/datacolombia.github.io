@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-08T18:31:48.803919+00:00",
+ "revisado": "2026-12-09T07:54:19.629005+00:00",
  "conjuntos": [
   {
    "n": 1,
@@ -69,14 +69,14 @@
    "id": "s54a-sgyg",
    "conjunto": "Precipitación",
    "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
-   "actualizado": "2026-12-07T19:00:09+00:00"
+   "actualizado": "2026-12-08T20:32:45+00:00"
   },
   {
    "n": 11,
    "id": "sbwg-7ju4",
    "conjunto": "Temperatura ambiente del aire",
    "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
-   "actualizado": "2026-12-07T19:00:27+00:00"
+   "actualizado": "2026-12-08T20:33:15+00:00"
   },
   {
    "n": 12,
@@ -90,7 +90,7 @@
    "id": "jbjy-vk9h",
    "conjunto": "SECOP II - Contratos Electrónicos",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "actualizado": "2026-12-08T05:25:33+00:00"
+   "actualizado": "2026-12-09T00:30:50+00:00"
   },
   {
    "n": 14,
