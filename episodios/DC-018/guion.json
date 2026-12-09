@@ -1,0 +1,125 @@
+{
+ "codigo": "DC-018",
+ "estado": "listo",
+ "publicar_en": "2026-12-09T12:40:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Lo que los datos no cuentan: el último mes todavía no está completo",
+ "enfoque": "ultimo_mes",
+ "territorio": "Colombia",
+ "seccion": "detras",
+ "codigo_seccion": "MET",
+ "serie": "no-cuentan",
+ "formato": "E",
+ "apertura": "portada",
+ "sonido": "pulso",
+ "duracion": "larga",
+ "fondo": "navy",
+ "transicion": "barrido",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "linea3d",
+   "contenido": "Línea 3D: delitos informáticos por mes, enero de 2025 a octubre de 2026, con marcas en octubre de 2025, agosto de 2026 y octubre de 2026 (último mes publicado)"
+  },
+  {
+   "escena": 2,
+   "tipo": "comparar",
+   "contenido": "Antes y ahora: octubre de 2025 (6.699) frente a octubre de 2026 (5.657, preliminar); delta −16 %"
+  },
+  {
+   "escena": 3,
+   "tipo": "cifra",
+   "contenido": "+641 casos de hurto a personas de agosto de 2026 en Bogotá entre la versión de la base de octubre (9.012) y la de noviembre (9.653)"
+  },
+  {
+   "escena": 4,
+   "tipo": "frase",
+   "contenido": "El último mes es preliminar: mejor comparar meses cerrados"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4v6r-wu98",
+   "nombre": "Delitos informáticos (por mes)",
+   "consulta": "datos/informaticos_mensual.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4v6r-wu98",
+   "nombre": "Delitos informáticos (por conducta y mes)",
+   "consulta": "datos/w50_informaticos_conducta_mes.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4rxi-8m8d",
+   "nombre": "Hurto a personas (agosto de 2026, cinco ciudades)",
+   "consulta": "datos/dc018_hurto_ciudades_ago.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4rxi-8m8d",
+   "nombre": "Hurto a personas (Cúcuta, por mes)",
+   "consulta": "datos/dc018_hurto_cucuta_mensual.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "¿Bajó el delito",
+   "informático?"
+  ],
+  "tema": "Lo que no cuentan",
+  "hallazgo_num": "−16 %",
+  "hallazgo_txt": "casos en octubre frente a octubre de 2025",
+  "periodo": "Octubre de 2026, último mes publicado",
+  "fecha": "9 dic. 2026",
+  "lectura": "Dato preliminar: hay denuncias que llegan tarde.",
+  "entidades": "Ministerio de Defensa Nacional",
+  "grafica": 0
+ },
+ "escenas": [
+  {
+   "narracion": "En octubre, la base registra menos delitos informáticos. ¿Bajaron, o el dato todavía no está completo?",
+   "min": 7.0
+  },
+  {
+   "narracion": "Son casi 5.700 casos, 16 % menos que hace un año. En 2025, octubre no había bajado frente a septiembre.",
+   "min": 8.0
+  },
+  {
+   "narracion": "La base cuenta cada caso en la fecha del hecho, y la denuncia puede llegar semanas después. En hurto a personas, agosto en Bogotá sumó más de 600 casos entre dos versiones de la base.",
+   "min": 11.0
+  },
+  {
+   "narracion": "El último mes no es definitivo: conviene comparar meses cerrados o esperar la siguiente versión.",
+   "min": 7.0
+  }
+ ],
+ "cierre": 2.0,
+ "hashtags": [
+  "#DataColombia",
+  "#DelitosInformáticos",
+  "#DatosAbiertos"
+ ],
+ "texto_publicacion": "La base de delitos informáticos registra 5.657 casos en octubre de 2026 en Colombia, 16 % menos que en octubre de 2025 (6.699). Octubre es el último mes publicado y la base se actualizó el 17 de noviembre. En 2024 y 2025, octubre no bajó frente a septiembre; en 2026 cae 19 %. Los casos se cuentan por la fecha del hecho y las denuncias tardías se suman después: en hurto a personas, agosto en Bogotá pasó de 9.012 a 9.653 casos entre dos versiones de la base.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 9 dic. 2026.\n#DataColombia #DelitosInformáticos #DatosAbiertos",
+ "expediente": {
+  "pregunta": "¿Bajaron los delitos informáticos en octubre de 2026 o el dato todavía no está completo?",
+  "metodo": "Suma de la columna cantidad por mes de la fecha del hecho en la base Delitos informáticos (4v6r-wu98, Ministerio de Defensa Nacional, actualizada el 17 de noviembre de 2026), de enero de 2024 a octubre de 2026, y por conducta (artículo del Código Penal). Para mostrar cómo cambian las cifras recientes entre versiones, se compara la suma de hurto a personas (4rxi-8m8d) de agosto de 2026 por municipio (cod_muni) en dos versiones de la base: la actualizada el 21 de octubre de 2026 (consultada el 2 de noviembre para DC-009 y la verificación de Cúcuta) y la actualizada el 17 de noviembre de 2026 (consultada el 9 de diciembre). Cálculos con código sobre las consultas del 8 y el 9 de diciembre de 2026.",
+  "hallazgos": [
+   "Delitos informáticos registrados en octubre de 2026: 5.657, 15,6 % menos que en octubre de 2025 (6.699) y 19,3 % menos que en septiembre de 2026 (7.014); en agosto de 2026 fueron 8.989.",
+   "En la serie completa, octubre no cae frente a septiembre: +1,0 % en 2024 (6.657 a 6.723) y +2,1 % en 2025 (6.563 a 6.699). En 2026 baja 19,3 %.",
+   "Por conducta, entre agosto y octubre de 2026: hurto por medios informáticos 5.119 a 3.016; transferencia no consentida de activos 784 a 395; violación de datos personales 911 a 555.",
+   "En hurto a personas (misma entidad, misma lógica de fecha del hecho) pasa lo mismo: octubre de 2026 baja 16,6 % frente a septiembre (21.020 a 17.522), mientras que en 2025 había subido 13,8 %.",
+   "Agosto de 2026, hurto a personas, base del 21 de octubre frente a base del 17 de noviembre: Bogotá 9.012 a 9.653 (+641; +7,1 %), Medellín 2.076 a 2.260 (+8,9 %), Barranquilla 921 a 864 (−6,2 %), Cali 1.276 a 1.052 (−17,6 %), Cartagena 799 a 301 (−62 %). Las cifras recientes cambian entre versiones en los dos sentidos: suben con denuncias tardías y también se corrigen.",
+   "Cúcuta, hurto a personas 2026 en las dos versiones: junio 318 a 209, julio 397 a 221, agosto 327 a 202, septiembre 329 a 279. La nueva versión retiró el salto desde junio que la verificación del 2 de noviembre había señalado como posible cambio de registro."
+  ],
+  "limitaciones": [
+   "No hay todavía una segunda versión de la base de delitos informáticos con octubre de 2026: la caída de octubre se presenta como dato preliminar y como patrón observado, no como prueba de que vaya a crecer ni de cuánto.",
+   "El ejemplo de cambio entre versiones es de hurto a personas, no de delitos informáticos; ambas bases son del Ministerio de Defensa Nacional y cuentan los casos por la fecha del hecho.",
+   "La base de delitos informáticos tiene un salto desde marzo de 2026 que puede deberse a un cambio de registro; la comparación interanual debe leerse con cautela.",
+   "Son casos denunciados y registrados: no todos los delitos se denuncian.",
+   "La versión del 21 de octubre no se guardó completa: sus cifras vienen de las consultas del 2 de noviembre de 2026 (DC-009 y la verificación de Cúcuta)."
+  ]
+ }
+}

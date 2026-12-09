@@ -1,0 +1,135 @@
+{
+ "tema": "Lo que los datos no cuentan: el último mes todavía no está completo",
+ "transicion": "barrido",
+ "tarjetas": [
+  {
+   "ov": "Delitos informáticos registrados por mes",
+   "frase": "¿Bajaron los delitos informáticos en [octubre]?",
+   "fondo": "navy",
+   "linea3d": [
+    [
+     "ene. 2025",
+     6178
+    ],
+    [
+     "feb.",
+     5701
+    ],
+    [
+     "mar.",
+     5305
+    ],
+    [
+     "abr.",
+     5044
+    ],
+    [
+     "may.",
+     5000
+    ],
+    [
+     "jun.",
+     5829
+    ],
+    [
+     "jul.",
+     7549
+    ],
+    [
+     "ago.",
+     6450
+    ],
+    [
+     "sep.",
+     6563
+    ],
+    [
+     "oct.",
+     6699
+    ],
+    [
+     "nov.",
+     5692
+    ],
+    [
+     "dic.",
+     3318
+    ],
+    [
+     "ene. 2026",
+     6436
+    ],
+    [
+     "feb.",
+     7187
+    ],
+    [
+     "mar.",
+     9383
+    ],
+    [
+     "abr.",
+     9464
+    ],
+    [
+     "may.",
+     9901
+    ],
+    [
+     "jun.",
+     8651
+    ],
+    [
+     "jul.",
+     8654
+    ],
+    [
+     "ago.",
+     8989
+    ],
+    [
+     "sep.",
+     7014
+    ],
+    [
+     "oct.",
+     5657
+    ]
+   ],
+   "linea3d_marcas": [
+    9,
+    19,
+    21
+   ]
+  },
+  {
+   "ov": "Delitos informáticos · octubre",
+   "comparar": {
+    "a": {
+     "etiqueta": "Oct. 2025",
+     "valor": 6699,
+     "sub": "casos"
+    },
+    "b": {
+     "etiqueta": "Oct. 2026",
+     "valor": 5657,
+     "sub": "casos, preliminar"
+    },
+    "delta": "−16 %"
+   },
+   "fondo": "navy"
+  },
+  {
+   "ov": "Hurto a personas · Bogotá · agosto de 2026",
+   "big": 641,
+   "pre": "+",
+   "desc": "casos de agosto que sumó la base entre su versión de octubre (9.012) y la de noviembre (9.653)",
+   "fondo": "navy"
+  },
+  {
+   "ov": "Cómo leer el último mes",
+   "frase": "El último mes es [preliminar]: mejor comparar meses cerrados.",
+   "fondo": "navy"
+  }
+ ]
+}
