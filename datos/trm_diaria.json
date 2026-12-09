@@ -10,7 +10,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/32sa-8pi3.json?%24select=vigenciadesde%2C+vigenciahasta%2C+valor&%24where=vigenciadesde+%3E%3D+%272025-11-01T00%3A00%3A00%27&%24order=vigenciadesde&%24limit=500",
- "extraido": "2026-12-09T08:20:08.891247+00:00",
+ "extraido": "2026-12-09T21:11:09.120115+00:00",
  "meta": {
   "id": "32sa-8pi3",
   "nombre": "Tasa de Cambio Representativa del Mercado- TRM",

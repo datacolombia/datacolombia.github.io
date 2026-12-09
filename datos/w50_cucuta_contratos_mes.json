@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/s23i-szqb.json?%24select=date_trunc_ym%28fecha_de_firma%29+as+mes%2C+tipo_de_contrato%2C+modalidad_de_contratacion%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272025-01-01T00%3A00%3A00%27&%24group=mes%2C+tipo_de_contrato%2C+modalidad_de_contratacion&%24order=mes%2C+contratos+desc&%24limit=3000",
- "extraido": "2026-12-09T08:19:58.665344+00:00",
+ "extraido": "2026-12-09T21:10:40.531961+00:00",
  "meta": {
   "id": "s23i-szqb",
   "nombre": "Contratos Electronicos Alcaldía de Cúcuta",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-12-09T00:30:50+00:00",
+  "actualizado": "2026-12-09T14:05:29+00:00",
   "url": "https://www.datos.gov.co/d/s23i-szqb"
  },
  "filas": [
@@ -1914,8 +1914,8 @@
    "mes": "2026-12-01T00:00:00.000",
    "tipo_de_contrato": "Prestación de servicios",
    "modalidad_de_contratacion": "Contratación directa",
-   "contratos": "37",
-   "valor": "221075133.00"
+   "contratos": "38",
+   "valor": "225275133.00"
   },
   {
    "mes": "2026-12-01T00:00:00.000",
