@@ -1,0 +1,8 @@
+[
+ {"nombre": "dc018_hurto_cucuta_mensual", "dataset": "4rxi-8m8d",
+  "params": {"$select": "date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos", "$where": "cod_muni = '54001' and fecha_hecho >= '2026-01-01T00:00:00'", "$group": "mes", "$order": "mes", "$limit": 50}},
+ {"nombre": "dc018_hurto_ciudades_ago", "dataset": "4rxi-8m8d",
+  "params": {"$select": "cod_muni, municipio, sum(cantidad) as casos", "$where": "cod_muni in ('11001','05001','76001','08001','13001') and fecha_hecho >= '2026-08-01T00:00:00' and fecha_hecho < '2026-09-01T00:00:00'", "$group": "cod_muni, municipio", "$order": "casos desc", "$limit": 50}},
+ {"nombre": "dc018_hurto_cucuta_anual_ene_sep", "dataset": "4rxi-8m8d",
+  "params": {"$select": "date_extract_y(fecha_hecho) as anio, sum(cantidad) as casos", "$where": "cod_muni = '54001' and fecha_hecho >= '2024-01-01T00:00:00' and date_extract_m(fecha_hecho) <= 9", "$group": "anio", "$order": "anio", "$limit": 10}}
+]
