@@ -1,0 +1,2 @@
+{"nombre": "cr008_trm_semestres", "dataset": "32sa-8pi3",
+ "params": {"$select": "vigenciadesde, vigenciahasta, valor", "$where": "vigenciadesde >= '2024-09-25T00:00:00' AND vigenciadesde < '2026-04-01T00:00:00'", "$order": "vigenciadesde", "$limit": 1000}}
