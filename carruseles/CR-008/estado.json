@@ -1,0 +1,27 @@
+{
+ "estado": "programado",
+ "buffer": {
+  "threads": {
+   "id": "6b1a5c8aeaf8fcd7acb18808",
+   "dueAt": "2026-12-10T12:40:00.000Z"
+  },
+  "tiktok": {
+   "id": "6b1a5c8beaf8fcd7acb1880c",
+   "dueAt": "2026-12-10T12:40:00.000Z"
+  },
+  "instagram": {
+   "id": "6b1a5c8bdaef79825d882364",
+   "dueAt": "2026-12-10T12:40:00.000Z"
+  }
+ },
+ "imagenes": [
+  "https://datacolombia.github.io/carruseles/CR-008/slide_01.jpg?v=b9537bdfb9",
+  "https://datacolombia.github.io/carruseles/CR-008/slide_02.jpg?v=b9537bdfb9",
+  "https://datacolombia.github.io/carruseles/CR-008/slide_03.jpg?v=b9537bdfb9",
+  "https://datacolombia.github.io/carruseles/CR-008/slide_04.jpg?v=b9537bdfb9",
+  "https://datacolombia.github.io/carruseles/CR-008/slide_05.jpg?v=b9537bdfb9",
+  "https://datacolombia.github.io/carruseles/CR-008/slide_06.jpg?v=b9537bdfb9",
+  "https://datacolombia.github.io/carruseles/CR-008/slide_07.jpg?v=b9537bdfb9",
+  "https://datacolombia.github.io/carruseles/CR-008/slide_08.jpg?v=b9537bdfb9"
+ ]
+}
