@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/ni93-8mm5.json?%24select=mineral%2C+unidad%2C+fecha_inicio%2C+fecha_fin%2C+avg%28precio%29+as+precio%2C+count%28%2A%29+as+filas&%24where=fecha_inicio+%3E%3D+%272022-01-01T00%3A00%3A00%27&%24group=mineral%2C+unidad%2C+fecha_inicio%2C+fecha_fin&%24order=mineral%2C+fecha_inicio&%24limit=5000",
- "extraido": "2026-12-09T21:10:07.881141+00:00",
+ "extraido": "2026-12-10T08:05:33.592421+00:00",
  "meta": {
   "id": "ni93-8mm5",
   "nombre": "Precios base de minerales para la Liquidación de Regalías",
