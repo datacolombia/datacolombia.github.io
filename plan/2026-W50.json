@@ -343,7 +343,9 @@
      "Casa de cambio o tablero con la tasa del dólar (sin personas identificables)"
     ],
     "plazo": "2026-12-09 22:00"
-   }
+   },
+   "codigo": "CR-008",
+   "cambio": "Comparación principal: julio–septiembre de 2026 frente al mismo trimestre de 2025 (no de 2024), con el valor de 2025 del anexo técnico de la UPME (360.935,73; en la base aparece sin separador decimal). El precio en dólares se calcula con la TRM promedio calendario del semestre que usa la UPME (oct. 2025–mar. 2026: 3.759,83; oct. 2024–mar. 2025: 4.270,98), no con la del trimestre: −28 % en pesos, −18 % en dólares. Barras 3D en dólares (2025 frente a 2026) en lugar de barras por tipo de carbón. Sin fotos (no llegaron; excepcion_fotos)."
   },
   {
    "fecha": "2026-12-11",
