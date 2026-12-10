@@ -10,7 +10,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/nauz-qkjw.json?%24select=circular_cnpmdm%2C+fecha_de_inicio_vigencia_precio_maximo_de_venta+as+vigencia%2C+count%28%2A%29+as+presentaciones&%24group=circular_cnpmdm%2C+vigencia&%24order=vigencia&%24limit=200",
- "extraido": "2026-12-10T08:06:20.492286+00:00",
+ "extraido": "2026-12-10T22:51:16.675920+00:00",
  "meta": {
   "id": "nauz-qkjw",
   "nombre": "Precio máximo de venta de los medicamentos por presentación comercial",
