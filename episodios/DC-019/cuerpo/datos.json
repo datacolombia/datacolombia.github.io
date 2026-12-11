@@ -1,0 +1,25 @@
+{
+ "tema": "Contratación de la Alcaldía de Cúcuta en noviembre de 2026",
+ "transicion": "corte",
+ "tarjetas": [
+  {
+   "ov": "Alcaldía de Cúcuta · procesos publicados",
+   "big": 364,
+   "desc": "en noviembre de 2026",
+   "fondo": "marfil",
+   "barras3d": [["jul.", 482], ["ago.", 899], ["sep.", 561], ["oct.", 844], ["nov.", 364]]
+  },
+  {
+   "item": {"n": 1, "titulo": "85 % por contratación directa", "texto": "311 de 364 procesos de noviembre."},
+   "fondo": "marfil"
+  },
+  {
+   "item": {"n": 2, "titulo": "La mitad que hace un año", "texto": "En noviembre de 2025 fueron 745."},
+   "fondo": "marfil"
+  },
+  {
+   "item": {"n": 3, "titulo": "El mayor: 166.584 millones", "texto": "Licitación del programa de permanencia escolar, en etapa de ofertas."},
+   "fondo": "marfil"
+  }
+ ]
+}
