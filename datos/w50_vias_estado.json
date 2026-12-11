@@ -10,7 +10,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/7i66-rps2.json?%24select=departamento%2C+motivo_de_la_afectaci_n_vial%2C+tipo_de_la_afectaci_n_vial%2C+evento_presentado%2C+date_trunc_ym%28fecha%29+as+mes%2C+count%28%2A%29+as+reportes&%24group=departamento%2C+motivo_de_la_afectaci_n_vial%2C+tipo_de_la_afectaci_n_vial%2C+evento_presentado%2C+mes&%24order=mes%2C+reportes+desc&%24limit=2000",
- "extraido": "2026-12-11T08:08:55.844707+00:00",
+ "extraido": "2026-12-11T23:43:37.538909+00:00",
  "meta": {
   "id": "7i66-rps2",
   "nombre": "Estado de Vías",
