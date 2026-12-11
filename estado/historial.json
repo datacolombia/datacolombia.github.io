@@ -492,6 +492,55 @@
     "camara": "cortes",
     "sonido": "pulso"
    }
+  },
+  {
+   "codigo": "DC-019",
+   "fecha": "2026-12-11",
+   "tema": "Contratación de la Alcaldía de Cúcuta en noviembre de 2026",
+   "datasets": [
+    "esjx-krut"
+   ],
+   "enfoque": "contratacion",
+   "territorio": "Cúcuta",
+   "periodo": "Noviembre de 2026",
+   "hallazgo": "364 procesos publicados en noviembre",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "barras3d",
+     "contenido": "Barras 3D: procesos distintos publicados por mes, julio a noviembre de 2026 (482, 899, 561, 844, 364)"
+    },
+    {
+     "escena": 2,
+     "tipo": "item",
+     "contenido": "1 · 85 % por contratación directa (311 de 364)"
+    },
+    {
+     "escena": 3,
+     "tipo": "item",
+     "contenido": "2 · La mitad que en noviembre de 2025 (745)"
+    },
+    {
+     "escena": 4,
+     "tipo": "item",
+     "contenido": "3 · El proceso de mayor precio base: licitación de 166.584 millones para permanencia escolar"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "por_dentro",
+   "huella": {
+    "formato": "G",
+    "grafica": "barras3d",
+    "apertura": "portada",
+    "duracion": "media",
+    "escenas": "cortes",
+    "fondo": "marfil",
+    "camara": "cortes",
+    "sonido": "pad"
+   }
   }
  ]
 }

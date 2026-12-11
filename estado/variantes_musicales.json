@@ -169,5 +169,14 @@
   "textura": "arpegio_lento",
   "timbre": "seno",
   "nombre": "Do menor · i-v-VI-IV · 58 BPM · arpegio lento · seno"
+ },
+ "DC-019": {
+  "tonica": 1,
+  "modo": "mayor",
+  "prog": "I-V-vi-IV",
+  "bpm": 63,
+  "textura": "arpegio_lento",
+  "timbre": "cristal",
+  "nombre": "Do# mayor · I-V-vi-IV · 63 BPM · arpegio lento · cristal"
  }
 }

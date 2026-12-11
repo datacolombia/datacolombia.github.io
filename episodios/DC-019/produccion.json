@@ -1,0 +1,93 @@
+{
+ "codigo": "DC-019",
+ "duracion": 21.16,
+ "T": [
+  0.0,
+  5.81,
+  9.85,
+  12.73,
+  17.91
+ ],
+ "caps": [
+  [
+   0.25,
+   1.86,
+   "¿Cuántos procesos publicó la"
+  ],
+  [
+   1.86,
+   3.95,
+   "Alcaldía de Cúcuta en noviembre?"
+  ],
+  [
+   3.95,
+   5.65,
+   "364."
+  ],
+  [
+   6.09,
+   6.59,
+   "Uno:"
+  ],
+  [
+   6.59,
+   9.67,
+   "el 85 % fue contratación directa."
+  ],
+  [
+   10.15,
+   10.6,
+   "Dos:"
+  ],
+  [
+   10.6,
+   12.59,
+   "es la mitad que hace un año."
+  ],
+  [
+   13.0,
+   13.47,
+   "Tres:"
+  ],
+  [
+   13.47,
+   15.05,
+   "el mayor, una licitación"
+  ],
+  [
+   15.05,
+   17.75,
+   "de casi 167.000 millones."
+  ]
+ ],
+ "variante_musical": "Do# mayor · I-V-vi-IV · 63 BPM · arpegio lento · cristal",
+ "texto_hablado": [
+  "¿Cuántos procesos publicó la Alcaldía de Cúcuta en noviembre? trescientos sesenta y cuatro.",
+  "Uno: el ochenta y cinco por ciento fue contratación directa.",
+  "Dos: es la mitad que hace un año.",
+  "Tres: el mayor, una licitación de casi ciento sesenta y siete mil millones."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-TER-019",
+ "huella": {
+  "formato": "G",
+  "grafica": "barras3d",
+  "apertura": "portada",
+  "duracion": "media",
+  "escenas": "cortes",
+  "fondo": "marfil",
+  "camara": "cortes",
+  "sonido": "pad"
+ },
+ "miniatura_ms": 700,
+ "caracteres_voz": 262,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 21.16,
+  "lufs": -16.0,
+  "pico_dbfs": -3.1
+ },
+ "firma_video": 19.46
+}
