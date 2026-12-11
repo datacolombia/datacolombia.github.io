@@ -411,7 +411,10 @@
      "Portada: fachada del Palacio Municipal de Cúcuta (plano general, sin personas en primer plano)"
     ],
     "plazo": "2026-12-10 22:00"
-   }
+   },
+   "hecho": true,
+   "codigo": "DC-019",
+   "cambio": "Se cuentan procesos distintos (ID del portafolio), no filas: 364 en nov. 2026 (371 filas) frente a 745 en nov. 2025; directa 85 % (311). Precio base mayor: 166.584 millones (no 166.580). Duración real 21,2 s (media, no corta)."
   },
   {
    "fecha": "2026-12-12",
