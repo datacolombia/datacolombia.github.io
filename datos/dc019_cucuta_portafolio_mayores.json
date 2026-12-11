@@ -1,0 +1,159 @@
+{
+ "consulta": {
+  "nombre": "dc019_cucuta_portafolio_mayores",
+  "dataset": "esjx-krut",
+  "params": {
+   "$select": "id_del_portafolio, max(precio_base) as precio_base, min(fecha_de_publicacion_del) as primera, max(fecha_de_publicacion_del) as ultima, count(*) as filas, max(modalidad_de_contratacion) as modalidad, max(nombre_del_procedimiento) as nombre",
+   "$where": "fecha_de_publicacion_del >= '2026-11-01T00:00:00' and fecha_de_publicacion_del < '2026-12-01T00:00:00'",
+   "$group": "id_del_portafolio",
+   "$order": "precio_base desc",
+   "$limit": 15
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/esjx-krut.json?%24select=id_del_portafolio%2C+max%28precio_base%29+as+precio_base%2C+min%28fecha_de_publicacion_del%29+as+primera%2C+max%28fecha_de_publicacion_del%29+as+ultima%2C+count%28%2A%29+as+filas%2C+max%28modalidad_de_contratacion%29+as+modalidad%2C+max%28nombre_del_procedimiento%29+as+nombre&%24where=fecha_de_publicacion_del+%3E%3D+%272026-11-01T00%3A00%3A00%27+and+fecha_de_publicacion_del+%3C+%272026-12-01T00%3A00%3A00%27&%24group=id_del_portafolio&%24order=precio_base+desc&%24limit=15",
+ "extraido": "2026-12-11T07:55:05.660428+00:00",
+ "meta": {
+  "id": "esjx-krut",
+  "nombre": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-11T04:53:36+00:00",
+  "url": "https://www.datos.gov.co/d/esjx-krut"
+ },
+ "filas": [
+  {
+   "id_del_portafolio": "CO1.BDOS.11081448",
+   "precio_base": "166584451194",
+   "primera": "2026-11-11T18:20:39.610",
+   "ultima": "2026-11-11T18:20:39.610",
+   "filas": "1",
+   "modalidad": "Licitación pública",
+   "nombre": "PROGRAMA DE PERMANENCIA ESCOLAR  (Presentación de oferta)"
+  },
+  {
+   "id_del_portafolio": "CO1.BDOS.11181346",
+   "precio_base": "30000000000",
+   "primera": "2026-11-13T10:50:16.875",
+   "ultima": "2026-11-13T10:50:16.875",
+   "filas": "1",
+   "modalidad": "Contratación régimen especial",
+   "nombre": "CONTRATO EMPRÉSTITO BBVA COLOMBIA"
+  },
+  {
+   "id_del_portafolio": "CO1.BDOS.11248070",
+   "precio_base": "13545851247",
+   "primera": "2026-11-27T17:34:46.609",
+   "ultima": "2026-11-27T17:34:46.609",
+   "filas": "1",
+   "modalidad": "Concurso de méritos abierto",
+   "nombre": "CONCURO DE MERITOS"
+  },
+  {
+   "id_del_portafolio": "CO1.BDOS.11257154",
+   "precio_base": "4443097710",
+   "primera": "2026-11-30T14:33:53.907",
+   "ultima": "2026-11-30T14:33:53.907",
+   "filas": "1",
+   "modalidad": "Contratación directa",
+   "nombre": "AREAS ESTRATEGICAS"
+  },
+  {
+   "id_del_portafolio": "CO1.BDOS.11260725",
+   "precio_base": "2000000000",
+   "primera": "2026-11-30T22:13:35.500",
+   "ultima": "2026-11-30T22:13:35.500",
+   "filas": "1",
+   "modalidad": "Contratación directa",
+   "nombre": "FORTALECIMIENTO INSTITUCIONAL"
+  },
+  {
+   "id_del_portafolio": "CO1.BDOS.11260103",
+   "precio_base": "2000000000",
+   "primera": "2026-11-30T20:28:30.404",
+   "ultima": "2026-11-30T20:28:30.404",
+   "filas": "1",
+   "modalidad": "Contratación directa",
+   "nombre": "FORTALECIMIENTO INSTITUCIONAL"
+  },
+  {
+   "id_del_portafolio": "CO1.BDOS.11204193",
+   "precio_base": "1465000000",
+   "primera": "2026-11-19T10:22:06.371",
+   "ultima": "2026-11-19T10:22:06.371",
+   "filas": "1",
+   "modalidad": "Contratación régimen especial",
+   "nombre": "2026-656 AUNAR ESFUERZOS PARA ELABORAR LOS ESTUDIOS DE SOPORTE A LA MODIFICACIÓN EXCEPCIONAL DEL POT DE SAN JOSÉ DE CÚCUTA PARA EL PUERTO SECO MULTIMODAL; INCLUYENDO LOS ESTUDIOS"
+  },
+  {
+   "id_del_portafolio": "CO1.BDOS.11201620",
+   "precio_base": "1069316813",
+   "primera": "2026-11-18T21:40:16.443",
+   "ultima": "2026-11-18T21:40:16.443",
+   "filas": "1",
+   "modalidad": "Selección Abreviada de Menor Cuantía",
+   "nombre": "TOMA DE INFORMACIÓN; PROCESAMIENTO Y GENERACIÓN DE UN PRODUCTO CARTOGRÁFICO GEORREFERENCIADO TIPO GEMELO DIGITAL (DIGITAL TWIN)"
+  },
+  {
+   "id_del_portafolio": "CO1.BDOS.11175508",
+   "precio_base": "1000000000",
+   "primera": "2026-11-12T12:01:53.887",
+   "ultima": "2026-11-12T12:01:53.887",
+   "filas": "1",
+   "modalidad": "Contratación régimen especial (con ofertas)",
+   "nombre": "DESARROLLO CONJUNTO DE CAMPAÑAS ESTRATÉGICAS DE SEGURIDAD VIAL EN LAS DISTINTAS VÍAS URBANAS DEL MUNICIPIO DE SAN JOSÉ DE CÚCUTA"
+  },
+  {
+   "id_del_portafolio": "CO1.BDOS.11209512",
+   "precio_base": "670000000",
+   "primera": "2026-11-20T16:12:55.841",
+   "ultima": "2026-11-20T16:12:55.841",
+   "filas": "1",
+   "modalidad": "Contratación régimen especial",
+   "nombre": "2026CP-221 AUNAR ESFUERZOS TÉCNICOS; ADMINISTRATIVOS; ARTÍSTICOS Y FINANCIEROS PARA FORTALECER LA PRODUCCIÓN Y CIRCULACIÓN DE ESPECTÁCULOS PÚBLICOS DE LAS ARTES ESCÉNICAS EN LAS ÁREAS URBANA Y RURAL D"
+  },
+  {
+   "id_del_portafolio": "CO1.BDOS.11179431",
+   "precio_base": "499981890",
+   "primera": "2026-11-13T14:43:02.767",
+   "ultima": "2026-11-20T20:37:06.326",
+   "filas": "2",
+   "modalidad": "Selección abreviada subasta inversa",
+   "nombre": "ELEMENTOS PARA LOS INTERNOS DEL MUNICIPIO DE SAN JOSE DE CUCUTA (Presentación de oferta)"
+  },
+  {
+   "id_del_portafolio": "CO1.BDOS.11171837",
+   "precio_base": "319997962",
+   "primera": "2026-11-11T18:41:57.775",
+   "ultima": "2026-11-26T11:00:50.372",
+   "filas": "3",
+   "modalidad": "Selección Abreviada de Menor Cuantía",
+   "nombre": "REALIZAR OBRAS DE MITIGACIÓN EN DRENAJES Y CANALES NATURALES Y PUNTOS CRÍTICOS DEL MUNICIPIO DE SAN JOSÉ DE CÚCUTA (Manifestación de interés (Menor Cuantía)) (Presentación de oferta)"
+  },
+  {
+   "id_del_portafolio": "CO1.BDOS.11244959",
+   "precio_base": "304260000",
+   "primera": "2026-11-26T21:13:48.138",
+   "ultima": "2026-11-26T21:13:48.138",
+   "filas": "1",
+   "modalidad": "Contratación directa",
+   "nombre": "RENOVACIÓN DEL LICENCIAMIENTO DEL SOFTWARE QUE GARANTICE LA OPERATIVIDAD DEL PORTAL TNS"
+  },
+  {
+   "id_del_portafolio": "CO1.BDOS.11048731",
+   "precio_base": "300000000",
+   "primera": "2026-11-17T15:54:02.822",
+   "ultima": "2026-11-23T17:51:24.536",
+   "filas": "2",
+   "modalidad": "Selección Abreviada de Menor Cuantía",
+   "nombre": "2026D-397 PRESTACIÓN DE SERVICIOS MEDICO VETERINARIOS PARA LA REALIZACIÓN DE PROCEDIMIENTOS DE ESTERILIZACIÓN CANINA Y FELINA; DIRIGIDOS A HOGARES ESTRATO 1; 2 Y 3; ANIMALES ABANDONADOS Y EN HABITABIL"
+  },
+  {
+   "id_del_portafolio": "CO1.BDOS.11251034",
+   "precio_base": "285714286",
+   "primera": "2026-11-27T21:06:37.634",
+   "ultima": "2026-11-27T21:06:37.634",
+   "filas": "1",
+   "modalidad": "Contratación régimen especial",
+   "nombre": "2026EG-195 AUNAR ESFUERZOS TÉCNICOS; ADMINISTRATIVOS; FINANCIEROS Y LOGÍSTICOS PARA IMPLEMENTAR INICIATIVAS DE PARTICIPACIÓN CIUDADANA DE LAS MUJERES EN EL MUNICIPIO DE SAN JOSE DE CUCUTA"
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "consulta": {
+  "nombre": "dc019_cucuta_mes_distintos",
+  "dataset": "esjx-krut",
+  "params": {
+   "$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, count(*) as filas, count(distinct id_del_proceso) as procesos, count(distinct id_del_portafolio) as portafolios",
+   "$where": "fecha_de_publicacion_del >= '2024-01-01T00:00:00' and fecha_de_publicacion_del < '2026-12-01T00:00:00'",
+   "$group": "mes",
+   "$order": "mes",
+   "$limit": 100
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/esjx-krut.json?%24select=date_trunc_ym%28fecha_de_publicacion_del%29+as+mes%2C+count%28%2A%29+as+filas%2C+count%28distinct+id_del_proceso%29+as+procesos%2C+count%28distinct+id_del_portafolio%29+as+portafolios&%24where=fecha_de_publicacion_del+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+fecha_de_publicacion_del+%3C+%272026-12-01T00%3A00%3A00%27&%24group=mes&%24order=mes&%24limit=100",
+ "extraido": "2026-12-11T07:54:53.795295+00:00",
+ "meta": {
+  "id": "esjx-krut",
+  "nombre": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-11T04:53:36+00:00",
+  "url": "https://www.datos.gov.co/d/esjx-krut"
+ },
+ "filas": [
+  {
+   "mes": "2024-01-01T00:00:00.000",
+   "filas": "113",
+   "procesos": "113",
+   "portafolios": "113"
+  },
+  {
+   "mes": "2024-02-01T00:00:00.000",
+   "filas": "408",
+   "procesos": "408",
+   "portafolios": "407"
+  },
+  {
+   "mes": "2024-03-01T00:00:00.000",
+   "filas": "411",
+   "procesos": "411",
+   "portafolios": "411"
+  },
+  {
+   "mes": "2024-04-01T00:00:00.000",
+   "filas": "270",
+   "procesos": "270",
+   "portafolios": "262"
+  },
+  {
+   "mes": "2024-05-01T00:00:00.000",
+   "filas": "238",
+   "procesos": "238",
+   "portafolios": "236"
+  },
+  {
+   "mes": "2024-06-01T00:00:00.000",
+   "filas": "520",
+   "procesos": "520",
+   "portafolios": "515"
+  },
+  {
+   "mes": "2024-07-01T00:00:00.000",
+   "filas": "125",
+   "procesos": "125",
+   "portafolios": "114"
+  },
+  {
+   "mes": "2024-08-01T00:00:00.000",
+   "filas": "203",
+   "procesos": "203",
+   "portafolios": "200"
+  },
+  {
+   "mes": "2024-09-01T00:00:00.000",
+   "filas": "522",
+   "procesos": "522",
+   "portafolios": "513"
+  },
+  {
+   "mes": "2024-10-01T00:00:00.000",
+   "filas": "613",
+   "procesos": "613",
+   "portafolios": "608"
+  },
+  {
+   "mes": "2024-11-01T00:00:00.000",
+   "filas": "585",
+   "procesos": "585",
+   "portafolios": "576"
+  },
+  {
+   "mes": "2024-12-01T00:00:00.000",
+   "filas": "161",
+   "procesos": "161",
+   "portafolios": "149"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "filas": "290",
+   "procesos": "290",
+   "portafolios": "290"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "filas": "843",
+   "procesos": "843",
+   "portafolios": "841"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "filas": "690",
+   "procesos": "690",
+   "portafolios": "683"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "filas": "356",
+   "procesos": "356",
+   "portafolios": "355"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "filas": "531",
+   "procesos": "531",
+   "portafolios": "522"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "filas": "289",
+   "procesos": "289",
+   "portafolios": "285"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "filas": "453",
+   "procesos": "453",
+   "portafolios": "444"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "filas": "424",
+   "procesos": "424",
+   "portafolios": "418"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "filas": "439",
+   "procesos": "439",
+   "portafolios": "436"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "filas": "732",
+   "procesos": "732",
+   "portafolios": "722"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "filas": "751",
+   "procesos": "751",
+   "portafolios": "745"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "filas": "99",
+   "procesos": "99",
+   "portafolios": "91"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "filas": "4320",
+   "procesos": "4320",
+   "portafolios": "4320"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "filas": "67",
+   "procesos": "67",
+   "portafolios": "59"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "filas": "38",
+   "procesos": "38",
+   "portafolios": "34"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "filas": "43",
+   "procesos": "43",
+   "portafolios": "37"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "filas": "41",
+   "procesos": "41",
+   "portafolios": "34"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "filas": "30",
+   "procesos": "30",
+   "portafolios": "24"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "filas": "482",
+   "procesos": "482",
+   "portafolios": "482"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "filas": "903",
+   "procesos": "903",
+   "portafolios": "899"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "filas": "568",
+   "procesos": "568",
+   "portafolios": "561"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "filas": "849",
+   "procesos": "849",
+   "portafolios": "844"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "filas": "371",
+   "procesos": "371",
+   "portafolios": "364"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "consulta": {
+  "nombre": "dc019_cucuta_tipo_nov",
+  "dataset": "esjx-krut",
+  "params": {
+   "$select": "date_extract_y(fecha_de_publicacion_del) as anio, tipo_de_contrato, count(distinct id_del_portafolio) as portafolios",
+   "$where": "date_extract_m(fecha_de_publicacion_del) = 11 and fecha_de_publicacion_del >= '2025-11-01T00:00:00' and fecha_de_publicacion_del < '2026-12-01T00:00:00'",
+   "$group": "anio, tipo_de_contrato",
+   "$order": "anio, portafolios desc",
+   "$limit": 200
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/esjx-krut.json?%24select=date_extract_y%28fecha_de_publicacion_del%29+as+anio%2C+tipo_de_contrato%2C+count%28distinct+id_del_portafolio%29+as+portafolios&%24where=date_extract_m%28fecha_de_publicacion_del%29+%3D+11+and+fecha_de_publicacion_del+%3E%3D+%272025-11-01T00%3A00%3A00%27+and+fecha_de_publicacion_del+%3C+%272026-12-01T00%3A00%3A00%27&%24group=anio%2C+tipo_de_contrato&%24order=anio%2C+portafolios+desc&%24limit=200",
+ "extraido": "2026-12-11T07:54:55.799655+00:00",
+ "meta": {
+  "id": "esjx-krut",
+  "nombre": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-11T04:53:36+00:00",
+  "url": "https://www.datos.gov.co/d/esjx-krut"
+ },
+ "filas": [
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Prestación de servicios",
+   "portafolios": "667"
+  },
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "No Especificado",
+   "portafolios": "27"
+  },
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "portafolios": "18"
+  },
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Otro",
+   "portafolios": "11"
+  },
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Compraventa",
+   "portafolios": "10"
+  },
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Suministros",
+   "portafolios": "6"
+  },
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Obra",
+   "portafolios": "5"
+  },
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Arrendamiento de inmuebles",
+   "portafolios": "1"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Prestación de servicios",
+   "portafolios": "313"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "No Especificado",
+   "portafolios": "20"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Obra",
+   "portafolios": "6"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "portafolios": "6"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Otro",
+   "portafolios": "6"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Consultoría",
+   "portafolios": "5"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Suministros",
+   "portafolios": "2"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Arrendamiento de inmuebles",
+   "portafolios": "2"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Interventoría",
+   "portafolios": "1"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Compraventa",
+   "portafolios": "1"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Servicios financieros",
+   "portafolios": "1"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Comodato",
+   "portafolios": "1"
+  }
+ ]
+}

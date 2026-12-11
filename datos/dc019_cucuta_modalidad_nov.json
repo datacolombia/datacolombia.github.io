@@ -1,0 +1,198 @@
+{
+ "consulta": {
+  "nombre": "dc019_cucuta_modalidad_nov",
+  "dataset": "esjx-krut",
+  "params": {
+   "$select": "date_extract_y(fecha_de_publicacion_del) as anio, modalidad_de_contratacion, count(*) as filas, count(distinct id_del_portafolio) as portafolios",
+   "$where": "date_extract_m(fecha_de_publicacion_del) = 11 and fecha_de_publicacion_del >= '2024-11-01T00:00:00' and fecha_de_publicacion_del < '2026-12-01T00:00:00'",
+   "$group": "anio, modalidad_de_contratacion",
+   "$order": "anio, portafolios desc",
+   "$limit": 200
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/esjx-krut.json?%24select=date_extract_y%28fecha_de_publicacion_del%29+as+anio%2C+modalidad_de_contratacion%2C+count%28%2A%29+as+filas%2C+count%28distinct+id_del_portafolio%29+as+portafolios&%24where=date_extract_m%28fecha_de_publicacion_del%29+%3D+11+and+fecha_de_publicacion_del+%3E%3D+%272024-11-01T00%3A00%3A00%27+and+fecha_de_publicacion_del+%3C+%272026-12-01T00%3A00%3A00%27&%24group=anio%2C+modalidad_de_contratacion&%24order=anio%2C+portafolios+desc&%24limit=200",
+ "extraido": "2026-12-11T07:54:54.830686+00:00",
+ "meta": {
+  "id": "esjx-krut",
+  "nombre": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-11T04:53:36+00:00",
+  "url": "https://www.datos.gov.co/d/esjx-krut"
+ },
+ "filas": [
+  {
+   "anio": "2024",
+   "modalidad_de_contratacion": "Contratación directa",
+   "filas": "523",
+   "portafolios": "523"
+  },
+  {
+   "anio": "2024",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "filas": "19",
+   "portafolios": "19"
+  },
+  {
+   "anio": "2024",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "filas": "16",
+   "portafolios": "16"
+  },
+  {
+   "anio": "2024",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "filas": "12",
+   "portafolios": "6"
+  },
+  {
+   "anio": "2024",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "filas": "3",
+   "portafolios": "3"
+  },
+  {
+   "anio": "2024",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "filas": "6",
+   "portafolios": "3"
+  },
+  {
+   "anio": "2024",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "filas": "2",
+   "portafolios": "2"
+  },
+  {
+   "anio": "2024",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "filas": "2",
+   "portafolios": "2"
+  },
+  {
+   "anio": "2024",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "filas": "1",
+   "portafolios": "1"
+  },
+  {
+   "anio": "2024",
+   "modalidad_de_contratacion": "Licitación pública",
+   "filas": "1",
+   "portafolios": "1"
+  },
+  {
+   "anio": "2025",
+   "modalidad_de_contratacion": "Contratación directa",
+   "filas": "646",
+   "portafolios": "646"
+  },
+  {
+   "anio": "2025",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "filas": "32",
+   "portafolios": "32"
+  },
+  {
+   "anio": "2025",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "filas": "27",
+   "portafolios": "27"
+  },
+  {
+   "anio": "2025",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "filas": "20",
+   "portafolios": "20"
+  },
+  {
+   "anio": "2025",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "filas": "13",
+   "portafolios": "7"
+  },
+  {
+   "anio": "2025",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "filas": "6",
+   "portafolios": "6"
+  },
+  {
+   "anio": "2025",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "filas": "3",
+   "portafolios": "3"
+  },
+  {
+   "anio": "2025",
+   "modalidad_de_contratacion": "Licitación pública",
+   "filas": "2",
+   "portafolios": "2"
+  },
+  {
+   "anio": "2025",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "filas": "2",
+   "portafolios": "2"
+  },
+  {
+   "anio": "2026",
+   "modalidad_de_contratacion": "Contratación directa",
+   "filas": "310",
+   "portafolios": "310"
+  },
+  {
+   "anio": "2026",
+   "modalidad_de_contratacion": "Solicitud de información a los Proveedores",
+   "filas": "20",
+   "portafolios": "20"
+  },
+  {
+   "anio": "2026",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "filas": "17",
+   "portafolios": "17"
+  },
+  {
+   "anio": "2026",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "filas": "6",
+   "portafolios": "6"
+  },
+  {
+   "anio": "2026",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "filas": "11",
+   "portafolios": "5"
+  },
+  {
+   "anio": "2026",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "filas": "2",
+   "portafolios": "2"
+  },
+  {
+   "anio": "2026",
+   "modalidad_de_contratacion": "Licitación pública",
+   "filas": "1",
+   "portafolios": "1"
+  },
+  {
+   "anio": "2026",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "filas": "1",
+   "portafolios": "1"
+  },
+  {
+   "anio": "2026",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "filas": "2",
+   "portafolios": "1"
+  },
+  {
+   "anio": "2026",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "filas": "1",
+   "portafolios": "1"
+  }
+ ]
+}
