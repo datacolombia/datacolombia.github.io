@@ -1,0 +1,18 @@
+[
+ {"nombre": "dc019_cucuta_mes_distintos", "dataset": "esjx-krut",
+  "params": {"$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, count(*) as filas, count(distinct id_del_proceso) as procesos, count(distinct id_del_portafolio) as portafolios",
+             "$where": "fecha_de_publicacion_del >= '2024-01-01T00:00:00' and fecha_de_publicacion_del < '2026-12-01T00:00:00'",
+             "$group": "mes", "$order": "mes", "$limit": 100}},
+ {"nombre": "dc019_cucuta_modalidad_nov", "dataset": "esjx-krut",
+  "params": {"$select": "date_extract_y(fecha_de_publicacion_del) as anio, modalidad_de_contratacion, count(*) as filas, count(distinct id_del_portafolio) as portafolios",
+             "$where": "date_extract_m(fecha_de_publicacion_del) = 11 and fecha_de_publicacion_del >= '2024-11-01T00:00:00' and fecha_de_publicacion_del < '2026-12-01T00:00:00'",
+             "$group": "anio, modalidad_de_contratacion", "$order": "anio, portafolios desc", "$limit": 200}},
+ {"nombre": "dc019_cucuta_tipo_nov", "dataset": "esjx-krut",
+  "params": {"$select": "date_extract_y(fecha_de_publicacion_del) as anio, tipo_de_contrato, count(distinct id_del_portafolio) as portafolios",
+             "$where": "date_extract_m(fecha_de_publicacion_del) = 11 and fecha_de_publicacion_del >= '2025-11-01T00:00:00' and fecha_de_publicacion_del < '2026-12-01T00:00:00'",
+             "$group": "anio, tipo_de_contrato", "$order": "anio, portafolios desc", "$limit": 200}},
+ {"nombre": "dc019_cucuta_portafolio_mayores", "dataset": "esjx-krut",
+  "params": {"$select": "id_del_portafolio, max(precio_base) as precio_base, min(fecha_de_publicacion_del) as primera, max(fecha_de_publicacion_del) as ultima, count(*) as filas, max(modalidad_de_contratacion) as modalidad, max(nombre_del_procedimiento) as nombre",
+             "$where": "fecha_de_publicacion_del >= '2026-11-01T00:00:00' and fecha_de_publicacion_del < '2026-12-01T00:00:00'",
+             "$group": "id_del_portafolio", "$order": "precio_base desc", "$limit": 15}}
+]
