@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/esjx-krut.json?%24select=modalidad_de_contratacion%2C+date_trunc_ym%28fecha_de_publicacion_del%29+as+mes%2C+count%28%2A%29+as+procesos%2C+sum%28precio_base%29+as+valor&%24where=fecha_de_publicacion_del+%3E%3D+%272025-09-01T00%3A00%3A00%27&%24group=modalidad_de_contratacion%2C+mes&%24order=mes%2C+procesos+desc&%24limit=1000",
- "extraido": "2026-12-10T22:50:55.714231+00:00",
+ "extraido": "2026-12-11T08:08:24.704209+00:00",
  "meta": {
   "id": "esjx-krut",
   "nombre": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-12-09T15:29:16+00:00",
+  "actualizado": "2026-12-11T04:53:36+00:00",
   "url": "https://www.datos.gov.co/d/esjx-krut"
  },
  "filas": [

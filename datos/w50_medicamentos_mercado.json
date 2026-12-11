@@ -10,7 +10,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/nauz-qkjw.json?%24select=mercado_relevante%2C+count%28%2A%29+as+presentaciones&%24group=mercado_relevante&%24order=presentaciones+desc&%24limit=3000",
- "extraido": "2026-12-10T22:51:19.029604+00:00",
+ "extraido": "2026-12-11T08:08:59.804150+00:00",
  "meta": {
   "id": "nauz-qkjw",
   "nombre": "Precio máximo de venta de los medicamentos por presentación comercial",
