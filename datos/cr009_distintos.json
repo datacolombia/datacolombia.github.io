@@ -1,0 +1,26 @@
+{
+ "consulta": {
+  "nombre": "cr009_distintos",
+  "dataset": "nauz-qkjw",
+  "params": {
+   "$select": "count(distinct medicamento) as presentaciones, count(distinct mercado_relevante) as mercados, count(*) as filas",
+   "$where": "circular_cnpmdm = 'Circular 22 de 2026'"
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/nauz-qkjw.json?%24select=count%28distinct+medicamento%29+as+presentaciones%2C+count%28distinct+mercado_relevante%29+as+mercados%2C+count%28%2A%29+as+filas&%24where=circular_cnpmdm+%3D+%27Circular+22+de+2026%27",
+ "extraido": "2026-12-12T07:55:17.920075+00:00",
+ "meta": {
+  "id": "nauz-qkjw",
+  "nombre": "Precio máximo de venta de los medicamentos por presentación comercial",
+  "entidad": "Ministerio de salud y protección social",
+  "actualizado": "2026-11-17T21:20:49+00:00",
+  "url": "https://www.datos.gov.co/d/nauz-qkjw"
+ },
+ "filas": [
+  {
+   "presentaciones": "26001",
+   "mercados": "701",
+   "filas": "39435"
+  }
+ ]
+}

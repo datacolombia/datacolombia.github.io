@@ -1,0 +1,46 @@
+{
+ "consulta": {
+  "nombre": "cr009_estado_regulacion",
+  "dataset": "nauz-qkjw",
+  "params": {
+   "$select": "circular_cnpmdm, case(precio_maximo_de_venta_transaccion_final_comercial is null, 'vacio', upper(precio_maximo_de_venta_transaccion_final_comercial) like '%REGULADO%', 'no_regulado', true, 'con_precio') as final, case(precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial is null, 'vacio', upper(precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial) like '%REGULADO%', 'no_regulado', true, 'con_precio') as primaria, count(*) as filas",
+   "$group": "circular_cnpmdm, final, primaria",
+   "$limit": 100
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/nauz-qkjw.json?%24select=circular_cnpmdm%2C+case%28precio_maximo_de_venta_transaccion_final_comercial+is+null%2C+%27vacio%27%2C+upper%28precio_maximo_de_venta_transaccion_final_comercial%29+like+%27%25REGULADO%25%27%2C+%27no_regulado%27%2C+true%2C+%27con_precio%27%29+as+final%2C+case%28precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial+is+null%2C+%27vacio%27%2C+upper%28precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial%29+like+%27%25REGULADO%25%27%2C+%27no_regulado%27%2C+true%2C+%27con_precio%27%29+as+primaria%2C+count%28%2A%29+as+filas&%24group=circular_cnpmdm%2C+final%2C+primaria&%24limit=100",
+ "extraido": "2026-12-12T07:55:17.260388+00:00",
+ "meta": {
+  "id": "nauz-qkjw",
+  "nombre": "Precio máximo de venta de los medicamentos por presentación comercial",
+  "entidad": "Ministerio de salud y protección social",
+  "actualizado": "2026-11-17T21:20:49+00:00",
+  "url": "https://www.datos.gov.co/d/nauz-qkjw"
+ },
+ "filas": [
+  {
+   "circular_cnpmdm": "Circular 04 de 2016",
+   "final": "no_regulado",
+   "primaria": "con_precio",
+   "filas": "19"
+  },
+  {
+   "circular_cnpmdm": "Circular 06 de 2013",
+   "final": "con_precio",
+   "primaria": "con_precio",
+   "filas": "4"
+  },
+  {
+   "circular_cnpmdm": "Circular 22 de 2026",
+   "final": "vacio",
+   "primaria": "con_precio",
+   "filas": "27235"
+  },
+  {
+   "circular_cnpmdm": "Circular 22 de 2026",
+   "final": "vacio",
+   "primaria": "no_regulado",
+   "filas": "12200"
+  }
+ ]
+}
