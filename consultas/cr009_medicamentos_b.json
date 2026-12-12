@@ -1,0 +1,7 @@
+[
+ {"nombre": "cr009_presentacion_precio", "dataset": "nauz-qkjw",
+  "params": {"$select": "mercado_relevante, medicamento, precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial as precio, unidad_de_medida, cantidad_por_unidad_de_medida as cantidad, count(*) as filas",
+             "$where": "circular_cnpmdm = 'Circular 22 de 2026'",
+             "$group": "mercado_relevante, medicamento, precio, unidad_de_medida, cantidad",
+             "$order": "mercado_relevante, medicamento", "$limit": 50000}}
+]
