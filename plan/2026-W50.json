@@ -498,7 +498,10 @@
      "Mano sosteniendo una caja de medicamento o la factura de una droguería (sin datos personales)"
     ],
     "plazo": "2026-12-11 22:00"
-   }
+   },
+   "codigo": "CR-009",
+   "hecho": true,
+   "cambio": "Se cuentan presentaciones distintas (26.001), no filas (39.435); los precios con tope son los de la transacción primaria y secundaria comercial (la columna de venta final está vacía). Barras: los 4 mercados con más presentaciones con tope (montelukast, valsartán y orlistat figuran como «No Regulado» en el canal comercial). Histograma 3D: % de presentaciones orales e inyectables por rango de precio (las 4 formas no se leían). Sin fotos (excepcion_fotos)."
   },
   {
    "fecha": "2026-12-13",

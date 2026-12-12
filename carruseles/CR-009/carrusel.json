@@ -1,0 +1,143 @@
+{
+ "codigo": "CR-009",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-12T10:40:00-05:00",
+ "seccion": "sociedad",
+ "codigo_seccion": "SOC",
+ "tema": "Medicamentos con precio máximo de venta (Circular 22 de 2026)",
+ "enfoque": "modalidad",
+ "territorio": "Colombia",
+ "sensible": false,
+ "datos_recientes": false,
+ "ultimo_dato": "2026-08-19",
+ "periodo": "Circular 22 de 2026, vigente desde el 19 de agosto de 2026 (la última en la base)",
+ "excepcion_fotos": "No llegaron fotos para el 12 de diciembre (plazo: 11 dic., 22:00) y el banco solo tiene una foto de cifras (datáfono) que no corresponde al tema; carrusel sin fotos, con diapositivas de texto en su lugar.",
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Salud y Protección Social",
+   "dataset": "nauz-qkjw",
+   "nombre": "Precio máximo de venta de los medicamentos por presentación comercial",
+   "consulta": "datos/cr009_presentacion_precio.json"
+  }
+ ],
+ "texto_publicacion": "Desde el 19 de agosto de 2026, 17.605 presentaciones comerciales de medicamentos tienen precio máximo de venta en el canal comercial, el 68 % de las 26.001 que registra la base. La pregabalina oral es el mercado con más presentaciones con tope (739). Según la Comisión Nacional de Precios de Medicamentos y Dispositivos Médicos, la circular actualizó 528 mercados relevantes e incorporó 33. La base fija el tope para ventas entre laboratorios, distribuidores y puntos de venta; no trae el precio final al público.\nFuente: Ministerio de Salud y Protección Social, datos abiertos en www.datos.gov.co. Consulta: 12 dic. 2026.\n#DataColombia #Salud #DatosAbiertos",
+ "hashtags": [
+  "#DataColombia",
+  "#Salud",
+  "#DatosAbiertos"
+ ],
+ "expediente": {
+  "pregunta": "¿Cuántas presentaciones de medicamentos tienen un precio máximo fijado por el Gobierno y cómo se calcula ese tope?",
+  "metodo": "La base «Precio máximo de venta de los medicamentos por presentación comercial» del Ministerio de Salud y Protección Social (actualizada el 17 de noviembre de 2026) trae una fila por presentación y mercado relevante, con la circular de la Comisión Nacional de Precios de Medicamentos y Dispositivos Médicos que la regula. Tomamos las 39.435 filas de la Circular 22 de 2026 (vigente desde el 19 de agosto de 2026) y las agrupamos por presentación comercial (nombre completo, que incluye concentración, número de unidades y laboratorio): quedan 26.001 presentaciones distintas en 701 mercados relevantes. Una presentación tiene tope si la columna «precio máximo de venta transacción primaria y secundaria comercial» trae un valor numérico; si dice «No Regulado», no lo tiene en ese canal. Los precios vienen como texto y se convirtieron a número. Para el rango de precio se usó el tope por presentación; para la forma farmacéutica, el nombre del mercado relevante (inyectable, sólido oral, líquido y otras vías). El precio por unidad es el tope dividido por la cantidad de la presentación en la unidad de medida de la base (mg en la mayoría). Cifras recalculadas con código el 12 de diciembre de 2026.",
+  "hallazgos": [
+   "Circular 22 de 2026: 26.001 presentaciones comerciales en 701 mercados relevantes (39.435 filas, porque algunas presentaciones se repiten).",
+   "17.605 presentaciones (67,7 %) tienen precio máximo en el canal comercial, en 430 mercados; 8.396, en 271 mercados, figuran como «No Regulado» en esa columna.",
+   "Mercados con más presentaciones con tope: pregabalina oral 739, quetiapina 599, lamotrigina 391, enoxaparina inyectable 368, telmisartán 358 y levetiracetam 338.",
+   "Mediana del tope por presentación: 44.800 pesos en sólidos orales y 519.869 en inyectables; el 52 % de los inyectables con tope supera el medio millón de pesos y el 68 % de los sólidos orales queda por debajo de 100.000.",
+   "El tope se fija por unidad: en 380 de los 382 mercados con dos o más presentaciones con tope, el precio máximo por miligramo (u otra unidad) es el mismo para todas. Ejemplo: pregabalina, 20,58 pesos por miligramo; 30 tabletas de 150 mg, 92.610 pesos; 100 tabletas, 308.700."
+  ],
+  "limitaciones": [
+   "El precio máximo no es el precio en la droguería: la base trae el tope de la transacción primaria y secundaria comercial (ventas de laboratorios y distribuidores); la columna de venta final comercial está vacía para la Circular 22 de 2026.",
+   "La circular también fija topes para el canal institucional, que este análisis no revisa; «No Regulado» se refiere solo a la columna comercial.",
+   "La base tiene una sola circular vigente (más 23 filas de circulares de 2013 y 2016): no permite comparar con los topes anteriores.",
+   "15 presentaciones aparecen con dos combinaciones de precio o cantidad (p. ej., en dos mercados); se tomó el tope mayor. Las dos excepciones al mismo precio por unidad son mercados que agrupan concentraciones o ciclos distintos (alirocumab; dienogest con estradiol).",
+   "Las cifras de la circular (528 mercados actualizados y 33 incorporados) vienen del texto de la Circular 22 de 2026 publicado por el Ministerio de Salud y Protección Social."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "¿Cuántos medicamentos tienen tope?",
+   "subtitulo": "Presentaciones con precio máximo · Circular 22 de 2026",
+   "cifra": "17.605"
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Presentaciones con precio máximo, por mercado",
+   "big": 739,
+   "desc": "presentaciones de [pregabalina] oral tienen tope; es el mercado con más",
+   "barras": [
+    [
+     "Pregabalina",
+     739
+    ],
+    [
+     "Quetiapina",
+     599
+    ],
+    [
+     "Lamotrigina",
+     391
+    ],
+    [
+     "Enoxaparina",
+     368
+    ]
+   ],
+   "resaltar": 0
+  },
+  {
+   "tipo": "texto",
+   "ov": "Qué trae la base",
+   "texto": "26.001 presentaciones en 701 mercados. [17.605] (68 %) tienen precio máximo en el canal comercial; 8.396 figuran como «No Regulado»."
+  },
+  {
+   "tipo": "grafica",
+   "ov": "% de presentaciones con tope, por precio",
+   "texto": "La mitad de los inyectables supera el [medio millón] de pesos",
+   "histograma3d": {
+    "filas": [
+     "Inyectables",
+     "Orales"
+    ],
+    "columnas": [
+     "<20 mil",
+     "20–100 mil",
+     "100–500 mil",
+     "0,5–2 M",
+     ">2 M"
+    ],
+    "valores": [
+     [
+      6,
+      16,
+      27,
+      26,
+      25
+     ],
+     [
+      31,
+      37,
+      21,
+      6,
+      5
+     ]
+    ]
+   },
+   "histograma3d_foco": [
+    0,
+    4
+   ],
+   "dec": 0
+  },
+  {
+   "tipo": "texto",
+   "ov": "El tope se fija por miligramo",
+   "texto": "En 380 de 382 mercados, todas las presentaciones tienen el [mismo tope por miligramo]. Pregabalina de 150 mg: 30 tabletas, 92.610 pesos; 100 tabletas, 308.700."
+  },
+  {
+   "tipo": "metodo",
+   "texto": "El tope rige las ventas de laboratorios y distribuidores (transacción primaria y secundaria): [no es el precio de mostrador]. Contamos presentaciones distintas, no filas: la base repite algunas."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Ministerio de Salud y Protección Social",
+   "conjunto": "Precio máximo de venta de los medicamentos por presentación comercial",
+   "consulta": "12 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
