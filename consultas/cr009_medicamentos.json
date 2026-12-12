@@ -1,0 +1,18 @@
+[
+ {"nombre": "cr009_estado_regulacion", "dataset": "nauz-qkjw",
+  "params": {"$select": "circular_cnpmdm, case(precio_maximo_de_venta_transaccion_final_comercial is null, 'vacio', upper(precio_maximo_de_venta_transaccion_final_comercial) like '%REGULADO%', 'no_regulado', true, 'con_precio') as final, case(precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial is null, 'vacio', upper(precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial) like '%REGULADO%', 'no_regulado', true, 'con_precio') as primaria, count(*) as filas",
+             "$group": "circular_cnpmdm, final, primaria", "$limit": 100}},
+ {"nombre": "cr009_distintos", "dataset": "nauz-qkjw",
+  "params": {"$select": "count(distinct medicamento) as presentaciones, count(distinct mercado_relevante) as mercados, count(*) as filas",
+             "$where": "circular_cnpmdm = 'Circular 22 de 2026'"}},
+ {"nombre": "cr009_mercado_precio", "dataset": "nauz-qkjw",
+  "params": {"$select": "mercado_relevante, precio_maximo_de_venta_transaccion_final_comercial as precio_final, precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial as precio_primaria, unidad_de_medida, cantidad_por_unidad_de_medida as cantidad, count(*) as filas",
+             "$where": "circular_cnpmdm = 'Circular 22 de 2026'",
+             "$group": "mercado_relevante, precio_final, precio_primaria, unidad_de_medida, cantidad",
+             "$order": "mercado_relevante", "$limit": 50000}},
+ {"nombre": "cr009_presentaciones", "dataset": "nauz-qkjw",
+  "params": {"$select": "mercado_relevante, medicamento, precio_maximo_de_venta_transaccion_final_comercial as precio_final, count(*) as filas",
+             "$where": "circular_cnpmdm = 'Circular 22 de 2026'",
+             "$group": "mercado_relevante, medicamento, precio_final",
+             "$order": "mercado_relevante", "$limit": 50000}}
+]
