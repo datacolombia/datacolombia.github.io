@@ -1,0 +1,197 @@
+{
+ "codigo": "CR-010",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-13T10:40:00-05:00",
+ "seccion": "por_dentro",
+ "codigo_seccion": "TER",
+ "tema": "Contratos firmados por la Alcaldía de Cúcuta en noviembre de 2026",
+ "enfoque": "modalidad",
+ "territorio": "Cúcuta",
+ "sensible": false,
+ "periodo": "Noviembre de 2026, el último mes cerrado (contexto: diciembre de 2025 a noviembre de 2026)",
+ "amplia": "DC-019",
+ "excepcion_fotos": "No llegaron fotos para el 13 de diciembre (plazo: 12 dic., 22:00) y el banco solo tiene una foto de cifras (datáfono) que no corresponde al tema; carrusel sin fotos, con diapositivas de gráfica y texto en su lugar.",
+ "fuentes": [
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "s23i-szqb",
+   "nombre": "Contratos Electronicos Alcaldía de Cúcuta",
+   "consulta": "datos/cr010_cucuta_mes_distintos.json"
+  },
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "s23i-szqb",
+   "nombre": "Contratos Electronicos Alcaldía de Cúcuta",
+   "consulta": "datos/cr010_cucuta_tipo_nov.json"
+  },
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "s23i-szqb",
+   "nombre": "Contratos Electronicos Alcaldía de Cúcuta",
+   "consulta": "datos/cr010_cucuta_ps_rangos_nov.json"
+  }
+ ],
+ "texto_publicacion": "La Alcaldía de Cúcuta firmó 315 contratos en noviembre de 2026, el último mes cerrado: menos de la mitad de los 678 de noviembre de 2025. El 93 % fue de prestación de servicios, casi todos por menos de 10 millones. En el año van 7.191; entre febrero y junio se firmaron 94, mientras regía la restricción de la Ley de Garantías, que terminó con la segunda vuelta presidencial del 21 de junio, según la Registraduría Nacional del Estado Civil. La base cuenta contratos electrónicos por fecha de firma.\nFuente: Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, datos abiertos en www.datos.gov.co. Consulta: 13 dic. 2026.\n#DataColombia #SECOP #Cúcuta",
+ "hashtags": [
+  "#DataColombia",
+  "#SECOP",
+  "#Cúcuta"
+ ],
+ "expediente": {
+  "pregunta": "¿Qué tipo de contratos firmó la Alcaldía de Cúcuta en noviembre de 2026 y cómo se compara con los meses anteriores?",
+  "metodo": "La base «Contratos Electronicos Alcaldía de Cúcuta» (s23i-szqb), publicada por la Agencia Nacional de Contratación Pública - Colombia Compra Eficiente desde el SECOP II y actualizada el 12 de diciembre de 2026, trae una fila por contrato electrónico de la entidad «Municipio de San José de Cúcuta» (única entidad en la base desde 2025). Contamos contratos por mes según la fecha de firma; el número de filas coincide con el de identificadores de contrato distintos. Para noviembre de 2026 agrupamos por tipo de contrato y, en prestación de servicios, por rango de valor del contrato. Diciembre de 2026 no se usa (mes en curso). Cifras recalculadas con código el 13 de diciembre de 2026. Las fechas de la Ley de Garantías vienen de la Ley 996 de 2005 (artículo 33, citado en la Circular Externa 001 de 2026 de Colombia Compra Eficiente) y de la Registraduría Nacional del Estado Civil (segunda vuelta presidencial: 21 de junio de 2026).",
+  "hallazgos": [
+   "Noviembre de 2026: 315 contratos firmados, frente a 786 en octubre y 678 en noviembre de 2025 (−53,5 %); en noviembre de 2024 fueron 537.",
+   "Prestación de servicios: 294 de los 315 (93 %), pero solo el 18 % del valor registrado en el mes (2.771 de 15.667 millones de pesos); 285 de esos 294 (97 %) valen menos de 10 millones: 174 por menos de 5 millones y 111 entre 5 y 10 millones. Valor promedio: 9,4 millones.",
+   "Los otros 21 contratos de noviembre: 6 convenios del Decreto 092 de 2017 (3.837 millones), 5 de obra (1.924 millones), 5 clasificados como «otro» (6.723 millones), 2 de suministros, 2 de arrendamiento de inmuebles y 1 comodato.",
+   "Enero de 2026 concentró 4.153 contratos (272 en enero de 2025). Entre febrero y junio de 2026 se firmaron 94 (2.591 en los mismos meses de 2025). La Ley 996 de 2005 prohíbe la contratación directa desde cuatro meses antes de la elección presidencial y hasta la segunda vuelta, que fue el 21 de junio de 2026.",
+   "El mismo patrón aparece en 2022, el anterior año de elección presidencial: 1.501 contratos en enero y entre 40 y 104 al mes de marzo a julio.",
+   "Enero a noviembre de 2026: 7.191 contratos, frente a 5.358 en el mismo periodo de 2025 (+34 %)."
+  ],
+  "limitaciones": [
+   "La base registra contratos electrónicos del SECOP II; no incluye contratos que la Alcaldía haya gestionado por fuera de esa plataforma ni los de sus entidades descentralizadas.",
+   "Contar contratos no mide el gasto: un contrato de obra puede valer más que cientos de contratos de prestación de servicios. Los valores son los registrados en la base y no se verificaron uno por uno.",
+   "77 de los contratos de noviembre de 2026 figuran en estado «Aprobado» (aún sin iniciar ejecución); el número del mes puede cambiar si la entidad registra contratos con fecha de firma atrasada.",
+   "La caída de noviembre frente a octubre no tiene una causa identificada en la base; la relación entre la Ley de Garantías y los meses de febrero a junio es una lectura del calendario legal, no un dato de la base."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "¿Qué firmó la Alcaldía de Cúcuta?",
+   "subtitulo": "Contratos firmados en noviembre de 2026, el último mes cerrado",
+   "cifra": "315"
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Contratos firmados en noviembre",
+   "big": 315,
+   "desc": "contratos en noviembre de 2026, [menos de la mitad] que en noviembre de 2025",
+   "barras": [
+    [
+     "Nov. 2024",
+     537
+    ],
+    [
+     "Nov. 2025",
+     678
+    ],
+    [
+     "Nov. 2026",
+     315
+    ]
+   ]
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Contratos firmados por mes · dic. 2025 a nov. 2026",
+   "texto": "[4.153] en enero; de febrero a junio, 94",
+   "linea3d": [
+    [
+     "Dic. 2025",
+     69
+    ],
+    [
+     "Ene.",
+     4153
+    ],
+    [
+     "Feb.",
+     18
+    ],
+    [
+     "Mar.",
+     32
+    ],
+    [
+     "Abr.",
+     16
+    ],
+    [
+     "May.",
+     13
+    ],
+    [
+     "Jun.",
+     15
+    ],
+    [
+     "Jul.",
+     454
+    ],
+    [
+     "Ago.",
+     853
+    ],
+    [
+     "Sep.",
+     536
+    ],
+    [
+     "Oct.",
+     786
+    ],
+    [
+     "Nov. 2026",
+     315
+    ]
+   ],
+   "linea3d_marcas": [
+    1,
+    6,
+    11
+   ],
+   "linea3d_desde_cero": true
+  },
+  {
+   "tipo": "texto",
+   "ov": "Lo que dice la Ley de Garantías",
+   "texto": "La Ley de Garantías prohíbe la [contratación directa] desde cuatro meses antes de la elección presidencial hasta la segunda vuelta, el 21 de junio de 2026."
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Prestación de servicios en noviembre",
+   "big": 93,
+   "desc": "294 de 315 contratos; [97 %] de ellos por menos de 10 millones",
+   "barras": [
+    [
+     "< 5 M",
+     174
+    ],
+    [
+     "5–10 M",
+     111
+    ],
+    [
+     "10–50 M",
+     3
+    ],
+    [
+     "≥ 50 M",
+     6
+    ]
+   ],
+   "resaltar": 0,
+   "suf": " %"
+  },
+  {
+   "tipo": "texto",
+   "ov": "Muchos contratos, poco valor",
+   "texto": "La prestación de servicios fue el 93 % de los contratos, pero solo el [18 % del valor] registrado en noviembre. Hubo además 6 convenios y 5 contratos de obra."
+  },
+  {
+   "tipo": "metodo",
+   "texto": "Contamos contratos electrónicos del SECOP II por [fecha de firma]. Un proceso publicado no es un contrato firmado; contar contratos no mide el gasto."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "conjunto": "Contratos Electronicos Alcaldía de Cúcuta (SECOP II)",
+   "consulta": "13 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
