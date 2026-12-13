@@ -1,0 +1,144 @@
+{
+ "consulta": {
+  "nombre": "cr010_cucuta_tipo_nov",
+  "dataset": "s23i-szqb",
+  "params": {
+   "$select": "date_extract_y(fecha_de_firma) as anio, tipo_de_contrato, count(*) as filas, sum(valor_del_contrato) as valor, max(valor_del_contrato) as maximo, avg(valor_del_contrato) as promedio",
+   "$where": "date_extract_m(fecha_de_firma) = 11 and fecha_de_firma >= '2025-11-01T00:00:00' and fecha_de_firma < '2026-12-01T00:00:00'",
+   "$group": "anio, tipo_de_contrato",
+   "$order": "anio, filas desc",
+   "$limit": 100
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/s23i-szqb.json?%24select=date_extract_y%28fecha_de_firma%29+as+anio%2C+tipo_de_contrato%2C+count%28%2A%29+as+filas%2C+sum%28valor_del_contrato%29+as+valor%2C+max%28valor_del_contrato%29+as+maximo%2C+avg%28valor_del_contrato%29+as+promedio&%24where=date_extract_m%28fecha_de_firma%29+%3D+11+and+fecha_de_firma+%3E%3D+%272025-11-01T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-01T00%3A00%3A00%27&%24group=anio%2C+tipo_de_contrato&%24order=anio%2C+filas+desc&%24limit=100",
+ "extraido": "2026-12-13T07:55:39.749661+00:00",
+ "meta": {
+  "id": "s23i-szqb",
+  "nombre": "Contratos Electronicos Alcaldía de Cúcuta",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-12T19:04:30+00:00",
+  "url": "https://www.datos.gov.co/d/s23i-szqb"
+ },
+ "filas": [
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Prestación de servicios",
+   "filas": "638",
+   "valor": "7782481950.27",
+   "maximo": "2246064836",
+   "promedio": "12198247.570956112853"
+  },
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "filas": "15",
+   "valor": "5950621273",
+   "maximo": "2198014080",
+   "promedio": "396708084.86666667"
+  },
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Compraventa",
+   "filas": "9",
+   "valor": "2126969490",
+   "maximo": "700000000",
+   "promedio": "236329943.33333333"
+  },
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Otro",
+   "filas": "8",
+   "valor": "62648297115.2",
+   "maximo": "31709733540",
+   "promedio": "7831037139.40000000"
+  },
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Suministros",
+   "filas": "3",
+   "valor": "9318907220",
+   "maximo": "9077357220",
+   "promedio": "3106302406.66666667"
+  },
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Consultoría",
+   "filas": "3",
+   "valor": "352669510.19",
+   "maximo": "139607000",
+   "promedio": "117556503.396666666667"
+  },
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Arrendamiento de inmuebles",
+   "filas": "1",
+   "valor": "43174080",
+   "maximo": "43174080",
+   "promedio": "43174080.000000000000"
+  },
+  {
+   "anio": "2025",
+   "tipo_de_contrato": "Obra",
+   "filas": "1",
+   "valor": "530083386",
+   "maximo": "530083386",
+   "promedio": "530083386.00000000"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Prestación de servicios",
+   "filas": "294",
+   "valor": "2770792365.91",
+   "maximo": "500000000",
+   "promedio": "9424463.829625850340"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Decreto 092 de 2017",
+   "filas": "6",
+   "valor": "3837042858",
+   "maximo": "1465000000",
+   "promedio": "639507143.00000000"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Obra",
+   "filas": "5",
+   "valor": "1923811952",
+   "maximo": "1243640715",
+   "promedio": "384762390.40000000"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Otro",
+   "filas": "5",
+   "valor": "6723097709.5",
+   "maximo": "4443097710",
+   "promedio": "1344619541.90000000"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Suministros",
+   "filas": "2",
+   "valor": "346000000",
+   "maximo": "174000000",
+   "promedio": "173000000.00000000"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Arrendamiento de inmuebles",
+   "filas": "2",
+   "valor": "66524017.7",
+   "maximo": "36524017.7",
+   "promedio": "33262008.850000000000"
+  },
+  {
+   "anio": "2026",
+   "tipo_de_contrato": "Comodato",
+   "filas": "1",
+   "valor": "0",
+   "maximo": "0",
+   "promedio": "0.00000000000000000000"
+  }
+ ]
+}

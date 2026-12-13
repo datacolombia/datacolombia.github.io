@@ -1,0 +1,456 @@
+{
+ "consulta": {
+  "nombre": "cr010_cucuta_mes_distintos",
+  "dataset": "s23i-szqb",
+  "params": {
+   "$select": "date_trunc_ym(fecha_de_firma) as mes, count(*) as filas, count(distinct id_contrato) as contratos, count(distinct referencia_del_contrato) as referencias",
+   "$where": "fecha_de_firma >= '2021-01-01T00:00:00'",
+   "$group": "mes",
+   "$order": "mes",
+   "$limit": 200
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/s23i-szqb.json?%24select=date_trunc_ym%28fecha_de_firma%29+as+mes%2C+count%28%2A%29+as+filas%2C+count%28distinct+id_contrato%29+as+contratos%2C+count%28distinct+referencia_del_contrato%29+as+referencias&%24where=fecha_de_firma+%3E%3D+%272021-01-01T00%3A00%3A00%27&%24group=mes&%24order=mes&%24limit=200",
+ "extraido": "2026-12-13T07:55:16.096014+00:00",
+ "meta": {
+  "id": "s23i-szqb",
+  "nombre": "Contratos Electronicos Alcaldía de Cúcuta",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-12T19:04:30+00:00",
+  "url": "https://www.datos.gov.co/d/s23i-szqb"
+ },
+ "filas": [
+  {
+   "mes": "2021-01-01T00:00:00.000",
+   "filas": "30",
+   "contratos": "30",
+   "referencias": "30"
+  },
+  {
+   "mes": "2021-02-01T00:00:00.000",
+   "filas": "220",
+   "contratos": "220",
+   "referencias": "220"
+  },
+  {
+   "mes": "2021-03-01T00:00:00.000",
+   "filas": "358",
+   "contratos": "358",
+   "referencias": "357"
+  },
+  {
+   "mes": "2021-04-01T00:00:00.000",
+   "filas": "284",
+   "contratos": "284",
+   "referencias": "281"
+  },
+  {
+   "mes": "2021-05-01T00:00:00.000",
+   "filas": "318",
+   "contratos": "318",
+   "referencias": "316"
+  },
+  {
+   "mes": "2021-06-01T00:00:00.000",
+   "filas": "178",
+   "contratos": "178",
+   "referencias": "178"
+  },
+  {
+   "mes": "2021-07-01T00:00:00.000",
+   "filas": "207",
+   "contratos": "207",
+   "referencias": "207"
+  },
+  {
+   "mes": "2021-08-01T00:00:00.000",
+   "filas": "231",
+   "contratos": "231",
+   "referencias": "231"
+  },
+  {
+   "mes": "2021-09-01T00:00:00.000",
+   "filas": "270",
+   "contratos": "270",
+   "referencias": "269"
+  },
+  {
+   "mes": "2021-10-01T00:00:00.000",
+   "filas": "292",
+   "contratos": "292",
+   "referencias": "291"
+  },
+  {
+   "mes": "2021-11-01T00:00:00.000",
+   "filas": "288",
+   "contratos": "288",
+   "referencias": "288"
+  },
+  {
+   "mes": "2021-12-01T00:00:00.000",
+   "filas": "193",
+   "contratos": "193",
+   "referencias": "193"
+  },
+  {
+   "mes": "2022-01-01T00:00:00.000",
+   "filas": "1501",
+   "contratos": "1501",
+   "referencias": "1494"
+  },
+  {
+   "mes": "2022-02-01T00:00:00.000",
+   "filas": "230",
+   "contratos": "230",
+   "referencias": "230"
+  },
+  {
+   "mes": "2022-03-01T00:00:00.000",
+   "filas": "47",
+   "contratos": "47",
+   "referencias": "47"
+  },
+  {
+   "mes": "2022-04-01T00:00:00.000",
+   "filas": "40",
+   "contratos": "40",
+   "referencias": "40"
+  },
+  {
+   "mes": "2022-05-01T00:00:00.000",
+   "filas": "70",
+   "contratos": "70",
+   "referencias": "70"
+  },
+  {
+   "mes": "2022-06-01T00:00:00.000",
+   "filas": "82",
+   "contratos": "82",
+   "referencias": "82"
+  },
+  {
+   "mes": "2022-07-01T00:00:00.000",
+   "filas": "104",
+   "contratos": "104",
+   "referencias": "104"
+  },
+  {
+   "mes": "2022-08-01T00:00:00.000",
+   "filas": "352",
+   "contratos": "352",
+   "referencias": "352"
+  },
+  {
+   "mes": "2022-09-01T00:00:00.000",
+   "filas": "357",
+   "contratos": "357",
+   "referencias": "356"
+  },
+  {
+   "mes": "2022-10-01T00:00:00.000",
+   "filas": "331",
+   "contratos": "331",
+   "referencias": "329"
+  },
+  {
+   "mes": "2022-11-01T00:00:00.000",
+   "filas": "428",
+   "contratos": "428",
+   "referencias": "428"
+  },
+  {
+   "mes": "2022-12-01T00:00:00.000",
+   "filas": "168",
+   "contratos": "168",
+   "referencias": "168"
+  },
+  {
+   "mes": "2023-01-01T00:00:00.000",
+   "filas": "164",
+   "contratos": "164",
+   "referencias": "164"
+  },
+  {
+   "mes": "2023-02-01T00:00:00.000",
+   "filas": "746",
+   "contratos": "746",
+   "referencias": "745"
+  },
+  {
+   "mes": "2023-03-01T00:00:00.000",
+   "filas": "359",
+   "contratos": "359",
+   "referencias": "359"
+  },
+  {
+   "mes": "2023-04-01T00:00:00.000",
+   "filas": "192",
+   "contratos": "192",
+   "referencias": "192"
+  },
+  {
+   "mes": "2023-05-01T00:00:00.000",
+   "filas": "230",
+   "contratos": "230",
+   "referencias": "230"
+  },
+  {
+   "mes": "2023-06-01T00:00:00.000",
+   "filas": "982",
+   "contratos": "982",
+   "referencias": "982"
+  },
+  {
+   "mes": "2023-07-01T00:00:00.000",
+   "filas": "162",
+   "contratos": "162",
+   "referencias": "162"
+  },
+  {
+   "mes": "2023-08-01T00:00:00.000",
+   "filas": "169",
+   "contratos": "169",
+   "referencias": "169"
+  },
+  {
+   "mes": "2023-09-01T00:00:00.000",
+   "filas": "118",
+   "contratos": "118",
+   "referencias": "118"
+  },
+  {
+   "mes": "2023-10-01T00:00:00.000",
+   "filas": "262",
+   "contratos": "262",
+   "referencias": "261"
+  },
+  {
+   "mes": "2023-11-01T00:00:00.000",
+   "filas": "284",
+   "contratos": "284",
+   "referencias": "283"
+  },
+  {
+   "mes": "2023-12-01T00:00:00.000",
+   "filas": "78",
+   "contratos": "78",
+   "referencias": "78"
+  },
+  {
+   "mes": "2024-01-01T00:00:00.000",
+   "filas": "109",
+   "contratos": "109",
+   "referencias": "108"
+  },
+  {
+   "mes": "2024-02-01T00:00:00.000",
+   "filas": "391",
+   "contratos": "391",
+   "referencias": "391"
+  },
+  {
+   "mes": "2024-03-01T00:00:00.000",
+   "filas": "411",
+   "contratos": "411",
+   "referencias": "411"
+  },
+  {
+   "mes": "2024-04-01T00:00:00.000",
+   "filas": "251",
+   "contratos": "251",
+   "referencias": "251"
+  },
+  {
+   "mes": "2024-05-01T00:00:00.000",
+   "filas": "228",
+   "contratos": "228",
+   "referencias": "227"
+  },
+  {
+   "mes": "2024-06-01T00:00:00.000",
+   "filas": "493",
+   "contratos": "493",
+   "referencias": "492"
+  },
+  {
+   "mes": "2024-07-01T00:00:00.000",
+   "filas": "96",
+   "contratos": "96",
+   "referencias": "96"
+  },
+  {
+   "mes": "2024-08-01T00:00:00.000",
+   "filas": "193",
+   "contratos": "193",
+   "referencias": "193"
+  },
+  {
+   "mes": "2024-09-01T00:00:00.000",
+   "filas": "477",
+   "contratos": "477",
+   "referencias": "476"
+  },
+  {
+   "mes": "2024-10-01T00:00:00.000",
+   "filas": "600",
+   "contratos": "600",
+   "referencias": "599"
+  },
+  {
+   "mes": "2024-11-01T00:00:00.000",
+   "filas": "537",
+   "contratos": "537",
+   "referencias": "537"
+  },
+  {
+   "mes": "2024-12-01T00:00:00.000",
+   "filas": "145",
+   "contratos": "145",
+   "referencias": "145"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "filas": "272",
+   "contratos": "272",
+   "referencias": "271"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "filas": "817",
+   "contratos": "817",
+   "referencias": "816"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "filas": "649",
+   "contratos": "649",
+   "referencias": "648"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "filas": "344",
+   "contratos": "344",
+   "referencias": "344"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "filas": "496",
+   "contratos": "496",
+   "referencias": "495"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "filas": "285",
+   "contratos": "285",
+   "referencias": "285"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "filas": "394",
+   "contratos": "394",
+   "referencias": "393"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "filas": "383",
+   "contratos": "383",
+   "referencias": "383"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "filas": "391",
+   "contratos": "391",
+   "referencias": "391"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "filas": "649",
+   "contratos": "649",
+   "referencias": "649"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "filas": "678",
+   "contratos": "678",
+   "referencias": "678"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "filas": "69",
+   "contratos": "69",
+   "referencias": "69"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "filas": "4153",
+   "contratos": "4153",
+   "referencias": "4152"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "filas": "18",
+   "contratos": "18",
+   "referencias": "18"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "filas": "32",
+   "contratos": "32",
+   "referencias": "32"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "filas": "16",
+   "contratos": "16",
+   "referencias": "16"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "filas": "13",
+   "contratos": "13",
+   "referencias": "13"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "filas": "15",
+   "contratos": "15",
+   "referencias": "15"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "filas": "454",
+   "contratos": "454",
+   "referencias": "453"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "filas": "853",
+   "contratos": "853",
+   "referencias": "852"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "filas": "536",
+   "contratos": "536",
+   "referencias": "536"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "filas": "786",
+   "contratos": "786",
+   "referencias": "784"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "filas": "315",
+   "contratos": "315",
+   "referencias": "314"
+  },
+  {
+   "mes": "2026-12-01T00:00:00.000",
+   "filas": "41",
+   "contratos": "41",
+   "referencias": "41"
+  }
+ ]
+}

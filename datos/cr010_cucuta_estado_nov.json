@@ -1,0 +1,69 @@
+{
+ "consulta": {
+  "nombre": "cr010_cucuta_estado_nov",
+  "dataset": "s23i-szqb",
+  "params": {
+   "$select": "date_extract_y(fecha_de_firma) as anio, estado_contrato, count(*) as filas",
+   "$where": "date_extract_m(fecha_de_firma) = 11 and fecha_de_firma >= '2025-11-01T00:00:00' and fecha_de_firma < '2026-12-01T00:00:00'",
+   "$group": "anio, estado_contrato",
+   "$order": "anio, filas desc",
+   "$limit": 100
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/s23i-szqb.json?%24select=date_extract_y%28fecha_de_firma%29+as+anio%2C+estado_contrato%2C+count%28%2A%29+as+filas&%24where=date_extract_m%28fecha_de_firma%29+%3D+11+and+fecha_de_firma+%3E%3D+%272025-11-01T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-01T00%3A00%3A00%27&%24group=anio%2C+estado_contrato&%24order=anio%2C+filas+desc&%24limit=100",
+ "extraido": "2026-12-13T07:55:32.864028+00:00",
+ "meta": {
+  "id": "s23i-szqb",
+  "nombre": "Contratos Electronicos Alcaldía de Cúcuta",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-12T19:04:30+00:00",
+  "url": "https://www.datos.gov.co/d/s23i-szqb"
+ },
+ "filas": [
+  {
+   "anio": "2025",
+   "estado_contrato": "En ejecución",
+   "filas": "545"
+  },
+  {
+   "anio": "2025",
+   "estado_contrato": "Modificado",
+   "filas": "59"
+  },
+  {
+   "anio": "2025",
+   "estado_contrato": "Cerrado",
+   "filas": "50"
+  },
+  {
+   "anio": "2025",
+   "estado_contrato": "terminado",
+   "filas": "20"
+  },
+  {
+   "anio": "2025",
+   "estado_contrato": "Aprobado",
+   "filas": "4"
+  },
+  {
+   "anio": "2026",
+   "estado_contrato": "En ejecución",
+   "filas": "233"
+  },
+  {
+   "anio": "2026",
+   "estado_contrato": "Aprobado",
+   "filas": "77"
+  },
+  {
+   "anio": "2026",
+   "estado_contrato": "Modificado",
+   "filas": "4"
+  },
+  {
+   "anio": "2026",
+   "estado_contrato": "terminado",
+   "filas": "1"
+  }
+ ]
+}

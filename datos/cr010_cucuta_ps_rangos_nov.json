@@ -1,0 +1,44 @@
+{
+ "consulta": {
+  "nombre": "cr010_cucuta_ps_rangos_nov",
+  "dataset": "s23i-szqb",
+  "params": {
+   "$select": "case(valor_del_contrato < 5000000, 'a<5M', valor_del_contrato < 10000000, 'b5-10M', valor_del_contrato < 20000000, 'c10-20M', valor_del_contrato < 50000000, 'd20-50M', true, 'e50M+') as rango, count(*) as filas",
+   "$where": "tipo_de_contrato = 'Prestación de servicios' and fecha_de_firma >= '2026-11-01T00:00:00' and fecha_de_firma < '2026-12-01T00:00:00'",
+   "$group": "rango",
+   "$order": "rango",
+   "$limit": 20
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/s23i-szqb.json?%24select=case%28valor_del_contrato+%3C+5000000%2C+%27a%3C5M%27%2C+valor_del_contrato+%3C+10000000%2C+%27b5-10M%27%2C+valor_del_contrato+%3C+20000000%2C+%27c10-20M%27%2C+valor_del_contrato+%3C+50000000%2C+%27d20-50M%27%2C+true%2C+%27e50M%2B%27%29+as+rango%2C+count%28%2A%29+as+filas&%24where=tipo_de_contrato+%3D+%27Prestaci%C3%B3n+de+servicios%27+and+fecha_de_firma+%3E%3D+%272026-11-01T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-01T00%3A00%3A00%27&%24group=rango&%24order=rango&%24limit=20",
+ "extraido": "2026-12-13T07:55:40.240024+00:00",
+ "meta": {
+  "id": "s23i-szqb",
+  "nombre": "Contratos Electronicos Alcaldía de Cúcuta",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-12T19:04:30+00:00",
+  "url": "https://www.datos.gov.co/d/s23i-szqb"
+ },
+ "filas": [
+  {
+   "rango": "a<5M",
+   "filas": "174"
+  },
+  {
+   "rango": "b5-10M",
+   "filas": "111"
+  },
+  {
+   "rango": "c10-20M",
+   "filas": "1"
+  },
+  {
+   "rango": "d20-50M",
+   "filas": "2"
+  },
+  {
+   "rango": "e50M+",
+   "filas": "6"
+  }
+ ]
+}

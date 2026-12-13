@@ -1,0 +1,28 @@
+{
+ "consulta": {
+  "nombre": "cr010_cucuta_entidad",
+  "dataset": "s23i-szqb",
+  "params": {
+   "$select": "nombre_entidad, count(*) as filas",
+   "$where": "fecha_de_firma >= '2025-01-01T00:00:00'",
+   "$group": "nombre_entidad",
+   "$order": "filas desc",
+   "$limit": 50
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/s23i-szqb.json?%24select=nombre_entidad%2C+count%28%2A%29+as+filas&%24where=fecha_de_firma+%3E%3D+%272025-01-01T00%3A00%3A00%27&%24group=nombre_entidad&%24order=filas+desc&%24limit=50",
+ "extraido": "2026-12-13T07:55:30.702164+00:00",
+ "meta": {
+  "id": "s23i-szqb",
+  "nombre": "Contratos Electronicos Alcaldía de Cúcuta",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-12T19:04:30+00:00",
+  "url": "https://www.datos.gov.co/d/s23i-szqb"
+ },
+ "filas": [
+  {
+   "nombre_entidad": "MUNICIPIO DE SAN JOSE DE CUCUTA.",
+   "filas": "12659"
+  }
+ ]
+}
