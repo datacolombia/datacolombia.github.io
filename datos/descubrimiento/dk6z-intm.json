@@ -2,29 +2,29 @@
  "id": "dk6z-intm",
  "nombre": "NACIDOS VIVOS HOSPITAL SUSANA LOPEZ DE VALENCIA",
  "entidad": "E.S.E. Hospital Susana López de Valencia de Popayán, Cauca",
- "puntaje": 3.731,
+ "puntaje": 3.737,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/dk6z-intm",
  "descripcion": "REGISTRO DE NACIDOS VIVOS POR PERIODO",
- "dias_desde_actualizacion": 5,
- "vistas_mes": 103,
+ "dias_desde_actualizacion": 11,
+ "vistas_mes": 105,
  "categoria": "Salud y Protección Social",
  "fechas": [
   "fecha_nacimiento"
  ],
  "familia": "Salud y Protección Social",
  "columnas": {
+  "talla": "Number",
+  "municipio_residencia": "Text",
   "peso": "Number",
   "sexo": "Text",
-  "municipio_residencia": "Text",
-  "talla": "Number",
-  "multiplicidad_embarazo": "Text",
+  "fecha_nacimiento": "Calendar date",
   "edad_padre": "Number",
-  "tiempo_gestaci_n": "Number",
-  "tipo_parto": "Text",
   "edad_madre": "Number",
-  "fecha_nacimiento": "Calendar date"
+  "multiplicidad_embarazo": "Text",
+  "tiempo_gestaci_n": "Number",
+  "tipo_parto": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_nacimiento",
@@ -62,38 +62,38 @@
   "top_12_meses": [
    [
     "POPAYÁN",
-    738
+    713
    ],
    [
     "EL TAMBO",
-    156
+    147
    ],
    [
     "PATÍA",
-    130
+    128
    ],
    [
     "CAJIBÍO",
-    110
+    103
    ],
    [
     "TIMBÍO",
-    98
+    96
    ],
    [
     "PIENDAMÓ - TUNÍA",
-    92
+    88
    ],
    [
     "MORALES",
-    66
+    65
    ],
    [
     "BOLÍVAR",
-    49
+    47
    ]
   ],
   "filas_total": 10217
  },
- "extraido": "2026-12-06T18:46:47.032611+00:00"
+ "extraido": "2026-12-13T07:54:18.539840+00:00"
 }

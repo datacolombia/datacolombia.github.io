@@ -2,42 +2,42 @@
  "id": "w9zh-vetq",
  "nombre": "Tasas de interés activas por tipo de crédito – Histórico",
  "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
- "puntaje": 3.445,
+ "puntaje": 3.424,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/w9zh-vetq",
  "descripcion": "Este conjunto de datos contiene la información histórica desde la fecha de inicio de la serie hasta dos meses antes de la fecha de corte actual. Para visualizar la información más reciente (últimos dos meses) ir al vínculo: https://www.datos.gov.co/Econom-a-y-Finanzas/Tasas-de-inter-s-activas-por-ti",
- "dias_desde_actualizacion": 1,
- "vistas_mes": 3716,
+ "dias_desde_actualizacion": 8,
+ "vistas_mes": 3384,
  "categoria": "Economía y Finanzas",
  "fechas": [
   "fecha_corte"
  ],
  "familia": "Economía y Finanzas",
  "columnas": {
-  "tipo_de_garant_a": "Text",
-  "nombre_tipo_entidad": "Text",
-  "sexo": "Text",
-  "nombre_entidad": "Text",
-  "producto_de_cr_dito": "Text",
+  "tipo_de_persona": "Text",
+  "tipo_de_cr_dito": "Text",
   "clase_deudor": "Text",
+  "tipo_entidad": "Number",
   "grupo_etnico": "Text",
-  "tipo_de_tasa": "Text",
+  "plazo_de_cr_dito": "Text",
+  "sexo": "Text",
+  "montos_desembolsados": "Number",
+  "nombre_entidad": "Text",
+  "codigo_entidad": "Number",
   "codigo_municipio": "Text",
-  "codigo_ciiu": "Text",
+  "producto_de_cr_dito": "Text",
+  "margen_adicional_a_la": "Number",
+  "numero_de_creditos": "Number",
+  "tipo_de_garant_a": "Text",
   "tasa_efectiva_promedio": "Number",
   "tama_o_de_empresa": "Text",
+  "codigo_ciiu": "Text",
   "fecha_corte": "Calendar date",
-  "tipo_de_cr_dito": "Text",
-  "codigo_entidad": "Number",
-  "montos_desembolsados": "Number",
-  "tipo_de_persona": "Text",
-  "plazo_de_cr_dito": "Text",
-  "antiguedad_de_la_empresa": "Text",
-  "numero_de_creditos": "Number",
-  "margen_adicional_a_la": "Number",
   "rango_monto_desembolsado": "Text",
-  "tipo_entidad": "Number"
+  "nombre_tipo_entidad": "Text",
+  "tipo_de_tasa": "Text",
+  "antiguedad_de_la_empresa": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_corte",
@@ -78,22 +78,22 @@
   "top_12_meses": [
    [
     "Masculino",
-    16978608
+    16613779
    ],
    [
     "Femenino",
-    15241184
+    14910225
    ],
    [
     "No aplica",
-    2931588
+    2862158
    ],
    [
     "No binario",
-    43239
+    43184
    ]
   ],
   "filas_total": 106860812
  },
- "extraido": "2026-12-06T18:46:47.032611+00:00"
+ "extraido": "2026-12-13T07:54:18.539840+00:00"
 }

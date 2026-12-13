@@ -2,34 +2,34 @@
  "id": "r6z2-wg4w",
  "nombre": "Pueba COVID Mayo 2020",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 5.9811499999999995,
+ "puntaje": 5.953549999999999,
  "en_catalogo": false,
  "busqueda": "SECOP II Contratos Electrónicos",
  "url": "https://www.datos.gov.co/d/r6z2-wg4w",
  "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 98,
+ "vistas_mes": 93,
  "categoria": "Gastos Gubernamentales",
  "fechas": [
-  "fecha_de_firma",
   "fecha_fin_liquidacion",
+  "fecha_de_firma",
   "fecha_inicio_liquidacion"
  ],
  "familia": "SECOP II Contratos Electrónicos",
  "columnas": {
-  "referencia_del_contrato": "Text",
-  "proveedor_adjudicado": "Text",
-  "documento_proveedor": "Text",
-  "fecha_de_firma": "Calendar date",
+  "fecha_fin_liquidacion": "Calendar date",
   "justificacion_modalidad_de": "Text",
-  "nombre_entidad": "Text",
+  "fecha_de_firma": "Calendar date",
   "tipo_de_contrato": "Text",
   "modalidad_de_contratacion": "Text",
-  "valor_del_contrato": "Number",
-  "descripcion_del_proceso": "Text",
-  "codigo_entidad": "Number",
-  "fecha_fin_liquidacion": "Calendar date",
+  "nombre_entidad": "Text",
   "nit_entidad": "Number",
+  "documento_proveedor": "Text",
+  "proveedor_adjudicado": "Text",
+  "referencia_del_contrato": "Text",
+  "codigo_entidad": "Number",
+  "descripcion_del_proceso": "Text",
+  "valor_del_contrato": "Number",
   "fecha_inicio_liquidacion": "Calendar date"
  },
  "perfil": {
@@ -73,11 +73,11 @@
   "top_12_meses": [
    [
     "Prestación de servicios",
-    125
+    124
    ],
    [
     "Decreto 092 de 2017",
-    36
+    32
    ],
    [
     "Compraventa",
@@ -90,5 +90,5 @@
   ],
   "filas_total": 17130
  },
- "extraido": "2026-12-06T18:46:47.032611+00:00"
+ "extraido": "2026-12-13T07:54:18.539840+00:00"
 }

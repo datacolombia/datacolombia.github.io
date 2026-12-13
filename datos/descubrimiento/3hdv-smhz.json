@@ -2,31 +2,31 @@
  "id": "3hdv-smhz",
  "nombre": "TVEC - Compras por item",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 3.207,
+ "puntaje": 3.213,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/3hdv-smhz",
  "descripcion": "Registro de las compras hechas a través de la Tienda Virtual del Estado Colombiano por item",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 1308,
+ "vistas_mes": 1342,
  "categoria": "Estadísticas Nacionales",
  "fechas": [
   "fecha"
  ],
  "familia": "Estadísticas Nacionales",
  "columnas": {
-  "entidad": "Text",
-  "price": "Number",
-  "provedor": "Text",
   "nit_proveedor": "Text",
-  "fecha": "Calendar date",
+  "price": "Number",
   "unidad_de_medida": "Text",
-  "item": "Text",
-  "orden_de_compra": "Text",
-  "cdp": "Text",
   "nit_entidad": "Text",
-  "qty": "Number",
-  "line_total": "Number"
+  "provedor": "Text",
+  "item": "Text",
+  "fecha": "Calendar date",
+  "line_total": "Number",
+  "orden_de_compra": "Text",
+  "entidad": "Text",
+  "cdp": "Text",
+  "qty": "Number"
  },
  "perfil": {
   "columna_fecha": "fecha",
@@ -77,31 +77,31 @@
     5814
    ],
    [
-    "No definido",
-    4633
-   ],
-   [
     "SUPERINTENDENCIA DE NOTARIADO Y REGISTRO",
     4553
    ],
    [
     "INSTITUTO COLOMBIANO DE BIENESTAR FAMILIAR",
-    4177
+    4169
    ],
    [
-    "INSTITUTO NACIONAL DE VIAS",
-    3125
+    "No definido",
+    4016
    ],
    [
     "MINISTERIO DE TRANSPORTE",
-    2894
+    2864
+   ],
+   [
+    "AGENCIA NACIONAL DE TIERRAS",
+    2660
    ],
    [
     "MINISTERIO DEL TRABAJO",
-    2783
+    2380
    ]
   ],
   "filas_total": 1518009
  },
- "extraido": "2026-12-06T18:46:47.032611+00:00"
+ "extraido": "2026-12-13T07:54:18.539840+00:00"
 }

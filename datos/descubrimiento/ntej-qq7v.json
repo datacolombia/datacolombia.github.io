@@ -2,25 +2,25 @@
  "id": "ntej-qq7v",
  "nombre": "LESIONES ACCIDENTES DE TRÁNSITO",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.9111499999999997,
+ "puntaje": 3.9410499999999997,
  "en_catalogo": false,
  "busqueda": "accidentes de tránsito",
  "url": "https://www.datos.gov.co/d/ntej-qq7v",
  "descripcion": "es toda acción donde una persona causa algún tipo de daño o lesión corporal a otra mediante la participación de cualquier vehículo (accidente de tránsito), se mide en víctimas.",
- "dias_desde_actualizacion": 18,
- "vistas_mes": 253,
+ "dias_desde_actualizacion": 25,
+ "vistas_mes": 279,
  "categoria": "Seguridad y Defensa",
  "fechas": [
   "fecha_hecho"
  ],
  "familia": "accidentes de tránsito",
  "columnas": {
-  "cod_muni": "Text",
-  "cantidad": "Number",
-  "municipio": "Text",
   "fecha_hecho": "Calendar date",
+  "cod_depto": "Text",
   "departamento": "Text",
-  "cod_depto": "Text"
+  "cantidad": "Number",
+  "cod_muni": "Text",
+  "municipio": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
@@ -62,38 +62,38 @@
   "top_12_meses": [
    [
     "VALLE DEL CAUCA",
-    5542
+    5439
    ],
    [
     "CUNDINAMARCA",
-    4203
+    4119
    ],
    [
     "ANTIOQUIA",
-    4003
-   ],
-   [
-    "TOLIMA",
-    2992
+    3980
    ],
    [
     "BOGOTA D.C.",
-    2950
+    2920
+   ],
+   [
+    "TOLIMA",
+    2914
    ],
    [
     "SANTANDER",
-    2522
+    2490
    ],
    [
     "RISARALDA",
-    2497
+    2451
    ],
    [
     "BOLIVAR",
-    2443
+    2394
    ]
   ],
   "filas_total": 647958
  },
- "extraido": "2026-12-06T18:46:47.032611+00:00"
+ "extraido": "2026-12-13T07:54:18.539840+00:00"
 }

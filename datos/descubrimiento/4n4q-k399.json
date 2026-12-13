@@ -2,35 +2,35 @@
  "id": "4n4q-k399",
  "nombre": "Multas y Sanciones SECOP I",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 9.8256,
+ "puntaje": 9.804899999999998,
  "en_catalogo": false,
  "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
  "url": "https://www.datos.gov.co/d/4n4q-k399",
  "descripcion": "Registro de las Multas y Sanciones generadas en la plataforma SECOP I",
- "dias_desde_actualizacion": 11,
- "vistas_mes": 1650,
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 1600,
  "categoria": "Estadísticas Nacionales",
  "fechas": [
-  "fecha_de_publicacion",
+  "fecha_de_firmeza",
   "fecha_de_cargue",
-  "fecha_de_firmeza"
+  "fecha_de_publicacion"
  ],
  "familia": "contratación",
  "columnas": {
-  "fecha_de_publicacion": "Calendar date",
-  "municipio": "Text",
-  "nit_entidad": "Text",
-  "numero_de_resolucion": "Text",
-  "orden": "Text",
-  "valor_sancion": "Number",
-  "ruta_de_proceso": "Text",
   "documento_contratista": "Text",
+  "valor_sancion": "Number",
   "nombre_entidad": "Text",
   "numero_de_contrato": "Text",
-  "nombre_contratista": "Text",
-  "fecha_de_cargue": "Calendar date",
   "fecha_de_firmeza": "Calendar date",
-  "nivel": "Text"
+  "fecha_de_cargue": "Calendar date",
+  "nivel": "Text",
+  "nombre_contratista": "Text",
+  "orden": "Text",
+  "nit_entidad": "Text",
+  "municipio": "Text",
+  "fecha_de_publicacion": "Calendar date",
+  "ruta_de_proceso": "Text",
+  "numero_de_resolucion": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_de_publicacion",
@@ -51,21 +51,22 @@
    "2026-07": 3,
    "2026-08": 6,
    "2026-09": 3,
-   "2026-11": 1
+   "2026-11": 1,
+   "2026-12": 2
   },
   "variacion_interanual_3m": 66.7,
   "periodo_variacion": "2026-08…2026-11 vs 2025-08…2025-11",
   "mes_atipico": {
    "mes": "2025-01",
-   "z": 3.62
+   "z": 3.72
   },
-  "ultimo_mes_vs_anio_anterior_pct": -50.0,
-  "ultimo_mes_posible_preliminar": true,
+  "ultimo_mes_vs_anio_anterior_pct": 0.0,
+  "ultimo_mes_posible_preliminar": false,
   "categoria": "municipio",
   "top_12_meses": [
    [
     "Bogotá D.C.",
-    12
+    14
    ],
    [
     "Rondón",
@@ -80,7 +81,7 @@
     1
    ]
   ],
-  "filas_total": 1718
+  "filas_total": 1720
  },
- "extraido": "2026-12-06T18:46:47.032611+00:00"
+ "extraido": "2026-12-13T07:54:18.539840+00:00"
 }
