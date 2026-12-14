@@ -1,5 +1,5 @@
 {
- "descargado": "2026-12-13T23:46-05:00",
+ "descargado": "2026-12-14T03:35-05:00",
  "publicaciones": [
   {
    "id": "6b1e509a2efac0defc03b0e0",
@@ -1385,6 +1385,8 @@
     "id": "1394221123782327_122093720967574620",
     "publicado": "2026-11-28T23:56:15+00:00",
     "m": {
+     "post_total_media_view_unique": 0,
+     "post_media_view": 64,
      "post_clicks": 2,
      "post_reactions_by_type_total": {}
     }
@@ -1395,6 +1397,9 @@
     "id": "1394221123782327_122094074043574620",
     "publicado": "2026-11-29T16:41:42+00:00",
     "m": {
+     "post_total_media_view_unique": 0,
+     "post_media_view": 61,
+     "post_clicks": 0,
      "post_reactions_by_type_total": {}
     }
    },
@@ -1404,6 +1409,8 @@
     "id": "1394221123782327_122094720879574620",
     "publicado": "2026-11-30T23:41:47+00:00",
     "m": {
+     "post_total_media_view_unique": 0,
+     "post_media_view": 35,
      "post_clicks": 0,
      "post_reactions_by_type_total": {}
     }
@@ -1414,6 +1421,9 @@
     "id": "1394221123782327_122096429037574620",
     "publicado": "2026-12-03T15:41:47+00:00",
     "m": {
+     "post_total_media_view_unique": 0,
+     "post_media_view": 43,
+     "post_clicks": 0,
      "post_reactions_by_type_total": {}
     }
    },
@@ -1423,6 +1433,9 @@
     "id": "1394221123782327_122097920295574620",
     "publicado": "2026-12-05T15:41:43+00:00",
     "m": {
+     "post_total_media_view_unique": 0,
+     "post_media_view": 25,
+     "post_clicks": 0,
      "post_reactions_by_type_total": {}
     }
    },
@@ -1432,6 +1445,9 @@
     "id": "1394221123782327_122098768707574620",
     "publicado": "2026-12-06T15:41:50+00:00",
     "m": {
+     "post_total_media_view_unique": 0,
+     "post_media_view": 21,
+     "post_clicks": 0,
      "post_reactions_by_type_total": {}
     }
    },
@@ -1441,6 +1457,8 @@
     "id": "1394221123782327_122100387255574620",
     "publicado": "2026-12-08T12:41:48+00:00",
     "m": {
+     "post_total_media_view_unique": 0,
+     "post_media_view": 17,
      "post_clicks": 0,
      "post_reactions_by_type_total": {}
     }
@@ -1451,6 +1469,9 @@
     "id": "1394221123782327_122102346825574620",
     "publicado": "2026-12-10T12:41:47+00:00",
     "m": {
+     "post_total_media_view_unique": 0,
+     "post_media_view": 2,
+     "post_clicks": 0,
      "post_reactions_by_type_total": {}
     }
    },
@@ -1460,6 +1481,9 @@
     "id": "1394221123782327_122104233513574620",
     "publicado": "2026-12-12T15:41:44+00:00",
     "m": {
+     "post_total_media_view_unique": 0,
+     "post_media_view": 2,
+     "post_clicks": 0,
      "post_reactions_by_type_total": {}
     }
    },
@@ -1469,6 +1493,8 @@
     "id": "1394221123782327_122105183091574620",
     "publicado": "2026-12-13T15:41:43+00:00",
     "m": {
+     "post_total_media_view_unique": 0,
+     "post_media_view": 1,
      "post_clicks": 0,
      "post_reactions_by_type_total": {}
     }
@@ -1492,21 +1518,36 @@
     "tipo": "reel",
     "id": "1527511462771146",
     "publicado": "2026-12-02T17:32:02+00:00",
-    "m": {}
+    "m": {
+     "blue_reels_play_count": 24,
+     "post_video_avg_time_watched": 12906,
+     "post_video_social_actions": {},
+     "post_video_followers": 0
+    }
    },
    {
     "codigo": "DC-016",
     "tipo": "reel",
     "id": "1723434079433936",
     "publicado": "2026-12-04T17:42:00+00:00",
-    "m": {}
+    "m": {
+     "blue_reels_play_count": 14,
+     "post_video_avg_time_watched": 2470,
+     "post_video_social_actions": {},
+     "post_video_followers": 0
+    }
    },
    {
     "codigo": "DC-017",
     "tipo": "reel",
     "id": "1650930502654712",
     "publicado": "2026-12-07T17:42:01+00:00",
-    "m": {}
+    "m": {
+     "blue_reels_play_count": 4,
+     "post_video_avg_time_watched": 1719,
+     "post_video_social_actions": {},
+     "post_video_followers": 0
+    }
    },
    {
     "codigo": "DC-018",
@@ -1514,7 +1555,10 @@
     "id": "1637820504191517",
     "publicado": "2026-12-09T17:41:59+00:00",
     "m": {
-     "blue_reels_play_count": 3
+     "blue_reels_play_count": 3,
+     "post_video_avg_time_watched": 2827,
+     "post_video_social_actions": {},
+     "post_video_followers": 0
     }
    },
    {
@@ -1523,31 +1567,22 @@
     "id": "2965539793844948",
     "publicado": "2026-12-11T17:42:03+00:00",
     "m": {
+     "blue_reels_play_count": 1,
+     "post_video_avg_time_watched": 3743,
+     "post_video_social_actions": {},
      "post_video_followers": 0
     }
    }
   ],
   "errores": [
-   "CR-001 post_total_media_view_unique: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-001 post_media_view: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-002 post_total_media_view_unique: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-002 post_media_view: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-003 post_total_media_view_unique: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-003 post_media_view: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-004 post_total_media_view_unique: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-004 post_media_view: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-005 post_total_media_view_unique: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-005 post_media_view: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-006 post_total_media_view_unique: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-006 post_media_view: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-007 post_total_media_view_unique: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-007 post_media_view: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-008 post_total_media_view_unique: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-008 post_media_view: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-009 post_total_media_view_unique: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-009 post_media_view: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-010 post_total_media_view_unique: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)",
-   "CR-010 post_media_view: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)"
+   "DC-013 post_total_media_view_unique: Meta respondió 400: Unsupported get request. Object with ID 'omitido' does not exist, cannot be loaded due to missing pe",
+   "DC-013 post_media_view: Meta respondió 400: Unsupported get request. Object with ID 'omitido' does not exist, cannot be loaded due to missing pe",
+   "DC-013 post_clicks: Meta respondió 400: Unsupported get request. Object with ID 'omitido' does not exist, cannot be loaded due to missing pe",
+   "DC-013 post_reactions_by_type_total: Meta respondió 400: Unsupported get request. Object with ID 'omitido' does not exist, cannot be loaded due to missing pe",
+   "DC-014 blue_reels_play_count: Meta respondió 400: Unsupported get request. Object with ID '4537183473161443' does not exist, cannot be loaded due to m",
+   "DC-014 post_video_avg_time_watched: Meta respondió 400: Unsupported get request. Object with ID '4537183473161443' does not exist, cannot be loaded due to m",
+   "DC-014 post_video_social_actions: Meta respondió 400: Unsupported get request. Object with ID '4537183473161443' does not exist, cannot be loaded due to m",
+   "DC-014 post_video_followers: Meta respondió 400: Unsupported get request. Object with ID '4537183473161443' does not exist, cannot be loaded due to m"
   ]
  }
 }
