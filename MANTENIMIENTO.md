@@ -20,7 +20,7 @@ Todas son secretos de GitHub: https://github.com/datacolombia/datacolombia.githu
 
 ### Renovar la clave de Facebook (`FB_PAGE_TOKEN`)
 Se invalida si cambias la contraseña de Facebook, si quitas la app o si cambian tus permisos en la página.
-1. https://developers.facebook.com/tools/explorer/2623513261462501/ (app «Data Colombia»). En *Permissions*: `pages_show_list`, `pages_manage_posts`, `pages_read_engagement`.
+1. https://developers.facebook.com/tools/explorer/2623513261462501/ (app «Data Colombia»). En *Permissions*: `pages_show_list`, `pages_manage_posts`, `pages_read_engagement` y, desde el 14 dic. 2026, **`read_insights`** (sin él, *Estadísticas de Buffer* no puede leer las métricas de Facebook: «(#200) read_insights permission missing»).
 2. **Generate Access Token** → «Opt in to current Pages only» → solo **Data Colombia**.
 3. Depurador https://developers.facebook.com/tools/debug/accesstoken/ → **Extend Access Token** (la clave de usuario extendida dura unos 60 días: es normal).
 4. En el Explorer, con la clave extendida: `1394221123782327?fields=name,access_token` (la página la administra el portafolio, por eso `me/accounts` sale vacío). Copia el `access_token`; en el depurador debe decir *Expires: Never*.
