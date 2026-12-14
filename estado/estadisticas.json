@@ -1,5 +1,5 @@
 {
- "descargado": "2026-12-13T22:52-05:00",
+ "descargado": "2026-12-13T22:54-05:00",
  "publicaciones": [
   {
    "id": "6b1e509a2efac0defc03b0e0",
@@ -1500,26 +1500,26 @@
    }
   ],
   "errores": [
-   "CR-001 post_impressions_unique: Meta respondió 400: (#100) The value must be a valid insights metric (tipo OAuthException, código 100)",
-   "CR-002 post_impressions_unique: Meta respondió 400: (#100) The value must be a valid insights metric (tipo OAuthException, código 100)",
-   "CR-003 post_impressions_unique: Meta respondió 400: (#100) The value must be a valid insights metric (tipo OAuthException, código 100)",
-   "CR-004 post_impressions_unique: Meta respondió 400: (#100) The value must be a valid insights metric (tipo OAuthException, código 100)",
-   "CR-005 post_impressions_unique: Meta respondió 400: (#100) The value must be a valid insights metric (tipo OAuthException, código 100)",
-   "CR-006 post_impressions_unique: Meta respondió 400: (#100) The value must be a valid insights metric (tipo OAuthException, código 100)",
-   "CR-007 post_impressions_unique: Meta respondió 400: (#100) The value must be a valid insights metric (tipo OAuthException, código 100)",
-   "CR-008 post_impressions_unique: Meta respondió 400: (#100) The value must be a valid insights metric (tipo OAuthException, código 100)",
-   "CR-009 post_impressions_unique: Meta respondió 400: (#100) The value must be a valid insights metric (tipo OAuthException, código 100)",
-   "CR-010 post_impressions_unique: Meta respondió 400: (#100) The value must be a valid insights metric (tipo OAuthException, código 100)",
-   "DC-013 post_impressions_unique: Meta respondió 400: Unsupported get request. Object with ID 'omitido' does not exist, cannot be loaded due to missing pe",
+   "DC-013 post_total_media_view_unique: Meta respondió 400: Unsupported get request. Object with ID 'omitido' does not exist, cannot be loaded due to missing pe",
+   "DC-013 post_media_view: Meta respondió 400: Unsupported get request. Object with ID 'omitido' does not exist, cannot be loaded due to missing pe",
    "DC-013 post_clicks: Meta respondió 400: Unsupported get request. Object with ID 'omitido' does not exist, cannot be loaded due to missing pe",
    "DC-013 post_reactions_by_type_total: Meta respondió 400: Unsupported get request. Object with ID 'omitido' does not exist, cannot be loaded due to missing pe",
    "DC-014 blue_reels_play_count: Meta respondió 400: Unsupported get request. Object with ID '4537183473161443' does not exist, cannot be loaded due to m",
-   "DC-014 post_impressions_unique: Meta respondió 400: Unsupported get request. Object with ID '4537183473161443' does not exist, cannot be loaded due to m",
    "DC-014 post_video_avg_time_watched: Meta respondió 400: Unsupported get request. Object with ID '4537183473161443' does not exist, cannot be loaded due to m",
    "DC-014 post_video_social_actions: Meta respondió 400: Unsupported get request. Object with ID '4537183473161443' does not exist, cannot be loaded due to m",
+   "DC-014 post_video_followers: Meta respondió 400: Unsupported get request. Object with ID '4537183473161443' does not exist, cannot be loaded due to m",
    "DC-015 blue_reels_play_count: Meta respondió 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/",
-   "DC-015 post_impressions_unique: Meta respondió 400: (#100) The value must be a valid insights metric (tipo OAuthException, código 100)",
-   "DC-015 post_video_avg_time_watched: Meta respondió 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/"
+   "DC-015 post_video_avg_time_watched: Meta respondió 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/",
+   "DC-015 post_video_social_actions: Meta respondió 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/",
+   "DC-015 post_video_followers: Meta respondió 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/",
+   "DC-016 blue_reels_play_count: Meta respondió 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/",
+   "DC-016 post_video_avg_time_watched: Meta respondió 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/",
+   "DC-016 post_video_social_actions: Meta respondió 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/",
+   "DC-016 post_video_followers: Meta respondió 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/",
+   "DC-017 blue_reels_play_count: Meta respondió 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/",
+   "DC-017 post_video_avg_time_watched: Meta respondió 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/",
+   "DC-017 post_video_social_actions: Meta respondió 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/",
+   "DC-017 post_video_followers: Meta respondió 403: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/"
   ]
  }
 }

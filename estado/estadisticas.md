@@ -1,4 +1,4 @@
-# Estadísticas de publicación · 2026-12-13T22:52-05:00
+# Estadísticas de publicación · 2026-12-13T22:54-05:00
 
 71 publicaciones enviadas con Buffer.
 
@@ -133,10 +133,10 @@
 | Seguidores por cada 1.000 vistas en TikTok (si Buffer lo entrega) | — | 4.4 | 6 | 10 |
 | Mediana de alcance en Instagram | 1.0 | 2 | 30 | 100 |
 | Mediana de visualizaciones en Threads | 19 | 18 | 30 | 60 |
-| Cuentas únicas por publicación en Facebook | — | 1 | 15 | 80 |
+| Cuentas únicas por publicación en Facebook (carruseles y fotos) | — | 1 | 15 | 80 |
 
 ### Por serie y tipo de giro (vistas frente a la mediana del canal)
 
 - serie no-cuentan: 3 publicaciones, mediana ×0.93
 
-Facebook: 20 métricas no se pudieron leer (permisos o métricas retiradas por Meta). Primera: CR-001 post_impressions_unique: Meta respondió 400: (#100) The value must be a valid insights metric (tipo OAuthException, código 100)
+Facebook: 20 métricas no se pudieron leer (permisos o métricas retiradas por Meta). Primera: DC-013 post_total_media_view_unique: Meta respondió 400: Unsupported get request. Object with ID 'omitido' does not exist, cannot be loaded due to missing pe
