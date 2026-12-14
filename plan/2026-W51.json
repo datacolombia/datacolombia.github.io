@@ -1,0 +1,729 @@
+{
+ "semana": "2026-W51",
+ "desde": "2026-12-14",
+ "hasta": "2026-12-20",
+ "generado": "2026-12-14T01:00:00-05:00",
+ "fase": 1,
+ "nota": "Plan con datos consultados el 14 dic. 2026 (consultas/plan_w51.json). La tarea del domingo corrió con retraso (madrugada del lunes); el plan cubre del lunes 14 al domingo 20. Una pieza al día con el patrón semanal (lun, mié y vie reel 12:40; mar y jue carrusel 07:40; sáb y dom carrusel 10:40). Fuera de la ventana de cierre: periodos recientes. Temas del descubrimiento: tasas de vivienda (miércoles) y cruce de muertes y lesionados en las vías (jueves). La serie «Lo que los datos no cuentan» vuelve en la semana 52. Campos de relato incluidos desde esta semana (obligatorios desde la 52). Sin preguntas del público en plan/notas.md.",
+ "dias": [
+  {
+   "fecha": "2026-12-14",
+   "dia": "lunes",
+   "hora": "12:40",
+   "pieza": "video",
+   "formato": "A",
+   "seccion": "ambiente",
+   "codigo_seccion": "AMB",
+   "serie": "dato-de-hoy",
+   "bolsillo": false,
+   "tema": "Lluvia de la semana del 7 al 12 de diciembre por departamento",
+   "enfoque": "ultima_semana",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+     "dataset": "s54a-sgyg",
+     "consulta": "datos/w51_lluvia_dic2026_estacion_dia.json"
+    },
+    {
+     "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+     "dataset": "s54a-sgyg",
+     "consulta": "datos/w51_lluvia_dic2025_estacion_dia.json"
+    }
+   ],
+   "pregunta": "¿Cuánto llovió en Colombia la semana pasada y dónde?",
+   "periodo": "Última semana publicada: 7 al 12 de diciembre de 2026 (la base aún no trae el domingo 13), frente a la semana anterior (30 nov.–5 dic.) y a los mismos días de 2025",
+   "hallazgo_preliminar": "En 434 estaciones automáticas con los 12 días completos (sensor 0240, mismo control de calidad que DC-014 y DC-017), la lluvia promedio por estación bajó de 29,5 mm (30 nov.–5 dic.) a 15,5 mm (7–12 dic.): −47 %. Frente a los mismos días de 2025 (359 estaciones comparables): 14,2 mm frente a 15,8 mm (−10 %). 126 de 464 estaciones (27 %) registraron menos de 1 mm en toda la semana. Más lluvia: Putumayo 89,9 mm (6 estaciones), Nariño 29,1, Risaralda y Chocó 27,8. Casi seco: Atlántico y La Guajira 0,3 mm, Bolívar 2,0, Casanare 1,9.",
+   "estado_datos": "verificado 14 dic. con datos consultados (7 al 12 dic.; falta el domingo 13: si llega antes de la producción, se suma y se recalcula)",
+   "gancho": {
+    "tipo": "contraste",
+    "texto": "La lluvia se redujo casi a la mitad en una semana: de 29,5 a 15,5 milímetros por estación."
+   },
+   "giro": {
+    "tipo": 2,
+    "texto": "Lo inesperado está dentro de la cifra: una de cada cuatro estaciones no registró lluvia en toda la semana, casi todas en el Caribe y los Llanos."
+   },
+   "limite": {
+    "tipo": 1,
+    "texto": "Faltan los datos del domingo 13: el IDEAM suma lecturas con días de retraso."
+   },
+   "pregunta_publico": "¿Cómo estuvo el clima esta semana en su municipio?",
+   "ab": null,
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "mapa3d",
+     "contenido": "Mapa 3D: lluvia promedio por estación del 7 al 12 de diciembre, por departamento (leyenda: Putumayo, Nariño, Risaralda)"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "15,5 mm por estación, frente a 29,5 mm la semana anterior (−47 %)"
+    },
+    {
+     "escena": 3,
+     "tipo": "frase",
+     "contenido": "126 de 464 estaciones sin lluvia en la semana; Atlántico y La Guajira, 0,3 mm"
+    }
+   ],
+   "mapa3d_top": 3,
+   "sonido": "piano",
+   "duracion": "corta",
+   "fondo": "navy",
+   "transicion": "fundido",
+   "apertura": "portada",
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Lluvias",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "Estaciones automáticas, no la normal climatológica del IDEAM: no hablar de «temporada seca» sin boletín oficial (si se cita, del IDEAM en .gov.co). Departamentos con pocas estaciones (Putumayo, 6).",
+   "alternativa": "Temperatura de la misma semana (sbwg-7ju4) por departamento, con filtro 0–45 °C.",
+   "foto": {
+    "opcional": true,
+    "minimo": 1,
+    "lista": [
+     "Portada: cielo despejado o nubes altas sobre una ciudad o un cerro, vertical, sin personas en primer plano"
+    ],
+    "plazo": "2026-12-13 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-15",
+   "dia": "martes",
+   "hora": "07:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "sociedad",
+   "codigo_seccion": "SEG",
+   "serie": "perspectiva",
+   "bolsillo": true,
+   "tema": "Carrusel: hurto a personas en las ciudades, septiembre de 2026",
+   "enfoque": "territorio_ranking",
+   "territorio": "Colombia (ciudades)",
+   "datos_recientes": false,
+   "ultimo_dato": "2026-10-31",
+   "fuentes": [
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "4rxi-8m8d",
+     "consulta": "datos/w51_hurto_muni_mes.json"
+    },
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "4rxi-8m8d",
+     "consulta": "datos/hurto_mensual.json"
+    }
+   ],
+   "pregunta": "¿En qué ciudades bajó y en cuáles subió el hurto a personas en el último mes completo?",
+   "periodo": "Septiembre de 2026, último mes completo (octubre llega preliminar y la base aún no trae noviembre), frente a septiembre de 2025. El año corrido ya se contó en CR-003 (30 nov.)",
+   "hallazgo_preliminar": "Septiembre de 2026: 21.020 hurtos a personas, 16 % menos que en septiembre de 2025 (25.132). Bogotá: 8.085 (38 % del país; en 2025 era el 46 %), 3.472 menos (−30 %). Cartagena pasa de 341 a 646 (+89 %) y sube del puesto 10 al 5 entre las ciudades. También suben Soacha (455 → 590), Cúcuta (190 → 279), Neiva (277 → 349) y Santa Marta (158 → 227). Bajan Pasto (−45 %), Bucaramanga (−28 %) y Medellín (−18 %).",
+   "estado_datos": "verificado 14 dic. con datos consultados. Por verificar: el Ministerio suele actualizar a mediados de mes; si publica noviembre antes del martes, se rehace con la base nueva. En CR-003 se señaló posible subregistro en Cartagena a comienzos de 2026: revisar la serie mensual de Cartagena antes de titular su aumento",
+   "gancho": {
+    "tipo": "contraste",
+    "texto": "En septiembre, Bogotá registró 3.472 hurtos menos que hace un año; Cartagena, 305 más."
+   },
+   "giro": {
+    "tipo": 3,
+    "texto": "Cartagena pasa del décimo al quinto lugar entre las ciudades con más hurtos a personas."
+   },
+   "limite": {
+    "tipo": 1,
+    "texto": "Octubre y noviembre todavía no están completos: las denuncias tardías se suman después."
+   },
+   "pregunta_publico": "¿En su barrio se siente lo mismo que muestran los datos?",
+   "ab": null,
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Portada con foto: −16 % en septiembre; Cartagena +89 %"
+    },
+    {
+     "escena": 2,
+     "tipo": "texto",
+     "contenido": "Qué se mide: hurtos a personas denunciados por fecha del hecho, septiembre de 2026 frente a 2025"
+    },
+    {
+     "escena": 3,
+     "tipo": "mapa3d",
+     "contenido": "Mapa 3D: hurtos a personas de septiembre de 2026 por departamento"
+    },
+    {
+     "escena": 4,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 5,
+     "tipo": "barras",
+     "contenido": "Barras 3D: cambio frente a septiembre de 2025 en las 10 ciudades con más casos (resaltar Cartagena)"
+    },
+    {
+     "escena": 6,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 7,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: hurtos por mes en Cartagena, enero de 2025 a octubre de 2026 (octubre marcado como preliminar)"
+    },
+    {
+     "escena": 8,
+     "tipo": "metodo",
+     "contenido": "Denuncias, no todos los hurtos; el último mes crece con registros tardíos"
+    },
+    {
+     "escena": 9,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 10,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Hurto",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "No atribuir el aumento de Cartagena a una causa: puede coincidir con cambios de registro. Sin personas identificables en las fotos.",
+   "alternativa": "Si llega noviembre: hurto de noviembre por ciudad (último mes publicado, con la advertencia de preliminar). Si no, homicidios por ciudad en septiembre (m8fd-ahd9).",
+   "foto": {
+    "opcional": false,
+    "minimo": 3,
+    "lista": [
+     "Portada: calle comercial de noche con alumbrado público, vertical, sin rostros",
+     "Cámara de vigilancia en un poste o esquina (detalle)",
+     "Paradero o estación de transporte público con gente de espaldas o a distancia (sin rostros)"
+    ],
+    "plazo": "2026-12-14 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-16",
+   "dia": "miércoles",
+   "hora": "12:40",
+   "pieza": "video",
+   "formato": "E",
+   "seccion": "cifras",
+   "codigo_seccion": "ECO",
+   "serie": "dato-de-hoy",
+   "bolsillo": true,
+   "tema": "Tasa de interés del crédito de vivienda: un año después",
+   "enfoque": "ultima_semana",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Superintendencia Financiera de Colombia",
+     "dataset": "qzsc-9esp",
+     "consulta": "datos/w51_tasas_vivienda_reciente.json"
+    },
+    {
+     "entidad": "Superintendencia Financiera de Colombia",
+     "dataset": "w9zh-vetq",
+     "consulta": "datos/w51_tasas_vivienda_hist.json"
+    }
+   ],
+   "pregunta": "¿Cuánto cuesta hoy un crédito para comprar vivienda frente a hace un año?",
+   "periodo": "Semana con corte al 27 de noviembre de 2026, la última publicada, frente a la semana del 28 de noviembre de 2025 (si al producir ya está la semana al 4 de diciembre, se usa esa)",
+   "hallazgo_preliminar": "Adquisición de vivienda en pesos (incluye leasing habitacional), tasa efectiva anual promedio ponderada por monto: no VIS 15,17 % en la semana al 27 nov. 2026 frente a 12,31 % un año antes (+2,9 puntos); VIS 14,28 % frente a 11,98 % (+2,3 puntos). La tasa no VIS se ha mantenido entre 15,2 % y 15,4 % desde agosto. Ejemplo de cuota (cálculo propio, cuota fija, 200 millones a 20 años): de 2,16 a 2,52 millones de pesos al mes, unos 361.000 pesos más.",
+   "estado_datos": "verificado 14 dic. con datos consultados; por verificar: separar adquisición de vivienda y leasing habitacional y confirmar que la semana de 2025 con monto atípico (28 nov., más del doble) no sesga el promedio",
+   "gancho": {
+    "tipo": "pregunta",
+    "texto": "¿Cuánto más paga hoy por un crédito de vivienda? La tasa pasó de 12,3 % a 15,2 % en un año."
+   },
+   "giro": {
+    "tipo": 4,
+    "texto": "En un crédito de 200 millones a 20 años, equivale a unos 361.000 pesos más de cuota cada mes."
+   },
+   "limite": {
+    "tipo": 2,
+    "texto": "Es la tasa promedio de los créditos nuevos de esa semana, no la de los créditos que ya están pagando."
+   },
+   "pregunta_publico": "¿Usted está pagando un crédito de vivienda o lo está pensando?",
+   "ab": null,
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: tasa semanal del crédito de vivienda no VIS, noviembre de 2025 a noviembre de 2026, con marcas en el primer y el último punto"
+    },
+    {
+     "escena": 2,
+     "tipo": "comparar",
+     "contenido": "Antes y ahora: 12,3 % (nov. 2025) frente a 15,2 % (nov. 2026); delta +2,9 puntos"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "361.000 pesos más de cuota al mes (200 millones a 20 años, cálculo propio) (en pantalla también VIS: de 12,0 % a 14,3 %)"
+    }
+   ],
+   "sonido": "pad",
+   "duracion": "media",
+   "fondo": "marfil",
+   "transicion": "barrido",
+   "apertura": "portada",
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Finanzas",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "No dar consejos financieros. El cálculo de la cuota es ilustrativo (sin seguros ni subsidios) y se explica en el expediente. CR-004 (3 dic.) trató el crédito de consumo: aquí solo vivienda.",
+   "alternativa": "Montos desembolsados para vivienda VIS frente a no VIS por semana (mismo conjunto), o pagos con tarjeta del último mes publicado (h2jg-r3zg) con enfoque modalidad.",
+   "foto": {
+    "opcional": true,
+    "minimo": 1,
+    "lista": [
+     "Portada: edificio de vivienda en construcción con su valla, vertical (sirve también fotos/entrantes/2026-12-03/banco_bancolombia_04.jpg si no hay otra)"
+    ],
+    "plazo": "2026-12-15 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-17",
+   "dia": "jueves",
+   "hora": "07:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "por_dentro",
+   "codigo_seccion": "TER",
+   "serie": "perspectiva",
+   "bolsillo": true,
+   "tema": "Carrusel: muertes y lesionados en las vías por departamento",
+   "enfoque": "cruce",
+   "territorio": "Colombia (departamentos)",
+   "fuentes": [
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "uav5-b85g",
+     "consulta": "datos/w51_transito_muertos_depto.json"
+    },
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "ntej-qq7v",
+     "consulta": "datos/w51_transito_lesiones_depto.json"
+    },
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "uav5-b85g",
+     "consulta": "datos/w51_transito_muertos_mes.json"
+    },
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "ntej-qq7v",
+     "consulta": "datos/w51_transito_lesiones_mes.json"
+    }
+   ],
+   "pregunta": "¿Por cada persona que muere en un accidente de tránsito, cuántas resultan lesionadas, y cómo cambia entre departamentos?",
+   "periodo": "Octubre de 2026, último mes publicado (preliminar), para la cifra nacional; enero a octubre de 2026 para la razón por departamento (un mes solo deja razones inestables en departamentos pequeños)",
+   "hallazgo_preliminar": "Octubre de 2026: 609 muertes y 4.054 lesionados en accidentes de tránsito (6,7 lesionados por cada muerte). Enero a octubre de 2026: 7.464 muertes y 45.201 lesionados (6,1 por muerte); en 2025 fueron 6.176 y 41.298 (6,7). Por departamento (40 muertes o más): Risaralda 21,4 lesionados por muerte, Caldas 15,4, Tolima 13,7; La Guajira 1,7, Putumayo 2,3, Arauca 2,5, Antioquia 3,5. Diciembre fue el mes con más muertes en 2022 (772) y 2023 (743).",
+   "estado_datos": "verificado 14 dic. con datos consultados (tema del descubrimiento: uav5-b85g y ntej-qq7v). Octubre es preliminar (609 frente a 790 en septiembre). Por verificar: si la diferencia entre departamentos coincide con distintas prácticas de registro de lesionados",
+   "gancho": {
+    "tipo": "contraste",
+    "texto": "En Risaralda hay 21 lesionados por cada muerte en las vías; en La Guajira, menos de 2."
+   },
+   "giro": {
+    "tipo": 7,
+    "texto": "El dato inesperado es la base: una diferencia tan grande puede reflejar cómo se registran los lesionados en cada departamento, no solo qué tan graves son los accidentes."
+   },
+   "limite": {
+    "tipo": 1,
+    "texto": "Octubre todavía puede subir: los casos se registran por fecha del hecho y llegan con rezago."
+   },
+   "pregunta_publico": "¿Cómo son las vías que usted recorre en estas vacaciones?",
+   "ab": null,
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Portada con foto: 6 lesionados por cada muerte en las vías"
+    },
+    {
+     "escena": 2,
+     "tipo": "texto",
+     "contenido": "Qué se mide: muertes y lesiones en accidentes de tránsito registradas por la Policía, octubre y enero–octubre de 2026"
+    },
+    {
+     "escena": 3,
+     "tipo": "mapa3d",
+     "contenido": "Mapa 3D: lesionados por cada muerte, enero a octubre de 2026, por departamento"
+    },
+    {
+     "escena": 4,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 5,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: muertes por mes, enero de 2024 a octubre de 2026 (marcas en diciembre de 2024 y 2025; octubre de 2026 preliminar)"
+    },
+    {
+     "escena": 6,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 7,
+     "tipo": "cifra",
+     "contenido": "Giro: Risaralda 21,4 frente a La Guajira 1,7"
+    },
+    {
+     "escena": 8,
+     "tipo": "metodo",
+     "contenido": "Dos bases distintas del mismo Ministerio; lesiones registradas, no atenciones en salud; octubre preliminar"
+    },
+    {
+     "escena": 9,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 10,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#SeguridadVial",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "No sugerir que un departamento es más «peligroso» por la razón: puede ser registro. CR-006 (6 dic.) trató las muertes por día de la semana: aquí el cruce con lesionados. Sin fotos de accidentes ni víctimas.",
+   "alternativa": "Muertes en las vías por departamento, octubre de 2026 frente a 2025 (uav5-b85g, territorio_ranking).",
+   "foto": {
+    "opcional": false,
+    "minimo": 3,
+    "lista": [
+     "Portada: carretera o vía de salida de la ciudad con tráfico, vertical, sin placas legibles",
+     "Señal de tránsito o reductor de velocidad (detalle)",
+     "Motos en un semáforo vistas desde atrás (sin rostros ni placas)",
+     "Ya en el repositorio: fotos/entrantes/2026-12-03/vias_01.jpg, fotos/entrantes/2026-12-06/vias_moto_01.jpg y vias_noche_02.jpg (usadas en CR-006: preferir fotos nuevas)"
+    ],
+    "plazo": "2026-12-16 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-18",
+   "dia": "viernes",
+   "hora": "12:40",
+   "pieza": "video",
+   "formato": "H",
+   "seccion": "por_dentro",
+   "codigo_seccion": "TER",
+   "serie": "contratometro",
+   "bolsillo": false,
+   "tema": "Contratómetro: contratos firmados por las entidades del Distrito de Bogotá en noviembre",
+   "enfoque": "contratacion",
+   "territorio": "Bogotá",
+   "fuentes": [
+    {
+     "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+     "dataset": "jbjy-vk9h",
+     "consulta": "datos/w51_bogota_contratos_mes.json"
+    }
+   ],
+   "pregunta": "¿Cuántos contratos firmaron las entidades del Distrito en noviembre y cómo se compara con 2025?",
+   "periodo": "Noviembre de 2026, último mes cerrado, frente a noviembre de 2025; contexto de enero a noviembre de ambos años",
+   "hallazgo_preliminar": "Entidades de orden territorial con sede en Bogotá (SECOP II, contratos electrónicos por fecha de firma): 3.857 contratos en noviembre de 2026 frente a 8.120 en noviembre de 2025 (−52 %). Contratación directa: 2.390 (62 %; 74 % en 2025). En 2026, enero concentra 46.279 contratos; de marzo a mayo se firmaron entre 1.158 y 1.415 por mes (en 2025, entre 6.172 y 13.648), periodo que coincide con la Ley de Garantías por las elecciones presidenciales.",
+   "estado_datos": "verificado 14 dic. (número de contratos); valor por verificar (sumas con posibles valores atípicos: no se titula con el valor). Por verificar en fuente oficial (.gov.co) las fechas de la restricción de la Ley 996 de 2005 en 2026 antes de usar el giro de norma",
+   "gancho": {
+    "tipo": "contraste",
+    "texto": "Las entidades del Distrito firmaron 3.857 contratos en noviembre: menos de la mitad que hace un año."
+   },
+   "giro": {
+    "tipo": 6,
+    "texto": "La Ley de Garantías prohíbe la contratación directa en los meses previos a las elecciones presidenciales; de marzo a mayo se firmaron menos de 1.500 contratos por mes."
+   },
+   "causa_documentada": {
+    "fuente": "Ley 996 de 2005, artículos 32 y 33 (verificar en una fuente .gov.co el día de producción)"
+   },
+   "limite": {
+    "tipo": 1,
+    "texto": "Noviembre puede subir: algunas entidades cargan sus contratos días después de firmarlos."
+   },
+   "pregunta_publico": "¿Qué entidad de su ciudad quiere ver en el Contratómetro?",
+   "ab": null,
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "histograma3d",
+     "contenido": "Histograma 3D: contratos firmados por mes (filas: 2025 y 2026; columnas: enero a noviembre), con foco en noviembre de 2026 y el tramo de marzo a mayo"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "3.857 contratos en noviembre de 2026 frente a 8.120 en 2025"
+    },
+    {
+     "escena": 3,
+     "tipo": "frase",
+     "contenido": "62 % por contratación directa; son contratos firmados, no pagos"
+    }
+   ],
+   "histograma3d_foco": [
+    "2026",
+    "nov."
+   ],
+   "sonido": "pulso",
+   "duracion": "larga",
+   "fondo": "navy",
+   "transicion": "fundido",
+   "apertura": "portada",
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#SECOP",
+    "#Bogotá"
+   ],
+   "riesgos": "Lectura política: lenguaje descriptivo, sin juicios ni nombres de contratistas personas naturales. Revisar qué entidades quedan en el filtro (orden territorial, departamento Distrito Capital).",
+   "alternativa": "Contratos firmados por la Gobernación de Norte de Santander en noviembre (mismo conjunto).",
+   "foto": {
+    "opcional": true,
+    "minimo": 1,
+    "lista": [
+     "Portada: fachada del Palacio Liévano (Alcaldía Mayor de Bogotá) en plano general, vertical, sin personas en primer plano"
+    ],
+    "plazo": "2026-12-17 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-19",
+   "dia": "sábado",
+   "hora": "10:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "sociedad",
+   "codigo_seccion": "SOC",
+   "serie": "dato-de-hoy",
+   "bolsillo": false,
+   "tema": "Carrusel: colombianos detenidos en el exterior, corte del 1 de diciembre",
+   "enfoque": "modalidad",
+   "territorio": "Exterior",
+   "fuentes": [
+    {
+     "entidad": "Ministerio de Relaciones Exteriores",
+     "dataset": "e97j-vuf7",
+     "consulta": "datos/w51_detenidos_corte_delito.json"
+    },
+    {
+     "entidad": "Ministerio de Relaciones Exteriores",
+     "dataset": "e97j-vuf7",
+     "consulta": "datos/w51_detenidos_corte_pais.json"
+    }
+   ],
+   "pregunta": "¿Cuántos colombianos están detenidos en el exterior y por qué delitos?",
+   "periodo": "Corte del 1 de diciembre de 2026, el último publicado, frente al corte del 1 de noviembre de 2025",
+   "hallazgo_preliminar": "29.033 colombianos detenidos en el exterior al 1 de diciembre de 2026, frente a 27.586 al 1 de noviembre de 2025 (+5,2 %) y 28.733 al 9 de octubre de 2026. Narcotráfico: 11.911 (41 %); robo o hurto: 3.340; homicidio o tentativa: 1.568. Extraditados: 1.446 (1.295 en noviembre de 2025).",
+   "estado_datos": "verificado 14 dic. (total y delitos). Por verificar: en los cortes recientes la columna «país de prisión» trae la condición de extradición; consultar el país en la otra columna antes de hacer el mapa (si no se puede, el mapa 3D se cambia por un histograma 3D delito × corte)",
+   "gancho": {
+    "tipo": "contraste",
+    "texto": "29.033 colombianos están detenidos en el exterior: 1.447 más que hace un año."
+   },
+   "giro": {
+    "tipo": 2,
+    "texto": "Lo inesperado está dentro de la cifra: 4 de cada 10 están detenidos por narcotráfico."
+   },
+   "limite": {
+    "tipo": 3,
+    "texto": "La base no dice cuántos fueron condenados ni cuánto tiempo llevan detenidos."
+   },
+   "pregunta_publico": "¿Qué le gustaría saber sobre los colombianos en el exterior?",
+   "ab": null,
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Portada con foto: 29.033 detenidos en el exterior"
+    },
+    {
+     "escena": 2,
+     "tipo": "texto",
+     "contenido": "Qué se mide: personas detenidas reportadas por los consulados, corte del 1 de diciembre de 2026"
+    },
+    {
+     "escena": 3,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: total por corte, abril de 2025 a diciembre de 2026"
+    },
+    {
+     "escena": 4,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 5,
+     "tipo": "mapa3d",
+     "contenido": "Mapa 3D del mundo o, si no se confirma el país, histograma 3D delito × corte (5 delitos × 3 cortes)"
+    },
+    {
+     "escena": 6,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 7,
+     "tipo": "cifra",
+     "contenido": "Giro: 41 % por narcotráfico (barras por delito)"
+    },
+    {
+     "escena": 8,
+     "tipo": "metodo",
+     "contenido": "Cortes irregulares; Venezuela congelada; detención no es condena"
+    },
+    {
+     "escena": 9,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 10,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#ColombianosEnElExterior",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "No estigmatizar: detenidos no son condenados. Notas del catálogo: cortes irregulares, Venezuela congelada y cortes duplicados en 2022 y 2023. DC-006 (1 nov.) contó 28.733 con serie histórica: aquí el corte nuevo y los delitos.",
+   "alternativa": "Muertes en las vías durante diciembre en años anteriores no (mismo conjunto del jueves): usar temperatura de la semana (sbwg-7ju4) por departamento.",
+   "foto": {
+    "opcional": false,
+    "minimo": 3,
+    "lista": [
+     "Portada: sala de llegadas internacionales de un aeropuerto, vertical, sin rostros",
+     "Pasaporte colombiano sobre una mesa (detalle)",
+     "Fachada de la Cancillería o de un consulado, plano general"
+    ],
+    "plazo": "2026-12-18 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-20",
+   "dia": "domingo",
+   "hora": "10:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "detras",
+   "codigo_seccion": "MET",
+   "serie": "perspectiva",
+   "bolsillo": false,
+   "amplia": "reel del lunes 14 (lluvia del 7 al 12 de diciembre)",
+   "tema": "Carrusel: cuántas estaciones miden la lluvia y qué cambia en el dato",
+   "enfoque": "proporcion",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+     "dataset": "s54a-sgyg",
+     "consulta": "datos/w51_lluvia_dic2026_estacion_dia.json"
+    },
+    {
+     "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+     "dataset": "s54a-sgyg",
+     "consulta": "datos/w51_lluvia_dic2025_estacion_dia.json"
+    }
+   ],
+   "pregunta": "¿Cuántas estaciones automáticas reportan lluvia hoy frente a hace un año y qué cambia en las cifras que publicamos?",
+   "periodo": "7 al 12 de diciembre de 2026 frente a los mismos días de 2025 (se amplía con los días que lleguen hasta el sábado 19)",
+   "hallazgo_preliminar": "Del 7 al 12 de diciembre reportaron lluvia 537 estaciones automáticas (sensor 0240), frente a 612 en los mismos días de 2025: 151 estaciones de 2025 no aparecen en 2026 y hay 76 nuevas; solo 461 están en los dos años. Con el control de calidad (días completos, 120 lecturas o más) quedan 464 en 2026 y 359 comparables. En las comparables, 139 de 359 registraron menos lluvia que en 2025. Los nombres de los departamentos cambian de escritura entre años (Bogotá/BOGOTÁ).",
+   "estado_datos": "verificado 14 dic. con datos consultados; por verificar con los días que lleguen hasta el sábado",
+   "gancho": {
+    "tipo": "contraste",
+    "texto": "Hace un año 612 estaciones reportaban lluvia; esta semana, 537."
+   },
+   "giro": {
+    "tipo": 7,
+    "texto": "El dato inesperado es la base: solo 461 estaciones aparecen en los dos años, así que comparar todas daría un resultado distinto."
+   },
+   "limite": {
+    "tipo": 2,
+    "texto": "Son estaciones automáticas del IDEAM, no el promedio climatológico oficial."
+   },
+   "pregunta_publico": "¿Qué otro dato le gustaría que le explicáramos cómo se mide?",
+   "ab": null,
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Portada con foto: 612 → 537 estaciones"
+    },
+    {
+     "escena": 2,
+     "tipo": "texto",
+     "contenido": "Qué se mide: lluvia diaria de las estaciones automáticas del IDEAM"
+    },
+    {
+     "escena": 3,
+     "tipo": "barras",
+     "contenido": "Barras 3D: estaciones que reportan por día, 7 al 12 de diciembre, 2025 frente a 2026"
+    },
+    {
+     "escena": 4,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 5,
+     "tipo": "histograma3d",
+     "contenido": "Histograma 3D: lluvia diaria promedio por estación comparable (filas: 2025 y 2026; columnas: 7 a 12 de diciembre o hasta el 19)"
+    },
+    {
+     "escena": 6,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 7,
+     "tipo": "cifra",
+     "contenido": "Giro: 461 estaciones en ambos años de 612 y 537"
+    },
+    {
+     "escena": 8,
+     "tipo": "metodo",
+     "contenido": "Cómo leer este dato: misma muestra en los dos periodos, días completos, lecturas mínimas"
+    },
+    {
+     "escena": 9,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 10,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#IDEAM",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "No sugerir que el IDEAM «perdió» estaciones: la base no dice por qué una estación deja de reportar (mantenimiento, transmisión, cambio de código). Amplía el reel del lunes con 3 cifras nuevas.",
+   "alternativa": "Ampliación del reel del miércoles (tasas de vivienda): montos desembolsados VIS y no VIS por semana (qzsc-9esp).",
+   "foto": {
+    "opcional": false,
+    "minimo": 3,
+    "lista": [
+     "Portada: estación meteorológica o pluviómetro (si hay una accesible, p. ej. en un campus o aeropuerto), vertical",
+     "Cielo cargado o nubes sobre cerros (plano general)",
+     "Pantalla o computador con una tabla de datos abiertos (detalle, sin información personal)"
+    ],
+    "plazo": "2026-12-19 22:00"
+   }
+  }
+ ]
+}
