@@ -1,80 +1,80 @@
-# Estadísticas de publicación · 2026-12-13T22:54-05:00
+# Estadísticas de publicación · 2026-12-13T23:46-05:00
 
 71 publicaciones enviadas con Buffer.
 
 | Canal | Fecha | Hora | Franja | Día | Edad (h) | Vistas | × mediana del canal | Tiempo medio (s) | Guardados | Compartidos | Interacciones |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| instagram | 2026-11-02 | 15:17 | tarde | lunes | 992 | 0 | 0.0 | 0 | 0 | 0 | 0 |
-| instagram | 2026-11-02 | 13:59 | mediodía | lunes | 993 | 0 | 0.0 | 0 | 0 | 0 | 0 |
-| instagram | 2026-11-03 | 06:14 | madrugada | martes | 977 | 35 | 17.5 | 13.0 | 0 | 0 | 0 |
-| instagram | 2026-11-03 | 12:01 | mediodía | martes | 971 | 2 | 1.0 | 8.7 | 0 | 0 | 0 |
-| instagram | 2026-11-04 | 10:00 | mañana | miércoles | 949 | 57 | 28.5 | 12.7 | 0 | 0 | 0 |
-| instagram | 2026-11-04 | 08:05 | mañana | miércoles | 951 | 2 | 1.0 | 50.7 | 0 | 0 | 0 |
-| instagram | 2026-11-27 | 23:49 | tarde noche | viernes | 383 | 28 | 14.0 | 16.7 | 0 | 0 | 0 |
-| instagram | 2026-11-28 | 19:18 | noche | sábado | 364 | 0 | 0.0 | — | 0 | 0 | 0 |
-| instagram | 2026-11-28 | 06:58 | madrugada | sábado | 376 | 10 | 5.0 | 33.6 | 0 | 0 | 0 |
-| instagram | 2026-11-29 | 17:56 | tarde | domingo | 341 | 0 | 0.0 | — | — | 0 | 0 |
-| instagram | 2026-11-29 | 11:40 | mediodía | domingo | 347 | 0 | 0.0 | — | 0 | 0 | 0 |
-| instagram | 2026-11-30 | 12:32 | mediodía | lunes | 322 | — | — | — | — | 0 | 0 |
-| instagram | 2026-11-30 | 18:40 | noche | lunes | 316 | 2 | 1.0 | — | 0 | 0 | 0 |
-| instagram | 2026-12-02 | 13:11 | mediodía | miércoles | 274 | 0 | 0.0 | — | — | 0 | 0 |
-| instagram | 2026-12-02 | 12:32 | mediodía | miércoles | 274 | 0 | 0.0 | 78.1 | 0 | 0 | 1 |
+| instagram | 2026-11-02 | 15:17 | tarde | lunes | 993 | 0 | 0.0 | 0 | 0 | 0 | 0 |
+| instagram | 2026-11-02 | 13:59 | mediodía | lunes | 994 | 0 | 0.0 | 0 | 0 | 0 | 0 |
+| instagram | 2026-11-03 | 06:14 | madrugada | martes | 978 | 35 | 17.5 | 13.0 | 0 | 0 | 0 |
+| instagram | 2026-11-03 | 12:01 | mediodía | martes | 972 | 2 | 1.0 | 8.7 | 0 | 0 | 0 |
+| instagram | 2026-11-04 | 10:00 | mañana | miércoles | 950 | 57 | 28.5 | 12.7 | 0 | 0 | 0 |
+| instagram | 2026-11-04 | 08:05 | mañana | miércoles | 952 | 2 | 1.0 | 50.7 | 0 | 0 | 0 |
+| instagram | 2026-11-27 | 23:49 | tarde noche | viernes | 384 | 28 | 14.0 | 16.7 | 0 | 0 | 0 |
+| instagram | 2026-11-28 | 19:18 | noche | sábado | 365 | 0 | 0.0 | — | 0 | 0 | 0 |
+| instagram | 2026-11-28 | 06:58 | madrugada | sábado | 377 | 10 | 5.0 | 33.6 | 0 | 0 | 0 |
+| instagram | 2026-11-29 | 17:56 | tarde | domingo | 342 | 0 | 0.0 | — | — | 0 | 0 |
+| instagram | 2026-11-29 | 11:40 | mediodía | domingo | 348 | 0 | 0.0 | — | 0 | 0 | 0 |
+| instagram | 2026-11-30 | 12:32 | mediodía | lunes | 323 | — | — | — | — | 0 | 0 |
+| instagram | 2026-11-30 | 18:40 | noche | lunes | 317 | 2 | 1.0 | — | 0 | 0 | 0 |
+| instagram | 2026-12-02 | 13:11 | mediodía | miércoles | 275 | 0 | 0.0 | — | — | 0 | 0 |
+| instagram | 2026-12-02 | 12:32 | mediodía | miércoles | 275 | 0 | 0.0 | 78.1 | 0 | 0 | 1 |
 | instagram | 2026-12-03 | 11:23 | mediodía | jueves | 252 | 0 | 0.0 | — | — | 0 | 0 |
-| instagram | 2026-12-03 | 10:40 | mañana | jueves | 252 | 2 | 1.0 | — | 0 | 0 | 0 |
-| instagram | 2026-12-04 | 12:40 | mediodía | viernes | 226 | 1 | 0.5 | 11.7 | 0 | 0 | 1 |
-| instagram | 2026-12-05 | 10:40 | mañana | sábado | 204 | 4 | 2.0 | — | 0 | 0 | 0 |
-| instagram | 2026-12-06 | 10:40 | mañana | domingo | 180 | 3 | 1.5 | — | 0 | 0 | 0 |
-| instagram | 2026-12-07 | 12:41 | mediodía | lunes | 154 | 3 | 1.5 | 2.7 | 0 | 0 | 0 |
-| instagram | 2026-12-08 | 07:40 | mañana | martes | 135 | 1 | 0.5 | — | 0 | 0 | 0 |
-| instagram | 2026-12-09 | 12:41 | mediodía | miércoles | 106 | 7 | 3.5 | 3.4 | 0 | 0 | 1 |
-| instagram | 2026-12-10 | 07:40 | mañana | jueves | 87 | 4 | 2.0 | — | 0 | 0 | 0 |
-| instagram | 2026-12-11 | 12:41 | mediodía | viernes | 58 | 2 | 1.0 | 7.0 | 0 | 0 | 0 |
-| instagram | 2026-12-12 | 10:40 | mañana | sábado | 36 | 0 | 0.0 | — | 0 | 0 | 0 |
-| instagram | 2026-12-13 | 10:40 | mañana | domingo | 12 | 2 | 1.0 | — | 0 | 0 | 0 |
-| threads | 2026-11-02 | 18:17 | noche | lunes | 989 | 7 | 0.4 | — | — | 0 | 0 |
-| threads | 2026-11-03 | 06:18 | madrugada | martes | 977 | 202 | 10.6 | — | — | 0 | 0 |
-| threads | 2026-11-27 | 23:49 | tarde noche | viernes | 383 | 20 | 1.1 | — | — | 0 | 0 |
-| threads | 2026-11-28 | 19:25 | noche | sábado | 363 | 18 | 0.9 | — | — | 0 | 0 |
-| threads | 2026-11-28 | 06:57 | madrugada | sábado | 376 | 19 | 1.0 | — | — | 0 | 0 |
-| threads | 2026-11-29 | 11:40 | mediodía | domingo | 347 | 37 | 1.9 | — | — | 0 | 0 |
-| threads | 2026-11-30 | 12:31 | mediodía | lunes | 322 | — | — | — | — | 0 | 0 |
-| threads | 2026-11-30 | 18:40 | noche | lunes | 316 | 21 | 1.1 | — | — | 0 | 0 |
-| threads | 2026-12-02 | 12:31 | mediodía | miércoles | 274 | 2 | 0.1 | — | — | 0 | 0 |
-| threads | 2026-12-03 | 10:40 | mañana | jueves | 252 | 28 | 1.5 | — | — | 0 | 0 |
-| threads | 2026-12-04 | 12:40 | mediodía | viernes | 226 | 13 | 0.7 | — | — | 0 | 0 |
-| threads | 2026-12-05 | 10:40 | mañana | sábado | 204 | 5 | 0.3 | — | — | 0 | 0 |
-| threads | 2026-12-06 | 10:40 | mañana | domingo | 180 | 20 | 1.1 | — | — | 0 | 0 |
-| threads | 2026-12-07 | 12:40 | mediodía | lunes | 154 | 1 | 0.1 | — | — | 0 | 0 |
-| threads | 2026-12-08 | 07:40 | mañana | martes | 135 | 55 | 2.9 | — | — | 0 | 0 |
-| threads | 2026-12-09 | 12:40 | mediodía | miércoles | 106 | 6 | 0.3 | — | — | 0 | 0 |
-| threads | 2026-12-10 | 07:40 | mañana | jueves | 87 | 66 | 3.5 | — | — | 0 | 0 |
-| threads | 2026-12-11 | 12:40 | mediodía | viernes | 58 | 5 | 0.3 | — | — | 0 | 0 |
-| threads | 2026-12-12 | 10:40 | mañana | sábado | 36 | 3 | 0.2 | — | — | 0 | 0 |
-| threads | 2026-12-13 | 10:40 | mañana | domingo | 12 | — | — | — | — | 0 | 0 |
-| tiktok | 2026-11-02 | 13:53 | mediodía | lunes | 993 | 179 | 1.2 | 5.9 | — | 0 | 5 |
-| tiktok | 2026-11-02 | 15:14 | tarde | lunes | 992 | 170 | 1.1 | 7.7 | — | 0 | 1 |
-| tiktok | 2026-11-03 | 12:00 | mediodía | martes | 971 | 268 | 1.8 | 4.3 | — | 0 | 1 |
-| tiktok | 2026-11-03 | 06:09 | madrugada | martes | 977 | 282 | 1.8 | 4.2 | — | 0 | 11 |
-| tiktok | 2026-11-04 | 11:04 | mediodía | miércoles | 948 | 291 | 1.9 | 7.6 | — | 0 | 12 |
-| tiktok | 2026-11-04 | 06:56 | madrugada | miércoles | 952 | 166 | 1.1 | 3.6 | — | 0 | 1 |
-| tiktok | 2026-11-27 | 23:48 | tarde noche | viernes | 383 | 283 | 1.9 | 4.7 | — | 0 | 3 |
-| tiktok | 2026-11-28 | 18:41 | noche | sábado | 364 | 136 | 0.9 | 5.3 | — | 0 | 2 |
-| tiktok | 2026-11-28 | 06:58 | madrugada | sábado | 376 | 142 | 0.9 | 4.5 | — | 0 | 5 |
-| tiktok | 2026-11-29 | 11:41 | mediodía | domingo | 347 | 151 | 1.0 | 3.7 | — | 0 | 3 |
-| tiktok | 2026-11-30 | 12:32 | mediodía | lunes | 322 | — | — | — | — | 0 | 0 |
-| tiktok | 2026-11-30 | 18:41 | noche | lunes | 316 | 121 | 0.8 | 3.1 | — | 0 | 1 |
-| tiktok | 2026-12-02 | 12:32 | mediodía | miércoles | 274 | 91 | 0.6 | 2.3 | — | 0 | 2 |
-| tiktok | 2026-12-03 | 10:41 | mañana | jueves | 252 | 165 | 1.1 | 8.3 | — | 0 | 2 |
-| tiktok | 2026-12-04 | 12:41 | mediodía | viernes | 226 | 153 | 1.0 | 4.3 | — | 0 | 6 |
-| tiktok | 2026-12-05 | 10:43 | mañana | sábado | 204 | 157 | 1.0 | 8.1 | — | 0 | 3 |
-| tiktok | 2026-12-06 | 10:41 | mañana | domingo | 180 | 158 | 1.0 | 8.8 | — | 0 | 5 |
-| tiktok | 2026-12-07 | 12:41 | mediodía | lunes | 154 | 150 | 1.0 | 5.4 | — | 0 | 6 |
-| tiktok | 2026-12-08 | 07:41 | mañana | martes | 135 | 140 | 0.9 | 6.6 | — | 0 | 7 |
-| tiktok | 2026-12-09 | 12:41 | mediodía | miércoles | 106 | 143 | 0.9 | 9.0 | — | 0 | 3 |
-| tiktok | 2026-12-10 | 07:41 | mañana | jueves | 87 | 109 | 0.7 | 4.2 | — | 0 | 1 |
-| tiktok | 2026-12-11 | 12:41 | mediodía | viernes | 58 | 128 | 0.8 | 2.5 | — | 0 | 0 |
-| tiktok | 2026-12-12 | 10:41 | mañana | sábado | 36 | 128 | 0.8 | 1.9 | — | 0 | 0 |
-| tiktok | 2026-12-13 | 10:41 | mañana | domingo | 12 | — | — | — | — | 0 | 0 |
+| instagram | 2026-12-03 | 10:40 | mañana | jueves | 253 | 2 | 1.0 | — | 0 | 0 | 0 |
+| instagram | 2026-12-04 | 12:40 | mediodía | viernes | 227 | 1 | 0.5 | 11.7 | 0 | 0 | 1 |
+| instagram | 2026-12-05 | 10:40 | mañana | sábado | 205 | 4 | 2.0 | — | 0 | 0 | 0 |
+| instagram | 2026-12-06 | 10:40 | mañana | domingo | 181 | 3 | 1.5 | — | 0 | 0 | 0 |
+| instagram | 2026-12-07 | 12:41 | mediodía | lunes | 155 | 3 | 1.5 | 2.7 | 0 | 0 | 0 |
+| instagram | 2026-12-08 | 07:40 | mañana | martes | 136 | 1 | 0.5 | — | 0 | 0 | 0 |
+| instagram | 2026-12-09 | 12:41 | mediodía | miércoles | 107 | 7 | 3.5 | 3.4 | 0 | 0 | 1 |
+| instagram | 2026-12-10 | 07:40 | mañana | jueves | 88 | 4 | 2.0 | — | 0 | 0 | 0 |
+| instagram | 2026-12-11 | 12:41 | mediodía | viernes | 59 | 2 | 1.0 | 7.0 | 0 | 0 | 0 |
+| instagram | 2026-12-12 | 10:40 | mañana | sábado | 37 | 0 | 0.0 | — | 0 | 0 | 0 |
+| instagram | 2026-12-13 | 10:40 | mañana | domingo | 13 | 2 | 1.0 | — | 0 | 0 | 0 |
+| threads | 2026-11-02 | 18:17 | noche | lunes | 990 | 7 | 0.4 | — | — | 0 | 0 |
+| threads | 2026-11-03 | 06:18 | madrugada | martes | 978 | 202 | 10.6 | — | — | 0 | 0 |
+| threads | 2026-11-27 | 23:49 | tarde noche | viernes | 384 | 20 | 1.1 | — | — | 0 | 0 |
+| threads | 2026-11-28 | 19:25 | noche | sábado | 364 | 18 | 0.9 | — | — | 0 | 0 |
+| threads | 2026-11-28 | 06:57 | madrugada | sábado | 377 | 19 | 1.0 | — | — | 0 | 0 |
+| threads | 2026-11-29 | 11:40 | mediodía | domingo | 348 | 37 | 1.9 | — | — | 0 | 0 |
+| threads | 2026-11-30 | 12:31 | mediodía | lunes | 323 | — | — | — | — | 0 | 0 |
+| threads | 2026-11-30 | 18:40 | noche | lunes | 317 | 21 | 1.1 | — | — | 0 | 0 |
+| threads | 2026-12-02 | 12:31 | mediodía | miércoles | 275 | 2 | 0.1 | — | — | 0 | 0 |
+| threads | 2026-12-03 | 10:40 | mañana | jueves | 253 | 28 | 1.5 | — | — | 0 | 0 |
+| threads | 2026-12-04 | 12:40 | mediodía | viernes | 227 | 13 | 0.7 | — | — | 0 | 0 |
+| threads | 2026-12-05 | 10:40 | mañana | sábado | 205 | 5 | 0.3 | — | — | 0 | 0 |
+| threads | 2026-12-06 | 10:40 | mañana | domingo | 181 | 20 | 1.1 | — | — | 0 | 0 |
+| threads | 2026-12-07 | 12:40 | mediodía | lunes | 155 | 1 | 0.1 | — | — | 0 | 0 |
+| threads | 2026-12-08 | 07:40 | mañana | martes | 136 | 55 | 2.9 | — | — | 0 | 0 |
+| threads | 2026-12-09 | 12:40 | mediodía | miércoles | 107 | 6 | 0.3 | — | — | 0 | 0 |
+| threads | 2026-12-10 | 07:40 | mañana | jueves | 88 | 66 | 3.5 | — | — | 0 | 0 |
+| threads | 2026-12-11 | 12:40 | mediodía | viernes | 59 | 5 | 0.3 | — | — | 0 | 0 |
+| threads | 2026-12-12 | 10:40 | mañana | sábado | 37 | 3 | 0.2 | — | — | 0 | 0 |
+| threads | 2026-12-13 | 10:40 | mañana | domingo | 13 | — | — | — | — | 0 | 0 |
+| tiktok | 2026-11-02 | 13:53 | mediodía | lunes | 994 | 179 | 1.2 | 5.9 | — | 0 | 5 |
+| tiktok | 2026-11-02 | 15:14 | tarde | lunes | 993 | 170 | 1.1 | 7.7 | — | 0 | 1 |
+| tiktok | 2026-11-03 | 12:00 | mediodía | martes | 972 | 268 | 1.8 | 4.3 | — | 0 | 1 |
+| tiktok | 2026-11-03 | 06:09 | madrugada | martes | 978 | 282 | 1.8 | 4.2 | — | 0 | 11 |
+| tiktok | 2026-11-04 | 11:04 | mediodía | miércoles | 949 | 291 | 1.9 | 7.6 | — | 0 | 12 |
+| tiktok | 2026-11-04 | 06:56 | madrugada | miércoles | 953 | 166 | 1.1 | 3.6 | — | 0 | 1 |
+| tiktok | 2026-11-27 | 23:48 | tarde noche | viernes | 384 | 283 | 1.9 | 4.7 | — | 0 | 3 |
+| tiktok | 2026-11-28 | 18:41 | noche | sábado | 365 | 136 | 0.9 | 5.3 | — | 0 | 2 |
+| tiktok | 2026-11-28 | 06:58 | madrugada | sábado | 377 | 142 | 0.9 | 4.5 | — | 0 | 5 |
+| tiktok | 2026-11-29 | 11:41 | mediodía | domingo | 348 | 151 | 1.0 | 3.7 | — | 0 | 3 |
+| tiktok | 2026-11-30 | 12:32 | mediodía | lunes | 323 | — | — | — | — | 0 | 0 |
+| tiktok | 2026-11-30 | 18:41 | noche | lunes | 317 | 121 | 0.8 | 3.1 | — | 0 | 1 |
+| tiktok | 2026-12-02 | 12:32 | mediodía | miércoles | 275 | 91 | 0.6 | 2.3 | — | 0 | 2 |
+| tiktok | 2026-12-03 | 10:41 | mañana | jueves | 253 | 165 | 1.1 | 8.3 | — | 0 | 2 |
+| tiktok | 2026-12-04 | 12:41 | mediodía | viernes | 227 | 153 | 1.0 | 4.3 | — | 0 | 6 |
+| tiktok | 2026-12-05 | 10:43 | mañana | sábado | 205 | 157 | 1.0 | 8.1 | — | 0 | 3 |
+| tiktok | 2026-12-06 | 10:41 | mañana | domingo | 181 | 158 | 1.0 | 8.8 | — | 0 | 5 |
+| tiktok | 2026-12-07 | 12:41 | mediodía | lunes | 155 | 150 | 1.0 | 5.4 | — | 0 | 6 |
+| tiktok | 2026-12-08 | 07:41 | mañana | martes | 136 | 140 | 0.9 | 6.6 | — | 0 | 7 |
+| tiktok | 2026-12-09 | 12:41 | mediodía | miércoles | 107 | 143 | 0.9 | 9.0 | — | 0 | 3 |
+| tiktok | 2026-12-10 | 07:41 | mañana | jueves | 88 | 109 | 0.7 | 4.2 | — | 0 | 1 |
+| tiktok | 2026-12-11 | 12:41 | mediodía | viernes | 59 | 128 | 0.8 | 2.5 | — | 0 | 0 |
+| tiktok | 2026-12-12 | 10:41 | mañana | sábado | 37 | 128 | 0.8 | 1.9 | — | 0 | 0 |
+| tiktok | 2026-12-13 | 10:41 | mañana | domingo | 13 | — | — | — | — | 0 | 0 |
 
 ## Por canal y franja (publicaciones con 48 h o más)
 
@@ -139,4 +139,4 @@
 
 - serie no-cuentan: 3 publicaciones, mediana ×0.93
 
-Facebook: 20 métricas no se pudieron leer (permisos o métricas retiradas por Meta). Primera: DC-013 post_total_media_view_unique: Meta respondió 400: Unsupported get request. Object with ID 'omitido' does not exist, cannot be loaded due to missing pe
+Facebook: 20 métricas no se pudieron leer (permisos o métricas retiradas por Meta). Primera: CR-001 post_total_media_view_unique: Meta respondió 500: An unexpected error has occurred. Please retry your request later. (tipo OAuthException, código 2)
