@@ -135,7 +135,8 @@ def portada_html(g, D, ep, out, port, cod_ed, num, env):
 
 
 # Campos del guion que NO cambian el video (solo el texto de las redes, el expediente o la hora).
-SOLO_TEXTO = {"texto_publicacion", "texto_threads", "hashtags", "expediente", "correcciones", "estado", "publicar_en",
+SOLO_TEXTO = {"texto_publicacion", "texto_threads", "texto_tiktok", "texto_instagram", "texto_facebook", "pregunta_publico",
+              "gancho", "giro", "limite", "bolsillo", "causa_documentada", "hashtags", "expediente", "correcciones", "estado", "publicar_en",
               "graficas", "enfoque", "cambio", "notas", "amplia", "basado_en"}
 
 
@@ -183,7 +184,7 @@ def main():
     cv = cfg["video"]
     SEC = json.load(open(os.path.join(RAIZ, "config", "secciones.json")))
     serie = SEC["series"].get(g.get("serie") or "")
-    if serie:  # p. ej. «Lo que los datos no cuentan»: 45 s y 550 caracteres hablados
+    if serie and serie.get("duracion_maxima"):  # p. ej. «Lo que los datos no cuentan»: 45 s y 550 caracteres hablados
         cv["duracion_maxima"] = serie["duracion_maxima"]; cfg["voz"]["max_caracteres_hablados"] = serie["max_caracteres_hablados"]
     apertura = g.get("apertura", "portada")
     if cv.get("portada_siempre", True):  # desde el 2 dic. 2026 todos los reels abren con la portada (es la miniatura en los perfiles)
@@ -374,7 +375,7 @@ def main():
     prod = {"codigo": codigo, "duracion": round(total, 2), "T": T, "caps": caps, "variante_musical": variante["nombre"],
             "texto_hablado": [V.preparar(t)[1] for t in textos], "voz": g.get("voz_grabada") or cfg["voz"]["voice_id"],
             "codigo_editorial": cod_ed, "huella": HI.huella_de(g, D, total),
-            "miniatura_ms": int(1000 * max(0.5, T[1] - 0.6)) if apertura == "movimiento" else 700,
+            "miniatura_ms": int(1000 * max(0.5, T[1] - 0.6)) if apertura == "movimiento" else max(200, int(500 * (cv["portada"] - cv["fundido"]))),  # mitad de la portada, antes del fundido
             "caracteres_voz": sum(x["caracteres"] for x in narr), "qa": rep, "firma_video": firma}
     json.dump(prod, open(os.path.join(ep, "produccion.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps(rep, ensure_ascii=False, indent=1))

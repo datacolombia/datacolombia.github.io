@@ -277,6 +277,55 @@ def revisar_una_diaria(dias):
     return e
 
 
+def semana_de(ruta, plan):
+    m = re.search(r"(\d{4}-W\d{2})", plan.get("semana") or os.path.basename(ruta))
+    return m.group(1) if m else ""
+
+
+def revisar_relato_plan(ruta, plan):
+    """Campos de relato de cada entrada (config/narrativa.json, plan de integración del 14 dic. 2026).
+    Desde plan_campos_desde se revisan como avisos; desde plan_bloqueo_desde, como errores."""
+    try:
+        N = json.load(open(os.path.join(RAIZ, "config", "narrativa.json")))
+    except FileNotFoundError:
+        return [], []
+    sem = semana_de(ruta, plan)
+    if not sem or sem < N.get("plan_campos_desde", "9999"):
+        return [], []
+    series = json.load(open(os.path.join(RAIZ, "config", "secciones.json"))).get("series", {})
+    giros, limites = set(N["giros"]), {str(x["n"]) for x in N["limite_regla"]}
+    sys.path.insert(0, os.path.join(RAIZ, "pipeline"))
+    from qa import revisar_relato
+    p = []
+    dias = [d for d in plan["dias"] if not d.get("omitido") and not d.get("hecho")]
+    for d in dias:
+        f = d["fecha"]
+        if d.get("serie") not in series:
+            p.append(f"{f}: «serie» debe ser una de {', '.join(series)}")
+        if not isinstance(d.get("bolsillo"), bool):
+            p.append(f"{f}: falta «bolsillo» (true o false)")
+        gch = d.get("gancho") or {}
+        if gch.get("tipo") not in N["gancho_tipos"] or not gch.get("texto"):
+            p.append(f"{f}: «gancho» necesita tipo ({' o '.join(N['gancho_tipos'])}) y texto")
+        gi = d.get("giro") or {}
+        if str(gi.get("tipo")) not in giros or not gi.get("texto"):
+            p.append(f"{f}: «giro» necesita tipo (1–7, config/narrativa.json) y texto")
+        li = d.get("limite") or {}
+        if str(li.get("tipo")) not in limites or not li.get("texto"):
+            p.append(f"{f}: «limite» necesita tipo (1–4, regla del límite) y texto")
+        if not d.get("pregunta_publico"):
+            p.append(f"{f}: falta «pregunta_publico»")
+        er, _ = revisar_relato({k: d.get(k) for k in ("gancho", "giro", "limite", "pregunta_publico", "causa_documentada", "serie") if d.get(k)})
+        p += [f"{f}: {x}" for x in er if "serie desconocida" not in x]
+    if dias and sum(1 for d in dias if d.get("bolsillo") is True) < 2:
+        p.append("la semana necesita al menos 2 temas de bolsillo («bolsillo»: true)")
+    if sem >= N.get("ab_desde", "9999") and sum(1 for d in dias if d.get("ab")) != 1:
+        p.append("la semana debe tener exactamente una prueba A/B («ab»)")
+    if sem >= N.get("plan_bloqueo_desde", "9999"):
+        return p, []
+    return [], [x + " (aviso: bloquea desde " + N.get("plan_bloqueo_desde", "") + ")" for x in p]
+
+
 def entrada(g, estado):
     p = g.get("portada", {})
     return {"codigo": g["codigo"], "fecha": g["publicar_en"][:10], "tema": g.get("tema") or p.get("tema"), "datasets": datasets_de(g),
@@ -357,6 +406,8 @@ def main():
         e += revisar_una_diaria(plan["dias"])
         for d in plan["dias"]:
             e += revisar_periodo(d)
+        er, ar = revisar_relato_plan(sys.argv[2], plan)
+        e += er; a += ar
     elif acc == "pieza":
         c = cierre(sys.argv[2])
         print((pieza_del_dia(sys.argv[2]) or "régimen anterior (reel + carrusel)") + (f" a las {hora_del_dia(sys.argv[2])}" if hora_del_dia(sys.argv[2]) else "") + (f" · ventana de cierre del {c}: puede ser un balance amplio" if c else " · periodo reciente (última semana o último mes publicado)")); return

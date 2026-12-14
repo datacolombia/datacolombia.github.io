@@ -60,13 +60,41 @@ def con_expediente(t, codigo):
     return t.rstrip() + "\n" + linea
 
 
+def cola_fuente(g):
+    """La parte del texto de publicación desde «Fuente:» (fuente, consulta y hashtags), para completar un texto propio de una red."""
+    t = g.get("texto_publicacion", "")
+    return ("Fuente:" + t.split("Fuente:", 1)[1]).strip() if "Fuente:" in t else ""
+
+
+def texto_propio(g, red):
+    """Texto escrito para una red (texto_tiktok, texto_instagram, texto_facebook; desde el 14 dic. 2026, config/narrativa.json).
+    Si no trae la línea «Fuente:», se le agrega la del texto de publicación (fuente, consulta y hashtags)."""
+    t = (g.get(f"texto_{red}") or "").strip()
+    if not t:
+        return ""
+    if "Fuente:" not in t and cola_fuente(g):
+        t = t + "\n" + cola_fuente(g)
+    return t
+
+
+def llamado(g, red, cfg, clave="buffer"):
+    """Llamado a la acción por red: pregunta_publico del guion (TikTok y Threads) o el de la configuración."""
+    if red in ("tiktok", "threads") and g.get("pregunta_publico"):
+        return g["pregunta_publico"].strip()
+    return ((cfg.get(clave, {}) or {}).get("cta") or {}).get(red) or ""
+
+
 def texto_red(g, red, cfg, codigo=None):
-    """Texto por red: el mismo hecho y la misma fuente; cambia la invitación final (Plan de crecimiento). Siempre con el enlace al expediente."""
+    """Texto por red: el mismo hecho y la misma fuente. Si el guion trae texto_<red>, se usa ese; si no, el texto de publicación
+    con el llamado de la red antes de «Fuente:». Siempre con el enlace al expediente."""
     codigo = codigo or g.get("codigo")
-    t = g["texto_publicacion"]
     if red == "threads":
         return texto_corto(g, codigo=codigo)
-    cta = (cfg.get("buffer", {}).get("cta") or {}).get(red)
+    propio = texto_propio(g, red)
+    if propio:
+        return con_expediente(propio, codigo)
+    t = g["texto_publicacion"]
+    cta = llamado(g, red, cfg)
     if cta and "Fuente:" in t:
         a, b = t.split("Fuente:", 1)
         t = a.rstrip() + "\n" + cta + "\nFuente:" + b

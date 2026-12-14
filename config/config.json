@@ -20,13 +20,14 @@
  },
  "video": {
   "duracion_maxima": 30.0,
-  "portada": 1.5,
+  "portada": 0.8,
   "fundido": 0.25,
   "cierre": 2.0,
   "entrada_voz": 0.25,
   "pausa_entre_escenas": 0.25,
   "subtitulo_max_caracteres": 36,
-  "portada_siempre": true
+  "portada_siempre": true,
+  "portada_nota": "Desde el 14 dic. 2026 (plan de integración aprobado): la portada dura 0,8 s y es el gancho (título-contraste y cifra grande); sigue siendo la miniatura."
  },
  "audio": {
   "voz_lufs": -16.0,
@@ -42,19 +43,21 @@
    "instagram",
    "threads"
   ],
-  "miniatura_ms": 700,
+  "miniatura_ms": 300,
   "contenido_ia": true,
   "cta": {
-   "instagram": "Guarda esta publicación y compártela con quien le sirva.",
-   "tiktok": "Síguenos para entender Colombia con datos.",
-   "threads": ""
+   "instagram": "Envíeselo a quien le sirva este dato.",
+   "tiktok": "¿Quiere ver el de su ciudad? Escríbalo en los comentarios.",
+   "threads": "",
+   "facebook": "Compártalo con quien le sirva este dato."
   },
   "sensibles_requieren_aprobacion": true,
   "canales_carrusel": [
    "instagram",
    "tiktok",
    "threads"
-  ]
+  ],
+  "cta_nota": "Desde el 14 dic. 2026: llamado en «usted», pensado para comentarios (TikTok) y envíos (Instagram). Si el guion trae pregunta_publico, reemplaza el llamado de TikTok y Threads."
  },
  "pages_base": "https://datacolombia.github.io/videos/",
  "palabras_vetadas_titulo": [

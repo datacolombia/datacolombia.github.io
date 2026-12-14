@@ -1,0 +1,175 @@
+{
+ "nota": "Reglas de relato de Data Colombia (13 dic. 2026, aprobadas por el usuario). Base: informe «Storytelling con datos» y plan de integración. Las usan la tarea del domingo (plan) y la tarea diaria (pieza). CLAUDE.md las cita y prevalece si hay diferencias.",
+ "desde": "2026-12-14",
+ "identidad": {
+  "modelo": "marca sin rostro (como The Economist): la identidad la dan la voz diseñada, la plantilla visual y las series",
+  "tono": "serio: sin jerga, groserías, memes ni exclamaciones",
+  "trato": "usted; se permite la pregunta en segunda persona si el video la responde con datos («¿Cuánto le subió el arriendo?»)",
+  "no_adoptar": [
+   "rostro en cámara",
+   "jerga local",
+   "lenguaje fuerte",
+   "suspenso"
+  ],
+  "adoptar": [
+   "tema de bolsillo",
+   "pregunta en segunda persona",
+   "fuente visible en pantalla",
+   "pregunta al público al cierre"
+  ]
+ },
+ "pasos": [
+  {
+   "n": 1,
+   "paso": "gancho",
+   "que": "el hallazgo como contraste (antes/ahora, creencia/dato, aquí/allá) o pregunta en segunda persona, con cifra",
+   "reel": "escena 1, 0–6 s, en voz y en pantalla, con el rótulo de la serie",
+   "carrusel": "lámina 1 (portada)"
+  },
+  {
+   "n": 2,
+   "paso": "contexto",
+   "que": "qué se mide, dónde y cuándo, en una frase",
+   "reel": "escena 1, después del gancho",
+   "carrusel": "lámina 2 (texto)"
+  },
+  {
+   "n": 3,
+   "paso": "evidencia",
+   "que": "una gráfica o un dato por lámina",
+   "reel": "escena 2, 6–16 s, una gráfica 3D que se construye mientras la voz la lee",
+   "carrusel": "láminas 3 y 4 (cifra/grafica y grafica/foto)"
+  },
+  {
+   "n": 4,
+   "paso": "giro",
+   "que": "lo inesperado, con una de las formas de giro permitidas",
+   "reel": "escena 3, 16–23 s, anunciado sin suspenso («Lo que más pesa es…»)",
+   "carrusel": "lámina 5 (cifra)"
+  },
+  {
+   "n": 5,
+   "paso": "significado",
+   "que": "por qué le importa a quien lo ve",
+   "reel": "escena 4, 23–28 s",
+   "carrusel": "lámina 5 o 6"
+  },
+  {
+   "n": 6,
+   "paso": "limite",
+   "que": "un solo límite, elegido con la regla",
+   "reel": "escena 4, una frase",
+   "carrusel": "lámina 6 (metodo, «Cómo leer este dato»)"
+  },
+  {
+   "n": 7,
+   "paso": "salida",
+   "que": "fuente y una acción: comentar, enviar, compartir",
+   "reel": "cierre, 28–30 s: pregunta_publico en pantalla y logo",
+   "carrusel": "lámina 7 (fuente) y cierre"
+  }
+ ],
+ "gancho_tipos": [
+  "contraste",
+  "pregunta"
+ ],
+ "giros": {
+  "1": {
+   "nombre": "expectativa frente a dato",
+   "plantilla": "Se suele pensar que [X]. Los datos muestran [Y]."
+  },
+  "2": {
+   "nombre": "composición",
+   "plantilla": "Lo inesperado está dentro de la cifra: de [total], [parte] son [categoría]."
+  },
+  "3": {
+   "nombre": "posición en el ranking",
+   "plantilla": "[Territorio o categoría inesperada] encabeza [la lista]."
+  },
+  "4": {
+   "nombre": "escala humana",
+   "plantilla": "Equivale a [uno cada X minutos / N por cada mil habitantes]."
+  },
+  "5": {
+   "nombre": "ciclo anterior",
+   "plantilla": "En [año] pasó lo mismo entre [meses] (sin decir que esa condición lo explica)."
+  },
+  "6": {
+   "nombre": "regla documentada",
+   "plantilla": "La [norma] [obliga/prohíbe] [comportamiento]; la norma va citada en el expediente."
+  },
+  "7": {
+   "nombre": "giro de método",
+   "plantilla": "El dato inesperado es la base: [rezago, cambio de registro, filas frente a casos]."
+  }
+ },
+ "verbos": {
+  "permitidos_coincidencia": [
+   "coincide con",
+   "ocurre mientras",
+   "aparece junto a",
+   "en el mismo periodo"
+  ],
+  "reservados_causa": [
+   "causó",
+   "causa",
+   "provocó",
+   "provoca",
+   "debido a",
+   "por culpa de",
+   "a causa de",
+   "se explica por",
+   "explica que",
+   "gracias a",
+   "se debe a",
+   "se deben a",
+   "a raíz de",
+   "por efecto de",
+   "provocaron",
+   "causaron"
+  ],
+  "regla": "Los verbos reservados solo se usan si el guion o el carrusel marca \"causa_documentada\": {\"fuente\": \"...\"}. Si hay duda, el límite dice que la base no permite saber si una cosa causó la otra."
+ },
+ "limite_regla": [
+  {
+   "n": 1,
+   "caso": "el último periodo puede cambiar por rezago de registro",
+   "ejemplo": "Octubre todavía puede subir: las denuncias tardías se suman después."
+  },
+  {
+   "n": 2,
+   "caso": "la unidad se puede confundir (filas/casos, procesos/contratos, precio base/valor final)",
+   "ejemplo": "Son procesos publicados, no contratos firmados."
+  },
+  {
+   "n": 3,
+   "caso": "falta una variable que el público daría por hecha",
+   "ejemplo": "La base no dice quién ganó los contratos ni si se cumplieron."
+  },
+  {
+   "n": 4,
+   "caso": "ninguna de las anteriores: la pregunta que los datos dejan abierta",
+   "ejemplo": "Los datos no dicen por qué."
+  }
+ ],
+ "limite_nota": "Se cuenta el primero que aplique y solo uno; los demás van a expediente.limitaciones.",
+ "bolsillo": "Tema que la persona siente en su vida diaria: precios, servicios, arriendo, transporte, salario, impuestos, seguridad en su barrio. Al menos 2 por semana.",
+ "textos_por_red": {
+  "texto_tiktok": "Una frase con la pregunta que responde el video, 3 palabras clave que la gente buscaría y pregunta_publico. Máximo 300 caracteres antes de la fuente.",
+  "texto_instagram": "Modelo Our World in Data: hallazgo en una línea; cifras traducidas a personas; qué muestra la gráfica y la fuente; significado y límite.",
+  "texto_threads": "Cifra con contraste y una pregunta, o ranking numerado (top 5 con valores). Máximo 500 caracteres.",
+  "texto_facebook": "Titular-pregunta y veredicto en la primera línea (antes de «Ver más»); luego el lead y la versión territorial si existe."
+ },
+ "plan_campos": [
+  "serie",
+  "bolsillo",
+  "gancho",
+  "giro",
+  "limite",
+  "pregunta_publico",
+  "ab"
+ ],
+ "plan_campos_desde": "2026-W52",
+ "plan_bloqueo_desde": "2026-W53",
+ "ab_desde": "2027-W03"
+}

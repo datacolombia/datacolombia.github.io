@@ -33,9 +33,54 @@ def descargar():
         after = r["pageInfo"]["endCursor"]
     for p in posts:
         p["m"] = {m["type"]: m["value"] for m in (p.pop("metrics") or []) if m.get("value") is not None}
-        p["codigo"] = next((w.strip(".,") for w in (p.get("text") or "").split() if w.startswith(("DC-", "P-", "CR-"))), None)
-    json.dump({"descargado": datetime.now(BOG).isoformat(timespec="minutes"), "publicaciones": posts}, open(J, "w"), ensure_ascii=False, indent=1)
+        p["codigo"] = codigo_de(p.get("text") or "")
+    datos = {"descargado": datetime.now(BOG).isoformat(timespec="minutes"), "publicaciones": posts}
+    datos["facebook"] = descargar_facebook()
+    json.dump(datos, open(J, "w"), ensure_ascii=False, indent=1)
     return posts
+
+
+def codigo_de(texto):
+    """Código de la pieza: del enlace al expediente (datacolombia.github.io/DC-019.html) o de una palabra DC-/CR-/P-."""
+    import re
+    m = re.search(r"datacolombia\.github\.io/((?:DC|CR|P)-\d+)", texto)
+    if m:
+        return m.group(1)
+    return next((w.strip(".,") for w in texto.split() if w.startswith(("DC-", "P-", "CR-"))), None)
+
+
+METRICAS_FB = {
+    "reel": ["blue_reels_play_count", "post_impressions_unique", "post_video_avg_time_watched", "post_video_social_actions"],
+    "otro": ["post_impressions_unique", "post_clicks", "post_reactions_by_type_total"],
+}
+
+
+def descargar_facebook():
+    """Métricas de Facebook (desde el 14 dic. 2026) con la clave de la página que ya usa facebook.yml (FB_PAGE_TOKEN).
+    Lee cada pieza publicada (estado.json → facebook.id). Si la clave no tiene permiso de lectura o una métrica no existe,
+    lo anota y sigue: nunca hace fallar el flujo."""
+    if not os.environ.get("FB_PAGE_TOKEN"):
+        return {"nota": "sin FB_PAGE_TOKEN en este flujo"}
+    import glob
+    from facebook import graph
+    out, errores = [], []
+    for ruta in sorted(glob.glob(os.path.join(RAIZ, "episodios", "*", "estado.json")) + glob.glob(os.path.join(RAIZ, "carruseles", "*", "estado.json"))):
+        fb = (json.load(open(ruta)).get("facebook") or {})
+        if not isinstance(fb, dict) or not fb.get("id"):
+            continue
+        codigo = os.path.basename(os.path.dirname(ruta))
+        tipo = "reel" if fb.get("tipo") == "reel" else "otro"
+        m = {}
+        for nombre in METRICAS_FB[tipo]:
+            try:
+                r = graph(f"{fb['id']}/{'video_insights' if tipo == 'reel' else 'insights'}", {"metric": nombre}, metodo="GET")
+                for d in r.get("data", []):
+                    v = (d.get("values") or [{}])[0].get("value")
+                    m[d.get("name", nombre)] = v
+            except Exception as e:  # noqa: BLE001
+                errores.append(f"{codigo} {nombre}: {str(e)[:120]}")
+        out.append({"codigo": codigo, "tipo": tipo, "id": fb["id"], "publicado": fb.get("publicado"), "m": m})
+    return {"publicaciones": out, "errores": errores[:20]}
 
 
 def franja(h):
@@ -101,9 +146,86 @@ def analizar():
             L.append("")
     except Exception as e:  # noqa: BLE001
         L.append(f"(sin cruce por formato: {e})")
+    L += indicadores(D, filas)
     open(os.path.join(RAIZ, "estado", "estadisticas.md"), "w").write("\n".join(L) + "\n")
     print("\n".join(L))
     return rec
+
+
+METAS = {"retencion_tiktok": (21, 35, 45), "mediana_tiktok": (151, 200, 400), "compartidos_1000": (0, 1, 3),
+         "seguidores_1000_tiktok": (4.4, 6, 10), "alcance_instagram": (2, 30, 100), "mediana_threads": (18, 30, 60),
+         "cuentas_facebook": (1, 15, 80)}  # (línea base 2 nov.–12 dic. 2026, meta 30 días, meta 90 días)
+
+
+def duracion_de(codigo):
+    try:
+        return json.load(open(os.path.join(RAIZ, "episodios", codigo, "produccion.json"))).get("duracion")
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def relato_de(codigo):
+    """Serie y tipo de giro de la pieza (campos del plan de integración, desde el 14 dic. 2026)."""
+    for ruta in (os.path.join(RAIZ, "episodios", codigo or "", "guion.json"), os.path.join(RAIZ, "carruseles", codigo or "", "carrusel.json")):
+        if codigo and os.path.exists(ruta):
+            g = json.load(open(ruta))
+            return g.get("serie"), str((g.get("giro") or {}).get("tipo") or "") or None
+    return None, None
+
+
+def indicadores(D, filas):
+    """Indicadores del plan de fortalecimiento: retención, compartidos y seguidores por cada 1.000 vistas, por red, serie y giro."""
+    L = ["", "## Indicadores frente a las metas (publicaciones con 48 h o más)", "",
+         "| Indicador | Valor | Línea base | Meta 30 días | Meta 90 días |", "|---|---|---|---|---|"]
+    maduras = [(p, f) for p, f in zip([p for p in D["publicaciones"] if p.get("sentAt")], filas) if f["edad_h"] >= 48]
+    def med(xs):
+        xs = [x for x in xs if x is not None]
+        return round(st.median(xs), 1) if xs else None
+    tt = [(p, f) for p, f in maduras if f["canal"] == "tiktok"]
+    ret = []
+    for p, f in tt:
+        cod = p.get("codigo") or codigo_de(p.get("text") or "") or ""
+        dur = duracion_de(cod) if cod.startswith("DC-") else None
+        if dur and f.get("tiempo_medio"):
+            ret.append(100 * f["tiempo_medio"] / dur)
+    vistas = sum((f["vistas"] or 0) for _, f in maduras)
+    comp = sum((f["compartidos"] or 0) for _, f in maduras)
+    seg_tt = sum((p["m"].get("follows") or 0) for p, _ in tt)
+    vistas_tt = sum((f["vistas"] or 0) for _, f in tt)
+    fb = (D.get("facebook") or {}).get("publicaciones") or []
+    cuentas_fb = med([(x["m"] or {}).get("post_impressions_unique") for x in fb])
+    valores = {"retencion_tiktok": med(ret), "mediana_tiktok": med([f["vistas"] for _, f in tt]),
+               "compartidos_1000": round(1000 * comp / vistas, 2) if vistas else None,
+               "seguidores_1000_tiktok": round(1000 * seg_tt / vistas_tt, 1) if vistas_tt and seg_tt else None,
+               "alcance_instagram": med([p["m"].get("reach") for p, f in maduras if f["canal"] == "instagram"]),
+               "mediana_threads": med([f["vistas"] for _, f in maduras if f["canal"] == "threads"]),
+               "cuentas_facebook": cuentas_fb}
+    nombres = {"retencion_tiktok": "Retención media de reels en TikTok (%)", "mediana_tiktok": "Mediana de vistas por pieza en TikTok",
+               "compartidos_1000": "Compartidos por cada 1.000 vistas (todas las redes de Buffer)",
+               "seguidores_1000_tiktok": "Seguidores por cada 1.000 vistas en TikTok (si Buffer lo entrega)",
+               "alcance_instagram": "Mediana de alcance en Instagram", "mediana_threads": "Mediana de visualizaciones en Threads",
+               "cuentas_facebook": "Cuentas únicas por publicación en Facebook"}
+    for k, (base, m30, m90) in METAS.items():
+        v = valores.get(k)
+        L.append(f"| {nombres[k]} | {'—' if v is None else v} | {base} | {m30} | {m90} |")
+    grupos = {}
+    for p, f in maduras:
+        serie, giro = relato_de(p.get("codigo") or codigo_de(p.get("text") or ""))
+        if f.get("x_mediana") is None:
+            continue
+        if serie:
+            grupos.setdefault(("serie", serie), []).append(f["x_mediana"])
+        if giro:
+            grupos.setdefault(("giro", giro), []).append(f["x_mediana"])
+    if grupos:
+        L += ["", "### Por serie y tipo de giro (vistas frente a la mediana del canal)", ""]
+        L += [f"- {t} {n}: {len(v)} publicaciones, mediana ×{st.median(v):.2f}" for (t, n), v in sorted(grupos.items())]
+    errs = (D.get("facebook") or {}).get("errores") or []
+    if errs:
+        L += ["", f"Facebook: {len(errs)} métricas no se pudieron leer (permisos o métricas retiradas por Meta). Primera: {errs[0]}"]
+    elif (D.get("facebook") or {}).get("nota"):
+        L += ["", "Facebook: " + D["facebook"]["nota"]]
+    return L
 
 
 if __name__ == "__main__":

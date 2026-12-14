@@ -70,8 +70,10 @@ def ruta_pieza(codigo):
 
 
 def texto(g, cfg, codigo):
-    t = g["texto_publicacion"]
-    cta = (cfg.get("facebook") or {}).get("cta")
+    from buffer import texto_propio, llamado
+    propio = texto_propio(g, "facebook")  # titular-pregunta y veredicto (config/narrativa.json, desde el 14 dic. 2026)
+    t = propio or g["texto_publicacion"]
+    cta = "" if propio else ((cfg.get("facebook") or {}).get("cta") or llamado(g, "facebook", cfg))
     if cta and "Fuente:" in t:
         a, b = t.split("Fuente:", 1)
         t = a.rstrip() + "\n" + cta + "\nFuente:" + b

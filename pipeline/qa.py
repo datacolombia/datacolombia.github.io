@@ -109,4 +109,72 @@ def revisar_texto(guion):
     for red in ("instagram", "tiktok"):
         if len(texto_red(guion, red, cfg_)) > 2200:
             err.append(f"el texto para {red} supera 2.200 caracteres")
+    e3, a3 = revisar_relato(guion)
+    return err + e3, avis + a3
+
+
+NEGACIONES = ("no permite saber si", "no dice si", "no sabemos si", "no se sabe si", "no muestra si", "no permiten saber si",
+              "no establece si", "sin que se pueda saber si", "no prueba que", "no significa que")
+
+
+def textos_del_relato(g):
+    """Textos que ve el público: narración, portada, diapositivas, textos por red y campos de relato (sin el expediente)."""
+    out = []
+    for e in g.get("escenas", []) or []:
+        out.append(e.get("narracion", ""))
+    p = g.get("portada") or {}
+    for k in ("titulo", "hallazgo_txt", "lectura"):
+        v = p.get(k)
+        out += v if isinstance(v, list) else [v or ""]
+    for d in g.get("diapositivas", []) or []:
+        for k in ("titulo", "subtitulo", "texto", "desc", "ov"):
+            if isinstance(d.get(k), str):
+                out.append(d[k])
+    for k in ("texto_publicacion", "texto_threads", "texto_tiktok", "texto_instagram", "texto_facebook", "pregunta_publico"):
+        out.append(g.get(k) or "")
+    for k in ("gancho", "giro", "limite"):
+        v = g.get(k)
+        out.append(v.get("texto", "") if isinstance(v, dict) else (v or ""))
+    return [t for t in out if t]
+
+
+def revisar_relato(g):
+    """Reglas de relato de config/narrativa.json (desde el 14 dic. 2026): verbos causales solo con causa documentada,
+    trato de usted, sin jerga ni exclamaciones en los textos por red, y campos de relato presentes."""
+    import json, os, re
+    err, avis = [], []
+    raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    try:
+        N = json.load(open(os.path.join(raiz, "config", "narrativa.json")))
+    except FileNotFoundError:
+        return err, avis
+    documentada = bool((g.get("causa_documentada") or {}).get("fuente")) if isinstance(g.get("causa_documentada"), dict) else bool(g.get("causa_documentada"))
+    for t in textos_del_relato(g):
+        bajo = t.lower()
+        for v in N["verbos"]["reservados_causa"]:
+            for m in re.finditer(r"(?<![\wáéíóúñ])" + re.escape(v) + r"(?![\wáéíóúñ])", bajo):
+                antes = bajo[max(0, m.start() - 45):m.start()]
+                if any(n in antes for n in NEGACIONES):
+                    continue
+                if not documentada:
+                    err.append(f"verbo causal «{v}» sin \"causa_documentada\" con su fuente: usa «coincide con», «ocurre mientras» o cita la norma (config/narrativa.json) — «…{t[max(0, m.start() - 30):m.end() + 30]}…»")
+    for k in ("texto_tiktok", "texto_instagram", "texto_facebook", "pregunta_publico"):
+        t = g.get(k) or ""
+        if "!" in t or "¡" in t:
+            err.append(f"{k}: sin exclamaciones (tono serio)")
+        if re.search(r"(?<![\wáéíóúñ])(tú|te|tu|tus|quieres|mira|sabías)(?![\wáéíóúñ])", t.lower()):
+            err.append(f"{k}: trato de «usted», no de «tú»")
+        for u in re.findall(r"(?:https?://)?(?:www\.)?([a-z0-9.-]+\.[a-z]{2,})(?:/\S*)?", t.lower()):
+            if not (u.endswith(".gov.co") or u.endswith(".gob.co") or u == "datos.gov.co"):
+                err.append(f"{k}: enlace no oficial {u}")
+    if g.get("texto_tiktok") and len(g["texto_tiktok"].split("Fuente:")[0]) > 300:
+        avis.append("texto_tiktok de más de 300 caracteres antes de la fuente (sugerido: una frase, palabras clave y la pregunta)")
+    faltan = [k for k in ("serie", "gancho", "giro", "limite") if not g.get(k)]
+    codigo = g.get("codigo") or ""
+    if faltan and not codigo.startswith(("_", "P-")):
+        avis.append("faltan campos de relato (" + ", ".join(faltan) + "): tómalos del plan o decídelos con config/narrativa.json")
+    if g.get("serie"):
+        S = json.load(open(os.path.join(raiz, "config", "secciones.json"))).get("series", {})
+        if g["serie"] not in S:
+            err.append(f"serie desconocida «{g['serie']}» (opciones: {', '.join(S)})")
     return err, avis
