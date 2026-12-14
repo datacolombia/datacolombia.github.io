@@ -1,0 +1,44 @@
+{
+ "id": "ctct-gh6w",
+ "nombre": "LISTADO DE VACUNAS CON REGISTRO SANITARIO VIGENTE CON CORTE AL ÚLTIMO DÍA HÁBIL DE MES",
+ "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+ "puntaje": 5.115,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/ctct-gh6w",
+ "descripcion": "Presenta el listado de vacunas con Registro Sanitario vigente otorgado por el Invima, discriminando aquellas que se encuentran temporalmente no comercializadas. Incluye información técnica básica de las vacunas",
+ "dias_desde_actualizacion": 4,
+ "vistas_mes": 771,
+ "categoria": "Salud y Protección Social",
+ "fechas": [],
+ "anual": true,
+ "_anios": [
+  "vigencia"
+ ],
+ "familia": "Salud y Protección Social",
+ "columnas": {
+  "consec": "Number",
+  "expediente": "Number",
+  "condiciones_de_almacenamiento": "Text",
+  "registro_sanitario": "Text",
+  "via_de_administraci_n": "Text",
+  "importador": "Text",
+  "titular": "Text",
+  "vigencia": "Text",
+  "domicilio_del_importador": "Text",
+  "vida_til": "Text",
+  "forma_farmac_utica": "Text",
+  "principio_activo": "Text",
+  "presentaci_n_comercial": "Text",
+  "producto": "Text",
+  "atc": "Text",
+  "fabricante": "Text",
+  "domicilio_del_fabricante": "Text"
+ },
+ "perfil": {
+  "columna_anio": "vigencia",
+  "serie_anual": {},
+  "filas_total": 50
+ },
+ "extraido": "2026-12-14T12:24:06.336060+00:00"
+}

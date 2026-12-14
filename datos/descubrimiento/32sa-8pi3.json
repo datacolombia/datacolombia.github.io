@@ -14,6 +14,7 @@
   "vigenciahasta",
   "vigenciadesde"
  ],
+ "_anios": [],
  "familia": "Economía y Finanzas",
  "columnas": {
   "valor": "Number",
@@ -61,5 +62,5 @@
   "ultimo_mes_posible_preliminar": true,
   "filas_total": 8404
  },
- "extraido": "2026-12-14T12:07:01.516437+00:00"
+ "extraido": "2026-12-14T12:24:06.336060+00:00"
 }

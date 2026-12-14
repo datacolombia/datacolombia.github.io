@@ -1,0 +1,113 @@
+{
+ "id": "kekd-7v7h",
+ "nombre": "Calidad del Aire en Colombia (Promedio Anual)",
+ "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
+ "puntaje": 4.0882499999999995,
+ "en_catalogo": false,
+ "busqueda": "calidad del aire",
+ "url": "https://www.datos.gov.co/d/kekd-7v7h",
+ "descripcion": "Base de datos de calidad del aire, la cual recopila el Instituto de Hidrología, Meteorología y Estudios Ambientales – IDEAM, en el marco de la Operación Estadísticas de Monitoreo y Seguimiento de la Calidad del Aire. Este consolidado considera los promedios anuales de contaminantes atmosféricos y de",
+ "dias_desde_actualizacion": 55,
+ "vistas_mes": 829,
+ "categoria": "Ambiente y Desarrollo Sostenible",
+ "fechas": [],
+ "anual": true,
+ "_anios": [
+  "a_o"
+ ],
+ "familia": "calidad del aire",
+ "columnas": {
+  "ubicacion": "Point",
+  "porcentaje_excedencias_limite": "Text",
+  "fechas_horas_del_m_ximo": "Text",
+  "nombre_del_municipio": "Text",
+  "variable": "Text",
+  "unidades": "Text",
+  "d_as_de_excedencias": "Number",
+  "c_digo_del_departamento": "Number",
+  "estaci_n": "Text",
+  "excedencias_limite_actual": "Text",
+  "mediana": "Number",
+  "percentil_98": "Number",
+  "latitud": "Number",
+  "a_o": "Number",
+  "fechas_horas_del_m_nimo": "Text",
+  "m_nimo": "Number",
+  "m_ximo": "Number",
+  "promedio": "Number",
+  "autoridad_ambiental": "Text",
+  "suma": "Number",
+  "nombre_del_departamento": "Text",
+  "c_digo_del_municipio": "Text",
+  "tiempo_de_exposici_n_horas": "Number",
+  "id_estacion": "Number",
+  "tipo_de_estaci_n": "Text",
+  "no_de_datos": "Number",
+  "longitud": "Number",
+  "representatividad_temporal": "Text"
+ },
+ "perfil": {
+  "columna_anio": "a_o",
+  "serie_anual": {
+   "2011": 1294,
+   "2012": 1618,
+   "2013": 1824,
+   "2014": 1728,
+   "2015": 1806,
+   "2016": 1932,
+   "2017": 2705,
+   "2018": 2310,
+   "2019": 1864,
+   "2020": 3196,
+   "2021": 3720,
+   "2022": 3882,
+   "2023": 853,
+   "2024": 951,
+   "2025": 982
+  },
+  "ultimo_anio": 2025,
+  "variacion_ultimo_anio": 3.3,
+  "periodo_variacion": "2025 vs 2024",
+  "anio_atipico": {
+   "anio": 2022,
+   "z": 1.99
+  },
+  "categoria": "nombre_del_departamento",
+  "top_ultimo_anio": [
+   [
+    "Bogotá, D.C.",
+    224
+   ],
+   [
+    "Antioquia",
+    184
+   ],
+   [
+    "Cundinamarca",
+    175
+   ],
+   [
+    "Valle del Cauca",
+    69
+   ],
+   [
+    "Bolívar",
+    69
+   ],
+   [
+    "Boyacá",
+    65
+   ],
+   [
+    "Santander",
+    36
+   ],
+   [
+    "Magdalena",
+    33
+   ]
+  ],
+  "filas_total": 30665
+ },
+ "extraido": "2026-12-14T12:24:06.336060+00:00"
+}

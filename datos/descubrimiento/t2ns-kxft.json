@@ -1,0 +1,44 @@
+{
+ "id": "t2ns-kxft",
+ "nombre": "Asociaciones de Adultos Mayores del Departamento de Norte de Santander – Municipio de San José de Cúcuta",
+ "entidad": "Secretaria de Desarrollo Social Norte de Santander",
+ "puntaje": 4.41025,
+ "en_catalogo": false,
+ "busqueda": "Norte de Santander",
+ "url": "https://www.datos.gov.co/d/t2ns-kxft",
+ "descripcion": "Conjunto de datos que contiene información sobre las asociaciones de adultos mayores del municipio de San José de Cúcuta, Norte de Santander, incluyendo su ubicación por comuna y barrio, el nombre de la asociación y el número de adultos mayores reportados.",
+ "dias_desde_actualizacion": 55,
+ "vistas_mes": 25,
+ "categoria": "Salud y Protección Social",
+ "fechas": [],
+ "anual": true,
+ "_anios": [
+  "anio"
+ ],
+ "familia": "Norte de Santander",
+ "columnas": {
+  "numero_adultos_mayores": "Number",
+  "anio": "Number",
+  "departamento": "Text",
+  "barrio": "Text",
+  "comuna": "Number",
+  "asociacion_adulto_mayor": "Text",
+  "municipio": "Text"
+ },
+ "perfil": {
+  "columna_anio": "anio",
+  "serie_anual": {
+   "2026": 734
+  },
+  "ultimo_anio": 2026,
+  "categoria": "departamento",
+  "top_ultimo_anio": [
+   [
+    "NORTE DE SANTANDER",
+    734
+   ]
+  ],
+  "filas_total": 734
+ },
+ "extraido": "2026-12-14T12:24:06.336060+00:00"
+}

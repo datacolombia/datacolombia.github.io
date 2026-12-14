@@ -1,0 +1,52 @@
+{
+ "id": "59va-da5r",
+ "nombre": "Beneficiarios del portafolio de servicios de bienestar universitario  ESAP",
+ "entidad": "Escuela Superior de Administración Pública - ESAP, Bogotá D.C.",
+ "puntaje": 4.386,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/59va-da5r",
+ "descripcion": "Corresponde a la relación de estamentos (estudiantes, docentes, personal administrativo y graduados) beneficiados en cada uno de los servicios ofertados.\n\nNos interesa conocer su opinión sobre nuestros conjuntos de datos. Lo invitamos a diligenciar esta breve encuesta de satisfacción de datos abiert",
+ "dias_desde_actualizacion": 3,
+ "vistas_mes": 86,
+ "categoria": "Educación",
+ "fechas": [],
+ "anual": true,
+ "_anios": [
+  "periodo"
+ ],
+ "familia": "Educación",
+ "columnas": {
+  "mes": "Text",
+  "canal_del_portafolio": "Text",
+  "estamento": "Text",
+  "actividad": "Text",
+  "metodologia_de_programa_del_estudiante": "Text",
+  "rea": "Text",
+  "programa_de_bienestar": "Text",
+  "linea_tematica": "Text",
+  "uso_del_servicio": "Number",
+  "periodo": "Text",
+  "servicio": "Text",
+  "territorial": "Text",
+  "id": "Text"
+ },
+ "perfil": {
+  "columna_anio": "periodo",
+  "serie_anual": {
+   "2021": 42228,
+   "2022": 63058,
+   "2023": 82054,
+   "2024": 80007
+  },
+  "ultimo_anio": 2024,
+  "variacion_ultimo_anio": -2.5,
+  "periodo_variacion": "2024 vs 2023",
+  "anio_atipico": {
+   "anio": 2023,
+   "z": 0.95
+  },
+  "filas_total": 267347
+ },
+ "extraido": "2026-12-14T12:24:06.336060+00:00"
+}

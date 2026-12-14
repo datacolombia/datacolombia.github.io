@@ -13,6 +13,7 @@
  "fechas": [
   "fecha_defunci_n"
  ],
+ "_anios": [],
  "familia": "Salud y Protección Social",
  "columnas": {
   "nivel_educativo_fallecido": "Text",
@@ -91,5 +92,5 @@
   ],
   "filas_total": 46083
  },
- "extraido": "2026-12-14T12:07:01.516437+00:00"
+ "extraido": "2026-12-14T12:24:06.336060+00:00"
 }

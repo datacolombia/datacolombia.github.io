@@ -1,0 +1,58 @@
+{
+ "id": "cse2-r5ue",
+ "nombre": "GRUPOS DE INVESTIGACIÓN IUB",
+ "entidad": "Institución Universitaria ITSA de Barranquilla, Atlántico",
+ "puntaje": 5.1428,
+ "en_catalogo": false,
+ "busqueda": "grupos de investigación",
+ "url": "https://www.datos.gov.co/d/cse2-r5ue",
+ "descripcion": "Los grupos de investigación son colectivos interdisciplinares de docentes e investigadores de la Institución Universitaria de Barranquilla IUB, quienes trabajan en la formulación de soluciones a problemas de interés social y productivo del entorno.",
+ "dias_desde_actualizacion": 48,
+ "vistas_mes": 234,
+ "categoria": "Educación",
+ "fechas": [],
+ "anual": true,
+ "_anios": [
+  "a_o"
+ ],
+ "familia": "grupos de investigación",
+ "columnas": {
+  "tipolog_a": "Text",
+  "categor_a": "Text",
+  "lider": "Text",
+  "a_o": "Number",
+  "categor_a_1": "Text",
+  "linea_de_investigaci_n": "Text",
+  "registro_de_colciencias": "Text",
+  "nombre_del_producto": "Text",
+  "grupo_de_investigaci_n": "Text"
+ },
+ "perfil": {
+  "columna_anio": "a_o",
+  "serie_anual": {
+   "2025": 83
+  },
+  "ultimo_anio": 2025,
+  "categoria": "tipolog_a",
+  "top_ultimo_anio": [
+   [
+    "Formación de Recurso Humano",
+    40
+   ],
+   [
+    "Generación de Nuevo Conocimiento",
+    24
+   ],
+   [
+    "Desarrollo Tecnológico e Innovación",
+    13
+   ],
+   [
+    "Divulgación Pública de la Ciencia",
+    6
+   ]
+  ],
+  "filas_total": 83
+ },
+ "extraido": "2026-12-14T12:24:06.336060+00:00"
+}

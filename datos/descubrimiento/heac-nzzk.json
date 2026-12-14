@@ -1,0 +1,38 @@
+{
+ "id": "heac-nzzk",
+ "nombre": "Actividades realizadas por la Dirección de Vigilancia y Control de Chía",
+ "entidad": "Alcaldía de Chía – Secretaría de Salud – Dirección de Vigilancia y Control",
+ "puntaje": 5.177299999999999,
+ "en_catalogo": false,
+ "busqueda": "vacunación",
+ "url": "https://www.datos.gov.co/d/heac-nzzk",
+ "descripcion": "Actividades encaminadas a realizar la Inspección, Vigilancia y Control sanitario en el Municipio, con el fin de evitar afectaciones en la salud humana.",
+ "dias_desde_actualizacion": 3,
+ "vistas_mes": 13,
+ "categoria": "Salud y Protección Social",
+ "fechas": [],
+ "anual": true,
+ "_anios": [
+  "vigencia"
+ ],
+ "familia": "vacunación",
+ "columnas": {
+  "objetivo_de_la_actividad": "Text",
+  "nombre_actividad": "Text",
+  "fecha": "Text",
+  "valor": "Number",
+  "indicador": "Text",
+  "componente": "Text",
+  "responsable": "Text",
+  "vigencia": "Text"
+ },
+ "perfil": {
+  "columna_anio": "vigencia",
+  "serie_anual": {
+   "2026": 169
+  },
+  "ultimo_anio": 2026,
+  "filas_total": 169
+ },
+ "extraido": "2026-12-14T12:24:06.336060+00:00"
+}

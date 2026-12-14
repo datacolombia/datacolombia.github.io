@@ -1,0 +1,78 @@
+{
+ "id": "wns8-p38i",
+ "nombre": "SIVIGILA",
+ "entidad": "Instituto Nacional de Salud - INS, Bogotá D.C.",
+ "puntaje": 4.813899999999999,
+ "en_catalogo": false,
+ "busqueda": "SIVIGILA eventos de interés en salud pública",
+ "url": "https://www.datos.gov.co/d/wns8-p38i",
+ "descripcion": "Sistema Nacional de Vigilancia en Salud Pública -SIVIGILA, que se ha creado para realizar la provisión en forma sistemática y oportuna, de información sobre la dinámica de los eventos que afecten o puedan afectar la salud de la población colombiana",
+ "dias_desde_actualizacion": 40,
+ "vistas_mes": 369,
+ "categoria": "Salud y Protección Social",
+ "fechas": [],
+ "anual": true,
+ "_anios": [
+  "ano"
+ ],
+ "familia": "SIVIGILA eventos de interés en salud pública",
+ "columnas": {
+  "semana": "Number",
+  "conteo": "Number",
+  "municipio_ocurrencia": "Text",
+  "cod_eve": "Number",
+  "nombre_evento": "Text",
+  "departamento_ocurrencia": "Text",
+  "cod_mun_o": "Number",
+  "ano": "Number",
+  "cod_dpto_o": "Number"
+ },
+ "perfil": {
+  "columna_anio": "ano",
+  "serie_anual": {
+   "2022": 215209,
+   "2023": 226179,
+   "2024": 230378
+  },
+  "ultimo_anio": 2024,
+  "variacion_ultimo_anio": 1.9,
+  "periodo_variacion": "2024 vs 2023",
+  "categoria": "departamento_ocurrencia",
+  "top_ultimo_anio": [
+   [
+    "ANTIOQUIA",
+    28348
+   ],
+   [
+    "CUNDINAMARCA",
+    18700
+   ],
+   [
+    "VALLE",
+    14908
+   ],
+   [
+    "SANTANDER",
+    11885
+   ],
+   [
+    "NARIÑO",
+    10706
+   ],
+   [
+    "CORDOBA",
+    10153
+   ],
+   [
+    "BOYACA",
+    10041
+   ],
+   [
+    "BOLIVAR",
+    9901
+   ]
+  ],
+  "filas_total": 671766
+ },
+ "extraido": "2026-12-14T12:24:06.336060+00:00"
+}

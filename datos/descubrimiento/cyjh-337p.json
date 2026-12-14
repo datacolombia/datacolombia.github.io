@@ -14,6 +14,7 @@
   "fecha",
   "hora"
  ],
+ "_anios": [],
  "familia": "conectividad internet",
  "columnas": {
   "qu_hace_cuando_no_tiene_conexi": "Text",
@@ -141,5 +142,5 @@
   ],
   "filas_total": 2615
  },
- "extraido": "2026-12-14T12:07:01.516437+00:00"
+ "extraido": "2026-12-14T12:24:06.336060+00:00"
 }

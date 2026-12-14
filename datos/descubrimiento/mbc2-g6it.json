@@ -1,0 +1,74 @@
+{
+ "id": "mbc2-g6it",
+ "nombre": "Priorización del Programa de Alimentación Escolar (PAE) en Instituciones Educativas de Norte de Santander",
+ "entidad": "Gobernación de Norte de Santander, Norte de Santander",
+ "puntaje": 5.0001999999999995,
+ "en_catalogo": false,
+ "busqueda": "Norte de Santander",
+ "url": "https://www.datos.gov.co/d/mbc2-g6it",
+ "descripcion": "Este conjunto de datos presenta el listado de instituciones educativas priorizadas por el Programa de Alimentación Escolar (PAE) en cada municipio del departamento de Norte de Santander. Incluye información que permite identificar qué instituciones hacen parte del programa en el territorio, con el f",
+ "dias_desde_actualizacion": 24,
+ "vistas_mes": 81,
+ "categoria": "Educación",
+ "fechas": [],
+ "anual": true,
+ "_anios": [
+  "a_o"
+ ],
+ "familia": "Norte de Santander",
+ "columnas": {
+  "zona": "Text",
+  "total_asignados_preparado": "Number",
+  "total_asignados": "Number",
+  "total_asignados_cct_almuerzo": "Number",
+  "municipio": "Text",
+  "sede_educativa": "Text",
+  "institucion_educativa": "Text",
+  "a_o": "Number"
+ },
+ "perfil": {
+  "columna_anio": "a_o",
+  "serie_anual": {
+   "2025": 1866,
+   "2026": 1858
+  },
+  "ultimo_anio": 2026,
+  "categoria": "municipio",
+  "top_ultimo_anio": [
+   [
+    "TIBÚ",
+    148
+   ],
+   [
+    "ABREGO",
+    127
+   ],
+   [
+    "SARDINATA",
+    119
+   ],
+   [
+    "OCAÑA",
+    118
+   ],
+   [
+    "EL CARMEN",
+    99
+   ],
+   [
+    "CONVENCIÓN",
+    93
+   ],
+   [
+    "TEORAMA",
+    89
+   ],
+   [
+    "EL TARRA",
+    80
+   ]
+  ],
+  "filas_total": 3724
+ },
+ "extraido": "2026-12-14T12:24:06.336060+00:00"
+}

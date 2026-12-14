@@ -23,6 +23,7 @@
   "ultima_actualizacion",
   "fecha_fin_obligaciones_posconsumo"
  ],
+ "_anios": [],
  "familia": "contratación",
  "columnas": {
   "obligaciones_posconsumo": "Text",
@@ -196,5 +197,5 @@
   ],
   "filas_total": 5755554
  },
- "extraido": "2026-12-14T12:07:01.516437+00:00"
+ "extraido": "2026-12-14T12:24:06.336060+00:00"
 }

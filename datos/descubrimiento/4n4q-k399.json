@@ -15,6 +15,7 @@
   "fecha_de_firmeza",
   "fecha_de_cargue"
  ],
+ "_anios": [],
  "familia": "contratación",
  "columnas": {
   "ruta_de_proceso": "Text",
@@ -83,5 +84,5 @@
   ],
   "filas_total": 1720
  },
- "extraido": "2026-12-14T12:07:01.516437+00:00"
+ "extraido": "2026-12-14T12:24:06.336060+00:00"
 }

@@ -13,6 +13,7 @@
  "fechas": [
   "fechaobservacion"
  ],
+ "_anios": [],
  "familia": "calidad del aire",
  "columnas": {
   "codigosensor": "Text",
@@ -103,5 +104,5 @@
   ],
   "filas_total": 94584359
  },
- "extraido": "2026-12-14T12:07:01.516437+00:00"
+ "extraido": "2026-12-14T12:24:06.336060+00:00"
 }
