@@ -1,0 +1,104 @@
+{
+ "id": "agi2-ekag",
+ "nombre": "Gestión de Incidentes",
+ "entidad": "Ministerio de Tecnologías de la Información y las Comunicaciones - MinTIC, Bogotá D.C.",
+ "puntaje": 3.561,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/agi2-ekag",
+ "descripcion": "La gestión de incidentes de seguridad digital es un proceso integral que permite a las organizaciones identificar, analizar, contener y resolver eventos no planificados que pueden comprometer la continuidad de los servicios, la integridad de la información y la operación institucional. Su propósito ",
+ "dias_desde_actualizacion": 9,
+ "vistas_mes": 216,
+ "categoria": "Ciencia, Tecnología e Innovación",
+ "fechas": [
+  "fecha_de_solicitud"
+ ],
+ "familia": "Ciencia, Tecnología e Innovación",
+ "columnas": {
+  "regi_n": "Text",
+  "departamento": "Text",
+  "divipola_departamento": "Number",
+  "clasificaci_n_taxonom_a": "Text",
+  "importancia": "Text",
+  "fecha_de_solicitud": "Calendar date",
+  "tipo_de_incidente": "Text",
+  "orden_de_la_entidad": "Text",
+  "sector": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_solicitud",
+  "serie_mensual": {
+   "2024-11": 96,
+   "2024-12": 87,
+   "2025-01": 39,
+   "2025-02": 34,
+   "2025-03": 35,
+   "2025-04": 27,
+   "2025-05": 44,
+   "2025-06": 33,
+   "2025-07": 94,
+   "2025-08": 115,
+   "2025-09": 114,
+   "2025-10": 63,
+   "2025-11": 74,
+   "2025-12": 29,
+   "2026-01": 1,
+   "2026-02": 41,
+   "2026-03": 65,
+   "2026-04": 59,
+   "2026-05": 42,
+   "2026-06": 31,
+   "2026-07": 51,
+   "2026-08": 59,
+   "2026-09": 49,
+   "2026-10": 160,
+   "2026-11": 118,
+   "2026-12": 1
+  },
+  "variacion_interanual_3m": 30.3,
+  "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
+  "mes_atipico": {
+   "mes": "2026-10",
+   "z": 2.7
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -96.6,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "departamento",
+  "top_12_meses": [
+   [
+    "Bogotá D.C.",
+    465
+   ],
+   [
+    "Antioquia",
+    36
+   ],
+   [
+    "Santander",
+    30
+   ],
+   [
+    "Valle del Cauca",
+    14
+   ],
+   [
+    "Cundinamarca",
+    12
+   ],
+   [
+    "Huila",
+    11
+   ],
+   [
+    "Tolima",
+    9
+   ],
+   [
+    "Bolívar",
+    8
+   ]
+  ],
+  "filas_total": 4331
+ },
+ "extraido": "2026-12-14T12:07:01.516437+00:00"
+}

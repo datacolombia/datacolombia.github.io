@@ -17,20 +17,20 @@
  ],
  "familia": "SECOP II Contratos Electrónicos",
  "columnas": {
+  "descripcion_del_proceso": "Text",
+  "justificacion_modalidad_de": "Text",
   "fecha_de_firma": "Calendar date",
   "nit_entidad": "Number",
-  "tipo_de_contrato": "Text",
   "documento_proveedor": "Text",
-  "proveedor_adjudicado": "Text",
-  "justificacion_modalidad_de": "Text",
-  "descripcion_del_proceso": "Text",
-  "referencia_del_contrato": "Text",
+  "nombre_entidad": "Text",
+  "tipo_de_contrato": "Text",
+  "modalidad_de_contratacion": "Text",
   "codigo_entidad": "Number",
   "valor_del_contrato": "Number",
+  "referencia_del_contrato": "Text",
   "fecha_inicio_liquidacion": "Calendar date",
-  "modalidad_de_contratacion": "Text",
-  "nombre_entidad": "Text",
-  "fecha_fin_liquidacion": "Calendar date"
+  "fecha_fin_liquidacion": "Calendar date",
+  "proveedor_adjudicado": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_de_firma",
@@ -90,5 +90,5 @@
   ],
   "filas_total": 17130
  },
- "extraido": "2026-12-14T02:00:21.015743+00:00"
+ "extraido": "2026-12-14T12:07:01.516437+00:00"
 }

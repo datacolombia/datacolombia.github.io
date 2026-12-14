@@ -2,31 +2,31 @@
  "id": "sbwg-7ju4",
  "nombre": "Temperatura Ambiente del Aire",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.3171,
+ "puntaje": 4.314799999999999,
  "en_catalogo": true,
  "busqueda": "calidad del aire",
  "url": "https://www.datos.gov.co/d/sbwg-7ju4",
  "descripcion": "Anteriormente este set de datos se denominaba: \"Datos Hidrometeorológicos Crudos - Red de Estaciones IDEAM\" el cual se actualiza por \"Temperatura Ambiente del Aire\".\nContiene datos de la temperatura ambiente del aire registrada cada hora en diferentes estaciones meteorológicas ubicadas en el territo",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 1144,
+ "vistas_mes": 1133,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
  ],
  "familia": "calidad del aire",
  "columnas": {
-  "zonahidrografica": "Text",
-  "codigoestacion": "Text",
-  "unidadmedida": "Text",
-  "latitud": "Number",
-  "valorobservado": "Number",
   "codigosensor": "Text",
-  "longitud": "Number",
-  "nombreestacion": "Text",
-  "departamento": "Text",
-  "fechaobservacion": "Calendar date",
   "descripcionsensor": "Text",
-  "municipio": "Text"
+  "municipio": "Text",
+  "codigoestacion": "Text",
+  "valorobservado": "Number",
+  "zonahidrografica": "Text",
+  "longitud": "Number",
+  "latitud": "Number",
+  "unidadmedida": "Text",
+  "nombreestacion": "Text",
+  "fechaobservacion": "Calendar date",
+  "departamento": "Text"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -103,5 +103,5 @@
   ],
   "filas_total": 94584359
  },
- "extraido": "2026-12-14T02:00:21.015743+00:00"
+ "extraido": "2026-12-14T12:07:01.516437+00:00"
 }

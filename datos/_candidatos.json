@@ -1,28 +1,28 @@
 {
- "generado": "2026-12-14T02:00:21.015743+00:00",
- "revisados": 1881,
+ "generado": "2026-12-14T12:07:01.516437+00:00",
+ "revisados": 2070,
  "descartes": {
-  "sin columna de fecha": 1162,
-  "administrativo": 151,
-  "desactualizado": 158
+  "sin columna de fecha": 1325,
+  "administrativo": 156,
+  "desactualizado": 178
  },
  "candidatos": [
   {
    "id": "4n4q-k399",
    "nombre": "Multas y Sanciones SECOP I",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 9.79455,
+   "puntaje": 9.7957,
    "en_catalogo": false,
    "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
    "url": "https://www.datos.gov.co/d/4n4q-k399",
    "descripcion": "Registro de las Multas y Sanciones generadas en la plataforma SECOP I",
-   "dias_desde_actualizacion": 0,
-   "vistas_mes": 1575,
+   "dias_desde_actualizacion": 1,
+   "vistas_mes": 1579,
    "categoria": "Estadísticas Nacionales",
    "fechas": [
-    "fecha_de_cargue",
+    "fecha_de_publicacion",
     "fecha_de_firmeza",
-    "fecha_de_publicacion"
+    "fecha_de_cargue"
    ],
    "familia": "contratación",
    "perfil": {
@@ -58,8 +58,84 @@
    },
    "meses_con_datos": 18,
    "señal": 8.89,
-   "puntaje_final": 38.819,
+   "puntaje_final": 38.824,
    "notas": [
+    "contratación pública: estacionalidad fuerte (enero y ley de garantías); comparar mismo periodo y valores en pesos corrientes"
+   ]
+  },
+  {
+   "id": "f789-7hwg",
+   "nombre": "SECOP I - Procesos de Compra Pública",
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+   "puntaje": 8.56635,
+   "en_catalogo": false,
+   "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+   "url": "https://www.datos.gov.co/d/f789-7hwg",
+   "descripcion": "Procesos de Compra pública registrados en el SECOP I desde el 01 de enero de 2018, contiene la información del proceso, fase de selección y la adjudicación",
+   "dias_desde_actualizacion": 0,
+   "vistas_mes": 63946,
+   "categoria": "Estadísticas Nacionales",
+   "fechas": [
+    "fecha_liquidacion",
+    "ultima_actualizacion",
+    "fecha_fin_ejec_contrato",
+    "fecha_de_cargue_en_el_secop",
+    "fecha_ini_ejec_contrato",
+    "fecha_de_firma_del_contrato"
+   ],
+   "familia": "contratación",
+   "perfil": {
+    "columna_fecha": "fecha_de_firma_del_contrato",
+    "variacion_interanual_3m": -24.8,
+    "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
+    "mes_atipico": {
+     "mes": "2026-01",
+     "z": 4.05
+    },
+    "ultimo_mes_vs_anio_anterior_pct": -77.2,
+    "ultimo_mes_posible_preliminar": true,
+    "categoria": "departamento_entidad",
+    "top_12_meses": [
+     [
+      "Nariño",
+      28646
+     ],
+     [
+      "Santander",
+      16754
+     ],
+     [
+      "Cundinamarca",
+      16568
+     ],
+     [
+      "Tolima",
+      13320
+     ],
+     [
+      "Antioquia",
+      12961
+     ],
+     [
+      "Norte De Santander",
+      10688
+     ],
+     [
+      "Cauca",
+      10491
+     ],
+     [
+      "Boyacá",
+      10452
+     ]
+    ],
+    "filas_total": 6506077
+   },
+   "meses_con_datos": 26,
+   "señal": 5.03,
+   "puntaje_final": 22.929,
+   "notas": [
+    "último mes probablemente preliminar: usar meses cerrados",
     "contratación pública: estacionalidad fuerte (enero y ley de garantías); comparar mismo periodo y valores en pesos corrientes"
    ]
   },
@@ -76,8 +152,6 @@
    "vistas_mes": 222,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_de_publicacion_del",
-    "fecha_adjudicacion",
     "fecha_de_ultima_publicaci",
     "fecha_de_apertura_de_respuesta",
     "fecha_de_recepcion_de",
@@ -85,12 +159,14 @@
     "fecha_de_publicacion_fase_2",
     "fecha_de_publicacion",
     "fecha_de_publicacion_fase_1",
+    "fecha_de_publicacion_del",
+    "fecha_adjudicacion",
     "fecha_de_apertura_efectiva",
     "fecha_de_publicacion_fase"
    ],
    "familia": "contratación",
    "perfil": {
-    "columna_fecha": "fecha_de_publicacion_del",
+    "columna_fecha": "fecha_de_ultima_publicaci",
     "variacion_interanual_3m": -7.0,
     "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
     "mes_atipico": {
@@ -117,51 +193,53 @@
    ]
   },
   {
-   "id": "s23i-szqb",
-   "nombre": "Contratos Electronicos Alcaldía de Cúcuta",
-   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 8.95505,
+   "id": "sgf4-8tf8",
+   "nombre": "DEFUNCIONES",
+   "entidad": "E.S.E. Instituto de Salud de Bucaramanga, Santander",
+   "puntaje": 5.048,
    "en_catalogo": false,
-   "busqueda": "SECOP II Contratos Electrónicos",
-   "url": "https://www.datos.gov.co/d/s23i-szqb",
-   "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
-   "dias_desde_actualizacion": 0,
-   "vistas_mes": 96,
-   "categoria": "Gastos Gubernamentales",
+   "busqueda": null,
+   "url": "https://www.datos.gov.co/d/sgf4-8tf8",
+   "descripcion": "Hace referencia a las defunciones que se presentaron en la E.S.E ISABU desde la vigencia 2021 hasta la actual vigencia.",
+   "dias_desde_actualizacion": 3,
+   "vistas_mes": 3448,
+   "categoria": "Salud y Protección Social",
    "fechas": [
-    "ultima_actualizacion",
-    "fecha_de_inicio_del_contrato",
-    "fecha_fin_liquidacion",
-    "fecha_de_fin_del_contrato",
-    "fecha_inicio_liquidacion",
-    "fecha_de_firma"
+    "fecha_defunci_n"
    ],
-   "familia": "contratación",
+   "familia": "Salud y Protección Social",
    "perfil": {
-    "columna_fecha": "fecha_de_firma",
-    "variacion_interanual_3m": -4.7,
-    "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
+    "columna_fecha": "fecha_defunci_n",
+    "variacion_interanual_3m": -84.8,
+    "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
     "mes_atipico": {
-     "mes": "2026-01",
-     "z": 4.62
+     "mes": "2025-02",
+     "z": 1.59
     },
-    "ultimo_mes_vs_anio_anterior_pct": -40.6,
+    "ultimo_mes_vs_anio_anterior_pct": -93.3,
     "ultimo_mes_posible_preliminar": true,
-    "categoria": "departamento",
+    "categoria": "departamento_residencia",
     "top_12_meses": [
      [
-      "Norte de Santander",
-      7252
+      "SANTANDER",
+      1027
+     ],
+     [
+      "NORTE DE SANTANDER",
+      20
+     ],
+     [
+      "CESAR",
+      7
      ]
     ],
-    "filas_total": 28451
+    "filas_total": 46083
    },
-   "meses_con_datos": 26,
-   "señal": 3.59,
-   "puntaje_final": 19.671,
+   "meses_con_datos": 24,
+   "señal": 8.57,
+   "puntaje_final": 19.468,
    "notas": [
-    "último mes probablemente preliminar: usar meses cerrados",
-    "contratación pública: estacionalidad fuerte (enero y ley de garantías); comparar mismo periodo y valores en pesos corrientes"
+    "último mes probablemente preliminar: usar meses cerrados"
    ]
   },
   {
@@ -170,23 +248,23 @@
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
    "puntaje": 8.97575,
    "en_catalogo": true,
-   "busqueda": "SECOP II Contratos Electrónicos",
+   "busqueda": "SIVIGILA eventos de interés en salud pública",
    "url": "https://www.datos.gov.co/d/jbjy-vk9h",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 151023,
+   "vistas_mes": 150980,
    "categoria": "Estadísticas Nacionales",
    "fechas": [
-    "ultima_actualizacion",
     "fecha_inicio_obligaciones_posconsumo",
-    "fecha_de_firma",
-    "fecha_de_inicio_del_contrato",
-    "fecha_fin_liquidacion",
-    "fecha_de_fin_del_contrato",
-    "fecha_de_notificaci_n_de_prorrogaci_n",
-    "fecha_inicio_reversi_n",
-    "fecha_fin_reversi_n",
     "fecha_inicio_liquidacion",
+    "fecha_de_notificaci_n_de_prorrogaci_n",
+    "fecha_fin_liquidacion",
+    "fecha_inicio_reversi_n",
+    "fecha_de_fin_del_contrato",
+    "fecha_de_inicio_del_contrato",
+    "fecha_de_firma",
+    "fecha_fin_reversi_n",
+    "ultima_actualizacion",
     "fecha_fin_obligaciones_posconsumo"
    ],
    "familia": "contratación",
@@ -302,93 +380,182 @@
    ]
   },
   {
-   "id": "sgf4-8tf8",
-   "nombre": "DEFUNCIONES",
-   "entidad": "E.S.E. Instituto de Salud de Bucaramanga, Santander",
-   "puntaje": 4.862,
+   "id": "cyjh-337p",
+   "nombre": "Diagnóstico de Apropiación y Uso de las Tecnologías de la Información y las Comunicaciones (TIC)",
+   "entidad": "Alcaldia Mayor  de Cartagena",
+   "puntaje": 3.3614499999999996,
    "en_catalogo": false,
-   "busqueda": null,
-   "url": "https://www.datos.gov.co/d/sgf4-8tf8",
-   "descripcion": "Hace referencia a las defunciones que se presentaron en la E.S.E ISABU desde la vigencia 2021 hasta la actual vigencia.",
-   "dias_desde_actualizacion": 3,
-   "vistas_mes": 3453,
-   "categoria": "Salud y Protección Social",
+   "busqueda": "conectividad internet",
+   "url": "https://www.datos.gov.co/d/cyjh-337p",
+   "descripcion": "Conjunto de Datos que refleja el Diagnostico y acciones   realizadas en cada una de las Secretarias, Direcciones y oficinas de la Alcaldía Mayor de Cartagena en relación implementación de las  TIC.",
+   "dias_desde_actualizacion": 9,
+   "vistas_mes": 23,
+   "categoria": "Ciencia, Tecnología e Innovación",
    "fechas": [
-    "fecha_defunci_n"
+    "fecha",
+    "hora"
    ],
-   "familia": "Salud y Protección Social",
+   "familia": "conectividad internet",
    "perfil": {
-    "columna_fecha": "fecha_defunci_n",
-    "variacion_interanual_3m": -84.8,
+    "columna_fecha": "fecha",
+    "variacion_interanual_3m": -79.1,
     "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
     "mes_atipico": {
-     "mes": "2025-02",
-     "z": 1.59
+     "mes": "2025-07",
+     "z": 2.26
     },
-    "ultimo_mes_vs_anio_anterior_pct": -93.3,
-    "ultimo_mes_posible_preliminar": true,
-    "categoria": "departamento_residencia",
+    "ultimo_mes_vs_anio_anterior_pct": 250.0,
+    "ultimo_mes_posible_preliminar": false,
+    "categoria": "qu_tipo_de_ayuda_1",
     "top_12_meses": [
      [
-      "SANTANDER",
-      1027
+      "SIN DATOS",
+      323
      ],
      [
-      "NORTE DE SANTANDER",
-      20
+      "Soporte técnico",
+      11
      ],
      [
-      "CESAR",
+      "técnica",
+      8
+     ],
+     [
+      "soporte",
+      8
+     ],
+     [
+      "soporte técnico",
       7
+     ],
+     [
+      "soporte tecnico",
+      6
+     ],
+     [
+      "técnico",
+      6
+     ],
+     [
+      "tecnica",
+      5
      ]
     ],
-    "filas_total": 46083
+    "filas_total": 2615
    },
-   "meses_con_datos": 24,
-   "señal": 8.57,
-   "puntaje_final": 18.751,
+   "meses_con_datos": 17,
+   "señal": 8.67,
+   "puntaje_final": 13.076,
+   "notas": []
+  },
+  {
+   "id": "9ri2-irrw",
+   "nombre": "Gobernacion de La Guajira",
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+   "puntaje": 3.4419499999999994,
+   "en_catalogo": false,
+   "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+   "url": "https://www.datos.gov.co/d/9ri2-irrw",
+   "descripcion": "",
+   "dias_desde_actualizacion": 0,
+   "vistas_mes": 170,
+   "categoria": "Gastos Gubernamentales",
+   "fechas": [
+    "fecha_de_firma_del_contrato"
+   ],
+   "familia": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+   "perfil": {
+    "columna_fecha": "fecha_de_firma_del_contrato",
+    "variacion_interanual_3m": 65.5,
+    "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
+    "mes_atipico": {
+     "mes": "2026-01",
+     "z": 3.07
+    },
+    "ultimo_mes_vs_anio_anterior_pct": -66.7,
+    "ultimo_mes_posible_preliminar": true,
+    "categoria": "departamento_entidad",
+    "top_12_meses": [
+     [
+      "La Guajira",
+      270
+     ]
+    ],
+    "filas_total": 3492
+   },
+   "meses_con_datos": 26,
+   "señal": 8.12,
+   "puntaje_final": 12.758,
    "notas": [
     "último mes probablemente preliminar: usar meses cerrados"
    ]
   },
   {
-   "id": "ufad-ayu2",
-   "nombre": "NACIMIENTOS",
-   "entidad": "SECRETARIA DE SALUD",
-   "puntaje": 3.793,
-   "en_catalogo": false,
+   "id": "s54a-sgyg",
+   "nombre": "Precipitación",
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
+   "puntaje": 4.044,
+   "en_catalogo": true,
    "busqueda": null,
-   "url": "https://www.datos.gov.co/d/ufad-ayu2",
-   "descripcion": "Nacimientos desde el año 2020 en la ESE ISABU",
-   "dias_desde_actualizacion": 3,
-   "vistas_mes": 125,
-   "categoria": "Salud y Protección Social",
+   "url": "https://www.datos.gov.co/d/s54a-sgyg",
+   "descripcion": "Contiene datos sobre la cantidad de lluvia registrada cada 10 minutos en diferentes estaciones meteorológicas ubicadas sobre el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (O",
+   "dias_desde_actualizacion": 0,
+   "vistas_mes": 3354,
+   "categoria": "Ambiente y Desarrollo Sostenible",
    "fechas": [
-    "fecha_nacimiento"
+    "fechaobservacion"
    ],
-   "familia": "Salud y Protección Social",
+   "familia": "Ambiente y Desarrollo Sostenible",
    "perfil": {
-    "columna_fecha": "fecha_nacimiento",
-    "variacion_interanual_3m": -74.9,
-    "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+    "columna_fecha": "fechaobservacion",
+    "variacion_interanual_3m": -46.7,
+    "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
     "mes_atipico": {
-     "mes": "2024-12",
-     "z": 1.52
+     "mes": "2025-01",
+     "z": 2.57
     },
-    "ultimo_mes_vs_anio_anterior_pct": -89.1,
+    "ultimo_mes_vs_anio_anterior_pct": -76.2,
     "ultimo_mes_posible_preliminar": true,
     "categoria": "departamento",
     "top_12_meses": [
      [
+      "BOGOTÁ",
+      11507897
+     ],
+     [
+      "ANTIOQUIA",
+      2211443
+     ],
+     [
+      "BOYACÁ",
+      1773992
+     ],
+     [
+      "CUNDINAMARCA",
+      1568477
+     ],
+     [
       "SANTANDER",
-      2759
+      1164924
+     ],
+     [
+      "Antioquia",
+      1112438
+     ],
+     [
+      "TOLIMA",
+      1095016
+     ],
+     [
+      "NARIÑO",
+      942584
      ]
     ],
-    "filas_total": 55703
+    "filas_total": 298617927
    },
-   "meses_con_datos": 24,
-   "señal": 7.51,
-   "puntaje_final": 13.288,
+   "meses_con_datos": 26,
+   "señal": 5.74,
+   "puntaje_final": 11.782,
    "notas": [
     "último mes probablemente preliminar: usar meses cerrados"
    ]
@@ -397,13 +564,13 @@
    "id": "3hdv-smhz",
    "nombre": "TVEC - Compras por item",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 3.212,
+   "puntaje": 3.214,
    "en_catalogo": false,
    "busqueda": null,
    "url": "https://www.datos.gov.co/d/3hdv-smhz",
    "descripcion": "Registro de las compras hechas a través de la Tienda Virtual del Estado Colombiano por item",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 1338,
+   "vistas_mes": 1346,
    "categoria": "Estadísticas Nacionales",
    "fechas": [
     "fecha"
@@ -458,138 +625,92 @@
    },
    "meses_con_datos": 26,
    "señal": 5.32,
-   "puntaje_final": 8.908,
+   "puntaje_final": 8.913,
    "notas": [
     "último mes probablemente preliminar: usar meses cerrados"
    ]
   },
   {
-   "id": "y628-5q9a",
-   "nombre": "Accidentalidad en Barranquilla victimas",
-   "entidad": "Alcaldía Distrital de Barranquilla, Atlántico",
-   "puntaje": 3.1946999999999997,
-   "en_catalogo": false,
-   "busqueda": "accidentes de tránsito",
-   "url": "https://www.datos.gov.co/d/y628-5q9a",
-   "descripcion": "Contiene información sobre las victimas reportadas en accidentes ocurridos en el distrito de Barranquilla según los informes policiales de accidentes de tránsito (IPAT). La información de la vigencia actual es preliminar y está sujeta a cambios.",
-   "dias_desde_actualizacion": 54,
-   "vistas_mes": 248,
-   "categoria": "Transporte",
-   "fechas": [
-    "fecha_accidente"
-   ],
-   "familia": "accidentes de tránsito",
-   "perfil": {
-    "columna_fecha": "fecha_accidente",
-    "variacion_interanual_3m": -33.6,
-    "periodo_variacion": "2026-07…2026-09 vs 2025-07…2025-09",
-    "mes_atipico": {
-     "mes": "2025-12",
-     "z": 1.74
-    },
-    "ultimo_mes_vs_anio_anterior_pct": -29.8,
-    "ultimo_mes_posible_preliminar": false,
-    "categoria": "sexo_victima",
-    "top_12_meses": [
-     [
-      "M",
-      1069
-     ],
-     [
-      "F",
-      296
-     ],
-     [
-      null,
-      18
-     ]
-    ],
-    "filas_total": 19666
-   },
-   "meses_con_datos": 23,
-   "señal": 3.6,
-   "puntaje_final": 7.028,
-   "notas": []
-  },
-  {
-   "id": "dk6z-intm",
-   "nombre": "NACIDOS VIVOS HOSPITAL SUSANA LOPEZ DE VALENCIA",
-   "entidad": "E.S.E. Hospital Susana López de Valencia de Popayán, Cauca",
-   "puntaje": 3.737,
+   "id": "agi2-ekag",
+   "nombre": "Gestión de Incidentes",
+   "entidad": "Ministerio de Tecnologías de la Información y las Comunicaciones - MinTIC, Bogotá D.C.",
+   "puntaje": 3.561,
    "en_catalogo": false,
    "busqueda": null,
-   "url": "https://www.datos.gov.co/d/dk6z-intm",
-   "descripcion": "REGISTRO DE NACIDOS VIVOS POR PERIODO",
-   "dias_desde_actualizacion": 12,
-   "vistas_mes": 105,
-   "categoria": "Salud y Protección Social",
+   "url": "https://www.datos.gov.co/d/agi2-ekag",
+   "descripcion": "La gestión de incidentes de seguridad digital es un proceso integral que permite a las organizaciones identificar, analizar, contener y resolver eventos no planificados que pueden comprometer la continuidad de los servicios, la integridad de la información y la operación institucional. Su propósito ",
+   "dias_desde_actualizacion": 9,
+   "vistas_mes": 216,
+   "categoria": "Ciencia, Tecnología e Innovación",
    "fechas": [
-    "fecha_nacimiento"
+    "fecha_de_solicitud"
    ],
-   "familia": "Salud y Protección Social",
+   "familia": "Ciencia, Tecnología e Innovación",
    "perfil": {
-    "columna_fecha": "fecha_nacimiento",
-    "variacion_interanual_3m": 17.1,
-    "periodo_variacion": "2026-04…2026-06 vs 2025-04…2025-06",
+    "columna_fecha": "fecha_de_solicitud",
+    "variacion_interanual_3m": 30.3,
+    "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
     "mes_atipico": {
-     "mes": "2025-09",
-     "z": 2.3
+     "mes": "2026-10",
+     "z": 2.7
     },
-    "ultimo_mes_vs_anio_anterior_pct": 25.7,
-    "ultimo_mes_posible_preliminar": false,
-    "categoria": "municipio_residencia",
+    "ultimo_mes_vs_anio_anterior_pct": -96.6,
+    "ultimo_mes_posible_preliminar": true,
+    "categoria": "departamento",
     "top_12_meses": [
      [
-      "POPAYÁN",
-      711
+      "Bogotá D.C.",
+      465
      ],
      [
-      "EL TAMBO",
-      145
+      "Antioquia",
+      36
      ],
      [
-      "PATÍA",
-      128
+      "Santander",
+      30
      ],
      [
-      "CAJIBÍO",
-      103
+      "Valle del Cauca",
+      14
      ],
      [
-      "TIMBÍO",
-      95
+      "Cundinamarca",
+      12
      ],
      [
-      "PIENDAMÓ - TUNÍA",
-      87
+      "Huila",
+      11
      ],
      [
-      "MORALES",
-      65
+      "Tolima",
+      9
      ],
      [
-      "BOLÍVAR",
-      47
+      "Bolívar",
+      8
      ]
     ],
-    "filas_total": 10217
+    "filas_total": 4331
    },
-   "meses_con_datos": 20,
-   "señal": 2.51,
-   "puntaje_final": 6.864,
-   "notas": []
+   "meses_con_datos": 26,
+   "señal": 4.23,
+   "puntaje_final": 8.582,
+   "notas": [
+    "último mes probablemente preliminar: usar meses cerrados"
+   ]
   },
   {
    "id": "ccvq-rp9s",
    "nombre": "Temperatura Máxima del Aire",
    "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
-   "puntaje": 4.0572,
+   "puntaje": 4.05375,
    "en_catalogo": false,
    "busqueda": "calidad del aire",
    "url": "https://www.datos.gov.co/d/ccvq-rp9s",
    "descripcion": "Contiene datos de la temperatura máxima del aire registrada cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM)",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 492,
+   "vistas_mes": 488,
    "categoria": "Ambiente y Desarrollo Sostenible",
    "fechas": [
     "fechaobservacion"
@@ -644,7 +765,7 @@
    },
    "meses_con_datos": 26,
    "señal": 1.83,
-   "puntaje_final": 6.532,
+   "puntaje_final": 6.527,
    "notas": [
     "último mes probablemente preliminar: usar meses cerrados"
    ]
@@ -653,13 +774,13 @@
    "id": "u8eq-92tb",
    "nombre": "MASACRES",
    "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
-   "puntaje": 3.224,
+   "puntaje": 3.221,
    "en_catalogo": false,
    "busqueda": null,
    "url": "https://www.datos.gov.co/d/u8eq-92tb",
    "descripcion": "No es un tipo penal, es una categoría especial para hacer un seguimiento al fenómeno. Se entiende por masacre el homicidio intencional y simultáneo de 3 o más personas en estado de indefensión en iguales circunstancias de tiempo, modo y lugar, por el mismo autor y que se distingue por la exposición ",
    "dias_desde_actualizacion": 26,
-   "vistas_mes": 355,
+   "vistas_mes": 350,
    "categoria": "Seguridad y Defensa",
    "fechas": [
     "fecha_hecho"
@@ -714,20 +835,20 @@
    },
    "meses_con_datos": 24,
    "señal": 3.07,
-   "puntaje_final": 6.523,
+   "puntaje_final": 6.517,
    "notas": []
   },
   {
    "id": "w9zh-vetq",
    "nombre": "Tasas de interés activas por tipo de crédito – Histórico",
    "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
-   "puntaje": 3.419,
+   "puntaje": 3.417,
    "en_catalogo": false,
    "busqueda": null,
    "url": "https://www.datos.gov.co/d/w9zh-vetq",
    "descripcion": "Este conjunto de datos contiene la información histórica desde la fecha de inicio de la serie hasta dos meses antes de la fecha de corte actual. Para visualizar la información más reciente (últimos dos meses) ir al vínculo: https://www.datos.gov.co/Econom-a-y-Finanzas/Tasas-de-inter-s-activas-por-ti",
    "dias_desde_actualizacion": 9,
-   "vistas_mes": 3320,
+   "vistas_mes": 3288,
    "categoria": "Economía y Finanzas",
    "fechas": [
     "fecha_corte"
@@ -766,7 +887,7 @@
    },
    "meses_con_datos": 23,
    "señal": 2.66,
-   "puntaje_final": 6.451,
+   "puntaje_final": 6.447,
    "notas": []
   },
   {
@@ -841,13 +962,13 @@
    "id": "sbwg-7ju4",
    "nombre": "Temperatura Ambiente del Aire",
    "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
-   "puntaje": 4.3171,
+   "puntaje": 4.314799999999999,
    "en_catalogo": true,
    "busqueda": "calidad del aire",
    "url": "https://www.datos.gov.co/d/sbwg-7ju4",
    "descripcion": "Anteriormente este set de datos se denominaba: \"Datos Hidrometeorológicos Crudos - Red de Estaciones IDEAM\" el cual se actualiza por \"Temperatura Ambiente del Aire\".\nContiene datos de la temperatura ambiente del aire registrada cada hora en diferentes estaciones meteorológicas ubicadas en el territo",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 1144,
+   "vistas_mes": 1133,
    "categoria": "Ambiente y Desarrollo Sostenible",
    "fechas": [
     "fechaobservacion"
@@ -902,22 +1023,62 @@
    },
    "meses_con_datos": 26,
    "señal": 1.01,
-   "puntaje_final": 5.771,
+   "puntaje_final": 5.767,
    "notas": [
     "último mes probablemente preliminar: usar meses cerrados"
    ]
   },
   {
+   "id": "6hn6-48gx",
+   "nombre": "ESTADÍSTICAS VITALES DEFUNCIONES",
+   "entidad": "E.S.E. Hospital Pío XII de Colón, Putumayo",
+   "puntaje": 3.98,
+   "en_catalogo": false,
+   "busqueda": null,
+   "url": "https://www.datos.gov.co/d/6hn6-48gx",
+   "descripcion": "REPORTE TRIMESTRAL DE DEFUNCIONES  FETALES Y NO FETALES POR SEXO EDAD TIPO MORTALIDAD MUNICIPIO \tSITIO_DEFUNCIÓN\tFECHA_DEFUNCIÓN\tESTADO_CONYUGAL_FALLECIDO\tEDAD_FALLECIDO\tULTIMO_AÑO_ESTUDIOS_FALLECIDO\tOCUPACIÓN\tPERTENENCIA_ÉTNICA\tPUEBLO_INDÍGENA\tDEPARTAMENTO_RESIDENCIA\tMUNICIPIO_RESIDENCIA\tRÉGIMEN_SE",
+   "dias_desde_actualizacion": 33,
+   "vistas_mes": 118,
+   "categoria": "Salud y Protección Social",
+   "fechas": [
+    "fecha_defuncion"
+   ],
+   "familia": "Salud y Protección Social",
+   "perfil": {
+    "columna_fecha": "fecha_defuncion",
+    "variacion_interanual_3m": -10.0,
+    "periodo_variacion": "2026-07…2026-09 vs 2025-07…2025-09",
+    "mes_atipico": {
+     "mes": "2025-07",
+     "z": 1.76
+    },
+    "ultimo_mes_vs_anio_anterior_pct": 42.9,
+    "ultimo_mes_posible_preliminar": false,
+    "categoria": "departamento_residencia",
+    "top_12_meses": [
+     [
+      "PUTUMAYO",
+      55
+     ]
+    ],
+    "filas_total": 361
+   },
+   "meses_con_datos": 23,
+   "señal": 1.26,
+   "puntaje_final": 5.652,
+   "notas": []
+  },
+  {
    "id": "uext-mhny",
    "nombre": "Humedad del Aire",
    "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
-   "puntaje": 4.12045,
+   "puntaje": 4.108949999999999,
    "en_catalogo": false,
    "busqueda": "calidad del aire",
    "url": "https://www.datos.gov.co/d/uext-mhny",
    "descripcion": "Contiene datos de humedad del aire registrada a 2 metros y cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM).",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 604,
+   "vistas_mes": 582,
    "categoria": "Ambiente y Desarrollo Sostenible",
    "fechas": [
     "fechaobservacion"
@@ -972,7 +1133,77 @@
    },
    "meses_con_datos": 26,
    "señal": 1.1,
-   "puntaje_final": 5.631,
+   "puntaje_final": 5.616,
+   "notas": [
+    "último mes probablemente preliminar: usar meses cerrados"
+   ]
+  },
+  {
+   "id": "sgfv-3yp8",
+   "nombre": "Velocidad del Viento",
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
+   "puntaje": 4.2193499999999995,
+   "en_catalogo": false,
+   "busqueda": "calidad del aire",
+   "url": "https://www.datos.gov.co/d/sgfv-3yp8",
+   "descripcion": "Contiene datos de humedad del aire registrada a 2 metros y cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM).",
+   "dias_desde_actualizacion": 0,
+   "vistas_mes": 832,
+   "categoria": "Ambiente y Desarrollo Sostenible",
+   "fechas": [
+    "fechaobservacion"
+   ],
+   "familia": "calidad del aire",
+   "perfil": {
+    "columna_fecha": "fechaobservacion",
+    "variacion_interanual_3m": 0.5,
+    "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
+    "mes_atipico": {
+     "mes": "2024-12",
+     "z": 2.05
+    },
+    "ultimo_mes_vs_anio_anterior_pct": -60.3,
+    "ultimo_mes_posible_preliminar": true,
+    "categoria": "departamento",
+    "top_12_meses": [
+     [
+      "ANTIOQUIA",
+      1485431
+     ],
+     [
+      "CUNDINAMARCA",
+      1085726
+     ],
+     [
+      "BOYACÁ",
+      1077884
+     ],
+     [
+      "SANTANDER",
+      869998
+     ],
+     [
+      "Antioquia",
+      739364
+     ],
+     [
+      "NARIÑO",
+      720359
+     ],
+     [
+      "TOLIMA",
+      605721
+     ],
+     [
+      "Boyacá",
+      557122
+     ]
+    ],
+    "filas_total": 180051132
+   },
+   "meses_con_datos": 26,
+   "señal": 0.6,
+   "puntaje_final": 5.063,
    "notas": [
     "último mes probablemente preliminar: usar meses cerrados"
    ]
@@ -981,13 +1212,13 @@
    "id": "95c7-mm6s",
    "nombre": "TRATA DE PERSONAS",
    "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
-   "puntaje": 3.3,
+   "puntaje": 3.297,
    "en_catalogo": false,
    "busqueda": null,
    "url": "https://www.datos.gov.co/d/95c7-mm6s",
    "descripcion": "Trata de personas: se incluyen dos delitos (tráfico de migrantes, trata de personas), comprendidos en el Título III del Capitulo quinto del Código penal. Estos delitos se consideraron debido a su relación con la autonomía personal, especialmente en las zonas de frontera.\n\n•\tTráfico de migrantes (Art",
    "dias_desde_actualizacion": 26,
-   "vistas_mes": 175,
+   "vistas_mes": 173,
    "categoria": "Seguridad y Defensa",
    "fechas": [
     "fecha_hecho"
@@ -1042,7 +1273,7 @@
    },
    "meses_con_datos": 24,
    "señal": 1.51,
-   "puntaje_final": 4.961,
+   "puntaje_final": 4.956,
    "notas": [
     "último mes probablemente preliminar: usar meses cerrados"
    ]
@@ -1051,13 +1282,13 @@
    "id": "ntej-qq7v",
    "nombre": "LESIONES ACCIDENTES DE TRÁNSITO",
    "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
-   "puntaje": 3.9307,
+   "puntaje": 3.9261,
    "en_catalogo": false,
    "busqueda": "accidentes de tránsito",
    "url": "https://www.datos.gov.co/d/ntej-qq7v",
    "descripcion": "es toda acción donde una persona causa algún tipo de daño o lesión corporal a otra mediante la participación de cualquier vehículo (accidente de tránsito), se mide en víctimas.",
    "dias_desde_actualizacion": 26,
-   "vistas_mes": 270,
+   "vistas_mes": 266,
    "categoria": "Seguridad y Defensa",
    "fechas": [
     "fecha_hecho"
@@ -1112,88 +1343,20 @@
    },
    "meses_con_datos": 24,
    "señal": 0.29,
-   "puntaje_final": 4.311,
-   "notas": []
-  },
-  {
-   "id": "gepp-dxcs",
-   "nombre": "VIOLENCIA INTRAFAMILIAR",
-   "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
-   "puntaje": 3.191,
-   "en_catalogo": false,
-   "busqueda": null,
-   "url": "https://www.datos.gov.co/d/gepp-dxcs",
-   "descripcion": "Se define toda acción en la que se maltrate física o psicológicamente a cualquier miembro del núcleo familiar o, cuando la persona que realice el maltrato esté encargada del cuidado de uno o varios miembros de una familia en su domicilio o residencia. Se mide en víctimas.",
-   "dias_desde_actualizacion": 26,
-   "vistas_mes": 311,
-   "categoria": "Seguridad y Defensa",
-   "fechas": [
-    "fecha_hecho"
-   ],
-   "familia": "Seguridad y Defensa",
-   "perfil": {
-    "columna_fecha": "fecha_hecho",
-    "variacion_interanual_3m": -5.0,
-    "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
-    "mes_atipico": {
-     "mes": "2026-05",
-     "z": 1.32
-    },
-    "ultimo_mes_vs_anio_anterior_pct": -11.7,
-    "ultimo_mes_posible_preliminar": false,
-    "categoria": "departamento",
-    "top_12_meses": [
-     [
-      "ANTIOQUIA",
-      6241
-     ],
-     [
-      "CUNDINAMARCA",
-      5317
-     ],
-     [
-      "VALLE DEL CAUCA",
-      3570
-     ],
-     [
-      "SANTANDER",
-      2872
-     ],
-     [
-      "BOYACA",
-      2835
-     ],
-     [
-      "ATLANTICO",
-      2108
-     ],
-     [
-      "TOLIMA",
-      1970
-     ],
-     [
-      "HUILA",
-      1720
-     ]
-    ],
-    "filas_total": 679674
-   },
-   "meses_con_datos": 24,
-   "señal": 0.5,
-   "puntaje_final": 3.723,
+   "puntaje_final": 4.306,
    "notas": []
   },
   {
    "id": "32sa-8pi3",
    "nombre": "Tasa de Cambio Representativa del Mercado- TRM",
    "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
-   "puntaje": 3.385,
+   "puntaje": 3.386,
    "en_catalogo": false,
    "busqueda": null,
    "url": "https://www.datos.gov.co/d/32sa-8pi3",
    "descripcion": "La Tasa de Cambio Representativa del Mercado–TRM corresponde al promedio ponderado de las operaciones de compra y venta de contado de dólares de los Estados Unidos de América a cambio de moneda legal colombiana.\nSe adjunta archivo con explicación detallada.",
    "dias_desde_actualizacion": 2,
-   "vistas_mes": 12650,
+   "vistas_mes": 12665,
    "categoria": "Economía y Finanzas",
    "fechas": [
     "vigenciahasta",
@@ -1214,7 +1377,7 @@
    },
    "meses_con_datos": 26,
    "señal": 0.12,
-   "puntaje_final": 3.52,
+   "puntaje_final": 3.521,
    "notas": [
     "último mes probablemente preliminar: usar meses cerrados"
    ]
@@ -1232,9 +1395,9 @@
    "vistas_mes": 74,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_de_inicio_del_contrato",
     "fecha_de_firma",
-    "fecha_de_fin_del_contrato"
+    "fecha_de_fin_del_contrato",
+    "fecha_de_inicio_del_contrato"
    ],
    "familia": "SECOP II Contratos Electrónicos",
    "perfil": {
@@ -1254,13 +1417,13 @@
    "id": "sj7j-w6i4",
    "nombre": "Mantenimiento obra",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 4.4838499999999994,
+   "puntaje": 5.04965,
    "en_catalogo": false,
    "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
    "url": "https://www.datos.gov.co/d/sj7j-w6i4",
    "descripcion": "Información Básica de los proveedores registrados en SECOP II",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 226,
+   "vistas_mes": 229,
    "categoria": "Educación",
    "fechas": [
     "fecha_creacion"
@@ -1279,7 +1442,7 @@
    },
    "meses_con_datos": 2,
    "señal": 0.0,
-   "puntaje_final": 2.69,
+   "puntaje_final": 3.03,
    "notas": [
     "serie corta: sin comparación interanual"
    ]
@@ -1288,13 +1451,13 @@
    "id": "nauz-qkjw",
    "nombre": "Precio máximo de venta de los medicamentos por presentación comercial",
    "entidad": "Ministerio de salud y protección social",
-   "puntaje": 3.973,
+   "puntaje": 4.124,
    "en_catalogo": false,
    "busqueda": null,
    "url": "https://www.datos.gov.co/d/nauz-qkjw",
    "descripcion": "Precio máximo de venta de los medicamentos por presentación comercial",
    "dias_desde_actualizacion": 26,
-   "vistas_mes": 2063,
+   "vistas_mes": 2045,
    "categoria": "Salud y Protección Social",
    "fechas": [
     "fecha_de_inicio_vigencia_precio_maximo_de_venta"
@@ -1306,7 +1469,65 @@
    },
    "meses_con_datos": 1,
    "señal": 0.0,
-   "puntaje_final": 2.384,
+   "puntaje_final": 2.474,
+   "notas": [
+    "serie corta: sin comparación interanual"
+   ]
+  },
+  {
+   "id": "k5yn-uqk3",
+   "nombre": "Histórico de Mortalidad por Diferentes Causas San Pedro",
+   "entidad": "Alcaldía de San Pedro de Los Milagros, Antioquia",
+   "puntaje": 4.059,
+   "en_catalogo": false,
+   "busqueda": null,
+   "url": "https://www.datos.gov.co/d/k5yn-uqk3",
+   "descripcion": "La base de datos contiene el histórico de mortalidad del municipio de San Pedro de los Milagros desde el año 2005 hasta el 2024. La información está organizada por clase de mortalidad, subclase de mortalidad y número de casos registrados, permitiendo conocer las principales causas de fallecimiento e",
+   "dias_desde_actualizacion": 48,
+   "vistas_mes": 46,
+   "categoria": "Salud y Protección Social",
+   "fechas": [
+    "fecha_de_consulta"
+   ],
+   "familia": "Salud y Protección Social",
+   "perfil": {
+    "columna_fecha": "fecha_de_consulta",
+    "categoria": "clase_de_mortaliad",
+    "top_12_meses": [
+     [
+      "M. Grupo de edad Quinquenal",
+      14
+     ],
+     [
+      "Infancia y Materna",
+      9
+     ],
+     [
+      "Cáncer",
+      7
+     ],
+     [
+      "Prematura",
+      4
+     ],
+     [
+      "Causa Externa",
+      3
+     ],
+     [
+      "Vectores",
+      2
+     ],
+     [
+      "Mortalidad General",
+      1
+     ]
+    ],
+    "filas_total": 880
+   },
+   "meses_con_datos": 2,
+   "señal": 0.0,
+   "puntaje_final": 2.435,
    "notas": [
     "serie corta: sin comparación interanual"
    ]
@@ -1315,13 +1536,13 @@
    "id": "qzsc-9esp",
    "nombre": "Tasas de interés activas por tipo de crédito – Últimos dos meses",
    "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
-   "puntaje": 3.427,
+   "puntaje": 3.423,
    "en_catalogo": false,
    "busqueda": null,
    "url": "https://www.datos.gov.co/d/qzsc-9esp",
    "descripcion": "Este conjunto de datos contiene la información correspondiente a los últimos dos meses previos a la fecha de corte actual. Para consultar la información histórica ir al vínculo: https://www.datos.gov.co/Econom-a-y-Finanzas/Tasas-de-inter-s-activas-por-tipo-de-cr-dito/w9zh-vetq/about_data \n\nA partir ",
    "dias_desde_actualizacion": 9,
-   "vistas_mes": 3431,
+   "vistas_mes": 3374,
    "categoria": "Economía y Finanzas",
    "fechas": [
     "fecha_corte"
@@ -1356,127 +1577,131 @@
    },
    "meses_con_datos": 2,
    "señal": 0.0,
-   "puntaje_final": 2.056,
+   "puntaje_final": 2.054,
    "notas": [
     "serie corta: sin comparación interanual"
    ]
   },
   {
-   "id": "7i66-rps2",
-   "nombre": "Estado de Vías",
-   "entidad": "Policía Nacional",
-   "puntaje": 3.196,
+   "id": "gwqv-sqvs",
+   "nombre": "BASE DE DATOS DE EMPRESAS Y/O ENTIDADES ACTIVAS - JURISDICCIÓN CÁMARA DE COMERCIO DE IBAGUÉ - CORTE A 30 DE NOVIEMBRE DE 2026",
+   "entidad": "Cámara de Comercio de Ibagué, Tolima",
+   "puntaje": 3.337,
    "en_catalogo": false,
    "busqueda": null,
-   "url": "https://www.datos.gov.co/d/7i66-rps2",
-   "descripcion": "Reporte del estado de las vías nacionales por parte de la Dirección de Transito y Transporte de la Policía Nacional",
-   "dias_desde_actualizacion": 13,
-   "vistas_mes": 385,
-   "categoria": "Transporte",
+   "url": "https://www.datos.gov.co/d/gwqv-sqvs",
+   "descripcion": "La base de datos contiene información de empresas activas y matriculadas en la Jurisdicción de la Cámara de Comercio de Ibagué, obtenida por esta Cámara con ocasión a la función registral prevista en el Decreto 1074 de 2015, el cual dispone que las Cámaras de Comercio tienen dentro de sus funciones,",
+   "dias_desde_actualizacion": 6,
+   "vistas_mes": 839,
+   "categoria": "Comercio, Industria y Turismo",
+   "fechas": [
+    "fecha_de_la_informacion"
+   ],
+   "familia": "Comercio, Industria y Turismo",
+   "perfil": {
+    "columna_fecha": "fecha_de_la_informacion",
+    "categoria": "municipio_comercial",
+    "top_12_meses": [
+     [
+      "73001 - IBAGUE",
+      85830
+     ],
+     [
+      "73124 - CAJAMARCA",
+      1721
+     ],
+     [
+      "73624 - ROVIRA",
+      1383
+     ],
+     [
+      "73861 - VENADILLO",
+      1054
+     ],
+     [
+      "73675 - SAN ANTONIO",
+      857
+     ],
+     [
+      "73026 - ALVARADO",
+      650
+     ],
+     [
+      "73043 - ANZOATEGUI",
+      509
+     ],
+     [
+      "73547 - PIEDRAS",
+      487
+     ]
+    ],
+    "filas_total": 93489
+   },
+   "meses_con_datos": 1,
+   "señal": 0.0,
+   "puntaje_final": 2.002,
+   "notas": [
+    "serie corta: sin comparación interanual"
+   ]
+  },
+  {
+   "id": "6xsa-23re",
+   "nombre": "Solicitudes: Asesorías, Consultorías y Asistencias Técnicas - DFAGE.",
+   "entidad": "Escuela Superior de Administración Pública - ESAP, Bogotá D.C.",
+   "puntaje": 3.249,
+   "en_catalogo": false,
+   "busqueda": null,
+   "url": "https://www.datos.gov.co/d/6xsa-23re",
+   "descripcion": "Corresponde a las solicitudes allegadas a la ESAP con motivo de Asesorías, Consultorías y Asistencias Técnicas, en el marco de las actividades de Proyección Institucional.\n\nNos interesa conocer su opinión sobre nuestros conjuntos de datos. Lo invitamos a diligenciar esta breve encuesta de satisfacci",
+   "dias_desde_actualizacion": 3,
+   "vistas_mes": 111,
+   "categoria": "Educación",
    "fechas": [
     "fecha"
    ],
-   "familia": "Transporte",
+   "familia": "Educación",
    "perfil": {
     "columna_fecha": "fecha",
     "categoria": "departamento",
     "top_12_meses": [
      [
-      "Quindío",
-      73
+      "CAUCA",
+      123
      ],
      [
-      "Cundinamarca",
-      51
+      "ANTIOQUIA",
+      103
      ],
      [
-      "Magdalena",
-      43
+      "NARIÑO",
+      91
      ],
      [
-      "Valle del Cauca",
-      33
+      "TOLIMA",
+      75
      ],
      [
-      "Tolima",
-      27
+      "CUNDINAMARCA",
+      63
      ],
      [
-      "La Guajira",
-      24
+      "SANTANDER",
+      55
      ],
      [
-      "Cauca",
-      22
+      "VALLE DEL CAUCA",
+      54
      ],
      [
-      "Córdoba",
-      18
+      "BOYACÁ",
+      53
      ]
     ],
-    "filas_total": 423
+    "filas_total": 2265
    },
-   "meses_con_datos": 4,
+   "meses_con_datos": 1,
    "señal": 0.0,
-   "puntaje_final": 1.918,
-   "notas": [
-    "serie corta: sin comparación interanual"
-   ]
-  },
-  {
-   "id": "mxk5-ce6w",
-   "nombre": "Información financiera con fines de supervisión – CUIF por moneda Entidades vigiladas",
-   "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
-   "puntaje": 3.194,
-   "en_catalogo": false,
-   "busqueda": null,
-   "url": "https://www.datos.gov.co/d/mxk5-ce6w",
-   "descripcion": "Información financiera con fines de supervisión – CUIF por moneda Entidades vigiladas sin cierres en cuentas de ingresos y gastos (cuentas 4 y 5)",
-   "dias_desde_actualizacion": 3,
-   "vistas_mes": 27806,
-   "categoria": "Hacienda y Crédito Público",
-   "fechas": [
-    "fecha_corte"
-   ],
-   "familia": "Hacienda y Crédito Público",
-   "perfil": {
-    "columna_fecha": "fecha_corte",
-    "categoria": "nombre_tipo_entidad",
-    "top_12_meses": [],
-    "filas_total": 4207148
-   },
-   "meses_con_datos": 3,
-   "señal": 0.0,
-   "puntaje_final": 1.916,
-   "notas": [
-    "serie corta: sin comparación interanual"
-   ]
-  },
-  {
-   "id": "ni93-8mm5",
-   "nombre": "Precios base de minerales para la Liquidación de Regalías",
-   "entidad": "Unidad de Planeación Minero Energética - UPME, Bogotá D.C.",
-   "puntaje": 3.137,
-   "en_catalogo": false,
-   "busqueda": null,
-   "url": "https://www.datos.gov.co/d/ni93-8mm5",
-   "descripcion": "Precios base de minerales para la Liquidación de Regalías",
-   "dias_desde_actualizacion": 13,
-   "vistas_mes": 304,
-   "categoria": "Minas y Energía",
-   "fechas": [
-    "fecha_de_resolucion",
-    "fecha_inicio",
-    "fecha_fin"
-   ],
-   "familia": "Minas y Energía",
-   "perfil": {
-    "columna_fecha": "fecha_inicio",
-    "filas_total": 5909
-   },
-   "meses_con_datos": 7,
-   "señal": 0.0,
-   "puntaje_final": 1.882,
+   "puntaje_final": 1.949,
    "notas": [
     "serie corta: sin comparación interanual"
    ]
@@ -1484,42 +1709,21 @@
  ],
  "otros_relevantes_sin_perfilar": [
   {
-   "id": "f789-7hwg",
-   "nombre": "SECOP I - Procesos de Compra Pública",
-   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 8.56405,
-   "en_catalogo": false,
-   "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
-   "url": "https://www.datos.gov.co/d/f789-7hwg",
-   "descripcion": "Procesos de Compra pública registrados en el SECOP I desde el 01 de enero de 2018, contiene la información del proceso, fase de selección y la adjudicación",
-   "dias_desde_actualizacion": 0,
-   "vistas_mes": 63701,
-   "categoria": "Estadísticas Nacionales",
-   "fechas": [
-    "fecha_de_firma_del_contrato",
-    "fecha_fin_ejec_contrato",
-    "fecha_ini_ejec_contrato",
-    "ultima_actualizacion",
-    "fecha_liquidacion",
-    "fecha_de_cargue_en_el_secop"
-   ]
-  },
-  {
    "id": "rpmr-utcd",
    "nombre": "SECOP Integrado",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 8.1397,
+   "puntaje": 8.140849999999999,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/rpmr-utcd",
    "descripcion": "Información integrada de los procesos de compra pública que se han registrado en las plataformas SECOP I y II, que han finalizado con un contrato.",
-   "dias_desde_actualizacion": 2,
-   "vistas_mes": 26139,
+   "dias_desde_actualizacion": 0,
+   "vistas_mes": 26176,
    "categoria": "Estadísticas Nacionales",
    "fechas": [
     "fecha_de_firma_del_contrato",
-    "fecha_fin_ejecuci_n",
-    "fecha_inicio_ejecuci_n"
+    "fecha_inicio_ejecuci_n",
+    "fecha_fin_ejecuci_n"
    ]
   },
   {
@@ -1528,44 +1732,61 @@
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
    "puntaje": 8.1305,
    "en_catalogo": true,
-   "busqueda": "SECOP II Contratos Electrónicos",
+   "busqueda": "SIVIGILA eventos de interés en salud pública",
    "url": "https://www.datos.gov.co/d/p6dx-8zbt",
    "descripcion": "Registro de los procesos de compra, sean o no adjudicados, hechos en la plataforma SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 25604,
+   "vistas_mes": 25615,
    "categoria": "Estadísticas Nacionales",
    "fechas": [
     "fecha_de_recepcion_de",
     "fecha_de_publicacion",
-    "fecha_de_publicacion_del",
-    "fecha_de_apertura_efectiva",
-    "fecha_de_apertura_de_respuesta",
-    "fecha_de_publicacion_fase_2",
-    "fecha_de_publicacion_fase_3",
-    "fecha_de_ultima_publicaci",
     "fecha_adjudicacion",
+    "fecha_de_ultima_publicaci",
+    "fecha_de_publicacion_fase_3",
+    "fecha_de_publicacion_fase_2",
+    "fecha_de_publicacion_fase_1",
     "fecha_de_publicacion_fase",
-    "fecha_de_publicacion_fase_1"
+    "fecha_de_apertura_efectiva",
+    "fecha_de_publicacion_del",
+    "fecha_de_apertura_de_respuesta"
+   ]
+  },
+  {
+   "id": "it5q-hg94",
+   "nombre": "SECOPII - Multas y Sanciones",
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+   "puntaje": 7.31055,
+   "en_catalogo": false,
+   "busqueda": "SIVIGILA eventos de interés en salud pública",
+   "url": "https://www.datos.gov.co/d/it5q-hg94",
+   "descripcion": "Registro de las Multas y Sanciones Generadas en la Plataforma SECOPII",
+   "dias_desde_actualizacion": 3,
+   "vistas_mes": 1031,
+   "categoria": "Estadísticas Nacionales",
+   "fechas": [
+    "fecha_evento",
+    "fecha_carga"
    ]
   },
   {
    "id": "upfj-2p6z",
    "nombre": "SECOP II-CAS con cédula",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 7.2772,
+   "puntaje": 7.27375,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/upfj-2p6z",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 1196,
+   "vistas_mes": 1188,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "ultima_actualizacion",
-    "fecha_de_inicio_del_contrato",
-    "fecha_de_firma",
-    "fecha_inicio_liquidacion",
     "fecha_fin_liquidacion",
+    "fecha_inicio_liquidacion",
+    "ultima_actualizacion",
+    "fecha_de_firma",
+    "fecha_de_inicio_del_contrato",
     "fecha_de_fin_del_contrato"
    ]
   },
@@ -1573,57 +1794,78 @@
    "id": "tpgh-j4di",
    "nombre": "SENA Consulta Contratos",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 7.1208,
+   "puntaje": 7.123099999999999,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/tpgh-j4di",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 885,
+   "vistas_mes": 889,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_de_fin_del_contrato",
-    "ultima_actualizacion",
+    "fecha_fin_liquidacion",
+    "fecha_inicio_liquidacion",
     "fecha_de_inicio_del_contrato",
     "fecha_de_firma",
+    "ultima_actualizacion",
+    "fecha_de_fin_del_contrato"
+   ]
+  },
+  {
+   "id": "aqzv-b2dm",
+   "nombre": "SECOP II Contratos ADRES",
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+   "puntaje": 7.1093,
+   "en_catalogo": false,
+   "busqueda": "SECOP II Contratos Electrónicos",
+   "url": "https://www.datos.gov.co/d/aqzv-b2dm",
+   "descripcion": "Consulta contratos electrónicos de ADRES, SECOP II",
+   "dias_desde_actualizacion": 0,
+   "vistas_mes": 189,
+   "categoria": "Salud y Protección Social",
+   "fechas": [
     "fecha_inicio_liquidacion",
-    "fecha_fin_liquidacion"
+    "fecha_fin_liquidacion",
+    "fecha_de_firma",
+    "fecha_de_inicio_del_contrato",
+    "fecha_de_fin_del_contrato",
+    "ultima_actualizacion"
    ]
   },
   {
    "id": "p8vk-huva",
    "nombre": "SECOP II - Contratos Electrónicos - ACTIVOS",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 7.057549999999999,
+   "puntaje": 7.0564,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/p8vk-huva",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 784,
+   "vistas_mes": 782,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_fin_liquidacion",
     "fecha_inicio_liquidacion",
-    "fecha_de_firma",
+    "fecha_fin_liquidacion",
+    "fecha_de_fin_del_contrato",
     "fecha_de_inicio_del_contrato",
-    "fecha_de_fin_del_contrato"
+    "fecha_de_firma"
    ]
   },
   {
    "id": "tb27-zmix",
    "nombre": "Contratos Secop II",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.9897,
+   "puntaje": 6.991999999999999,
    "en_catalogo": false,
-   "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+   "busqueda": "SIVIGILA eventos de interés en salud pública",
    "url": "https://www.datos.gov.co/d/tb27-zmix",
    "descripcion": "Registro de los procesos de compra, sean o no adjudicados, hechos en la plataforma SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 688,
+   "vistas_mes": 692,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_de_publicacion_del",
+    "fecha_adjudicacion",
     "fecha_de_apertura_efectiva",
     "fecha_de_apertura_de_respuesta",
     "fecha_de_recepcion_de",
@@ -1632,8 +1874,8 @@
     "fecha_de_publicacion_fase_1",
     "fecha_de_publicacion_fase",
     "fecha_de_ultima_publicaci",
-    "fecha_de_publicacion_fase_3",
-    "fecha_adjudicacion"
+    "fecha_de_publicacion_del",
+    "fecha_de_publicacion_fase_3"
    ]
   },
   {
@@ -1649,85 +1891,64 @@
    "vistas_mes": 588,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
+    "fecha_fin_liquidacion",
+    "fecha_inicio_liquidacion",
     "fecha_de_firma",
     "fecha_de_inicio_del_contrato",
-    "fecha_inicio_liquidacion",
-    "fecha_fin_liquidacion",
     "fecha_de_fin_del_contrato"
-   ]
-  },
-  {
-   "id": "aqzv-b2dm",
-   "nombre": "SECOP II Contratos ADRES",
-   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.8494,
-   "en_catalogo": false,
-   "busqueda": "SECOP II Contratos Electrónicos",
-   "url": "https://www.datos.gov.co/d/aqzv-b2dm",
-   "descripcion": "Consulta contratos electrónicos de ADRES, SECOP II",
-   "dias_desde_actualizacion": 0,
-   "vistas_mes": 190,
-   "categoria": "Salud y Protección Social",
-   "fechas": [
-    "fecha_de_firma",
-    "fecha_de_inicio_del_contrato",
-    "fecha_de_fin_del_contrato",
-    "fecha_fin_liquidacion",
-    "fecha_inicio_liquidacion",
-    "ultima_actualizacion"
    ]
   },
   {
    "id": "s484-c9k3",
    "nombre": "SECOP - Convenios Interadministrativos",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.79995,
+   "puntaje": 6.801099999999999,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/s484-c9k3",
    "descripcion": "Publicación de los contratos, que corresponden a Convenios Interadministrativos en las dos plataformas SECOPI y SECOPII desde el 01 de enero de 2019",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 1570,
+   "vistas_mes": 1573,
    "categoria": "Estadísticas Nacionales",
    "fechas": [
     "fecha_inicio_del_contrato",
-    "fecha_fin_del_contrato",
     "fecha_cargue",
-    "fecha_firma"
+    "fecha_firma",
+    "fecha_fin_del_contrato"
    ]
   },
   {
    "id": "432e-zwh4",
    "nombre": "SECOP II CONTRATACION ABIERTA",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.795349999999999,
+   "puntaje": 6.797649999999999,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/432e-zwh4",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 473,
+   "vistas_mes": 475,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_inicio_liquidacion",
-    "fecha_fin_liquidacion",
-    "fecha_de_fin_del_contrato",
+    "fecha_de_firma",
     "ultima_actualizacion",
     "fecha_de_inicio_del_contrato",
-    "fecha_de_firma"
+    "fecha_fin_liquidacion",
+    "fecha_inicio_liquidacion",
+    "fecha_de_fin_del_contrato"
    ]
   },
   {
    "id": "wi7w-2nvm",
    "nombre": "SECOPII - Ofertas Por Proceso 2025_2026",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.779249999999999,
+   "puntaje": 6.785,
    "en_catalogo": false,
    "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
    "url": "https://www.datos.gov.co/d/wi7w-2nvm",
    "descripcion": "Registro de las Ofertas cargadas en el sistema, por cada proceso de compra publica, desde el 01 de enero 2025 al 31 de diciembre de 2026",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 1505,
+   "vistas_mes": 1523,
    "categoria": "Estadísticas Nacionales",
    "fechas": [
     "fecha_de_registro"
@@ -1737,62 +1958,62 @@
    "id": "qddk-cgux",
    "nombre": "SECOP I - Procesos de Compra Pública Historico",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.75855,
+   "puntaje": 6.755099999999999,
    "en_catalogo": false,
    "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
    "url": "https://www.datos.gov.co/d/qddk-cgux",
    "descripcion": "Procesos de Compra pública registrados en el SECOP I hasta el 31de diciembre de 2017, contiene la información del proceso, fase de selección y la adjudicación",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 1438,
+   "vistas_mes": 1429,
    "categoria": "Estadísticas Nacionales",
    "fechas": [
-    "fecha_de_firma_del_contrato",
     "fecha_ini_ejec_contrato",
+    "ultima_actualizacion",
     "fecha_liquidacion",
-    "fecha_fin_ejec_contrato",
+    "fecha_de_firma_del_contrato",
     "fecha_de_cargue_en_el_secop",
-    "ultima_actualizacion"
+    "fecha_fin_ejec_contrato"
    ]
   },
   {
    "id": "isgz-hpk3",
    "nombre": "PROCESOS SECOP II",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.755099999999999,
+   "puntaje": 6.749349999999999,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/isgz-hpk3",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 438,
+   "vistas_mes": 433,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
     "fecha_fin_liquidacion",
     "fecha_inicio_liquidacion",
     "ultima_actualizacion",
-    "fecha_de_firma",
+    "fecha_de_fin_del_contrato",
     "fecha_de_inicio_del_contrato",
-    "fecha_de_fin_del_contrato"
+    "fecha_de_firma"
    ]
   },
   {
    "id": "jfza-sedw",
    "nombre": "SECOP II-Contratos Electrónicos Alcaldia de Cartagena de Indias",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.75165,
+   "puntaje": 6.7482,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/jfza-sedw",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 435,
+   "vistas_mes": 432,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_de_firma",
-    "ultima_actualizacion",
-    "fecha_inicio_liquidacion",
     "fecha_fin_liquidacion",
     "fecha_de_fin_del_contrato",
+    "fecha_inicio_liquidacion",
+    "ultima_actualizacion",
+    "fecha_de_firma",
     "fecha_de_inicio_del_contrato"
    ]
   },
@@ -1800,13 +2021,13 @@
    "id": "hgi6-6wh3",
    "nombre": "Proponentes por Proceso SECOP II",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.73325,
+   "puntaje": 6.73555,
    "en_catalogo": false,
    "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
    "url": "https://www.datos.gov.co/d/hgi6-6wh3",
    "descripcion": "Contiene información sobre los proveedores que presentan propuestas en los procesos de contratación pública gestionados a través de la plataforma SECOP II.",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 1364,
+   "vistas_mes": 1373,
    "categoria": "Estadísticas Nacionales",
    "fechas": [
     "fecha_publicaci_n"
@@ -1825,111 +2046,111 @@
    "vistas_mes": 414,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "ultima_actualizacion",
+    "fecha_fin_liquidacion",
     "fecha_inicio_liquidacion",
-    "fecha_de_fin_del_contrato",
-    "fecha_de_inicio_del_contrato",
+    "ultima_actualizacion",
     "fecha_de_firma",
-    "fecha_fin_liquidacion"
+    "fecha_de_inicio_del_contrato",
+    "fecha_de_fin_del_contrato"
    ]
   },
   {
    "id": "p6s4-2xm3",
    "nombre": "SECOP II - Contratos - Antioquia",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.6987499999999995,
+   "puntaje": 6.6953,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/p6s4-2xm3",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 393,
+   "vistas_mes": 390,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
     "ultima_actualizacion",
-    "fecha_inicio_liquidacion",
-    "fecha_de_firma",
     "fecha_de_inicio_del_contrato",
-    "fecha_fin_liquidacion",
-    "fecha_de_fin_del_contrato"
+    "fecha_de_firma",
+    "fecha_inicio_liquidacion",
+    "fecha_de_fin_del_contrato",
+    "fecha_fin_liquidacion"
    ]
   },
   {
    "id": "dt47-pxvn",
    "nombre": "Vista SECOP Integrado - Municipio de Aguazul",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.679199999999999,
+   "puntaje": 6.69415,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/dt47-pxvn",
    "descripcion": "Información de los contratos electrónicos del SECOP I  y II del municipio de Aguazul Casanare",
-   "dias_desde_actualizacion": 2,
-   "vistas_mes": 117,
+   "dias_desde_actualizacion": 0,
+   "vistas_mes": 120,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_de_firma_del_contrato",
+    "fecha_inicio_ejecuci_n",
     "fecha_fin_ejecuci_n",
-    "fecha_inicio_ejecuci_n"
+    "fecha_de_firma_del_contrato"
    ]
   },
   {
    "id": "jjc4-7f8r",
    "nombre": "Consulta Contratos ICBF",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.679199999999999,
+   "puntaje": 6.681499999999999,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/jjc4-7f8r",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 378,
+   "vistas_mes": 380,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_de_fin_del_contrato",
+    "ultima_actualizacion",
     "fecha_fin_liquidacion",
     "fecha_inicio_liquidacion",
-    "ultima_actualizacion",
     "fecha_de_inicio_del_contrato",
-    "fecha_de_firma"
+    "fecha_de_firma",
+    "fecha_de_fin_del_contrato"
    ]
   },
   {
    "id": "u8cx-r425",
    "nombre": "SECOP II - Modificaciones a contratos",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.582599999999999,
+   "puntaje": 6.5918,
    "en_catalogo": false,
    "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
    "url": "https://www.datos.gov.co/d/u8cx-r425",
    "descripcion": "Registro de las modificaciones a los contratos efectuados en la plataforma SECOPII.",
    "dias_desde_actualizacion": 2,
-   "vistas_mes": 996,
+   "vistas_mes": 1014,
    "categoria": "Estadísticas Nacionales",
    "fechas": [
-    "fecha_fin_contrato",
-    "fecha_fin_liquidacion",
-    "marca_de_tiempo_cdc",
+    "fecha_version",
     "fecha_creacion",
-    "fecha_de_aprobacion",
-    "fecha_de_carga",
-    "fecha_fin_entrega",
-    "fecha_inicio_contrato",
-    "fecha_inicio_entrega",
     "fecha_inicio_liquidacion",
-    "fecha_version"
+    "fecha_fin_contrato",
+    "marca_de_tiempo_cdc",
+    "fecha_fin_liquidacion",
+    "fecha_inicio_entrega",
+    "fecha_inicio_contrato",
+    "fecha_fin_entrega",
+    "fecha_de_carga",
+    "fecha_de_aprobacion"
    ]
   },
   {
    "id": "43an-8djn",
    "nombre": "PROCESOS SECOP I",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.575699999999999,
+   "puntaje": 6.5711,
    "en_catalogo": false,
    "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
    "url": "https://www.datos.gov.co/d/43an-8djn",
    "descripcion": "Información integrada de los procesos de compra pública que se han registrado en las plataformas SECOP I y II, que han finalizado con un contrato.",
-   "dias_desde_actualizacion": 2,
-   "vistas_mes": 310,
+   "dias_desde_actualizacion": 0,
+   "vistas_mes": 307,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
     "fecha_de_firma_del_contrato"
@@ -1944,7 +2165,7 @@
    "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
    "url": "https://www.datos.gov.co/d/sfvw-e3km",
    "descripcion": "Información integrada de los procesos de compra pública que se han registrado en las plataformas SECOP I y II, que han finalizado con un contrato.",
-   "dias_desde_actualizacion": 2,
+   "dias_desde_actualizacion": 0,
    "vistas_mes": 305,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
@@ -1955,31 +2176,31 @@
    "id": "mfmm-jqmq",
    "nombre": "SECOP II - Ejecución Contratos",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.4399999999999995,
+   "puntaje": 6.444599999999999,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/mfmm-jqmq",
    "descripcion": "Informacion relacionada con la ejecucion de los contratos firmados en el SECOP II, en términos de avance estimado y real",
-   "dias_desde_actualizacion": 8,
-   "vistas_mes": 738,
+   "dias_desde_actualizacion": 9,
+   "vistas_mes": 744,
    "categoria": "Estadísticas Nacionales",
    "fechas": [
-    "fechadeentregareal",
+    "fechadeentregaesperada",
     "fechacreacion",
-    "fechadeentregaesperada"
+    "fechadeentregareal"
    ]
   },
   {
    "id": "wdx2-z86v",
    "nombre": "Contratos SECOP Bogotá",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.410099999999999,
+   "puntaje": 6.4055,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/wdx2-z86v",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 225,
+   "vistas_mes": 223,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
     "fecha_de_firma",
@@ -1991,115 +2212,119 @@
    ]
   },
   {
-   "id": "it5q-hg94",
-   "nombre": "SECOPII - Multas y Sanciones",
-   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.356,
-   "en_catalogo": false,
-   "busqueda": null,
-   "url": "https://www.datos.gov.co/d/it5q-hg94",
-   "descripcion": "Registro de las Multas y Sanciones Generadas en la Plataforma SECOPII",
-   "dias_desde_actualizacion": 2,
-   "vistas_mes": 1029,
-   "categoria": "Estadísticas Nacionales",
-   "fechas": [
-    "fecha_evento",
-    "fecha_carga"
-   ]
-  },
-  {
    "id": "m2zn-8edt",
    "nombre": "Contratos del Instituto para el Desarrollo de Antioquia IDEA registrados en SECOP",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.314649999999999,
+   "puntaje": 6.3088999999999995,
    "en_catalogo": false,
    "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
    "url": "https://www.datos.gov.co/d/m2zn-8edt",
    "descripcion": "Este filtro de datos contiene los contratos del Instituto para el Desarrollo de Antioquia IDEA  que han sido registrados en SECOPI y SECOPII. Los datos están agrupados en SECOP II y SECOP I y  ordenados ascendentemente por la fecha de firma del contrato dentro de cada uno de esos grupos",
-   "dias_desde_actualizacion": 2,
-   "vistas_mes": 187,
+   "dias_desde_actualizacion": 0,
+   "vistas_mes": 185,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
     "fecha_de_firma_del_contrato"
    ]
   },
   {
-   "id": "4jbe-sh73",
-   "nombre": "Filtro Secop integrado AERONÁUTICA CIVIL AEROCIVIL",
+   "id": "2s9q-cntw",
+   "nombre": "SECOP II - Contratos - 202203",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.29165,
+   "puntaje": 6.29395,
    "en_catalogo": false,
-   "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
-   "url": "https://www.datos.gov.co/d/4jbe-sh73",
-   "descripcion": "Información integrada de los procesos de compra pública que se han registrado en las plataformas SECOP I y II, que han finalizado con un contrato.",
-   "dias_desde_actualizacion": 2,
-   "vistas_mes": 179,
+   "busqueda": "SECOP II Contratos Electrónicos",
+   "url": "https://www.datos.gov.co/d/2s9q-cntw",
+   "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
+   "dias_desde_actualizacion": 0,
+   "vistas_mes": 180,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_de_firma_del_contrato"
+    "fecha_fin_liquidacion",
+    "ultima_actualizacion",
+    "fecha_inicio_liquidacion",
+    "fecha_de_firma",
+    "fecha_de_fin_del_contrato",
+    "fecha_de_inicio_del_contrato"
    ]
   },
   {
    "id": "6qex-kahp",
    "nombre": "SECOP II - Contratos Electrónicos",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.2882,
+   "puntaje": 6.29165,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/6qex-kahp",
    "descripcion": "Registro de los procesos de compra, sean o no adjudicados, realizados en el Sistema Electrónico para la Contratación Pública – SECOP II desde su lanzamiento.",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 178,
+   "vistas_mes": 179,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_de_inicio_del_contrato",
-    "ultima_actualizacion",
+    "fecha_inicio_liquidacion",
     "fecha_de_notificaci_n_de_prorrogaci_n",
+    "fecha_de_inicio_del_contrato",
     "fecha_fin_liquidacion",
+    "ultima_actualizacion",
     "fecha_de_fin_del_contrato",
-    "fecha_de_firma",
-    "fecha_inicio_liquidacion"
+    "fecha_de_firma"
    ]
   },
   {
    "id": "8bxe-ivys",
    "nombre": "CONTRATOS TUNJA",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.28245,
+   "puntaje": 6.2882,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/8bxe-ivys",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 176,
+   "vistas_mes": 178,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
     "fecha_fin_liquidacion",
     "fecha_inicio_liquidacion",
-    "fecha_de_fin_del_contrato",
+    "fecha_de_inicio_del_contrato",
     "fecha_de_firma",
-    "fecha_de_inicio_del_contrato"
+    "fecha_de_fin_del_contrato"
+   ]
+  },
+  {
+   "id": "4jbe-sh73",
+   "nombre": "Filtro Secop integrado AERONÁUTICA CIVIL AEROCIVIL",
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+   "puntaje": 6.28245,
+   "en_catalogo": false,
+   "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+   "url": "https://www.datos.gov.co/d/4jbe-sh73",
+   "descripcion": "Información integrada de los procesos de compra pública que se han registrado en las plataformas SECOP I y II, que han finalizado con un contrato.",
+   "dias_desde_actualizacion": 0,
+   "vistas_mes": 176,
+   "categoria": "Gastos Gubernamentales",
+   "fechas": [
+    "fecha_de_firma_del_contrato"
    ]
   },
   {
    "id": "6pb6-jqcn",
    "nombre": "SECOP II - Contratos - Antioquia 02",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.26175,
+   "puntaje": 6.2652,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/6pb6-jqcn",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 169,
+   "vistas_mes": 170,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_de_fin_del_contrato",
-    "fecha_fin_liquidacion",
+    "ultima_actualizacion",
     "fecha_inicio_liquidacion",
+    "fecha_fin_liquidacion",
     "fecha_de_firma",
     "fecha_de_inicio_del_contrato",
-    "ultima_actualizacion"
+    "fecha_de_fin_del_contrato"
    ]
   },
   {
@@ -2115,10 +2340,10 @@
    "vistas_mes": 168,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_fin_liquidacion",
     "fecha_de_firma",
     "fecha_de_inicio_del_contrato",
     "fecha_de_fin_del_contrato",
+    "fecha_fin_liquidacion",
     "fecha_inicio_liquidacion"
    ]
   },
@@ -2126,18 +2351,18 @@
    "id": "efmp-99ds",
    "nombre": "SECOP II MUNICIPIO DE YOPAL VIGENCIA 2022 19-09-2022",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.25255,
+   "puntaje": 6.258299999999999,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/efmp-99ds",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 166,
+   "vistas_mes": 168,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_de_firma",
-    "fecha_de_inicio_del_contrato",
     "fecha_de_fin_del_contrato",
+    "fecha_de_inicio_del_contrato",
+    "fecha_de_firma",
     "ultima_actualizacion",
     "fecha_inicio_liquidacion",
     "fecha_fin_liquidacion"
@@ -2156,28 +2381,65 @@
    "vistas_mes": 165,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_inicio_liquidacion",
     "fecha_fin_liquidacion",
+    "fecha_inicio_liquidacion",
     "fecha_de_fin_del_contrato",
     "fecha_de_inicio_del_contrato",
     "fecha_de_firma"
    ]
   },
   {
+   "id": "qbsb-zf4v",
+   "nombre": "Vista contratación SECOP- MITÚ- VAUPÉS",
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+   "puntaje": 6.2468,
+   "en_catalogo": false,
+   "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+   "url": "https://www.datos.gov.co/d/qbsb-zf4v",
+   "descripcion": "Información integrada de los procesos de compra pública que se han registrado en las plataformas SECOP I y II, que han finalizado con un contrato.",
+   "dias_desde_actualizacion": 0,
+   "vistas_mes": 164,
+   "categoria": "Gastos Gubernamentales",
+   "fechas": [
+    "fecha_de_firma_del_contrato"
+   ]
+  },
+  {
    "id": "vwyg-ip7i",
    "nombre": "SECOP II - Contratos Electrónicos del Departamento de Sucre",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.249099999999999,
+   "puntaje": 6.2468,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/vwyg-ip7i",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 165,
+   "vistas_mes": 164,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
+    "fecha_inicio_liquidacion",
+    "fecha_fin_liquidacion",
     "fecha_de_inicio_del_contrato",
     "fecha_de_firma",
+    "fecha_de_fin_del_contrato",
+    "ultima_actualizacion"
+   ]
+  },
+  {
+   "id": "kdnm-qgkt",
+   "nombre": "VISTA-SECOP II -ALCALDIA DE PEREIRA",
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+   "puntaje": 6.2468,
+   "en_catalogo": false,
+   "busqueda": "SECOP II Contratos Electrónicos",
+   "url": "https://www.datos.gov.co/d/kdnm-qgkt",
+   "descripcion": "Contratos en SECOP II - ALCALDIA DE PEREIRA",
+   "dias_desde_actualizacion": 0,
+   "vistas_mes": 164,
+   "categoria": "Gastos Gubernamentales",
+   "fechas": [
+    "fecha_de_firma",
+    "fecha_de_inicio_del_contrato",
     "fecha_de_fin_del_contrato",
     "ultima_actualizacion",
     "fecha_inicio_liquidacion",
@@ -2188,99 +2450,62 @@
    "id": "vkaq-u68y",
    "nombre": "ARAUCA SECOP II",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.2433499999999995,
+   "puntaje": 6.2468,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/vkaq-u68y",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 163,
+   "vistas_mes": 164,
+   "categoria": "Gastos Gubernamentales",
+   "fechas": [
+    "fecha_de_firma",
+    "fecha_de_inicio_del_contrato",
+    "fecha_de_fin_del_contrato",
+    "fecha_inicio_liquidacion",
+    "fecha_fin_liquidacion"
+   ]
+  },
+  {
+   "id": "brqc-9e45",
+   "nombre": "SECOP II - Contratos - 2015",
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+   "puntaje": 6.23415,
+   "en_catalogo": false,
+   "busqueda": "SECOP II Contratos Electrónicos",
+   "url": "https://www.datos.gov.co/d/brqc-9e45",
+   "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
+   "dias_desde_actualizacion": 0,
+   "vistas_mes": 160,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
     "fecha_de_firma",
     "fecha_de_inicio_del_contrato",
     "fecha_fin_liquidacion",
     "fecha_inicio_liquidacion",
-    "fecha_de_fin_del_contrato"
-   ]
-  },
-  {
-   "id": "qbsb-zf4v",
-   "nombre": "Vista contratación SECOP- MITÚ- VAUPÉS",
-   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.23645,
-   "en_catalogo": false,
-   "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
-   "url": "https://www.datos.gov.co/d/qbsb-zf4v",
-   "descripcion": "Información integrada de los procesos de compra pública que se han registrado en las plataformas SECOP I y II, que han finalizado con un contrato.",
-   "dias_desde_actualizacion": 2,
-   "vistas_mes": 161,
-   "categoria": "Gastos Gubernamentales",
-   "fechas": [
-    "fecha_de_firma_del_contrato"
+    "fecha_de_fin_del_contrato",
+    "ultima_actualizacion"
    ]
   },
   {
    "id": "3xk7-2jy3",
    "nombre": "secop ii - jemc - PAE",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.2238,
+   "puntaje": 6.220349999999999,
    "en_catalogo": false,
    "busqueda": "SECOP II Contratos Electrónicos",
    "url": "https://www.datos.gov.co/d/3xk7-2jy3",
    "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
    "dias_desde_actualizacion": 0,
-   "vistas_mes": 157,
+   "vistas_mes": 156,
    "categoria": "Gastos Gubernamentales",
    "fechas": [
-    "fecha_inicio_liquidacion",
-    "fecha_de_fin_del_contrato",
-    "fecha_de_inicio_del_contrato",
     "fecha_de_firma",
+    "fecha_de_inicio_del_contrato",
+    "fecha_de_fin_del_contrato",
+    "fecha_inicio_liquidacion",
     "fecha_fin_liquidacion",
     "ultima_actualizacion"
-   ]
-  },
-  {
-   "id": "kdnm-qgkt",
-   "nombre": "VISTA-SECOP II -ALCALDIA DE PEREIRA",
-   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.216899999999999,
-   "en_catalogo": false,
-   "busqueda": "SECOP II Contratos Electrónicos",
-   "url": "https://www.datos.gov.co/d/kdnm-qgkt",
-   "descripcion": "Contratos en SECOP II - ALCALDIA DE PEREIRA",
-   "dias_desde_actualizacion": 0,
-   "vistas_mes": 155,
-   "categoria": "Gastos Gubernamentales",
-   "fechas": [
-    "fecha_de_fin_del_contrato",
-    "ultima_actualizacion",
-    "fecha_inicio_liquidacion",
-    "fecha_fin_liquidacion",
-    "fecha_de_firma",
-    "fecha_de_inicio_del_contrato"
-   ]
-  },
-  {
-   "id": "wuhh-ieq8",
-   "nombre": "SECOP II - Contratos - 202105",
-   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "puntaje": 6.20655,
-   "en_catalogo": false,
-   "busqueda": "SECOP II Contratos Electrónicos",
-   "url": "https://www.datos.gov.co/d/wuhh-ieq8",
-   "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
-   "dias_desde_actualizacion": 0,
-   "vistas_mes": 152,
-   "categoria": "Gastos Gubernamentales",
-   "fechas": [
-    "fecha_fin_liquidacion",
-    "ultima_actualizacion",
-    "fecha_inicio_liquidacion",
-    "fecha_de_firma",
-    "fecha_de_inicio_del_contrato",
-    "fecha_de_fin_del_contrato"
    ]
   }
  ]

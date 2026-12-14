@@ -1,0 +1,147 @@
+{
+ "id": "gwqv-sqvs",
+ "nombre": "BASE DE DATOS DE EMPRESAS Y/O ENTIDADES ACTIVAS - JURISDICCIÓN CÁMARA DE COMERCIO DE IBAGUÉ - CORTE A 30 DE NOVIEMBRE DE 2026",
+ "entidad": "Cámara de Comercio de Ibagué, Tolima",
+ "puntaje": 3.337,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/gwqv-sqvs",
+ "descripcion": "La base de datos contiene información de empresas activas y matriculadas en la Jurisdicción de la Cámara de Comercio de Ibagué, obtenida por esta Cámara con ocasión a la función registral prevista en el Decreto 1074 de 2015, el cual dispone que las Cámaras de Comercio tienen dentro de sus funciones,",
+ "dias_desde_actualizacion": 6,
+ "vistas_mes": 839,
+ "categoria": "Comercio, Industria y Turismo",
+ "fechas": [
+  "fecha_de_la_informacion"
+ ],
+ "familia": "Comercio, Industria y Turismo",
+ "columnas": {
+  "fecha_de_pago_de_renovacion_2026": "Text",
+  "fecha_pago_de_renovacion_2024": "Text",
+  "porcentaje_composicion_del_capital_nacional_total": "Text",
+  "porcentaje_composicion_del_capital_nacional_publico": "Text",
+  "porcentaje_composicion_del_capital_extranjero_total": "Text",
+  "matricula_propietario": "Text",
+  "fecha_de_datos_niif": "Text",
+  "cantidad_de_establecimientos": "Text",
+  "matricula": "Text",
+  "proponente": "Text",
+  "organizacion": "Text",
+  "categoria": "Text",
+  "cantidad_de_agencias_sucursales": "Text",
+  "estado_de_la_matricula": "Text",
+  "razon_social": "Text",
+  "emprendimiento_social": "Text",
+  "nit": "Text",
+  "nacionalidad": "Text",
+  "fecha_de_matricula": "Text",
+  "fecha_renovacion": "Text",
+  "ultimo_a_o_renovado": "Text",
+  "fecha_constitucion": "Text",
+  "fecha_de_vigencia": "Text",
+  "direccion_comercial": "Text",
+  "barrio_comercial": "Text",
+  "municipio_comercial": "Text",
+  "vigilancia": "Text",
+  "email_comercial": "Text",
+  "email_comercial_2": "Text",
+  "email_comercial_3": "Text",
+  "direcci_n_de_notificacion": "Text",
+  "nit_propietario": "Text",
+  "municipio_de_notificacion": "Text",
+  "email_de_notificacion": "Text",
+  "ciiu_1": "Text",
+  "ciiu_2": "Text",
+  "ciiu_3": "Text",
+  "ciiu_4": "Text",
+  "actividad": "Text",
+  "camara_de_propietario": "Text",
+  "cantidad_de_mujeres": "Text",
+  "cantidad_de_mujeres_en_cargos_directivos": "Text",
+  "_de_participaci_n_de_mujeres": "Text",
+  "ciiu_tama_o_empresarial": "Text",
+  "a_o_datos_tama_o_empresarial": "Text",
+  "fecha_datos_tama_o_empresarial": "Text",
+  "tama_o_empresa": "Text",
+  "fecha_de_pago_de_renovacion_2025": "Text",
+  "libros_de_comercio": "Text",
+  "ctr_embargo": "Text",
+  "importa_exporta": "Text",
+  "tipo_local": "Text",
+  "tiempo_funcionamiento": "Text",
+  "nombre_de_propietario": "Text",
+  "a_o_de_datos": "Text",
+  "grupo_niif": "Text",
+  "direccion_propietario": "Text",
+  "municipio_propietario": "Text",
+  "porcentaje_composicion_del_capital_nacional_privado": "Text",
+  "personal": "Text",
+  "email_propietario": "Text",
+  "fecha_de_pago_de_renovacion_2020": "Text",
+  "fecha_de_pago_de_renovacion_2017": "Text",
+  "fecha_de_pago_de_renovacion_2018": "Text",
+  "fecha_de_pago_de_renovacion_2019": "Text",
+  "fecha_de_pago_de_renovacion_2021": "Text",
+  "fecha_de_pago_de_renovacion_2022": "Text",
+  "numero_de_socios": "Text",
+  "ubicacion": "Text",
+  "clase_general_de_esadl": "Text",
+  "clase_especial_esadl": "Text",
+  "clase_de_economia_solidaria": "Text",
+  "representante_legal_suplente": "Text",
+  "representante_legal": "Text",
+  "beneficiario_art_7_ley_1429": "Text",
+  "fecha_de_la_informacion": "Calendar date",
+  "fecha_de_pago_de_renovacion_2023": "Text",
+  "beneficiario_ley_1780_matricula": "Text",
+  "cumple_ley_1780_renovacion": "Text",
+  "porcentaje_composicion_del_capital_extranjero_publico_": "Text",
+  "porcentaje_composicion_del_capital_extranjero_privado": "Text",
+  "mantiene_beneficios_ley_1780": "Text",
+  "renuncia_beneficios_ley_1780": "Text",
+  "tipo_de_propietario": "Text",
+  "bic_ley_1901_2018": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_la_informacion",
+  "serie_mensual": {
+   "2026-11": 93489
+  },
+  "categoria": "municipio_comercial",
+  "top_12_meses": [
+   [
+    "73001 - IBAGUE",
+    85830
+   ],
+   [
+    "73124 - CAJAMARCA",
+    1721
+   ],
+   [
+    "73624 - ROVIRA",
+    1383
+   ],
+   [
+    "73861 - VENADILLO",
+    1054
+   ],
+   [
+    "73675 - SAN ANTONIO",
+    857
+   ],
+   [
+    "73026 - ALVARADO",
+    650
+   ],
+   [
+    "73043 - ANZOATEGUI",
+    509
+   ],
+   [
+    "73547 - PIEDRAS",
+    487
+   ]
+  ],
+  "filas_total": 93489
+ },
+ "extraido": "2026-12-14T12:07:01.516437+00:00"
+}

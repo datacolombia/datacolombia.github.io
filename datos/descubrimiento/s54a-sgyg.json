@@ -2,31 +2,31 @@
  "id": "s54a-sgyg",
  "nombre": "Precipitación",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.048,
+ "puntaje": 4.044,
  "en_catalogo": true,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/s54a-sgyg",
  "descripcion": "Contiene datos sobre la cantidad de lluvia registrada cada 10 minutos en diferentes estaciones meteorológicas ubicadas sobre el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (O",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 3407,
+ "vistas_mes": 3354,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
  ],
  "familia": "Ambiente y Desarrollo Sostenible",
  "columnas": {
+  "nombreestacion": "Text",
+  "codigoestacion": "Text",
+  "departamento": "Text",
   "longitud": "Number",
   "codigosensor": "Text",
-  "latitud": "Number",
-  "codigoestacion": "Text",
-  "nombreestacion": "Text",
-  "zonahidrografica": "Text",
-  "fechaobservacion": "Calendar date",
   "valorobservado": "Number",
+  "unidadmedida": "Text",
+  "latitud": "Number",
+  "zonahidrografica": "Text",
   "descripcionsensor": "Text",
-  "departamento": "Text",
-  "municipio": "Text",
-  "unidadmedida": "Text"
+  "fechaobservacion": "Calendar date",
+  "municipio": "Text"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -56,7 +56,7 @@
    "2026-09": 2261771,
    "2026-10": 2565604,
    "2026-11": 2213522,
-   "2026-12": 969200
+   "2026-12": 1059100
   },
   "variacion_interanual_3m": -46.7,
   "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
@@ -64,44 +64,44 @@
    "mes": "2025-01",
    "z": 2.57
   },
-  "ultimo_mes_vs_anio_anterior_pct": -78.2,
+  "ultimo_mes_vs_anio_anterior_pct": -76.2,
   "ultimo_mes_posible_preliminar": true,
   "categoria": "departamento",
   "top_12_meses": [
    [
     "BOGOTÁ",
-    11588497
+    11507897
    ],
    [
     "ANTIOQUIA",
-    2221179
+    2211443
    ],
    [
     "BOYACÁ",
-    1781831
+    1773992
    ],
    [
     "CUNDINAMARCA",
-    1576047
+    1568477
    ],
    [
     "SANTANDER",
-    1169749
+    1164924
    ],
    [
     "Antioquia",
-    1102032
+    1112438
    ],
    [
     "TOLIMA",
-    1100997
+    1095016
    ],
    [
     "NARIÑO",
-    946305
+    942584
    ]
   ],
-  "filas_total": 298528027
+  "filas_total": 298617927
  },
- "extraido": "2026-12-13T07:54:18.539840+00:00"
+ "extraido": "2026-12-14T12:07:01.516437+00:00"
 }

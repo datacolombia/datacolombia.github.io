@@ -1,0 +1,145 @@
+{
+ "id": "cyjh-337p",
+ "nombre": "Diagnóstico de Apropiación y Uso de las Tecnologías de la Información y las Comunicaciones (TIC)",
+ "entidad": "Alcaldia Mayor  de Cartagena",
+ "puntaje": 3.3614499999999996,
+ "en_catalogo": false,
+ "busqueda": "conectividad internet",
+ "url": "https://www.datos.gov.co/d/cyjh-337p",
+ "descripcion": "Conjunto de Datos que refleja el Diagnostico y acciones   realizadas en cada una de las Secretarias, Direcciones y oficinas de la Alcaldía Mayor de Cartagena en relación implementación de las  TIC.",
+ "dias_desde_actualizacion": 9,
+ "vistas_mes": 23,
+ "categoria": "Ciencia, Tecnología e Innovación",
+ "fechas": [
+  "fecha",
+  "hora"
+ ],
+ "familia": "conectividad internet",
+ "columnas": {
+  "qu_hace_cuando_no_tiene_conexi": "Text",
+  "sabe_agendar_crear_una_reuni": "Text",
+  "sabe_c_mo_levantar_la_mano": "Text",
+  "percepci_n_de_la_conectividad": "Text",
+  "sabe_qu_hacer_cuando_el": "Text",
+  "conoce_el_manual_de_seguridad": "Text",
+  "las_credenciales_de_acceso": "Text",
+  "sabe_la_diferencia_entre": "Text",
+  "conoce_todo_el_equipo": "Text",
+  "su_dependencia_tiene_a_un": "Text",
+  "guarda_la_informacion_en_5": "Text",
+  "ha_recibido_capacitaci_n_2": "Text",
+  "sabe_anexar_documentos_a": "Text",
+  "conoce_el_equipo_agentes": "Text",
+  "qu_tipo_de_ayuda_1": "Text",
+  "guarda_la_informacion_en": "Text",
+  "consecutivo": "Number",
+  "guarda_la_informacion_en_2": "Text",
+  "utiliza_sigob": "Text",
+  "tiene_alg_n_comentario_duda": "Text",
+  "conoce_el_equipo_inspectores": "Text",
+  "en_la_vigencia_2025_ha": "Text",
+  "sabe_c_mo_compartir_el_link": "Text",
+  "sabe_c_mo_cambiar_su_contrase": "Text",
+  "ha_recibido_capacitaci_n": "Text",
+  "qu_nivel_de_satisfacci_n": "Number",
+  "fecha": "Calendar date",
+  "las_credenciales_de_acceso_1": "Text",
+  "qu_tipo_de_ayuda": "Text",
+  "hora": "Calendar date",
+  "sabe_bloquear_un_remitente": "Text",
+  "ha_sido_til_la_informaci": "Text",
+  "hace_uso_de_la_bandeja_para": "Text",
+  "qu_hace_usted_cuando_la": "Text",
+  "tipo_de_vinculaci_n": "Text",
+  "autoriza_el_tratamiento_de": "Text",
+  "ha_recibido_capacitaci_n_1": "Text",
+  "conoce_el_proceso_de_doble": "Text",
+  "sabe_manejar_la_bandeja_en": "Text",
+  "cu_ndo_se_levanta_de_su": "Text",
+  "hace_uso_de_la_opci_n_para": "Text",
+  "seleccione_su_dependencia": "Text",
+  "sabe_cu_l_es_la_finalidad": "Text",
+  "sabe_c_mo_realizar_un_informe": "Text",
+  "guarda_la_informacion_en_4": "Text",
+  "guarda_la_informacion_en_1": "Text",
+  "sabe_c_mo_crear_una_lista": "Text",
+  "utiliza_correo_personal_para": "Text",
+  "sabe_descargar_la_lista_de": "Text",
+  "conoce_la_funcionalidad_de": "Text",
+  "sabe_manejar_la_bandeja": "Text",
+  "sabe_c_mo_crear_carpetas": "Text",
+  "guarda_la_informacion_en_3": "Text",
+  "conoce_el_proceso_para_cambio": "Text",
+  "conoce_el_equipo_guardianes": "Text",
+  "sabe_c_mo_enviar_email_con": "Text",
+  "sabe_c_mo_unirse_a_una_reuni": "Text",
+  "su_contrase_a_tiene_combinaci": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha",
+  "serie_mensual": {
+   "2025-03": 131,
+   "2025-04": 442,
+   "2025-05": 248,
+   "2025-06": 196,
+   "2025-07": 456,
+   "2025-08": 162,
+   "2025-09": 150,
+   "2025-10": 8,
+   "2026-02": 48,
+   "2026-03": 80,
+   "2026-04": 92,
+   "2026-05": 161,
+   "2026-06": 136,
+   "2026-07": 238,
+   "2026-08": 35,
+   "2026-09": 4,
+   "2026-10": 28
+  },
+  "variacion_interanual_3m": -79.1,
+  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "mes_atipico": {
+   "mes": "2025-07",
+   "z": 2.26
+  },
+  "ultimo_mes_vs_anio_anterior_pct": 250.0,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "qu_tipo_de_ayuda_1",
+  "top_12_meses": [
+   [
+    "SIN DATOS",
+    323
+   ],
+   [
+    "Soporte técnico",
+    11
+   ],
+   [
+    "técnica",
+    8
+   ],
+   [
+    "soporte",
+    8
+   ],
+   [
+    "soporte técnico",
+    7
+   ],
+   [
+    "soporte tecnico",
+    6
+   ],
+   [
+    "técnico",
+    6
+   ],
+   [
+    "tecnica",
+    5
+   ]
+  ],
+  "filas_total": 2615
+ },
+ "extraido": "2026-12-14T12:07:01.516437+00:00"
+}

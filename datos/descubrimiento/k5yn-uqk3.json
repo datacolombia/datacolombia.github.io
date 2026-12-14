@@ -1,0 +1,65 @@
+{
+ "id": "k5yn-uqk3",
+ "nombre": "Histórico de Mortalidad por Diferentes Causas San Pedro",
+ "entidad": "Alcaldía de San Pedro de Los Milagros, Antioquia",
+ "puntaje": 4.059,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/k5yn-uqk3",
+ "descripcion": "La base de datos contiene el histórico de mortalidad del municipio de San Pedro de los Milagros desde el año 2005 hasta el 2024. La información está organizada por clase de mortalidad, subclase de mortalidad y número de casos registrados, permitiendo conocer las principales causas de fallecimiento e",
+ "dias_desde_actualizacion": 48,
+ "vistas_mes": 46,
+ "categoria": "Salud y Protección Social",
+ "fechas": [
+  "fecha_de_consulta"
+ ],
+ "familia": "Salud y Protección Social",
+ "columnas": {
+  "c_digo_dane": "Number",
+  "clase_de_mortaliad": "Text",
+  "fecha_de_consulta": "Calendar date",
+  "casos_mortalidad": "Number",
+  "a_o": "Number",
+  "sub_clase_de_mortalidad": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_consulta",
+  "serie_mensual": {
+   "2025-05": 840,
+   "2026-07": 40
+  },
+  "categoria": "clase_de_mortaliad",
+  "top_12_meses": [
+   [
+    "M. Grupo de edad Quinquenal",
+    14
+   ],
+   [
+    "Infancia y Materna",
+    9
+   ],
+   [
+    "Cáncer",
+    7
+   ],
+   [
+    "Prematura",
+    4
+   ],
+   [
+    "Causa Externa",
+    3
+   ],
+   [
+    "Vectores",
+    2
+   ],
+   [
+    "Mortalidad General",
+    1
+   ]
+  ],
+  "filas_total": 880
+ },
+ "extraido": "2026-12-14T12:07:01.516437+00:00"
+}

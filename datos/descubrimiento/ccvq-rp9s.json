@@ -2,30 +2,30 @@
  "id": "ccvq-rp9s",
  "nombre": "Temperatura Máxima del Aire",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.0572,
+ "puntaje": 4.05375,
  "en_catalogo": false,
  "busqueda": "calidad del aire",
  "url": "https://www.datos.gov.co/d/ccvq-rp9s",
  "descripcion": "Contiene datos de la temperatura máxima del aire registrada cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM)",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 492,
+ "vistas_mes": 488,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
  ],
  "familia": "calidad del aire",
  "columnas": {
-  "codigoestacion": "Text",
-  "longitud": "Number",
   "codigosensor": "Text",
-  "latitud": "Number",
-  "departamento": "Text",
-  "nombreestacion": "Text",
-  "unidadmedida": "Text",
-  "fechaobservacion": "Calendar date",
   "descripcionsensor": "Text",
+  "longitud": "Number",
   "municipio": "Text",
   "valorobservado": "Number",
+  "fechaobservacion": "Calendar date",
+  "departamento": "Text",
+  "unidadmedida": "Text",
+  "nombreestacion": "Text",
+  "latitud": "Number",
+  "codigoestacion": "Text",
   "zonahidrografica": "Text"
  },
  "perfil": {
@@ -103,5 +103,5 @@
   ],
   "filas_total": 28204139
  },
- "extraido": "2026-12-14T02:00:21.015743+00:00"
+ "extraido": "2026-12-14T12:07:01.516437+00:00"
 }

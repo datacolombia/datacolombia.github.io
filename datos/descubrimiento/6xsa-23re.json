@@ -1,0 +1,74 @@
+{
+ "id": "6xsa-23re",
+ "nombre": "Solicitudes: Asesorías, Consultorías y Asistencias Técnicas - DFAGE.",
+ "entidad": "Escuela Superior de Administración Pública - ESAP, Bogotá D.C.",
+ "puntaje": 3.249,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/6xsa-23re",
+ "descripcion": "Corresponde a las solicitudes allegadas a la ESAP con motivo de Asesorías, Consultorías y Asistencias Técnicas, en el marco de las actividades de Proyección Institucional.\n\nNos interesa conocer su opinión sobre nuestros conjuntos de datos. Lo invitamos a diligenciar esta breve encuesta de satisfacci",
+ "dias_desde_actualizacion": 3,
+ "vistas_mes": 111,
+ "categoria": "Educación",
+ "fechas": [
+  "fecha"
+ ],
+ "familia": "Educación",
+ "columnas": {
+  "c_digo_municipio": "Text",
+  "radicado": "Text",
+  "departamento": "Text",
+  "c_digo_departamento": "Number",
+  "tipo_solicitud": "Text",
+  "proyecto_ejecutado_por_la": "Text",
+  "fecha": "Calendar date",
+  "asunto": "Text",
+  "municipio": "Text",
+  "entidad_solicitante": "Text",
+  "valor": "Text",
+  "id": "Number"
+ },
+ "perfil": {
+  "columna_fecha": "fecha",
+  "serie_mensual": {
+   "2026-08": 1322
+  },
+  "categoria": "departamento",
+  "top_12_meses": [
+   [
+    "CAUCA",
+    123
+   ],
+   [
+    "ANTIOQUIA",
+    103
+   ],
+   [
+    "NARIÑO",
+    91
+   ],
+   [
+    "TOLIMA",
+    75
+   ],
+   [
+    "CUNDINAMARCA",
+    63
+   ],
+   [
+    "SANTANDER",
+    55
+   ],
+   [
+    "VALLE DEL CAUCA",
+    54
+   ],
+   [
+    "BOYACÁ",
+    53
+   ]
+  ],
+  "filas_total": 2265
+ },
+ "extraido": "2026-12-14T12:07:01.516437+00:00"
+}

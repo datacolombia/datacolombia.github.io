@@ -2,13 +2,13 @@
  "id": "uext-mhny",
  "nombre": "Humedad del Aire",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.12045,
+ "puntaje": 4.108949999999999,
  "en_catalogo": false,
  "busqueda": "calidad del aire",
  "url": "https://www.datos.gov.co/d/uext-mhny",
  "descripcion": "Contiene datos de humedad del aire registrada a 2 metros y cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM).",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 604,
+ "vistas_mes": 582,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
@@ -16,17 +16,17 @@
  "familia": "calidad del aire",
  "columnas": {
   "descripcionsensor": "Text",
-  "longitud": "Number",
-  "codigosensor": "Text",
   "unidadmedida": "Text",
-  "nombreestacion": "Text",
   "municipio": "Text",
-  "departamento": "Text",
-  "latitud": "Number",
-  "codigoestacion": "Text",
-  "fechaobservacion": "Calendar date",
+  "longitud": "Number",
   "valorobservado": "Number",
-  "zonahidrografica": "Text"
+  "zonahidrografica": "Text",
+  "codigoestacion": "Text",
+  "latitud": "Number",
+  "departamento": "Text",
+  "fechaobservacion": "Calendar date",
+  "nombreestacion": "Text",
+  "codigosensor": "Text"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -103,5 +103,5 @@
   ],
   "filas_total": 91043803
  },
- "extraido": "2026-12-14T02:00:21.015743+00:00"
+ "extraido": "2026-12-14T12:07:01.516437+00:00"
 }

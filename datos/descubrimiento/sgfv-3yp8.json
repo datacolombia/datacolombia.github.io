@@ -2,31 +2,31 @@
  "id": "sgfv-3yp8",
  "nombre": "Velocidad del Viento",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.223949999999999,
+ "puntaje": 4.2193499999999995,
  "en_catalogo": false,
  "busqueda": "calidad del aire",
  "url": "https://www.datos.gov.co/d/sgfv-3yp8",
  "descripcion": "Contiene datos de humedad del aire registrada a 2 metros y cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM).",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 844,
+ "vistas_mes": 832,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
  ],
  "familia": "calidad del aire",
  "columnas": {
-  "latitud": "Number",
+  "codigosensor": "Text",
+  "unidadmedida": "Text",
+  "fechaobservacion": "Calendar date",
   "zonahidrografica": "Text",
-  "descripcionsensor": "Text",
   "municipio": "Text",
   "departamento": "Text",
-  "unidadmedida": "Text",
+  "longitud": "Number",
   "valorobservado": "Number",
-  "nombreestacion": "Text",
-  "fechaobservacion": "Calendar date",
   "codigoestacion": "Text",
-  "codigosensor": "Text",
-  "longitud": "Number"
+  "latitud": "Number",
+  "descripcionsensor": "Text",
+  "nombreestacion": "Text"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -56,7 +56,7 @@
    "2026-09": 1577496,
    "2026-10": 1750512,
    "2026-11": 1520218,
-   "2026-12": 670111
+   "2026-12": 732466
   },
   "variacion_interanual_3m": 0.5,
   "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
@@ -64,44 +64,44 @@
    "mes": "2024-12",
    "z": 2.05
   },
-  "ultimo_mes_vs_anio_anterior_pct": -63.6,
+  "ultimo_mes_vs_anio_anterior_pct": -60.3,
   "ultimo_mes_posible_preliminar": true,
   "categoria": "departamento",
   "top_12_meses": [
    [
     "ANTIOQUIA",
-    1492017
+    1485431
    ],
    [
     "CUNDINAMARCA",
-    1091547
+    1085726
    ],
    [
     "BOYACÁ",
-    1082889
+    1077884
    ],
    [
     "SANTANDER",
-    873735
+    869998
    ],
    [
     "Antioquia",
-    732671
+    739364
    ],
    [
     "NARIÑO",
-    723375
+    720359
    ],
    [
     "TOLIMA",
-    608742
+    605721
    ],
    [
     "Boyacá",
-    552062
+    557122
    ]
   ],
-  "filas_total": 179988777
+  "filas_total": 180051132
  },
- "extraido": "2026-12-13T07:54:18.539840+00:00"
+ "extraido": "2026-12-14T12:07:01.516437+00:00"
 }

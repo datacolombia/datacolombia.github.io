@@ -1,0 +1,81 @@
+{
+ "id": "6hn6-48gx",
+ "nombre": "ESTADÍSTICAS VITALES DEFUNCIONES",
+ "entidad": "E.S.E. Hospital Pío XII de Colón, Putumayo",
+ "puntaje": 3.98,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/6hn6-48gx",
+ "descripcion": "REPORTE TRIMESTRAL DE DEFUNCIONES  FETALES Y NO FETALES POR SEXO EDAD TIPO MORTALIDAD MUNICIPIO \tSITIO_DEFUNCIÓN\tFECHA_DEFUNCIÓN\tESTADO_CONYUGAL_FALLECIDO\tEDAD_FALLECIDO\tULTIMO_AÑO_ESTUDIOS_FALLECIDO\tOCUPACIÓN\tPERTENENCIA_ÉTNICA\tPUEBLO_INDÍGENA\tDEPARTAMENTO_RESIDENCIA\tMUNICIPIO_RESIDENCIA\tRÉGIMEN_SE",
+ "dias_desde_actualizacion": 33,
+ "vistas_mes": 118,
+ "categoria": "Salud y Protección Social",
+ "fechas": [
+  "fecha_defuncion"
+ ],
+ "familia": "Salud y Protección Social",
+ "columnas": {
+  "regimen_seguridad_social": "Text",
+  "pertenencia_etnica": "Text",
+  "pueblo_indigena": "Text",
+  "tipo_defuncion": "Text",
+  "ultimo_a_o_estudios_fallecido": "Text",
+  "municipio_residencia": "Text",
+  "area_residencia": "Text",
+  "sexo": "Text",
+  "estado_conyugal_fallecido": "Text",
+  "fecha_defuncion": "Calendar date",
+  "ocupacion": "Text",
+  "edad_fallecido": "Number",
+  "diagnostico": "Text",
+  "departamento_residencia": "Text",
+  "sitio_defuncion": "Text",
+  "eps": "Text",
+  "periodo": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_defuncion",
+  "serie_mensual": {
+   "2024-11": 6,
+   "2024-12": 9,
+   "2025-01": 5,
+   "2025-02": 7,
+   "2025-03": 5,
+   "2025-04": 8,
+   "2025-05": 6,
+   "2025-06": 3,
+   "2025-07": 9,
+   "2025-08": 4,
+   "2025-09": 7,
+   "2025-10": 3,
+   "2025-11": 7,
+   "2025-12": 5,
+   "2026-01": 7,
+   "2026-02": 7,
+   "2026-03": 8,
+   "2026-04": 5,
+   "2026-05": 4,
+   "2026-06": 3,
+   "2026-07": 4,
+   "2026-08": 4,
+   "2026-09": 10
+  },
+  "variacion_interanual_3m": -10.0,
+  "periodo_variacion": "2026-07…2026-09 vs 2025-07…2025-09",
+  "mes_atipico": {
+   "mes": "2025-07",
+   "z": 1.76
+  },
+  "ultimo_mes_vs_anio_anterior_pct": 42.9,
+  "ultimo_mes_posible_preliminar": false,
+  "categoria": "departamento_residencia",
+  "top_12_meses": [
+   [
+    "PUTUMAYO",
+    55
+   ]
+  ],
+  "filas_total": 361
+ },
+ "extraido": "2026-12-14T12:07:01.516437+00:00"
+}

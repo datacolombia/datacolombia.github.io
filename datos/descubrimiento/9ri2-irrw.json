@@ -1,0 +1,85 @@
+{
+ "id": "9ri2-irrw",
+ "nombre": "Gobernacion de La Guajira",
+ "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+ "puntaje": 3.4419499999999994,
+ "en_catalogo": false,
+ "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+ "url": "https://www.datos.gov.co/d/9ri2-irrw",
+ "descripcion": "",
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 170,
+ "categoria": "Gastos Gubernamentales",
+ "fechas": [
+  "fecha_de_firma_del_contrato"
+ ],
+ "familia": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
+ "columnas": {
+  "origen": "Text",
+  "url_contrato": "Text",
+  "estado_del_proceso": "Text",
+  "nombre_de_la_entidad": "Text",
+  "municipio_entidad": "Text",
+  "tipo_de_contrato": "Text",
+  "objeto_a_contratar": "Text",
+  "numero_de_proceso": "Text",
+  "documento_proveedor": "Text",
+  "objeto_del_proceso": "Text",
+  "departamento_entidad": "Text",
+  "nivel_entidad": "Text",
+  "nom_raz_social_contratista": "Text",
+  "modalidad_de_contrataci_n": "Text",
+  "fecha_de_firma_del_contrato": "Calendar date",
+  "valor_contrato": "Number",
+  "numero_del_contrato": "Text",
+  "nit_de_la_entidad": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_firma_del_contrato",
+  "serie_mensual": {
+   "2024-11": 14,
+   "2024-12": 4,
+   "2025-01": 60,
+   "2025-02": 10,
+   "2025-03": 7,
+   "2025-04": 60,
+   "2025-05": 9,
+   "2025-06": 11,
+   "2025-07": 6,
+   "2025-08": 25,
+   "2025-09": 10,
+   "2025-10": 12,
+   "2025-11": 7,
+   "2025-12": 3,
+   "2026-01": 99,
+   "2026-02": 5,
+   "2026-03": 10,
+   "2026-04": 5,
+   "2026-05": 2,
+   "2026-06": 2,
+   "2026-07": 84,
+   "2026-08": 13,
+   "2026-09": 10,
+   "2026-10": 18,
+   "2026-11": 20,
+   "2026-12": 1
+  },
+  "variacion_interanual_3m": 65.5,
+  "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
+  "mes_atipico": {
+   "mes": "2026-01",
+   "z": 3.07
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -66.7,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "departamento_entidad",
+  "top_12_meses": [
+   [
+    "La Guajira",
+    270
+   ]
+  ],
+  "filas_total": 3492
+ },
+ "extraido": "2026-12-14T12:07:01.516437+00:00"
+}

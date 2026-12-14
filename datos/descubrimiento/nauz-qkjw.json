@@ -2,32 +2,32 @@
  "id": "nauz-qkjw",
  "nombre": "Precio máximo de venta de los medicamentos por presentación comercial",
  "entidad": "Ministerio de salud y protección social",
- "puntaje": 3.973,
+ "puntaje": 4.124,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/nauz-qkjw",
  "descripcion": "Precio máximo de venta de los medicamentos por presentación comercial",
  "dias_desde_actualizacion": 26,
- "vistas_mes": 2063,
+ "vistas_mes": 2045,
  "categoria": "Salud y Protección Social",
  "fechas": [
   "fecha_de_inicio_vigencia_precio_maximo_de_venta"
  ],
  "familia": "Salud y Protección Social",
  "columnas": {
-  "fecha_de_inicio_vigencia_precio_maximo_de_venta": "Calendar date",
-  "unidad_de_medida": "Text",
-  "id_mr": "Text",
-  "circular_cnpmdm": "Text",
-  "margen_para_ips": "Text",
-  "cantidad_por_unidad_de_medida": "Text",
   "precio_maximo_de_venta_transaccion_primaria_y_secundaria_comercial": "Text",
+  "precio_maximo_de_venta_transaccion_final_comercial": "Text",
+  "unidad_de_medida": "Text",
+  "no": "Number",
+  "circular_cnpmdm": "Text",
+  "cantidad_por_unidad_de_medida": "Text",
   "mercado_relevante": "Text",
   "medicamento": "Text",
-  "cum": "Text",
-  "no": "Number",
+  "fecha_de_inicio_vigencia_precio_maximo_de_venta": "Calendar date",
+  "id_mr": "Text",
+  "margen_para_ips": "Text",
   "precio_maximo_de_venta_transaccion_primaria_secundaria_y_final_institucional": "Text",
-  "precio_maximo_de_venta_transaccion_final_comercial": "Text"
+  "cum": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_de_inicio_vigencia_precio_maximo_de_venta",
@@ -36,5 +36,5 @@
   },
   "filas_total": 39458
  },
- "extraido": "2026-12-14T02:00:21.015743+00:00"
+ "extraido": "2026-12-14T12:07:01.516437+00:00"
 }
