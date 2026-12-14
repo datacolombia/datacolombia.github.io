@@ -2,79 +2,79 @@
  "id": "3hdv-smhz",
  "nombre": "TVEC - Compras por item",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 3.213,
+ "puntaje": 3.212,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/3hdv-smhz",
  "descripcion": "Registro de las compras hechas a través de la Tienda Virtual del Estado Colombiano por item",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 1342,
+ "vistas_mes": 1338,
  "categoria": "Estadísticas Nacionales",
  "fechas": [
   "fecha"
  ],
  "familia": "Estadísticas Nacionales",
  "columnas": {
-  "nit_proveedor": "Text",
-  "price": "Number",
   "unidad_de_medida": "Text",
   "nit_entidad": "Text",
   "provedor": "Text",
-  "item": "Text",
-  "fecha": "Calendar date",
-  "line_total": "Number",
+  "price": "Number",
   "orden_de_compra": "Text",
-  "entidad": "Text",
   "cdp": "Text",
+  "entidad": "Text",
+  "nit_proveedor": "Text",
+  "fecha": "Calendar date",
+  "item": "Text",
+  "line_total": "Number",
   "qty": "Number"
  },
  "perfil": {
   "columna_fecha": "fecha",
   "serie_mensual": {
    "2024-11": 18276,
-   "2024-12": 25574,
+   "2024-12": 25579,
    "2025-01": 5096,
    "2025-02": 25721,
    "2025-03": 20115,
    "2025-04": 15279,
    "2025-05": 15457,
-   "2025-06": 14154,
-   "2025-07": 15384,
-   "2025-08": 20727,
-   "2025-09": 28197,
-   "2025-10": 27112,
+   "2025-06": 14159,
+   "2025-07": 15385,
+   "2025-08": 20740,
+   "2025-09": 28198,
+   "2025-10": 27113,
    "2025-11": 25409,
-   "2025-12": 44941,
-   "2026-01": 7857,
-   "2026-02": 21392,
-   "2026-03": 26897,
-   "2026-04": 16814,
-   "2026-05": 13383,
-   "2026-06": 19111,
-   "2026-07": 18429,
-   "2026-08": 10226,
-   "2026-09": 13180,
-   "2026-10": 12026,
-   "2026-11": 25810,
-   "2026-12": 3639
+   "2025-12": 45028,
+   "2026-01": 7858,
+   "2026-02": 21416,
+   "2026-03": 26950,
+   "2026-04": 16819,
+   "2026-05": 13404,
+   "2026-06": 19113,
+   "2026-07": 18497,
+   "2026-08": 10292,
+   "2026-09": 13187,
+   "2026-10": 12066,
+   "2026-11": 25842,
+   "2026-12": 9333
   },
-  "variacion_interanual_3m": -36.8,
+  "variacion_interanual_3m": -36.7,
   "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
   "mes_atipico": {
    "mes": "2025-12",
-   "z": 3.14
+   "z": 3.15
   },
-  "ultimo_mes_vs_anio_anterior_pct": -91.9,
+  "ultimo_mes_vs_anio_anterior_pct": -79.3,
   "ultimo_mes_posible_preliminar": true,
   "categoria": "entidad",
   "top_12_meses": [
    [
     "SECRETARIA DE EDUCACION",
-    6588
+    6592
    ],
    [
     "DEPARTAMENTO ADMINISTRATIVO PARA LA PROSPERIDAD SOCIAL",
-    5814
+    6090
    ],
    [
     "SUPERINTENDENCIA DE NOTARIADO Y REGISTRO",
@@ -86,7 +86,7 @@
    ],
    [
     "No definido",
-    4016
+    4156
    ],
    [
     "MINISTERIO DE TRANSPORTE",
@@ -94,14 +94,14 @@
    ],
    [
     "AGENCIA NACIONAL DE TIERRAS",
-    2660
+    2672
    ],
    [
     "MINISTERIO DEL TRABAJO",
     2380
    ]
   ],
-  "filas_total": 1518009
+  "filas_total": 1524139
  },
- "extraido": "2026-12-13T07:54:18.539840+00:00"
+ "extraido": "2026-12-14T02:00:21.015743+00:00"
 }

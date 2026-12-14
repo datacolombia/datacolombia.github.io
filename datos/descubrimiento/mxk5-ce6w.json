@@ -7,25 +7,25 @@
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/mxk5-ce6w",
  "descripcion": "Información financiera con fines de supervisión – CUIF por moneda Entidades vigiladas sin cierres en cuentas de ingresos y gastos (cuentas 4 y 5)",
- "dias_desde_actualizacion": 2,
- "vistas_mes": 27869,
+ "dias_desde_actualizacion": 3,
+ "vistas_mes": 27806,
  "categoria": "Hacienda y Crédito Público",
  "fechas": [
   "fecha_corte"
  ],
  "familia": "Hacienda y Crédito Público",
  "columnas": {
-  "signo_valor": "Text",
-  "moneda": "Number",
   "tipo_entidad": "Number",
+  "valor": "Number",
   "nombre_cuenta": "Text",
   "codigo_entidad": "Number",
-  "nombre_tipo_entidad": "Text",
-  "valor": "Number",
+  "cuenta": "Text",
   "fecha_corte": "Calendar date",
-  "nombre_moneda": "Text",
+  "nombre_tipo_entidad": "Text",
+  "signo_valor": "Text",
   "nombre_entidad": "Text",
-  "cuenta": "Text"
+  "moneda": "Number",
+  "nombre_moneda": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_corte",
@@ -38,5 +38,5 @@
   "top_12_meses": [],
   "filas_total": 4207148
  },
- "extraido": "2026-12-13T07:54:18.539840+00:00"
+ "extraido": "2026-12-14T02:00:21.015743+00:00"
 }

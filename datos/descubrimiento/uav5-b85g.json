@@ -2,25 +2,25 @@
  "id": "uav5-b85g",
  "nombre": "HOMICIDIO EN ACCIDENTE DE TRÁNSITO",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.7616499999999995,
+ "puntaje": 3.75935,
  "en_catalogo": false,
  "busqueda": "accidentes de tránsito",
  "url": "https://www.datos.gov.co/d/uav5-b85g",
  "descripcion": "homicidio no intencional como resultado de un comportamiento negligente, temerario o descuidado durante la utilización de un vehículo que no esté dirigido intencionalmente\na la víctima. Se mide en víctimas",
- "dias_desde_actualizacion": 25,
- "vistas_mes": 157,
+ "dias_desde_actualizacion": 26,
+ "vistas_mes": 156,
  "categoria": "Seguridad y Defensa",
  "fechas": [
   "fecha_hecho"
  ],
  "familia": "accidentes de tránsito",
  "columnas": {
+  "cod_muni": "Text",
   "cantidad": "Number",
   "departamento": "Text",
-  "cod_muni": "Text",
   "fecha_hecho": "Calendar date",
-  "municipio": "Text",
-  "cod_depto": "Text"
+  "cod_depto": "Text",
+  "municipio": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
@@ -62,19 +62,19 @@
   "top_12_meses": [
    [
     "ANTIOQUIA",
-    1166
+    1165
    ],
    [
     "VALLE DEL CAUCA",
-    728
+    726
    ],
    [
     "BOGOTA D.C.",
-    648
+    647
    ],
    [
     "CUNDINAMARCA",
-    607
+    605
    ],
    [
     "SANTANDER",
@@ -82,7 +82,7 @@
    ],
    [
     "NORTE DE SANTANDER",
-    378
+    377
    ],
    [
     "HUILA",
@@ -95,5 +95,5 @@
   ],
   "filas_total": 129049
  },
- "extraido": "2026-12-13T07:54:18.539840+00:00"
+ "extraido": "2026-12-14T02:00:21.015743+00:00"
 }

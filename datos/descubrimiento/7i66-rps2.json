@@ -2,13 +2,13 @@
  "id": "7i66-rps2",
  "nombre": "Estado de Vías",
  "entidad": "Policía Nacional",
- "puntaje": 3.189,
+ "puntaje": 3.196,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/7i66-rps2",
  "descripcion": "Reporte del estado de las vías nacionales por parte de la Dirección de Transito y Transporte de la Policía Nacional",
- "dias_desde_actualizacion": 12,
- "vistas_mes": 375,
+ "dias_desde_actualizacion": 13,
+ "vistas_mes": 385,
  "categoria": "Transporte",
  "fechas": [
   "fecha"
@@ -16,23 +16,23 @@
  "familia": "Transporte",
  "columnas": {
   "quien_realiza_la_afectaci": "Text",
-  "aforo_de_personas": "Number",
-  "departamento": "Text",
-  "v_a_alterna": "Text",
-  "corredor_vial_via_que_conduce": "Text",
-  "condici_n_climatica": "Text",
   "estado_de_reporte": "Text",
-  "tipo_de_la_afectaci_n_vial": "Text",
   "municipio": "Text",
-  "zona": "Text",
-  "corredor_vial_por_donde_se": "Text",
   "nombre_del_sector": "Text",
-  "evento_presentado": "Text",
-  "fecha": "Calendar date",
-  "motivo_de_la_afectaci_n_vial": "Text",
-  "jurisdiccion_ditra": "Text",
+  "zona": "Text",
   "kilometros_de_represamiento": "Text",
-  "siniestro_vial": "Text"
+  "condici_n_climatica": "Text",
+  "corredor_vial_via_que_conduce": "Text",
+  "evento_presentado": "Text",
+  "tipo_de_la_afectaci_n_vial": "Text",
+  "departamento": "Text",
+  "siniestro_vial": "Text",
+  "aforo_de_personas": "Number",
+  "jurisdiccion_ditra": "Text",
+  "v_a_alterna": "Text",
+  "corredor_vial_por_donde_se": "Text",
+  "motivo_de_la_afectaci_n_vial": "Text",
+  "fecha": "Calendar date"
  },
  "perfil": {
   "columna_fecha": "fecha",
@@ -79,5 +79,5 @@
   ],
   "filas_total": 423
  },
- "extraido": "2026-12-13T07:54:18.539840+00:00"
+ "extraido": "2026-12-14T02:00:21.015743+00:00"
 }

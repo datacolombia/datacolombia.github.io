@@ -7,7 +7,7 @@
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/dk6z-intm",
  "descripcion": "REGISTRO DE NACIDOS VIVOS POR PERIODO",
- "dias_desde_actualizacion": 11,
+ "dias_desde_actualizacion": 12,
  "vistas_mes": 105,
  "categoria": "Salud y Protección Social",
  "fechas": [
@@ -15,16 +15,16 @@
  ],
  "familia": "Salud y Protección Social",
  "columnas": {
-  "talla": "Number",
-  "municipio_residencia": "Text",
-  "peso": "Number",
-  "sexo": "Text",
-  "fecha_nacimiento": "Calendar date",
   "edad_padre": "Number",
-  "edad_madre": "Number",
   "multiplicidad_embarazo": "Text",
+  "fecha_nacimiento": "Calendar date",
+  "municipio_residencia": "Text",
   "tiempo_gestaci_n": "Number",
-  "tipo_parto": "Text"
+  "edad_madre": "Number",
+  "tipo_parto": "Text",
+  "talla": "Number",
+  "sexo": "Text",
+  "peso": "Number"
  },
  "perfil": {
   "columna_fecha": "fecha_nacimiento",
@@ -62,11 +62,11 @@
   "top_12_meses": [
    [
     "POPAYÁN",
-    713
+    711
    ],
    [
     "EL TAMBO",
-    147
+    145
    ],
    [
     "PATÍA",
@@ -78,11 +78,11 @@
    ],
    [
     "TIMBÍO",
-    96
+    95
    ],
    [
     "PIENDAMÓ - TUNÍA",
-    88
+    87
    ],
    [
     "MORALES",
@@ -95,5 +95,5 @@
   ],
   "filas_total": 10217
  },
- "extraido": "2026-12-13T07:54:18.539840+00:00"
+ "extraido": "2026-12-14T02:00:21.015743+00:00"
 }
