@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/e97j-vuf7.json?%24select=fecha_publicaci_n%2C+delito%2C+sum%28cantidad%29+as+personas&%24where=fecha_publicaci_n+like+%272026%25%27+or+fecha_publicaci_n+like+%272025%25%27&%24group=fecha_publicaci_n%2C+delito&%24order=fecha_publicaci_n&%24limit=20000",
- "extraido": "2026-12-14T05:32:48.450874+00:00",
+ "extraido": "2026-12-14T05:53:04.323437+00:00",
  "meta": {
   "id": "e97j-vuf7",
   "nombre": "Colombianos detenidos en el exterior",
