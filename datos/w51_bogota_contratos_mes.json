@@ -1,0 +1,5056 @@
+{
+ "consulta": {
+  "nombre": "w51_bogota_contratos_mes",
+  "dataset": "jbjy-vk9h",
+  "params": {
+   "$select": "date_trunc_ym(fecha_de_firma) as mes, departamento, orden, modalidad_de_contratacion, count(*) as contratos, sum(valor_del_contrato) as valor",
+   "$where": "fecha_de_firma >= '2025-01-01T00:00:00' and fecha_de_firma < '2026-12-01T00:00:00' and upper(departamento) like '%BOGOT%'",
+   "$group": "mes, departamento, orden, modalidad_de_contratacion",
+   "$order": "mes",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=date_trunc_ym%28fecha_de_firma%29+as+mes%2C+departamento%2C+orden%2C+modalidad_de_contratacion%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272025-01-01T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-01T00%3A00%3A00%27+and+upper%28departamento%29+like+%27%25BOGOT%25%27&%24group=mes%2C+departamento%2C+orden%2C+modalidad_de_contratacion&%24order=mes&%24limit=5000",
+ "extraido": "2026-12-14T05:32:45.755594+00:00",
+ "meta": {
+  "id": "jbjy-vk9h",
+  "nombre": "SECOP II - Contratos Electrónicos",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-13T21:50:01+00:00",
+  "url": "https://www.datos.gov.co/d/jbjy-vk9h"
+ },
+ "filas": [
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "1",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1055",
+   "valor": "111374502646"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "1",
+   "valor": "32001729"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "165499575"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "6",
+   "valor": "47763225402.02"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "28285",
+   "valor": "2359799614473.02"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "31",
+   "valor": "658884065961.95"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1556",
+   "valor": "155815250007.48"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "14",
+   "valor": "86513729428"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "5",
+   "valor": "16107935722.05"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "contratos": "12",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "1",
+   "valor": "54728003037"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "34",
+   "valor": "2000048004.30"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "3",
+   "valor": "2082434000"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "1",
+   "valor": "2846224257835"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "4",
+   "valor": "1798812600"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "6",
+   "valor": "9768846464"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "10857",
+   "valor": "825931331658.13"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "13",
+   "valor": "89522858643"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "8395",
+   "valor": "444584480583.13"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "41",
+   "valor": "202816863.65"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "8",
+   "valor": "148367149852"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "173610321"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "4",
+   "valor": "1929131839.3"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "12",
+   "valor": "6040493999"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1307",
+   "valor": "85522045519.01"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "10",
+   "valor": "64655063561"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "8",
+   "valor": "32665349330"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "6",
+   "valor": "327736753"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "4",
+   "valor": "15379994120"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "4",
+   "valor": "16454547924"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "25834",
+   "valor": "1845641468572.80"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "81",
+   "valor": "164270786334.33"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1925",
+   "valor": "661122211070.19"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "11",
+   "valor": "66803375290"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "9",
+   "valor": "41529491083.09"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "contratos": "3",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "196",
+   "valor": "9022259116.62"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "11",
+   "valor": "6006270347.07"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "44",
+   "valor": "76964798881.91"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "8",
+   "valor": "9205320051.2"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "17707",
+   "valor": "1178112207273.58"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "17",
+   "valor": "107891394839"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "4872",
+   "valor": "309062719109"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "32",
+   "valor": "80143510523.51"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "2",
+   "valor": "9190638458"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "20",
+   "valor": "678773569.07"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "5",
+   "valor": "1875352867"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "1",
+   "valor": "450000000"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "7",
+   "valor": "12697715581.04"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "3",
+   "valor": "2147188708"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "534",
+   "valor": "32115378714"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "5",
+   "valor": "24730898230"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "2",
+   "valor": "9183714092"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "180651214"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "43055390"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "2",
+   "valor": "765699588"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "10",
+   "valor": "3925201318.25"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "10724",
+   "valor": "775285102537.91"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "98",
+   "valor": "283072196707.56"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1303",
+   "valor": "371651904938.07"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "24",
+   "valor": "291830827230.45"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "31",
+   "valor": "118011714079.45"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "contratos": "98",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "4",
+   "valor": "22315599739.70"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "471",
+   "valor": "23617311628.94"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "61",
+   "valor": "62576750497.89"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "76",
+   "valor": "424696513375.71"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "23",
+   "valor": "45507348747"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "11885",
+   "valor": "631397105646.66"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "24",
+   "valor": "20855739427"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1552",
+   "valor": "110927474403.15"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "67",
+   "valor": "119158339550.8"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "2",
+   "valor": "2071624454"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "10",
+   "valor": "87100973183.71"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "59",
+   "valor": "2525805954"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "14",
+   "valor": "8634156805"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "12",
+   "valor": "7715784544"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "3",
+   "valor": "3058805981"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "210",
+   "valor": "12160637161"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "2",
+   "valor": "56645100"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "6321161000"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "3",
+   "valor": "5278417496"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "5",
+   "valor": "402216043"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "14",
+   "valor": "21984343442.46"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "9868",
+   "valor": "1061927452924.49"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "119",
+   "valor": "148052833217.68"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "819",
+   "valor": "319516164423.87"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "46",
+   "valor": "271671940742.84"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "28",
+   "valor": "190108811396.85"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "contratos": "1",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "5",
+   "valor": "67872215730.03"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "600",
+   "valor": "25684146110.66"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "75",
+   "valor": "42429413672.99"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "3",
+   "valor": "31137615853.16"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "110",
+   "valor": "94979168566.17"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "11",
+   "valor": "10870460991.02"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "6181",
+   "valor": "475503212268.58"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "41",
+   "valor": "71646375300"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1381",
+   "valor": "101175870601.46"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "233",
+   "valor": "256271126923.61"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "21",
+   "valor": "128012679642"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "5",
+   "valor": "74472779216"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "125",
+   "valor": "5203284591.24"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "20",
+   "valor": "8485972390.89"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "20",
+   "valor": "61053549975.25"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "3",
+   "valor": "5368398676"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "129",
+   "valor": "10467961758"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "2",
+   "valor": "39668915"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "4091593260.62"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "7",
+   "valor": "18677550224"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "5",
+   "valor": "66335543316"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "6",
+   "valor": "231456333"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "319000000"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "2",
+   "valor": "252960000"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "20",
+   "valor": "210165639212.63"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "8856",
+   "valor": "859871572587.52"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "134",
+   "valor": "483870219270.02"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1062",
+   "valor": "238549342957.07"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "58",
+   "valor": "65929011029.71"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "59",
+   "valor": "1496222479617.47"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "5",
+   "valor": "37920415211.82"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "626",
+   "valor": "22250489033.96"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "138",
+   "valor": "87112384735.80"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "2",
+   "valor": "4608911544"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "137",
+   "valor": "212219475991.23"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "5",
+   "valor": "19993235693"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "3481",
+   "valor": "337334915328.01"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "54",
+   "valor": "150281174688"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "2304",
+   "valor": "224782159989.17"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "123",
+   "valor": "115207620453.95"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "26",
+   "valor": "146666230853"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "1",
+   "valor": "1252192530"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "120",
+   "valor": "4480799977.99"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "31",
+   "valor": "22393679894.42"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "27",
+   "valor": "17229175286.79"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "1",
+   "valor": "1212135662"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "144",
+   "valor": "10535350760"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "2",
+   "valor": "7149110018"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "4",
+   "valor": "231771867"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "85000000"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "13",
+   "valor": "34232076080.57"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "4864",
+   "valor": "663506269388.77"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "114",
+   "valor": "736066064325.69"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1315",
+   "valor": "386188567655.94"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "54",
+   "valor": "101131555412.95"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "36",
+   "valor": "162218019556.37"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "contratos": "60",
+   "valor": "0"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "5",
+   "valor": "63000485486"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "540",
+   "valor": "21128028854.43"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "131",
+   "valor": "127988065621.05"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "163",
+   "valor": "149960342505.46"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "15",
+   "valor": "12498750579.03"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "2398",
+   "valor": "178628370571.82"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "29",
+   "valor": "42356287440"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1147",
+   "valor": "166447342250.89"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "96",
+   "valor": "124678744985"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "13",
+   "valor": "118673275324.8"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "5",
+   "valor": "55645825423"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "111",
+   "valor": "4623059866.57"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "30",
+   "valor": "14842293865.86"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "45",
+   "valor": "48849403447.49"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "4",
+   "valor": "2120496863"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "171",
+   "valor": "22999328026.34"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "1",
+   "valor": "28176225"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "2",
+   "valor": "27024859596"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "1",
+   "valor": "2973253144"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "8",
+   "valor": "325137713"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "3",
+   "valor": "1369254316"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "2",
+   "valor": "585200000"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "39",
+   "valor": "149435476507.09"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "7181",
+   "valor": "595476067684.62"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "131",
+   "valor": "368045918742.53"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1032",
+   "valor": "375977812970.07"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "99",
+   "valor": "127540949077.35"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "contratos": "6",
+   "valor": "1624636848"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "50",
+   "valor": "220275861591.38"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "8",
+   "valor": "20046219948.99"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "613",
+   "valor": "23924721795.72"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "198",
+   "valor": "3500154683539.39"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "238",
+   "valor": "287534641762.05"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "15",
+   "valor": "18523367634.01"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "2912",
+   "valor": "342094998518.23"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "49",
+   "valor": "92927035141"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1239",
+   "valor": "108877345315.11"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "102",
+   "valor": "187460662428.22"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "35",
+   "valor": "125115842785"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "12",
+   "valor": "39803108535.63"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "159",
+   "valor": "6307405588.78"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "44",
+   "valor": "13619378642.36"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "1",
+   "valor": "150253147"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "55",
+   "valor": "29324369197.35"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "2",
+   "valor": "1873698144"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "121",
+   "valor": "41654836491"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "1217788159"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "1",
+   "valor": "175506660315"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "37175955"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "5",
+   "valor": "2456043688"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "5",
+   "valor": "1320493906"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "45",
+   "valor": "42660273095.31"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "7448",
+   "valor": "794889826449.26"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "111",
+   "valor": "467601803579.90"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "567",
+   "valor": "680696527940.87"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "34",
+   "valor": "185600718767.64"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "contratos": "1",
+   "valor": "3100000"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "contratos": "1",
+   "valor": "528283902"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "18",
+   "valor": "99798624190.1"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "34",
+   "valor": "200087254057.65"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "525",
+   "valor": "21507802603.79"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "167",
+   "valor": "108351009042.39"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "1",
+   "valor": "289671100"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "222",
+   "valor": "203879194771.77"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "24",
+   "valor": "37767797054.47"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "3198",
+   "valor": "526503240096.28"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "23",
+   "valor": "26560815385"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1074",
+   "valor": "76607638065.67"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "64",
+   "valor": "596879854784.98"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "18",
+   "valor": "93512442562"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "10",
+   "valor": "132121762113.53"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "111",
+   "valor": "4353888388.45"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "52",
+   "valor": "35253535752.67"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "2",
+   "valor": "3021784129"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "32",
+   "valor": "17814944558.07"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "6",
+   "valor": "18320608122"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "143",
+   "valor": "8621356489"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "32656886044"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "1",
+   "valor": "3887286708"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "6",
+   "valor": "620263859"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "2",
+   "valor": "989263759"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "2",
+   "valor": "441565546"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "50",
+   "valor": "69308174340.01"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "10887",
+   "valor": "929929593058.89"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "135",
+   "valor": "1590566502053.46"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "649",
+   "valor": "402690455423.10"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "59",
+   "valor": "284851641728.70"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "contratos": "1",
+   "valor": "134205200"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "51",
+   "valor": "639374922888.66"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "20",
+   "valor": "145140161685.02"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "599",
+   "valor": "24736748065.15"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "170",
+   "valor": "183192827097.56"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "6",
+   "valor": "30588500004.78"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "216",
+   "valor": "298228312366.77"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "24",
+   "valor": "49526542503.02"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "4684",
+   "valor": "419294080509.9"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "49",
+   "valor": "771291183648"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "2692",
+   "valor": "157555055691.38"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "101",
+   "valor": "88461067935.79"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "24",
+   "valor": "283110188069"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "29",
+   "valor": "173801679461"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "125",
+   "valor": "4277601973.53"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "47",
+   "valor": "17076064936"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "1",
+   "valor": "1878956000"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "87",
+   "valor": "108338150306.98"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "6",
+   "valor": "7109087626"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "214",
+   "valor": "11584344310"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1",
+   "valor": "800592087"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "1348964986"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "1",
+   "valor": "11578931858"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "6",
+   "valor": "206984392"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "876243111"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "3",
+   "valor": "1972344731"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "41",
+   "valor": "47378147711.03"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "9550",
+   "valor": "802658034345.83"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "172",
+   "valor": "583358854185.11"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1049",
+   "valor": "409138160187.63"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "92",
+   "valor": "201988880137.29"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "41",
+   "valor": "139649722083.26"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "15",
+   "valor": "75483506704.68"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "635",
+   "valor": "25729387231.09"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "235",
+   "valor": "132325030151.21"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "4",
+   "valor": "9721186858.44"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "267",
+   "valor": "234184420991.09"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "49",
+   "valor": "103520342352"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "4913",
+   "valor": "695630697073.88"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "73",
+   "valor": "230810444944"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "4995",
+   "valor": "253387779845"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "81",
+   "valor": "47696406634.4"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "75",
+   "valor": "205838182382.81"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "22",
+   "valor": "315621398870.58"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "123",
+   "valor": "3700772051.72"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "60",
+   "valor": "19467459006.77"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "2",
+   "valor": "2570778085"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "89",
+   "valor": "119191181655.75"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "2",
+   "valor": "3074245081"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "274",
+   "valor": "145102823650"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "2",
+   "valor": "4976199853"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "2",
+   "valor": "12677797122"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "4",
+   "valor": "174580395"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "8.48"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "8933779663"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "38",
+   "valor": "126092897207.54"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "8935",
+   "valor": "1898017907093.78"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "192",
+   "valor": "720309068883.20"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "793",
+   "valor": "561642788616.81"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "42",
+   "valor": "36570568719.46"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "32",
+   "valor": "641039033484.11"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "17",
+   "valor": "63258631652.89"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "562",
+   "valor": "24287729649.02"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "159",
+   "valor": "104786466715.74"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "2",
+   "valor": "6216216617"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "280",
+   "valor": "201590663826.56"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "43",
+   "valor": "87312633013"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "6019",
+   "valor": "2027027073962.58"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "58",
+   "valor": "246005641309"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1622",
+   "valor": "71037018505"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "65",
+   "valor": "83714539286.87"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "42",
+   "valor": "146457685296.32"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "26",
+   "valor": "516149767005"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "137",
+   "valor": "5350632562.54"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "40",
+   "valor": "21603605135.01"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "68",
+   "valor": "49787160538.28"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "4",
+   "valor": "11143888531"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "767",
+   "valor": "35259342178"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "2",
+   "valor": "5234722342"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "3",
+   "valor": "51070446936"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "4",
+   "valor": "168061892"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "5",
+   "valor": "1720079399"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "80",
+   "valor": "269809128803.95"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "4122",
+   "valor": "2850200626693.14"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "182",
+   "valor": "5788355304081.59"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1236",
+   "valor": "1209900277722.42"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "88",
+   "valor": "69839292122.30"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "contratos": "3",
+   "valor": "65923402"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "42",
+   "valor": "103373003517.00"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "37",
+   "valor": "232278597139.29"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "673",
+   "valor": "29250158759.88"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "172",
+   "valor": "1738228956519.60"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "8",
+   "valor": "3294746778"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "330",
+   "valor": "433471519844.84"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "185",
+   "valor": "362423963340.89"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "3539",
+   "valor": "189921560438.00"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "30",
+   "valor": "37356261746"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1120",
+   "valor": "51972462401.5"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "108",
+   "valor": "311173372171.59"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "84",
+   "valor": "222207639720"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "106",
+   "valor": "1726027120669.22"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "298",
+   "valor": "11490865738.89"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "131",
+   "valor": "46524814067.44"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "3",
+   "valor": "8706326902"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "217",
+   "valor": "450621791478.45"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "2288",
+   "valor": "132352362729"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "3",
+   "valor": "119266271"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "14869475"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "3",
+   "valor": "805791322"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "84757",
+   "valor": "7346269552968.39"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "428",
+   "valor": "2172910944228.27"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "5365",
+   "valor": "1200767583859.60"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "52",
+   "valor": "772013031991.80"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "20",
+   "valor": "1105144911"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "2",
+   "valor": "1371452071.05"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "13",
+   "valor": "5734886477.69"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "No Definido",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1",
+   "valor": "105323500"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "7",
+   "valor": "9140970247"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "39060",
+   "valor": "2485588877568.51"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "14",
+   "valor": "29650746125"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "7183",
+   "valor": "485965533634.24"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "8",
+   "valor": "1922970220"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "1",
+   "valor": "1023010362"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "77959281"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "1",
+   "valor": "518245000"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "1",
+   "valor": "53025084000"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "2",
+   "valor": "1351220716"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "5",
+   "valor": "64307970506"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "3612025226"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "1",
+   "valor": "76185420759"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "24233460"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "5",
+   "valor": "44666599013.01"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "587",
+   "valor": "577238712090984.40"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "5",
+   "valor": "17796821874.21"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "471",
+   "valor": "117721454413.05"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "50",
+   "valor": "266036828228"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "contratos": "1",
+   "valor": "22797440"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "contratos": "2",
+   "valor": "153323500"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "2738473774"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "contratos": "30",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "1",
+   "valor": "20000000000"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "145",
+   "valor": "6513361989.78"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "7",
+   "valor": "3705754761.93"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "33",
+   "valor": "40418959386.8"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "8",
+   "valor": "3551181864"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "21",
+   "valor": "714541410.27"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "4",
+   "valor": "6289000000"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "5732",
+   "valor": "291880318782"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "28",
+   "valor": "4858126287.7"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",
+   "contratos": "1",
+   "valor": "79500000"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "contratos": "1",
+   "valor": "453504194"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "2",
+   "valor": "14869608932"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "4",
+   "valor": "38242846570"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "27",
+   "valor": "1015327232"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "3",
+   "valor": "1676204176"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "1",
+   "valor": "312289301111.76"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "2",
+   "valor": "7978158034"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "3",
+   "valor": "5676675128"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "7",
+   "valor": "45489788148"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "2",
+   "valor": "33022321352"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "3",
+   "valor": "243101220"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "2",
+   "valor": "1479944429"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "5",
+   "valor": "12271450282"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "9",
+   "valor": "43222564631.25"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "300",
+   "valor": "72501982060.58"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "1",
+   "valor": "35000000"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "62",
+   "valor": "85286198930.16"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "63",
+   "valor": "158749918796.14"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "2",
+   "valor": "7102921831.8"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "430",
+   "valor": "20067466583.86"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "34",
+   "valor": "40860078016.03"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "83",
+   "valor": "123756882560.06"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "5",
+   "valor": "4154441055"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "13",
+   "valor": "615982845"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "6",
+   "valor": "5319116710"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1138",
+   "valor": "172978310765"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "43",
+   "valor": "31759718268"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "5",
+   "valor": "6541753629"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "6",
+   "valor": "40912275272"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "71",
+   "valor": "3266128855"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "20",
+   "valor": "8638209542"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "10",
+   "valor": "19086126010"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "2",
+   "valor": "9088940232"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "4",
+   "valor": "173583244"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "7",
+   "valor": "2704426717"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "340",
+   "valor": "33939748108.10"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "3",
+   "valor": "1166480822"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "128",
+   "valor": "39498955711"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "129",
+   "valor": "266150881780.39"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "contratos": "1",
+   "valor": "2011000"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "25",
+   "valor": "127367796704.45"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "contratos": "52",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "4",
+   "valor": "210405975021.23"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "593",
+   "valor": "27652173453.40"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "89",
+   "valor": "55376469937.07"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "1",
+   "valor": "180000000"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "117",
+   "valor": "185833670959.92"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "8",
+   "valor": "10509809826"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "22",
+   "valor": "717798797"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "8",
+   "valor": "7123788800"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1023",
+   "valor": "42835051700"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "187",
+   "valor": "129205446639.68"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "16",
+   "valor": "47948257320"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "2",
+   "valor": "17803151700.97"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "112",
+   "valor": "3906497841.88"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "23",
+   "valor": "10929530163"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "14",
+   "valor": "7532971593"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "2",
+   "valor": "2872168776"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "1",
+   "valor": "4529127692"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "3008788300"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "138356525"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "7554975446"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "19",
+   "valor": "81991887147.49"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "503",
+   "valor": "18550153493.76"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "9",
+   "valor": "2530091562"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "90",
+   "valor": "209157721077.82"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "51",
+   "valor": "116737506293.76"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "38",
+   "valor": "98709386493.4"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación Pública Acuerdo Marco de Precios",
+   "contratos": "21",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "5",
+   "valor": "608201483236"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "610",
+   "valor": "26821519040.51"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "105",
+   "valor": "187664671304.79"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "152",
+   "valor": "121837032743.78"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "20",
+   "valor": "31896843176"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "14",
+   "valor": "3269668894"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "9",
+   "valor": "2745550000"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "842",
+   "valor": "41462461656"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "92",
+   "valor": "70586666059"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "10",
+   "valor": "64944081438"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "4",
+   "valor": "313731787665"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "115",
+   "valor": "4287081782"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "16",
+   "valor": "7473887820"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "36",
+   "valor": "27819007362"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "76",
+   "valor": "10864021293"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "2",
+   "valor": "46197986"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "31",
+   "valor": "101913911134.32"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "514",
+   "valor": "89534994922.66"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "9",
+   "valor": "3214500222"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "156",
+   "valor": "161643356876.66"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "45",
+   "valor": "31620513042.88"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "contratos": "1",
+   "valor": "678.31"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "20",
+   "valor": "266703286501.99"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "19",
+   "valor": "2055795244161.67"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "669",
+   "valor": "26836899887.52"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "177",
+   "valor": "207373891396.28"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "1",
+   "valor": "44999999997"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "228",
+   "valor": "265042802069.33"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "27",
+   "valor": "37829407446.69"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1528",
+   "valor": "69384407987"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "8",
+   "valor": "1001750000"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1178",
+   "valor": "41169425195"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "121",
+   "valor": "166270600573.97"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "contratos": "1",
+   "valor": "667760534"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "19",
+   "valor": "72092308473"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "4",
+   "valor": "9720813141"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "139",
+   "valor": "5274476084.80"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "35",
+   "valor": "28003827334.58"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "24",
+   "valor": "15623252566.89"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "1",
+   "valor": "1038933868"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "1756",
+   "valor": "63920363607"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "1",
+   "valor": "1653395758"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "1",
+   "valor": "10419476467"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "2",
+   "valor": "1652471880"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "62",
+   "valor": "550308271091.97"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "11049",
+   "valor": "681884237860.83"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "94",
+   "valor": "323052731325.31"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1486",
+   "valor": "311698292154.52"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "48",
+   "valor": "333941892347.06"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "contratos": "1",
+   "valor": "0"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "54",
+   "valor": "209707851447.94"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "25",
+   "valor": "3231239290852.37"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "671",
+   "valor": "33232398337.11"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "180",
+   "valor": "185518092322.34"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "2",
+   "valor": "583714206"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "193",
+   "valor": "193951110398.54"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "10",
+   "valor": "2303574489.01"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "7951",
+   "valor": "596998815549.84"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "36",
+   "valor": "51150718297"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1272",
+   "valor": "65951093053"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "99",
+   "valor": "158980553543"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "27",
+   "valor": "97927252689.46"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "8",
+   "valor": "117725427909"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "112",
+   "valor": "4733314059.47"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "52",
+   "valor": "36922422510.41"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "61",
+   "valor": "36948564562.72"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "550",
+   "valor": "23329807900.55"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "4",
+   "valor": "308256815"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "2",
+   "valor": "1387516488"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "4",
+   "valor": "3260062828"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "21",
+   "valor": "58821110472.64"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "4485",
+   "valor": "204274024999.68"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "43",
+   "valor": "1620771785959.04"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "980",
+   "valor": "133836788606.94"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "26",
+   "valor": "36327280844.97"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "23",
+   "valor": "54264537848.41"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "15",
+   "valor": "1013548715933.18"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "429",
+   "valor": "17151023548.06"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "142",
+   "valor": "120791675163.95"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "2",
+   "valor": "20491974329"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "167",
+   "valor": "123175035533.69"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "26",
+   "valor": "41880776870.01"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "6765",
+   "valor": "354227664442.99"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "21",
+   "valor": "73552544232"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1871",
+   "valor": "49463242811.5"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "91",
+   "valor": "62685870756.99"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "20",
+   "valor": "1426424708423"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "9",
+   "valor": "46906506447"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "102",
+   "valor": "4541947842"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "43",
+   "valor": "39857123834.28"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "44",
+   "valor": "27004777054.97"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "119",
+   "valor": "5869962497"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "2",
+   "valor": "7714865430"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "7",
+   "valor": "427090097"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "2",
+   "valor": "2767856833"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "15",
+   "valor": "12517667617.01"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "2941",
+   "valor": "273462336491.67"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "68",
+   "valor": "58481419357.19"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "251",
+   "valor": "65847789773.50"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "38",
+   "valor": "26242615915.64"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "36",
+   "valor": "98863496979.95"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "18",
+   "valor": "49404689198.29"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "449",
+   "valor": "17746001722.94"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "134",
+   "valor": "77638564358.41"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "163",
+   "valor": "148964691482.58"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "22",
+   "valor": "32641271820.01"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "5330",
+   "valor": "240642338106"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "39",
+   "valor": "52402671660.48"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1917",
+   "valor": "36811940857"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "67",
+   "valor": "8889676796.1"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "19",
+   "valor": "337663118771.45"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "14",
+   "valor": "71268507123"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "118",
+   "valor": "4138466372.74"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "44",
+   "valor": "34167340803.16"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "1",
+   "valor": "2947899000"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "51",
+   "valor": "49831355656.92"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "4",
+   "valor": "3816599782"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "182",
+   "valor": "4551079533"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "2",
+   "valor": "33744431843"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "1",
+   "valor": "4488900"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "2",
+   "valor": "1188084419"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "1",
+   "valor": "63962500"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "1",
+   "valor": "735718000"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "41",
+   "valor": "296900113204.06"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "5801",
+   "valor": "511498021176.05"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "102",
+   "valor": "75784882868.62"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "469",
+   "valor": "119669966306"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "75",
+   "valor": "75078139790.74"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "contratos": "2",
+   "valor": "15789801.47"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "48",
+   "valor": "140213001630.76"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "37",
+   "valor": "3441518028709.4"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "414",
+   "valor": "18027442267.50"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "94",
+   "valor": "106929308456.03"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "1",
+   "valor": "650000000"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "178",
+   "valor": "199048842682.45"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "32",
+   "valor": "31716675486.48"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "3805",
+   "valor": "187555977932.67"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "36",
+   "valor": "146549801161"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "1131",
+   "valor": "22018670532.57"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "86",
+   "valor": "427029416511.91"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "24",
+   "valor": "78276970824"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "17",
+   "valor": "93426840747.36"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "116",
+   "valor": "4483937674.6"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "36",
+   "valor": "11075212179.68"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "2",
+   "valor": "6283430617"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "39",
+   "valor": "35856175064.92"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "2",
+   "valor": "537856136"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "110",
+   "valor": "3322380689"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "1",
+   "valor": "37016966052"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "4",
+   "valor": "37259670"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "2",
+   "valor": "487348444"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Corporación Autónoma",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "2",
+   "valor": "1655148400"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "47",
+   "valor": "291856352293.98"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "5526",
+   "valor": "2332746638388.95"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "73",
+   "valor": "129569432672.36"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "293",
+   "valor": "70200972494.22"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "25",
+   "valor": "19860179524.15"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Enajenación de bienes con subasta",
+   "contratos": "1",
+   "valor": "64900000"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "22",
+   "valor": "214522399864.9"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "11",
+   "valor": "954324218609"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "451",
+   "valor": "18602833792.90"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "117",
+   "valor": "62421598755.07"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Nacional",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "171",
+   "valor": "258741304674.21"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Concurso de méritos abierto",
+   "contratos": "20",
+   "valor": "20280713135"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación directa",
+   "contratos": "2390",
+   "valor": "2152032898759.79"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
+   "contratos": "21",
+   "valor": "14046541493"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial",
+   "contratos": "955",
+   "valor": "31204970403.79"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "221",
+   "valor": "144660754695"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública",
+   "contratos": "20",
+   "valor": "59827476963.3"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Licitación pública Obra Publica",
+   "contratos": "10",
+   "valor": "93448782377.48"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Mínima cuantía",
+   "contratos": "122",
+   "valor": "4374913039.43"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
+   "contratos": "36",
+   "valor": "24862062522"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+   "contratos": "1",
+   "valor": "4065696584"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "departamento": "Distrito Capital de Bogotá",
+   "orden": "Territorial",
+   "modalidad_de_contratacion": "Selección abreviada subasta inversa",
+   "contratos": "61",
+   "valor": "53513987786.08"
+  }
+ ]
+}
