@@ -6,6 +6,10 @@
 3. Puntúa por frescura, interés del tema, popularidad y estructura (fecha + categorías + números).
 4. Perfila los mejores con consultas agregadas automáticas: serie mensual de 25 meses, variación
    interanual de los últimos 3 meses cerrados, mes atípico y principal categoría.
+   Bases anuales (desde el 14 dic. 2026): si no hay columna de fecha pero sí una de año (año, anio,
+   vigencia, periodo) y el conjunto llegó por una búsqueda fija o es de una categoría de
+   temas["categorias_anuales"], entra con frescura temas["frescura_maxima_dias_anual"] y se perfila
+   con serie anual (filas por año, variación del último año completo frente al anterior).
 5. Escribe datos/_candidatos.json (ranking con señales) y datos/descubrimiento/<id>.json (series).
 """
 import datetime as dt, json, math, os, re, statistics, sys, time, urllib.parse, urllib.request
@@ -47,6 +51,14 @@ def norm(s):
     return (s or "").lower()
 
 
+RE_ANIO = re.compile(r"^(a[ñn_]o|anio|ano|vigencia|periodo|year)(_|$)|(^|_)(a[ñn_]o|anio|vigencia)$")  # Socrata escribe «Año» como a_o
+
+
+def columnas_anio(tipos):
+    return [c for c, t in tipos.items() if t in ("number", "Number", "text", "Text") and RE_ANIO.search(c.lower())
+            and not re.search(r"nacim|edad|ingreso|graduac|fundac|creaci", c.lower())]
+
+
 def puntuar(x, temas):
     r = x["resource"]; cl = x.get("classification", {})
     nombre = norm(r.get("name")); desc = norm(r.get("description"))
@@ -55,17 +67,23 @@ def puntuar(x, temas):
         return None, "administrativo"
     tipos = dict(zip(r.get("columns_field_name") or [], r.get("columns_datatype") or []))
     fechas = [c for c, t in tipos.items() if t in ("calendar_date", "Calendar date", "date")]
+    cat = cl.get("domain_category") or ""
+    anual, anios = False, []
     if not fechas:
-        return None, "sin columna de fecha"
+        anios = columnas_anio(tipos)
+        if anios and (x.get("_busqueda") or cat in temas.get("categorias_anuales", [])):
+            anual = True
+        else:
+            return None, "sin columna de fecha"
     upd = r.get("data_updated_at") or r.get("updatedAt")
     try:
         dias = (HOY - dt.datetime.fromisoformat(upd.replace("Z", "+00:00"))).days
     except Exception:  # noqa: BLE001
         return None, "sin fecha de actualización"
-    if dias > temas["frescura_maxima_dias"]:
+    limite = temas.get("frescura_maxima_dias_anual", 400) if anual else temas["frescura_maxima_dias"]
+    if dias > limite:
         return None, f"desactualizado ({dias} días)"
     vistas = (r.get("page_views") or {}).get("page_views_last_month", 0) or 0
-    cat = cl.get("domain_category") or ""
     p = 1.0
     p *= temas["categorias"].get(cat, 0.9)
     for k, w in temas["palabras_interes"].items():
@@ -76,7 +94,10 @@ def puntuar(x, temas):
     n_txt = sum(1 for t in tipos.values() if t in ("text", "Text"))
     n_num = sum(1 for t in tipos.values() if t in ("number", "Number", "money"))
     p *= 1.1 if (n_txt >= 2 and n_num >= 1) else 1.0
-    return round(p, 3), {"dias_desde_actualizacion": dias, "vistas_mes": vistas, "categoria": cat, "fechas": fechas, "tipos": tipos}
+    info = {"dias_desde_actualizacion": dias, "vistas_mes": vistas, "categoria": cat, "fechas": fechas, "tipos": tipos}
+    if anual:
+        info.update({"anual": True, "anios": anios})
+    return round(p, 3), info
 
 
 def elegir_fecha(fechas):
@@ -102,7 +123,50 @@ def soql(ds, **p):
     return get(f"https://{DOM}/resource/{ds}.json?" + urllib.parse.urlencode({k: str(v) for k, v in p.items()}), timeout=120)
 
 
+def a_anio(v):
+    m = re.match(r"\s*(\d{4})", str(v or ""))
+    return int(m.group(1)) if m else None
+
+
+def perfilar_anual(ds, info):
+    """Bases sin fecha pero con columna de año: filas por año y variación del último año completo."""
+    a = sorted(info["anios"], key=lambda c: (0 if re.match(r"^a[ñn_]o|^anio", c.lower()) else 1, len(c)))[0]
+    filas = soql(ds, **{"$select": f"{a} as anio, count(*) as n", "$group": "anio", "$order": "anio", "$limit": 200})
+    s, crudo = {}, {}
+    for r in filas:
+        y = a_anio(r.get("anio"))
+        if y and 1990 <= y <= HOY.year:
+            s[y] = s.get(y, 0) + int(float(r["n"]))
+            crudo.setdefault(y, r.get("anio"))
+    out = {"columna_anio": a, "serie_anual": {str(y): s[y] for y in sorted(s)}}
+    anios = sorted(s)
+    if anios:
+        out["ultimo_anio"] = anios[-1]
+    cerrados = [y for y in anios if y < HOY.year]
+    if len(cerrados) >= 2 and s[cerrados[-2]] > 0:
+        out["variacion_ultimo_anio"] = round((s[cerrados[-1]] / s[cerrados[-2]] - 1) * 100, 1)
+        out["periodo_variacion"] = f"{cerrados[-1]} vs {cerrados[-2]}"
+    if len(anios) >= 4:
+        vals = [s[y] for y in anios]
+        if statistics.pstdev(vals) > 0:
+            mu, sd = statistics.mean(vals), statistics.pstdev(vals)
+            z = max(((s[y] - mu) / sd, y) for y in anios)
+            out["anio_atipico"] = {"anio": z[1], "z": round(z[0], 2)}
+    c = elegir_categoria(info["tipos"])
+    if c and anios:
+        v = crudo[anios[-1]]
+        cond = f"{a} = {v}" if info["tipos"].get(a) in ("number", "Number") else f"{a} = '{v}'"
+        top = soql(ds, **{"$select": f"{c} as cat, count(*) as n", "$where": cond, "$group": "cat", "$order": "n desc", "$limit": 8})
+        out["categoria"] = c
+        out["top_ultimo_anio"] = [[r.get("cat"), int(float(r["n"]))] for r in top]
+    total = soql(ds, **{"$select": "count(*) as n"})
+    out["filas_total"] = int(float(total[0]["n"])) if total else None
+    return out
+
+
 def perfilar(ds, info):
+    if info.get("anual"):
+        return perfilar_anual(ds, info)
     f = elegir_fecha(info["fechas"])
     desde = (HOY.replace(day=1) - dt.timedelta(days=760)).strftime("%Y-%m-01T00:00:00")
     hasta = (HOY + dt.timedelta(days=1)).strftime("%Y-%m-%dT00:00:00")
@@ -164,7 +228,7 @@ def main():
         r = x["resource"]
         puntuados.append({"id": ds, "nombre": r.get("name"), "entidad": r.get("attribution"), "puntaje": p,
                           "en_catalogo": ds in catal, "busqueda": x.get("_busqueda"), "url": f"https://{DOM}/d/{ds}",
-                          "descripcion": (r.get("description") or "")[:300], **{k: v for k, v in info.items() if k != "tipos"}, "_tipos": info["tipos"]})
+                          "descripcion": (r.get("description") or "")[:300], **{k: v for k, v in info.items() if k not in ("tipos", "anios")}, "_tipos": info["tipos"], "_anios": info.get("anios", [])})
     puntuados.sort(key=lambda d: -d["puntaje"])
     # diversidad: máximo 4 por familia (búsqueda o tema de contratación) y 5 por categoría
     def familia(c):
@@ -188,14 +252,21 @@ def main():
     perfilados = []
     for c in puntuados[: temas["candidatos_a_perfilar"]]:
         try:
-            prof = perfilar(c["id"], {"fechas": c["fechas"], "tipos": c["_tipos"]})
+            prof = perfilar(c["id"], {"fechas": c["fechas"], "tipos": c["_tipos"], "anual": c.get("anual", False), "anios": c.get("_anios", [])})
             json.dump({**{k: v for k, v in c.items() if k != "_tipos"}, "columnas": c["_tipos"], "perfil": prof, "extraido": HOY.isoformat()},
                       open(os.path.join(RAIZ, "datos", "descubrimiento", c["id"] + ".json"), "w"), ensure_ascii=False, indent=1)
-            señal = abs(prof.get("variacion_interanual_3m") or 0) / 10 + max(0, (prof.get("mes_atipico") or {}).get("z", 0) - 1.5)
-            c["perfil"] = {k: v for k, v in prof.items() if k != "serie_mensual"}
-            c["meses_con_datos"] = len(prof["serie_mensual"])
+            if c.get("anual"):
+                señal = abs(prof.get("variacion_ultimo_anio") or 0) / 10 + max(0, (prof.get("anio_atipico") or {}).get("z", 0) - 1.5)
+                c["perfil"] = {k: v for k, v in prof.items() if k != "serie_anual"}
+                c["anios_con_datos"] = len(prof["serie_anual"])
+                suficiente = c["anios_con_datos"] >= 3 and (prof.get("ultimo_anio") or 0) >= HOY.year - 2
+            else:
+                señal = abs(prof.get("variacion_interanual_3m") or 0) / 10 + max(0, (prof.get("mes_atipico") or {}).get("z", 0) - 1.5)
+                c["perfil"] = {k: v for k, v in prof.items() if k != "serie_mensual"}
+                c["meses_con_datos"] = len(prof["serie_mensual"])
+                suficiente = c["meses_con_datos"] >= 12
             c["señal"] = round(señal, 2)
-            c["puntaje_final"] = round(c["puntaje"] * (1 + señal / 3) * (1 if c["meses_con_datos"] >= 12 else 0.6), 3)
+            c["puntaje_final"] = round(c["puntaje"] * (1 + señal / 3) * (1 if suficiente else 0.6), 3)
             perfilados.append(c)
             print(f"  ok {c['id']} {c['nombre'][:60]} señal {c['señal']}")
         except Exception as e:  # noqa: BLE001
@@ -208,11 +279,13 @@ def main():
             notas.append("último mes probablemente preliminar: usar meses cerrados")
         if c.get("familia") == "contratación":
             notas.append("contratación pública: estacionalidad fuerte (enero y ley de garantías); comparar mismo periodo y valores en pesos corrientes")
-        if c.get("meses_con_datos", 0) < 13:
+        if c.get("anual"):
+            notas.append(f"base anual (columna {p.get('columna_anio')}, último año {p.get('ultimo_anio')}): sin datos recientes; usar \"datos_recientes\": false, comparar años completos y verificar qué cuenta cada fila (puede ser un registro ya agregado)")
+        elif c.get("meses_con_datos", 0) < 13:
             notas.append("serie corta: sin comparación interanual")
         c["notas"] = notas
     for c in perfilados + puntuados:
-        c.pop("_tipos", None)
+        c.pop("_tipos", None); c.pop("_anios", None)
     json.dump({"generado": HOY.isoformat(), "revisados": len(vistos), "descartes": descartes,
                "candidatos": perfilados, "otros_relevantes_sin_perfilar": puntuados[temas["candidatos_a_perfilar"]: temas["candidatos_a_perfilar"] + 40]},
               open(os.path.join(RAIZ, "datos", "_candidatos.json"), "w"), ensure_ascii=False, indent=1)

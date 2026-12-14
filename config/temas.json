@@ -120,5 +120,11 @@
     "conectividad internet"
   ],
   "candidatos_a_perfilar": 30,
-  "frescura_maxima_dias": 75
+  "frescura_maxima_dias": 75,
+  "categorias_anuales": [
+    "Educación",
+    "Salud y Protección Social",
+    "Ciencia, Tecnología e Innovación"
+  ],
+  "frescura_maxima_dias_anual": 400
 }
