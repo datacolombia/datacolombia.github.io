@@ -87,7 +87,9 @@
      "Portada: cielo despejado o nubes altas sobre una ciudad o un cerro, vertical, sin personas en primer plano"
     ],
     "plazo": "2026-12-13 22:00"
-   }
+   },
+   "codigo": "DC-020",
+   "cambio": "Producido como DC-020. Cifras recalculadas con un control de calidad más estricto (se excluyen las estaciones sin lluvia en los 13 días publicados): 32,4→17,4 mm (−46 %, 384 estaciones); el giro pasa a 73 de 414 estaciones (una de cada seis) con menos de 1 mm. Cifra en la escena 1 y mapa 3D en la 2 (estructura de siete pasos)."
   },
   {
    "fecha": "2026-12-15",

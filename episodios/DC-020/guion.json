@@ -1,0 +1,132 @@
+{
+ "codigo": "DC-020",
+ "estado": "listo",
+ "publicar_en": "2026-12-14T12:40:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Lluvia de la semana del 7 al 12 de diciembre de 2026 por departamento",
+ "enfoque": "ultima_semana",
+ "territorio": "Colombia",
+ "seccion": "ambiente",
+ "codigo_seccion": "AMB",
+ "serie": "dato-de-hoy",
+ "bolsillo": false,
+ "formato": "A",
+ "apertura": "portada",
+ "sonido": "piano",
+ "duracion": "corta",
+ "fondo": "navy",
+ "transicion": "fundido",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-12-12",
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "La lluvia se redujo casi a la mitad en una semana: de 32,4 a 17,4 milímetros por estación."
+ },
+ "giro": {
+  "tipo": 2,
+  "texto": "Lo inesperado está dentro de la cifra: 73 de 414 estaciones no llegaron a un milímetro en seis días; la mitad, en el Caribe y los Llanos."
+ },
+ "limite": {
+  "tipo": 1,
+  "texto": "Falta el domingo 13: la base aún no publica sus lecturas y la semana puede subir."
+ },
+ "pregunta_publico": "¿Cómo estuvo el clima esta semana en su municipio?",
+ "ab": null,
+ "cambio": "Cifras recalculadas el 14 dic. con un control de calidad más estricto (se excluyen además las estaciones sin lluvia en los 13 días publicados, posible sensor sin registro): el gancho pasa de 29,5→15,5 a 32,4→17,4 mm (−46 %) y el giro de «una de cada cuatro estaciones» a 73 de 414 (una de cada seis). El mapa 3D pasa a la escena 2 (evidencia) y la cifra a la escena 1 (gancho), según la estructura de siete pasos.",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "cifra",
+   "contenido": "−46 %: 17,4 mm por estación del 7 al 12 de diciembre, frente a 32,4 mm del 30 de noviembre al 5 de diciembre (384 estaciones)"
+  },
+  {
+   "escena": 2,
+   "tipo": "mapa3d",
+   "contenido": "Mapa 3D: lluvia acumulada por estación del 7 al 12 de diciembre, por departamento con al menos 5 estaciones (leyenda: Putumayo, Nariño, Caquetá)"
+  },
+  {
+   "escena": 3,
+   "tipo": "frase",
+   "contenido": "73 de 414 estaciones con menos de 1 mm en seis días; la mitad en el Caribe y los Llanos"
+  },
+  {
+   "escena": 4,
+   "tipo": "frase",
+   "contenido": "Mismos días de 2025: 17,0 mm frente a 16,2 mm (325 estaciones); falta el domingo 13"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+   "dataset": "s54a-sgyg",
+   "nombre": "Precipitación (30 de noviembre al 12 de diciembre de 2026)",
+   "consulta": "datos/w51_lluvia_dic2026_estacion_dia.json"
+  },
+  {
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+   "dataset": "s54a-sgyg",
+   "nombre": "Precipitación (7 al 12 de diciembre de 2025)",
+   "consulta": "datos/w51_lluvia_dic2025_estacion_dia.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "Llovió casi",
+   "la mitad"
+  ],
+  "tema": "El dato de hoy · Lluvia",
+  "hallazgo_num": "−46 %",
+  "hallazgo_txt": "lluvia por estación frente a la semana anterior",
+  "periodo": "7 al 12 dic. 2026",
+  "fecha": "14 dic. 2026",
+  "lectura": "Estaciones automáticas; falta el domingo 13.",
+  "entidades": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+  "grafica": 1
+ },
+ "escenas": [
+  {
+   "narracion": "Del 7 al 12 de diciembre llovió casi la mitad que la semana anterior.",
+   "min": 4.4
+  },
+  {
+   "narracion": "Putumayo encabeza: casi 90 milímetros.",
+   "min": 3.0
+  },
+  {
+   "narracion": "Una de cada seis estaciones casi no registró lluvia.",
+   "min": 3.4
+  },
+  {
+   "narracion": "Es parecido a hace un año. Aún falta el domingo.",
+   "min": 3.2
+  }
+ ],
+ "cierre": 2.0,
+ "hashtags": [
+  "#DataColombia",
+  "#Lluvias",
+  "#DatosAbiertos"
+ ],
+ "texto_publicacion": "Del 7 al 12 de diciembre de 2026 llovió 46 % menos que la semana anterior en 384 estaciones automáticas: 17,4 milímetros por estación frente a 32,4. Putumayo encabeza con 89,8 milímetros; Atlántico y La Guajira no llegaron a un milímetro. En 73 de 414 estaciones casi no llovió. En los mismos días de 2025 el promedio fue similar: 17,0 frente a 16,2. Es lluvia medida, no la normal climatológica, y aún falta el domingo 13.\nFuente: Instituto de Hidrología, Meteorología y Estudios Ambientales, datos abiertos en www.datos.gov.co. Consulta: 14 dic. 2026.\n#DataColombia #Lluvias #DatosAbiertos",
+ "texto_tiktok": "¿Cuánto llovió en Colombia la semana pasada y dónde? Lluvia, clima Colombia, IDEAM. ¿Cómo estuvo el clima esta semana en su municipio?",
+ "texto_instagram": "La lluvia se redujo casi a la mitad en una semana.\nDel 7 al 12 de diciembre, cada estación automática del IDEAM midió en promedio 17,4 milímetros, frente a 32,4 la semana anterior. En 73 de 414 estaciones —una de cada seis— casi no llovió; la mitad están en el Caribe y los Llanos.\nEl mapa muestra la lluvia por departamento: Putumayo encabeza con 89,8 mm; Atlántico y La Guajira, menos de 1 mm.\nFrente a los mismos días de 2025, el nivel es parecido (16,2 frente a 17,0 mm). Falta el domingo 13, que la base aún no publica.",
+ "texto_threads": "Lluvia del 7 al 12 de diciembre, promedio por estación:\n1. Putumayo: 89,8 mm\n2. Nariño: 30,3 mm\n3. Caquetá: 29,2 mm\n…\nAtlántico: 0,4 mm · La Guajira: 0,6 mm\nEn el país, 17,4 mm: casi la mitad que la semana anterior (32,4). ¿Cómo estuvo el clima esta semana en su municipio?",
+ "texto_facebook": "¿Llovió menos la semana pasada? Sí: casi la mitad. En Putumayo, 89,8 mm por estación; en Atlántico y La Guajira, menos de 1 mm.\nDel 7 al 12 de diciembre de 2026, las 384 estaciones automáticas comparables registraron en promedio 17,4 milímetros, frente a 32,4 la semana anterior (−46 %). En los mismos días de 2025 el promedio fue parecido. Aún falta el domingo 13.",
+ "expediente": {
+  "pregunta": "¿Cuánto llovió en Colombia del 7 al 12 de diciembre de 2026 y dónde?",
+  "metodo": "Suma diaria de la precipitación registrada por cada estación automática del IDEAM en el conjunto Precipitación (s54a-sgyg), sensor 0240 (0257 solo si la estación no tiene el 0240). Control de calidad, como en DC-014 y DC-017: se descartan las estaciones con algún día de más de 250 mm, con menos del 80 % de su número mediano de lecturas diarias en algún día comparado, sin datos en alguno de los días comparados o con lluvia cero en los 13 días publicados entre el 30 de noviembre y el 12 de diciembre (posible sensor sin registro). Semana: 414 estaciones con los seis días (7 al 12 de diciembre) completos; promedio de lluvia acumulada por estación y por departamento (departamentos con al menos 5 estaciones). Comparación con la semana anterior: 384 estaciones con datos completos en ambas ventanas de seis días (30 nov.–5 dic. y 7–12 dic., mismos días de la semana). Comparación con 2025: 325 estaciones con los mismos seis días completos en los dos años. Cálculo con código sobre las consultas del 14 de diciembre de 2026.",
+  "hallazgos": [
+   "Promedio por estación (384 estaciones comparables): 32,4 mm del 30 de noviembre al 5 de diciembre y 17,4 mm del 7 al 12 de diciembre (−46,3 %).",
+   "73 de 414 estaciones (17,6 %) registraron menos de 1 mm en los seis días; 37 de ellas están en el Caribe (Atlántico, Córdoba, Cesar, La Guajira, Magdalena, Bolívar, Sucre) y los Llanos (Casanare, Meta, Arauca, Vichada), y 16 en Antioquia.",
+   "Departamentos con al menos 5 estaciones, lluvia acumulada por estación: Putumayo 89,8 mm (6 estaciones), Nariño 30,3, Caquetá 29,2, Chocó 28,2 y Risaralda 27,8; los más secos, Atlántico 0,4, La Guajira 0,6, Sucre 2,4, Casanare 2,5 y Bolívar 2,6.",
+   "Mismos días de 2025 (325 estaciones comparables): 17,0 mm en 2025 y 16,2 mm en 2026 (−5 %)."
+  ],
+  "limitaciones": [
+   "La base aún no trae el domingo 13 de diciembre; la semana se cuenta de lunes a sábado y puede cambiar cuando se publiquen esas lecturas.",
+   "Es lluvia medida por estaciones automáticas, no la comparación con la normal climatológica que publica el IDEAM en sus boletines.",
+   "Las estaciones no cubren el territorio de forma pareja: Putumayo tiene 6 estaciones con datos completos; los departamentos con menos de 5 quedan fuera del ranking y del mapa.",
+   "Los datos describen la lluvia medida; no explican sus causas."
+  ]
+ }
+}

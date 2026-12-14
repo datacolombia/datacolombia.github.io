@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="gsap.min.js"></script>
+    <script src="three.min.js"></script>
+    <script src="deptos.js"></script>
+    <style>
+      @font-face { font-family: "Inter"; font-weight: 300; src: local("Inter Light"), local("Inter-Light"); }
+      @font-face { font-family: "Inter"; font-weight: 400; src: local("Inter Regular"), local("Inter-Regular"); }
+      @font-face { font-family: "Inter"; font-weight: 700; src: local("Inter Bold"), local("Inter-Bold"); }
+      :root { --navy: #14284b; --slate: #55657a; --azul: #1f6fe0; --marfil: #f4f6f9; --gris: #c3cad4; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Inter", sans-serif; overflow: hidden; background: var(--marfil); font-variant-numeric: tabular-nums; }
+      .clip { position: absolute; inset: 0; }
+      #bg { position: absolute; inset: 0; background: linear-gradient(180deg, #f4f6f9 0%, #e6eaf0 100%); }
+      #bgc { position: absolute; inset: 0; background: #14284b; opacity: 0; }
+      #head { position: absolute; left: 60px; top: 150px; width: 870px; height: 60px; color: var(--navy); }
+      #mark { position: absolute; left: 0; top: 6px; width: 10px; height: 40px; background: var(--azul); }
+      #brand { position: absolute; left: 24px; top: 4px; font-size: 26px; font-weight: 700; line-height: 1.05; }
+      #tema { position: absolute; left: 24px; top: 38px; font-size: 22px; font-weight: 400; opacity: 0.75; }
+      #fuente { position: absolute; left: 24px; top: 68px; font-size: 19px; font-weight: 400; opacity: 0.6; white-space: nowrap; }
+      .card { position: absolute; inset: 0; opacity: 0; }
+      .ov { position: absolute; left: 60px; top: 330px; width: 870px; font-size: 30px; font-weight: 400; }
+      .rule { position: absolute; left: 60px; top: 384px; width: 84px; height: 4px; background: var(--azul); }
+      .big { position: absolute; left: 52px; top: 420px; font-size: 200px; font-weight: 700; letter-spacing: -0.04em; line-height: 1; white-space: nowrap; }
+      .desc { position: absolute; left: 62px; top: 660px; width: 860px; font-size: 44px; font-weight: 400; line-height: 1.25; }
+      .frase { position: absolute; left: 60px; top: 440px; width: 880px; font-size: 76px; font-weight: 300; line-height: 1.18; }
+      .frase b { font-weight: 700; }
+      .bars { position: absolute; left: 60px; top: 1330px; width: 870px; height: 0; }
+      .bar { position: absolute; bottom: 0; background: var(--gris); }
+      .bl { position: absolute; text-align: center; font-size: 28px; font-weight: 700; }
+      .bx { position: absolute; text-align: center; font-size: 24px; color: var(--slate); }
+      #endlogo { position: absolute; left: 220px; top: 780px; opacity: 0; }
+      #endline { position: absolute; left: 253px; top: 1050px; font-size: 42px; color: #14284b; opacity: 0; }
+      .gl { position: absolute; left: 0; top: 790px; width: 1080px; height: 620px; opacity: 0; }
+      .gl.alto { top: 640px; height: 770px; }
+      .l3 { position: absolute; transform: translate(-50%, -100%); font-size: 27px; font-weight: 700; white-space: nowrap; opacity: 0; }
+      .x3 { position: absolute; transform: translate(-50%, 0); font-size: 24px; white-space: nowrap; opacity: 0; }
+      .mitad { position: absolute; left: 0; width: 1080px; height: 560px; }
+      .mitad .et { position: absolute; left: 60px; top: 70px; font-size: 32px; font-weight: 400; opacity: .85; }
+      .mitad .val { position: absolute; left: 52px; top: 120px; font-size: 190px; font-weight: 700; letter-spacing: -0.04em; line-height: 1; white-space: nowrap; }
+      .mitad .sub { position: absolute; left: 62px; top: 330px; font-size: 38px; font-weight: 400; }
+      .delta { position: absolute; right: 60px; top: 826px; padding: 14px 26px; border-radius: 40px; background: #1f6fe0; color: #fff; font-size: 52px; font-weight: 700; }
+      .picto { position: absolute; left: 60px; top: 720px; width: 960px; height: 620px; }
+      .item-n { position: absolute; left: 60px; top: 420px; width: 150px; height: 150px; border-radius: 75px; background: #1f6fe0; color: #fff; font-size: 92px; font-weight: 700; text-align: center; line-height: 150px; }
+      .item-t { position: absolute; left: 60px; top: 620px; width: 930px; font-size: 92px; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; }
+      .item-x { position: absolute; left: 62px; top: 920px; width: 900px; font-size: 44px; font-weight: 400; line-height: 1.3; }
+      .reloj { position: absolute; left: 340px; top: 820px; width: 400px; height: 400px; }
+      .cap { position: absolute; left: 60px; width: 870px; top: 1440px; text-align: center; font-size: 38px; font-weight: 700; line-height: 1.25; color: var(--navy); opacity: 0; }
+      .cap span { background: rgba(255,255,255,0.94); padding: 6px 14px; border-radius: 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="__DUR__" data-width="1080" data-height="1920" data-fps="30">
+      <div id="sc" class="clip" data-start="0" data-duration="__DUR__" data-track-index="0">
+        <div id="bg"></div><div id="bgc"></div>
+        <div id="head"><div id="mark"></div><div id="brand">Datos que cuentan</div><div id="tema"></div><div id="fuente"></div></div>
+        <div id="cards"></div>
+        <div id="gl-wrap"></div><div id="gl-labels"></div>
+        <div id="endlogo"><img src="logo-navy.png" alt="Data Colombia" style="width:640px;display:block" /></div>
+        <div id="endline">Datos que cuentan.</div>
+      </div>
+      <div id="caps" class="clip" data-start="0" data-duration="__DUR__" data-track-index="1"></div>
+    </div>
+    <script>
+      // D: datos.json del episodio + T (inicio de cada escena y del cierre), caps y DUR, que inyecta el flujo.
+      // datos.json: {"tema": "...", "tarjetas": [{"ov": "...", "big": 17493, "pre": "", "suf": "", "dec": 0, "desc": "...", "fondo": "marfil|navy",
+      //              "barras": [["2024", 15401], ["2025", 16959]]}]}  -> una tarjeta por escena.
+      const D = __DATA__;
+      const $ = (s) => document.querySelector(s);
+      const fmt = (v, dec) => Number(v).toLocaleString("es-CO", { minimumFractionDigits: dec || 0, maximumFractionDigits: dec || 0 });
+      const tl = gsap.timeline({ paused: true });
+      const IN = "power2.out", OUT = "power2.in", MOVE = "power2.inOut";
+      const NAVY = "#14284b", MARF = "#f4f6f9", AZUL = "#1f6fe0";
+      $("#tema").textContent = D.tema || "";
+      // Fuente y periodo siempre visibles (credibilidad): «Fuente: entidad · periodo»
+      if (D.fuente) { const f = $("#fuente"); f.textContent = D.fuente; let fs = 19; while (f.scrollWidth > 840 && fs > 14) { fs -= 1; f.style.fontSize = fs + "px"; } }
+      tl.fromTo("#head", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: IN }, 0.05);
+      const cont = $("#cards");
+      function reloj(k, c, t0, t1, oscuro) {
+          const r = document.createElement("div"); r.className = "reloj";
+          r.innerHTML = `<svg viewBox="0 0 200 200" width="400" height="400"><circle cx="100" cy="100" r="92" fill="none" stroke="${oscuro ? "#8fb8ff" : NAVY}" stroke-width="6"/>${[...Array(12)].map((_, j) => `<line x1="100" y1="14" x2="100" y2="${j % 3 ? 24 : 32}" stroke="${oscuro ? "#aab6c8" : "#55657a"}" stroke-width="4" transform="rotate(${j * 30} 100 100)"/>`).join("")}<line class="aguja" x1="100" y1="100" x2="100" y2="26" stroke="${AZUL}" stroke-width="7" stroke-linecap="round"/><circle cx="100" cy="100" r="8" fill="${AZUL}"/></svg>`;
+          k.appendChild(r); const ag = r.querySelector(".aguja"), st = { a: 0 };
+          tl.fromTo(r, { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.4, ease: IN, immediateRender: false }, t0 + 0.5);
+          tl.fromTo(st, { a: 0 }, { a: 360 * (c.frecuencia.vueltas || 2), duration: Math.max(0.5, t1 - t0 - 0.8), ease: "none", immediateRender: false, onUpdate: () => ag.setAttribute("transform", `rotate(${st.a} 100 100)`) }, t0 + 0.6);
+      }
+
+      const TR = D.transicion || "fundido";  // fundido | corte | barrido
+      const entra = (k, t0) => { if (TR === "barrido") tl.fromTo(k, { opacity: 1, x: 1080 }, { x: 0, duration: 0.45, ease: "power3.out", immediateRender: false }, t0 - 0.05); else tl.set(k, { opacity: 1 }, t0); };
+      const sale = (k, t1) => { if (TR === "corte") tl.set(k, { opacity: 0 }, t1); else if (TR === "barrido") tl.to(k, { x: -1080, duration: 0.4, ease: "power3.in" }, t1 - 0.4); else tl.to(k, { opacity: 0, duration: 0.3, ease: OUT }, t1 - 0.3); };
+      const fondoA = (oscuro, t0) => { if (TR === "corte") tl.set("#bgc", { opacity: oscuro ? 1 : 0 }, t0); else tl.to("#bgc", { opacity: oscuro ? 1 : 0, duration: 0.45, ease: MOVE }, Math.max(0, t0 - 0.2)); };
+      const PERSONA = (c) => `<svg viewBox="0 0 40 80" width="100%" height="100%"><circle cx="20" cy="11" r="10" fill="${c}"/><path d="M6 30 Q20 20 34 30 L34 58 L27 58 L27 78 L13 78 L13 58 L6 58 Z" fill="${c}"/></svg>`;
+      D.tarjetas.forEach((c, i) => {
+        const t0 = D.T[i], t1 = D.T[i + 1], oscuro = c.fondo === "navy";
+        const col = oscuro ? MARF : NAVY;
+        const k = document.createElement("div"); k.className = "card"; k.id = "k" + i; k.style.color = col;
+        k.innerHTML = `<div class="ov">${c.ov || ""}</div><div class="rule"></div><div class="big" id="n${i}"></div><div class="desc">${c.desc || ""}</div><div class="bars"></div>`;
+        cont.appendChild(k);
+        if (c.foto) {  // Foto propia (opcional): imagen a pantalla completa con acercamiento lento, frase y crédito
+          k.innerHTML = `<div style="position:fixed;left:0;top:0;width:1080px;height:1920px;overflow:hidden"><img class="fotoimg" src="${c.foto}" style="width:1080px;height:1920px;object-fit:cover;transform-origin:50% 40%"></div>
+            <div style="position:fixed;left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(12,30,63,.55) 0%,rgba(12,30,63,0) 28%,rgba(12,30,63,0) 50%,rgba(12,30,63,.88) 78%)"></div>
+            <div class="frase" style="position:fixed;left:72px;top:1080px;width:930px;color:#fff">${(c.frase || "").replace("[", "<b>").replace("]", "</b>")}</div>
+            <div style="position:fixed;left:74px;top:1395px;font-size:24px;color:#cbd5e1">Imagen de referencia</div>`;
+          fondoA(true, t0); tl.to("#head", { color: MARF, duration: 0.3 }, Math.max(0, t0 - 0.2)); entra(k, t0);
+          tl.fromTo(k.querySelector(".fotoimg"), { scale: 1.0 }, { scale: 1.08, duration: Math.max(1, t1 - t0), ease: "none", immediateRender: false }, t0);
+          tl.fromTo(k.querySelector(".frase"), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6, ease: IN, immediateRender: false }, t0 + 0.3);
+          sale(k, t1);
+          return;
+        }
+        if (c.comparar) {  // Antes y ahora: dos mitades con la misma escala; arriba A (marfil), abajo B (azul marino)
+          const A = c.comparar.a, B = c.comparar.b, dec = c.dec || 0, suf = c.suf || "";
+          k.innerHTML = `<div class="mitad" style="top:250px;color:${NAVY}"><div class="et">${A.etiqueta}</div><div class="val">0</div><div class="sub">${A.sub || ""}</div></div>
+            <div class="mitad" style="top:810px;height:620px;background:${NAVY};color:${MARF}"><div class="et">${B.etiqueta}</div><div class="val">0</div><div class="sub">${B.sub || ""}</div></div>
+            ${c.comparar.delta ? `<div class="delta">${c.comparar.delta}</div>` : ""}`;
+          fondoA(false, t0); tl.to("#head", { color: NAVY, duration: 0.3 }, Math.max(0, t0 - 0.2)); entra(k, t0);
+          const [ma, mb] = k.querySelectorAll(".mitad"), oa = { v: 0 }, ob = { v: 0 };
+          tl.fromTo(ma, { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.45, ease: IN, immediateRender: false }, t0 + 0.1);
+          tl.fromTo(mb, { yPercent: 100 }, { yPercent: 0, duration: 0.55, ease: "power3.out", immediateRender: false }, t0 + 0.9);
+          tl.fromTo(oa, { v: 0 }, { v: A.valor, duration: 0.9, ease: "power2.out", immediateRender: false, onUpdate: () => { ma.querySelector(".val").textContent = fmt(oa.v, dec) + suf; } }, t0 + 0.2);
+          tl.fromTo(ob, { v: 0 }, { v: B.valor, duration: 0.9, ease: "power2.out", immediateRender: false, onUpdate: () => { mb.querySelector(".val").textContent = fmt(ob.v, dec) + suf; } }, t0 + 1.1);
+          if (c.comparar.delta) tl.fromTo(k.querySelector(".delta"), { scale: 0 }, { scale: 1, duration: 0.4, ease: "back.out(2)", immediateRender: false }, t0 + 2.0);
+          sale(k, t1);
+          return;
+        }
+        if (c.item) {  // Tres datos: número en círculo, titular grande y una línea de apoyo
+          k.innerHTML = `<div class="item-n">${c.item.n}</div><div class="item-t">${c.item.titulo}</div><div class="item-x">${c.item.texto || ""}</div>`;
+          fondoA(oscuro, t0); tl.to("#head", { color: col, duration: 0.3 }, Math.max(0, t0 - 0.2)); entra(k, t0);
+          tl.fromTo(k.querySelector(".item-n"), { scale: 0 }, { scale: 1, duration: 0.35, ease: "back.out(2)", immediateRender: false }, t0 + 0.05);
+          tl.fromTo(k.querySelector(".item-t"), { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.4, ease: IN, immediateRender: false }, t0 + 0.2);
+          tl.fromTo(k.querySelector(".item-x"), { opacity: 0 }, { opacity: 1, duration: 0.4, immediateRender: false }, t0 + 0.6);
+          sale(k, t1);
+          return;
+        }
+        if (c.big === null || c.big === undefined) {  // tarjeta de frase: sin cifra, texto grande con [resaltado]
+          k.innerHTML = `<div class="ov">${c.ov || ""}</div><div class="rule"></div><div class="frase">${(c.frase || c.desc || "").replace("[", "<b>").replace("]", "</b>")}</div>`;
+          fondoA(oscuro, t0);
+          tl.to("#head", { color: col, duration: 0.45, ease: MOVE }, Math.max(0, t0 - 0.2));
+          entra(k, t0);
+          tl.fromTo(k.querySelector(".ov"), { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, ease: IN, immediateRender: false }, t0 + 0.05);
+          tl.fromTo(k.querySelector(".rule"), { scaleX: 0, transformOrigin: "0 50%" }, { scaleX: 1, duration: 0.5, ease: MOVE, immediateRender: false }, t0 + 0.12);
+          tl.fromTo(k.querySelector(".frase"), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6, ease: IN, immediateRender: false }, t0 + 0.25);
+          if (c.frecuencia) reloj(k, c, t0, t1, oscuro);
+          sale(k, t1);
+          return;
+        }
+        const alto3d = !!(c.mapa3d || c.histograma3d);
+        if (alto3d) { k.querySelector(".desc").style.top = "590px"; k.querySelector(".desc").style.fontSize = "38px"; }
+        const big = k.querySelector(".big"); let fs = alto3d ? 150 : 200; big.style.fontSize = fs + "px"; big.textContent = (c.pre || "") + fmt(c.big, c.dec) + (c.suf || "");
+        while (big.scrollWidth > 960 && fs > 110) { fs -= 8; big.style.fontSize = fs + "px"; }
+        fondoA(oscuro, t0);
+        tl.to("#head", { color: col, duration: 0.45, ease: MOVE }, Math.max(0, t0 - 0.2));
+        entra(k, t0);
+        tl.fromTo(k.querySelector(".ov"), { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, ease: IN, immediateRender: false }, t0 + 0.05);
+        tl.fromTo(k.querySelector(".rule"), { scaleX: 0, transformOrigin: "0 50%" }, { scaleX: 1, duration: 0.5, ease: MOVE, immediateRender: false }, t0 + 0.12);
+        const o = { v: 0 };
+        tl.fromTo(o, { v: 0 }, { v: c.big, duration: Math.min(1.4, (t1 - t0) * 0.4), ease: "power2.out", immediateRender: false,
+          onUpdate: () => { big.textContent = (c.pre || "") + fmt(o.v, c.dec) + (c.suf || ""); } }, t0 + 0.2);
+        tl.fromTo(big, { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, t0 + 0.2);
+        tl.fromTo(k.querySelector(".desc"), { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.45, ease: IN, immediateRender: false }, t0 + 0.6);
+        if (c.barras && c.barras.length) {
+          const bx = k.querySelector(".bars"), n = c.barras.length, W = 870, gap = 24, bw = Math.min(180, (W - gap * (n - 1)) / n);
+          const mx = Math.max(...c.barras.map((b) => b[1])), H = 330;
+          c.barras.forEach(([lab, v], j) => {
+            const x = j * (bw + gap), h = v / mx * H, last = j === n - 1;
+            const b = document.createElement("div"); b.className = "bar"; Object.assign(b.style, { left: x + "px", width: bw + "px", height: h + "px", background: last ? AZUL : (oscuro ? "#3a4d70" : "#c3cad4") }); bx.appendChild(b);
+            const l = document.createElement("div"); l.className = "bl"; Object.assign(l.style, { left: x + "px", width: bw + "px", top: (-h - 44) + "px", color: last ? (oscuro ? "#8fb8ff" : AZUL) : col }); l.textContent = fmt(v, c.dec_barras || 0); bx.appendChild(l);
+            const xl = document.createElement("div"); xl.className = "bx"; Object.assign(xl.style, { left: x + "px", width: bw + "px", top: "12px", color: oscuro ? "#aab6c8" : "#55657a" }); xl.textContent = lab; bx.appendChild(xl);
+            tl.fromTo(b, { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.5, ease: MOVE, immediateRender: false }, t0 + 0.8 + j * 0.15);
+            tl.fromTo(l, { opacity: 0 }, { opacity: 1, duration: 0.25, immediateRender: false }, t0 + 1.1 + j * 0.15);
+          });
+        }
+        if (c.pictograma) {  // Escala humana: N figuras, las resaltadas se encienden una a una
+          const P = c.pictograma, n = P.total || 10, cols = n <= 10 ? 5 : 10, filas = Math.ceil(n / cols), w = 960 / cols, h = Math.min(300, 600 / filas);
+          const g = document.createElement("div"); g.className = "picto"; k.appendChild(g);
+          for (let j = 0; j < n; j++) { const f = document.createElement("div"); Object.assign(f.style, { position: "absolute", left: (j % cols) * w + w * 0.15 + "px", top: Math.floor(j / cols) * h + "px", width: w * 0.7 + "px", height: h * 0.92 + "px" });
+            f.innerHTML = PERSONA(oscuro ? "#3a4d70" : "#c3cad4") + PERSONA(AZUL).replace("<svg", '<svg style="position:absolute;left:0;top:0;opacity:0" class="on"'); f.style.position = "absolute"; g.appendChild(f);
+            if (j < (P.resaltados || 0)) tl.to(f.querySelector(".on"), { opacity: 1, duration: 0.18 }, t0 + 0.9 + j * Math.min(0.12, 1.4 / Math.max(1, P.resaltados))); }
+          tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, t0 + 0.6);
+        }
+        if (c.frecuencia) reloj(k, c, t0, t1, oscuro);
+        sale(k, t1);
+      });
+      // ---------- Gráficas 3D (three.js): barras3d, mapa3d, linea3d, histograma3d ----------
+      // Cada tarjeta puede llevar UNA de estas claves; la escena es determinista (se dibuja en cada cuadro desde la línea de tiempo).
+      const norm3 = (t) => String(t).toUpperCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[.,]/g, "").replace(/\s+/g, " ").trim()
+        .replace(/^BOGOTA( DC| D C)?$/, "BOGOTA").replace(/^VALLE$/, "VALLE DEL CAUCA").replace(/^GUAJIRA$/, "LA GUAJIRA");
+      const mezcla = (a, b, k) => { const ca = new THREE.Color(a), cb = new THREE.Color(b); return ca.lerp(cb, Math.max(0, Math.min(1, k))); };
+      const escala = (k, oscuro) => k < 0.5 ? mezcla(oscuro ? "#3a4d70" : "#c9d1dc", "#5b8fd9", k * 2) : mezcla("#5b8fd9", oscuro ? "#8fb8ff" : "#14284b", (k - 0.5) * 2);
+      const lin = (c) => c.clone().convertSRGBToLinear();
+      function base3d(i, c, alto) {
+        const oscuro = c.fondo === "navy", W = 1080, H = alto ? 770 : 620, TOP = alto ? 640 : 790;
+        const cv = document.createElement("canvas"); cv.className = "gl" + (alto ? " alto" : ""); cv.width = W; cv.height = H; cv.id = "gl" + i; $("#gl-wrap").appendChild(cv);
+        const R = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, preserveDrawingBuffer: true });
+        R.setPixelRatio(1); R.setSize(W, H, false); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.outputEncoding = THREE.sRGBEncoding;
+        const S = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, W / H, 0.1, 200);
+        S.add(new THREE.HemisphereLight(0xffffff, oscuro ? 0x14284b : 0xb8c2d0, oscuro ? 0.5 : 0.55));
+        const L = new THREE.DirectionalLight(0xffffff, oscuro ? 0.85 : 0.7); L.position.set(-6, 12, 8); L.castShadow = true;
+        L.shadow.mapSize.set(2048, 2048); Object.assign(L.shadow.camera, { left: -14, right: 14, top: 14, bottom: -14, far: 60 }); L.shadow.radius = 6; S.add(L);
+        const piso = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.ShadowMaterial({ opacity: oscuro ? 0.35 : 0.14 }));
+        piso.rotation.x = -Math.PI / 2; piso.receiveShadow = true; S.add(piso);
+        const lab = document.createElement("div"); lab.id = "lab" + i; lab.style.opacity = 0; $("#gl-labels").appendChild(lab);
+        const proy = (x, y, z) => { const q = new THREE.Vector3(x, y, z).project(cam); return [(q.x + 1) / 2 * W, TOP + (1 - q.y) / 2 * H]; };
+        const etiqueta = (txt, cls, color) => { const e = document.createElement("div"); e.className = cls; e.style.color = color; e.textContent = txt; lab.appendChild(e); return e; };
+        return { R, S, cam, oscuro, proy, etiqueta, cv, lab, col: oscuro ? "#f4f6f9" : "#14284b", sub: oscuro ? "#aab6c8" : "#55657a" };
+      }
+      function animar3d(i, t0, t1, E, draw, partes) {
+        const st = { k: 0 };
+        tl.fromTo(E.cv, { opacity: 0 }, { opacity: 1, duration: 0.35, ease: IN, immediateRender: false }, t0 + 0.3);
+        tl.to(E.cv, { opacity: 0, duration: 0.3, ease: OUT }, t1 - 0.3);
+        tl.fromTo(E.lab, { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, t0 + 0.5);
+        tl.to(E.lab, { opacity: 0, duration: 0.3 }, t1 - 0.3);
+        (partes || []).forEach(([obj, ini, dur]) => tl.fromTo(obj, { v: 0 }, { v: 1, duration: dur, ease: "power3.out", immediateRender: false, onUpdate: () => draw(st.k) }, t0 + ini));
+        tl.fromTo(st, { k: 0 }, { k: 1, duration: Math.max(0.5, t1 - t0 - 0.3), ease: "sine.inOut", immediateRender: false, onUpdate: () => draw(st.k) }, t0);
+        draw(0);
+      }
+      function orbita(cam, k, a0, a1, e0, e1, d0, d1, mira) {
+        const az = (a0 + (a1 - a0) * k) * Math.PI / 180, el = (e0 + (e1 - e0) * k) * Math.PI / 180, d = d0 + (d1 - d0) * k;
+        cam.position.set(mira[0] + Math.sin(az) * Math.cos(el) * d, mira[1] + Math.sin(el) * d, mira[2] + Math.cos(az) * Math.cos(el) * d); cam.lookAt(...mira); cam.updateMatrixWorld();
+      }
+      // Barras 3D: "barras3d": [[etiqueta, valor], ...] (3–6 periodos)
+      function barras3d(i, c, t0, t1) {
+        const E = base3d(i, c, false), n = c.barras3d.length, paso = 1.75, mx = Math.max(...c.barras3d.map((b) => b[1])), HMAX = 3.3;
+        const geo = new THREE.BoxGeometry(1.0, 1, 1.0); geo.translate(0, 0.5, 0);
+        const B = c.barras3d.map(([lb, v], j) => { const last = j === n - 1;
+          const m = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: lin(new THREE.Color(last ? "#1f6fe0" : (E.oscuro ? "#3a4d70" : "#9aa6b8"))), roughness: 0.6 }));
+          m.position.x = (j - (n - 1) / 2) * paso; m.castShadow = true; m.scale.y = 1e-4; E.S.add(m);
+          return { m, h: v / mx * HMAX, p: { v: 0 }, lv: E.etiqueta(fmt(v, c.dec_barras || 0), "l3", last ? (E.oscuro ? "#8fb8ff" : "#1f6fe0") : E.col), lx: E.etiqueta(lb, "x3", E.sub) }; });
+        const zoom = n <= 3 ? 0.74 : (n === 4 ? 0.86 : 1);  // con pocas barras la cámara se acerca: la gráfica ocupa el cuadro
+        const draw = (k) => { orbita(E.cam, k, -30, -8, 26, 16, 13.2 * zoom, 11.6 * zoom, [0, 1.45, 0]);
+          B.forEach((b) => { b.m.scale.y = Math.max(1e-4, b.h * b.p.v); }); E.R.render(E.S, E.cam);
+          B.forEach((b) => { const [x, y] = E.proy(b.m.position.x, b.h * b.p.v + 0.12, 0); Object.assign(b.lv.style, { left: x + "px", top: y + "px", opacity: b.p.v > 0.95 ? 1 : 0 });
+            const [x2, y2] = E.proy(b.m.position.x, 0, 0.75); Object.assign(b.lx.style, { left: x2 + "px", top: (y2 + 8) + "px", opacity: 1 }); }); };
+        animar3d(i, t0, t1, E, draw, B.map((b, j) => [b.p, 0.6 + j * 0.18, 0.7]));
+      }
+      // Mapa 3D de Colombia: "mapa3d": {"ANTIOQUIA": 1213, ...}; departamento más alto = más valor; "mapa3d_top": 3 etiquetas
+      function mapa3d(i, c, t0, t1) {
+        const E = base3d(i, c, true), vals = {}; Object.entries(c.mapa3d).forEach(([k, v]) => { vals[norm3(k)] = v; });
+        const mx = Math.max(...Object.values(vals)), HMAX = 2.6, grupo = new THREE.Group(); E.S.add(grupo);
+        const P = { v: 0 }, M = [];
+        Object.entries(window.DEPTOS).forEach(([k, d]) => { const v = vals[k], kk = v === undefined ? 0 : v / mx;
+          const mat = new THREE.MeshStandardMaterial({ color: lin(v === undefined ? new THREE.Color(E.oscuro ? "#2b3c5c" : "#e3e8ef") : escala(kk, E.oscuro)), roughness: 0.65 });
+          d.poligonos.forEach((pg) => { const sh = new THREE.Shape(pg.ext.map(([x, y]) => new THREE.Vector2(x, y)));
+            pg.holes.forEach((h) => sh.holes.push(new THREE.Path(h.map(([x, y]) => new THREE.Vector2(x, y)))));
+            const geo = new THREE.ExtrudeGeometry(sh, { depth: 1, bevelEnabled: false }); const m = new THREE.Mesh(geo, mat);
+            m.rotation.x = -Math.PI / 2; m.castShadow = true; m.receiveShadow = true; grupo.add(m); M.push({ m, h: 0.06 + kk * HMAX }); }); });
+        const top = Object.entries(vals).sort((a, b) => b[1] - a[1]).slice(0, c.mapa3d_top || 3).filter(([k]) => window.DEPTOS[k]);
+        const T3 = top.map(([k, v], j) => ({ k, v, e: E.etiqueta(String(j + 1), "l3", "#ffffff") }));
+        const ley = document.createElement("div"); Object.assign(ley.style, { position: "absolute", left: "60px", top: "1215px", fontSize: "27px", lineHeight: "1.45", color: E.col });
+        ley.innerHTML = top.map(([k, v], j) => `<div><b style="display:inline-block;width:34px;height:34px;border-radius:17px;background:#1f6fe0;color:#fff;text-align:center;line-height:34px;font-size:22px;margin-right:12px">${j + 1}</b>${(window.DEPTOS[k].nombre || k).replace(/, DC$/, "").toLowerCase().replace(/(^|\s|\.)\S/g, (m) => m.toUpperCase()).replace(/ (Del|De|La|Y) /g, (m) => m.toLowerCase())} · <b>${fmt(v, c.dec || 0)}</b></div>`).join("");
+        E.lab.appendChild(ley);
+        const draw = (k) => { orbita(E.cam, k, -10, 8, 68, 58, 36, 32, [1.2, 0, 1.2]);
+          M.forEach((o) => { o.m.scale.z = Math.max(1e-3, o.h * P.v); }); E.R.render(E.S, E.cam);
+          T3.forEach((t) => { const d = window.DEPTOS[t.k], h = (0.06 + t.v / mx * HMAX) * P.v; const [x, y] = E.proy(d.centro[0], h + 0.25, -d.centro[1]);
+            Object.assign(t.e.style, { left: x + "px", top: y + "px", opacity: P.v > 0.9 ? 1 : 0, fontSize: "22px", background: "#1f6fe0", width: "34px", height: "34px", lineHeight: "34px", borderRadius: "17px", textAlign: "center" }); }); };
+        animar3d(i, t0, t1, E, draw, [[P, 0.5, 1.4]]);
+      }
+      // Línea de tiempo 3D: "linea3d": [[etiqueta, valor], ...] (8–40 puntos); cinta con volumen que se dibuja de izquierda a derecha
+      function linea3d(i, c, t0, t1) {
+        const E = base3d(i, c, false), pts = c.linea3d, n = pts.length, mx = Math.max(...pts.map((p) => p[1])), mn0 = Math.min(...pts.map((p) => p[1])), mn = c.linea3d_desde_cero ? 0 : mn0 - (mx - mn0) * 0.35;
+        const Wd = 10, HMAX = 3.2, X = (j) => -Wd / 2 + Wd * j / (n - 1), Y = (v) => 0.15 + (v - mn) / (mx - mn || 1) * HMAX;
+        const sh = new THREE.Shape(); sh.moveTo(X(0), 0); pts.forEach((p, j) => sh.lineTo(X(j), Y(p[1]))); sh.lineTo(X(n - 1), 0); sh.lineTo(X(0), 0);
+        const geo = new THREE.ExtrudeGeometry(sh, { depth: 0.5, bevelEnabled: false }); geo.translate(0, 0, -0.25);
+        const corte = new THREE.Plane(new THREE.Vector3(-1, 0, 0), -Wd / 2); E.R.localClippingEnabled = true;
+        const area = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: lin(new THREE.Color(E.oscuro ? "#3a6fc7" : "#9db8e6")), roughness: 0.55, clippingPlanes: [corte] }));
+        area.castShadow = true; E.S.add(area);
+        const borde = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((p, j) => new THREE.Vector3(X(j), Y(p[1]), 0.26)), false, "centripetal"), 200, 0.06, 8, false),
+          new THREE.MeshStandardMaterial({ color: lin(new THREE.Color("#1f6fe0")), roughness: 0.4, clippingPlanes: [corte] })); E.S.add(borde);
+        const marcas = (c.linea3d_marcas || [0, n - 1, pts.findIndex((p) => p[1] === mx)]).filter((v, j, a) => a.indexOf(v) === j);
+        const ET = marcas.map((j) => ({ j, e: E.etiqueta(fmt(pts[j][1], c.dec_linea || 0), "l3", j === n - 1 ? (E.oscuro ? "#8fb8ff" : "#1f6fe0") : E.col), x: E.etiqueta(pts[j][0], "x3", E.sub) }));
+        const P = { v: 0 };
+        const draw = (k) => { orbita(E.cam, k, -34, -6, 20, 12, 14.5, 12.8, [0, 1.5, 0]); corte.constant = -Wd / 2 + (Wd + 0.2) * P.v; E.R.render(E.S, E.cam);
+          ET.forEach((t) => { const x0 = X(t.j), vis = P.v * (Wd + 0.2) - Wd / 2 >= x0 - 0.01; const [x, y] = E.proy(x0, Y(pts[t.j][1]) + 0.2, 0.25);
+            Object.assign(t.e.style, { left: x + "px", top: y + "px", opacity: vis ? 1 : 0 }); const [x2, y2] = E.proy(x0, 0, 0.5); Object.assign(t.x.style, { left: x2 + "px", top: (y2 + 8) + "px", opacity: vis ? 1 : 0 }); }); };
+        animar3d(i, t0, t1, E, draw, [[P, 0.5, Math.min(2.6, (t1 - t0) * 0.55)]]);
+      }
+      // Histograma 3D: "histograma3d": {"filas": [...], "columnas": [...], "valores": [[...], ...]} (p. ej. día × hora o año × mes)
+      function histograma3d(i, c, t0, t1) {
+        const E = base3d(i, c, true), Hd = c.histograma3d, F = Hd.filas.length, C = Hd.columnas.length;
+        const mx = Math.max(...Hd.valores.flat()), HMAX = 3.0, s = Math.min(9.5 / C, 6.5 / F), g = s * 0.82;
+        const geo = new THREE.BoxGeometry(g, 1, g); geo.translate(0, 0.5, 0); const B = [];
+        Hd.valores.forEach((fila, r) => fila.forEach((v, q) => { const kk = v / mx;
+          const m = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: lin(escala(kk, E.oscuro)), roughness: 0.6 }));
+          m.position.set((q - (C - 1) / 2) * s, 0, (r - (F - 1) / 2) * s); m.castShadow = true; m.receiveShadow = true; m.scale.y = 1e-4; E.S.add(m); B.push({ m, h: 0.05 + kk * HMAX, r, q, v }); }));
+        const P = { v: 0 }, foco = c.histograma3d_foco, maxB = foco ? B.find((b) => b.r === foco[0] && b.q === foco[1]) : B.reduce((a, b) => (b.v > a.v ? b : a));
+        const EF = Hd.filas.map((f, r) => ({ r, e: E.etiqueta(f, "x3", E.sub) })), EC = Hd.columnas.map((f, q) => ({ q, e: E.etiqueta(f, "x3", E.sub) }));
+        const EM = E.etiqueta(fmt(maxB.v, c.dec || 0), "l3", E.oscuro ? "#8fb8ff" : "#1f6fe0");
+        const draw = (k) => { if (foco) { const fx = maxB.m.position.x * k * 0.6, fz = maxB.m.position.z * k * 0.6; orbita(E.cam, k, -40, -15, 42, 28, 21, 13.5, [fx, 0.9, fz]); } else orbita(E.cam, k, -40, -24, 40, 32, 21, 18.5, [0, 0.9, 0]);
+          B.forEach((b) => { const ret = Math.max(0, Math.min(1, P.v * 1.6 - (b.r + b.q) / (F + C) * 0.6)); b.m.scale.y = Math.max(1e-4, b.h * ret); }); E.R.render(E.S, E.cam);
+          EF.forEach((t) => { const [x, y] = E.proy(-(C / 2) * s - 0.3, 0, (t.r - (F - 1) / 2) * s); Object.assign(t.e.style, { left: (x - 20) + "px", top: (y - 14) + "px", opacity: 1 }); });
+          const paso = Math.ceil(C / 8); EC.forEach((t) => { const [x, y] = E.proy((t.q - (C - 1) / 2) * s, 0, (F / 2) * s + 0.3); Object.assign(t.e.style, { left: x + "px", top: (y + 4) + "px", opacity: t.q % paso === 0 ? 1 : 0 }); });
+          const [x, y] = E.proy(maxB.m.position.x, maxB.h + 0.15, maxB.m.position.z); Object.assign(EM.style, { left: x + "px", top: y + "px", opacity: P.v > 0.95 ? 1 : 0 }); };
+        animar3d(i, t0, t1, E, draw, [[P, 0.5, 1.6]]);
+      }
+      if (window.THREE) D.tarjetas.forEach((c, i) => { const t0 = D.T[i], t1 = D.T[i + 1];
+        if (c.barras3d) barras3d(i, c, t0, t1); else if (c.mapa3d) mapa3d(i, c, t0, t1); else if (c.linea3d) linea3d(i, c, t0, t1); else if (c.histograma3d) histograma3d(i, c, t0, t1); });
+      // Cierre: logo y «Datos que cuentan.» fijos hasta el final (el bucle empalma con la portada)
+      const tE = D.T[D.T.length - 1];
+      tl.to("#bgc", { opacity: 0, duration: 0.3, ease: MOVE }, tE - 0.3);
+      tl.to("#head", { opacity: 0, duration: 0.3, ease: OUT }, tE - 0.3);
+      tl.fromTo("#endlogo", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.5, ease: IN }, tE + 0.05);
+      tl.fromTo("#endline", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: IN }, tE + 0.35);
+      // Subtítulos sincronizados con la voz
+      const caps = $("#caps");
+      D.caps.forEach(([a, b, s], i) => { const e = document.createElement("div"); e.className = "cap"; e.innerHTML = `<span>${s}</span>`; caps.appendChild(e);
+        tl.fromTo(e, { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none", immediateRender: false }, a); tl.to(e, { opacity: 0, duration: 0.12, ease: "none" }, Math.max(a + 0.2, b)); });
+      tl.to({}, { duration: 0.01 }, D.DUR - 0.01);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

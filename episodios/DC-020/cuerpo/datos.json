@@ -1,0 +1,61 @@
+{
+ "tema": "Lluvia del 7 al 12 de diciembre de 2026",
+ "transicion": "fundido",
+ "tarjetas": [
+  {
+   "ov": "Lluvia por estación · 7 al 12 dic.",
+   "big": 46,
+   "suf": " %",
+   "dec": 0,
+   "desc": "frente a la semana anterior: 17,4 mm, antes 32,4 mm",
+   "fondo": "navy",
+   "pre": "−"
+  },
+  {
+   "ov": "Lluvia por departamento · mm",
+   "frase": "Putumayo: [89,8 mm] por estación",
+   "fondo": "navy",
+   "mapa3d": {
+    "PUTUMAYO": 89.8,
+    "NARINO": 30.3,
+    "CAQUETA": 29.2,
+    "CHOCO": 28.2,
+    "RISARALDA": 27.8,
+    "BOYACA": 27.7,
+    "QUINDIO": 26.9,
+    "VALLE DEL CAUCA": 26.6,
+    "HUILA": 22.4,
+    "TOLIMA": 20.3,
+    "CAUCA": 20.0,
+    "CUNDINAMARCA": 19.8,
+    "CALDAS": 18.0,
+    "NORTE DE SANTANDER": 17.8,
+    "CORDOBA": 7.1,
+    "ANTIOQUIA": 7.1,
+    "SANTANDER": 6.2,
+    "MAGDALENA": 5.8,
+    "BOGOTA": 5.4,
+    "CESAR": 5.1,
+    "META": 4.5,
+    "BOLIVAR": 2.6,
+    "CASANARE": 2.5,
+    "SUCRE": 2.4,
+    "LA GUAJIRA": 0.6,
+    "ATLANTICO": 0.4
+   },
+   "mapa3d_top": 3
+  },
+  {
+   "ov": "414 estaciones con datos completos",
+   "big": null,
+   "frase": "[73 de 414] estaciones: menos de 1 mm en seis días. La mitad, en el Caribe y los Llanos.",
+   "fondo": "navy"
+  },
+  {
+   "ov": "Cómo leer este dato",
+   "big": null,
+   "frase": "Parecido a 2025: [16,2 mm] frente a 17,0. Falta el domingo 13.",
+   "fondo": "navy"
+  }
+ ]
+}
