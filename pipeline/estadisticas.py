@@ -50,8 +50,9 @@ def codigo_de(texto):
 
 
 METRICAS_FB = {
-    "reel": ["blue_reels_play_count", "post_impressions_unique", "post_video_avg_time_watched", "post_video_social_actions"],
-    "otro": ["post_impressions_unique", "post_clicks", "post_reactions_by_type_total"],
+    # post_impressions_unique y total_video_impressions fueron retiradas por Meta (Graph API v25, 2026): se usan las de vistas de medios.
+    "reel": ["blue_reels_play_count", "post_video_avg_time_watched", "post_video_social_actions", "post_video_followers"],
+    "otro": ["post_total_media_view_unique", "post_media_view", "post_clicks", "post_reactions_by_type_total"],
 }
 
 
@@ -193,7 +194,7 @@ def indicadores(D, filas):
     seg_tt = sum((p["m"].get("follows") or 0) for p, _ in tt)
     vistas_tt = sum((f["vistas"] or 0) for _, f in tt)
     fb = (D.get("facebook") or {}).get("publicaciones") or []
-    cuentas_fb = med([(x["m"] or {}).get("post_impressions_unique") for x in fb])
+    cuentas_fb = med([(x["m"] or {}).get("post_total_media_view_unique") for x in fb if x.get("tipo") != "reel"])
     valores = {"retencion_tiktok": med(ret), "mediana_tiktok": med([f["vistas"] for _, f in tt]),
                "compartidos_1000": round(1000 * comp / vistas, 2) if vistas else None,
                "seguidores_1000_tiktok": round(1000 * seg_tt / vistas_tt, 1) if vistas_tt and seg_tt else None,
@@ -204,7 +205,7 @@ def indicadores(D, filas):
                "compartidos_1000": "Compartidos por cada 1.000 vistas (todas las redes de Buffer)",
                "seguidores_1000_tiktok": "Seguidores por cada 1.000 vistas en TikTok (si Buffer lo entrega)",
                "alcance_instagram": "Mediana de alcance en Instagram", "mediana_threads": "Mediana de visualizaciones en Threads",
-               "cuentas_facebook": "Cuentas únicas por publicación en Facebook"}
+               "cuentas_facebook": "Cuentas únicas por publicación en Facebook (carruseles y fotos)"}
     for k, (base, m30, m90) in METAS.items():
         v = valores.get(k)
         L.append(f"| {nombres[k]} | {'—' if v is None else v} | {base} | {m30} | {m90} |")
