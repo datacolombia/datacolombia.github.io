@@ -541,6 +541,55 @@
     "camara": "cortes",
     "sonido": "pad"
    }
+  },
+  {
+   "codigo": "DC-020",
+   "fecha": "2026-12-14",
+   "tema": "Lluvia de la semana del 7 al 12 de diciembre de 2026 por departamento",
+   "datasets": [
+    "s54a-sgyg"
+   ],
+   "enfoque": "ultima_semana",
+   "territorio": "Colombia",
+   "periodo": "7 al 12 dic. 2026",
+   "hallazgo": "−46 % lluvia por estación frente a la semana anterior",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "cifra",
+     "contenido": "−46 %: 17,4 mm por estación del 7 al 12 de diciembre, frente a 32,4 mm del 30 de noviembre al 5 de diciembre (384 estaciones)"
+    },
+    {
+     "escena": 2,
+     "tipo": "mapa3d",
+     "contenido": "Mapa 3D: lluvia acumulada por estación del 7 al 12 de diciembre, por departamento con al menos 5 estaciones (leyenda: Putumayo, Nariño, Caquetá)"
+    },
+    {
+     "escena": 3,
+     "tipo": "frase",
+     "contenido": "73 de 414 estaciones con menos de 1 mm en seis días; la mitad en el Caribe y los Llanos"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Mismos días de 2025: 17,0 mm frente a 16,2 mm (325 estaciones); falta el domingo 13"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "ambiente",
+   "huella": {
+    "formato": "A",
+    "grafica": "cifra",
+    "apertura": "portada",
+    "duracion": "media",
+    "escenas": "cortes",
+    "fondo": "navy",
+    "camara": "cortes",
+    "sonido": "piano"
+   }
   }
  ]
 }

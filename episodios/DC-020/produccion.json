@@ -1,0 +1,83 @@
+{
+ "codigo": "DC-020",
+ "duracion": 19.84,
+ "T": [
+  0.0,
+  5.55,
+  9.82,
+  13.57,
+  17.29
+ ],
+ "caps": [
+  [
+   0.25,
+   3.38,
+   "Del 7 al 12 de diciembre llovió casi"
+  ],
+  [
+   3.38,
+   5.41,
+   "la mitad que la semana anterior."
+  ],
+  [
+   5.81,
+   7.67,
+   "Putumayo encabeza:"
+  ],
+  [
+   7.67,
+   9.64,
+   "casi 90 milímetros."
+  ],
+  [
+   10.13,
+   11.78,
+   "Una de cada seis estaciones"
+  ],
+  [
+   11.78,
+   13.42,
+   "casi no registró lluvia."
+  ],
+  [
+   13.84,
+   15.52,
+   "Es parecido a hace un año."
+  ],
+  [
+   15.52,
+   17.13,
+   "Aún falta el domingo."
+  ]
+ ],
+ "variante_musical": "Do# mayor · I-II-vi-V · 68 BPM · arpegio lento · vidrio",
+ "texto_hablado": [
+  "Del siete al doce de diciembre llovió casi la mitad que la semana anterior.",
+  "Putumayo encabeza: casi noventa milímetros.",
+  "Una de cada seis estaciones casi no registró lluvia.",
+  "Es parecido a hace un año. Aún falta el domingo."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-AMB-020",
+ "huella": {
+  "formato": "A",
+  "grafica": "cifra",
+  "apertura": "portada",
+  "duracion": "media",
+  "escenas": "cortes",
+  "fondo": "navy",
+  "camara": "cortes",
+  "sonido": "piano"
+ },
+ "miniatura_ms": 275,
+ "caracteres_voz": 221,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 19.84,
+  "lufs": -16.0,
+  "pico_dbfs": -3.3
+ },
+ "firma_video": 18.14
+}

@@ -178,5 +178,14 @@
   "textura": "arpegio_lento",
   "timbre": "cristal",
   "nombre": "Do# mayor · I-V-vi-IV · 63 BPM · arpegio lento · cristal"
+ },
+ "DC-020": {
+  "tonica": 1,
+  "modo": "mayor",
+  "prog": "I-II-vi-V",
+  "bpm": 68,
+  "textura": "arpegio_lento",
+  "timbre": "vidrio",
+  "nombre": "Do# mayor · I-II-vi-V · 68 BPM · arpegio lento · vidrio"
  }
 }
