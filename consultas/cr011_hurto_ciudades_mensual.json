@@ -1,0 +1,4 @@
+{"nombre": "cr011_hurto_ciudades_mensual", "dataset": "4rxi-8m8d",
+ "params": {"$select": "municipio, date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos",
+            "$where": "fecha_hecho >= '2024-01-01T00:00:00' and municipio in ('BOGOTA D.C.','MEDELLIN','CALI','BARRANQUILLA','CARTAGENA DE INDIAS','SOACHA','IBAGUE','BUCARAMANGA','VILLAVICENCIO','NEIVA','PASTO','CUCUTA','SANTA MARTA')",
+            "$group": "municipio, mes", "$order": "municipio, mes", "$limit": 5000}}
