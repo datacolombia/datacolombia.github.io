@@ -5,7 +5,7 @@
  "publicar_en": "2026-12-15T07:40:00-05:00",
  "seccion": "sociedad",
  "codigo_seccion": "SEG",
- "tema": "Hurto a personas en las ciudades, septiembre de 2026 frente a septiembre de 2025",
+ "tema": "Hurto a personas por ciudad, septiembre de 2026",
  "enfoque": "territorio_ranking",
  "territorio": "Colombia (ciudades)",
  "sensible": false,
@@ -93,7 +93,7 @@
    "tipo": "cifra",
    "ov": "Colombia · hurtos a personas en septiembre",
    "big": 21020,
-   "desc": "[16 % menos] que en septiembre de 2025, cuando hubo 25.132",
+   "desc": "[16 % menos] que en septiembre de 2025, cuando hubo 25.132",
    "barras": [
     [
      "Sep. 2023",
@@ -116,7 +116,7 @@
   {
    "tipo": "grafica",
    "ov": "Hurtos a personas por departamento · sep. 2026",
-   "texto": "[Bogotá] reúne el 38 % del país; hace un año, el 46 %",
+   "texto": "[Bogotá] reúne el 38 % del país; hace un año, el 46 %",
    "mapa3d": {
     "BOGOTA": 8085,
     "ANTIOQUIA": 2485,
@@ -155,12 +155,12 @@
   {
    "tipo": "texto",
    "ov": "Ciudades con más hurtos · sep. 2026 frente a 2025",
-   "texto": "Bajan Pasto −45 %, [Bogotá −30 %], Bucaramanga −28 % y Medellín −18 %. Suben Cartagena +89 %, Cúcuta +47 %, Santa Marta +44 % y Soacha +30 %."
+   "texto": "Bajan Pasto −45 %, [Bogotá −30 %], Bucaramanga −28 % y Medellín −18 %. Suben Cartagena +89 %, Cúcuta +47 %, Santa Marta +44 % y Soacha +30 %."
   },
   {
    "tipo": "grafica",
    "ov": "Cartagena · hurtos por mes, ene. 2024 a oct. 2026",
-   "texto": "Sube 89 %, pero [vuelve al nivel de 2024]: de julio de 2025 a agosto de 2026 registró entre 229 y 505 al mes",
+   "texto": "Sube 89 %, pero [vuelve al nivel de 2024]: de julio de 2025 a agosto de 2026 registró entre 229 y 505 al mes",
    "linea3d": [
     [
      "Ene. 2024",
