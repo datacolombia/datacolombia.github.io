@@ -1,0 +1,2234 @@
+{
+ "consulta": {
+  "nombre": "cr011_hurto_ciudades_mensual",
+  "dataset": "4rxi-8m8d",
+  "params": {
+   "$select": "municipio, date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2024-01-01T00:00:00' and municipio in ('BOGOTA D.C.','MEDELLIN','CALI','BARRANQUILLA','CARTAGENA DE INDIAS','SOACHA','IBAGUE','BUCARAMANGA','VILLAVICENCIO','NEIVA','PASTO','CUCUTA','SANTA MARTA')",
+   "$group": "municipio, mes",
+   "$order": "municipio, mes",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/4rxi-8m8d.json?%24select=municipio%2C+date_trunc_ym%28fecha_hecho%29+as+mes%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+municipio+in+%28%27BOGOTA+D.C.%27%2C%27MEDELLIN%27%2C%27CALI%27%2C%27BARRANQUILLA%27%2C%27CARTAGENA+DE+INDIAS%27%2C%27SOACHA%27%2C%27IBAGUE%27%2C%27BUCARAMANGA%27%2C%27VILLAVICENCIO%27%2C%27NEIVA%27%2C%27PASTO%27%2C%27CUCUTA%27%2C%27SANTA+MARTA%27%29&%24group=municipio%2C+mes&%24order=municipio%2C+mes&%24limit=5000",
+ "extraido": "2026-12-15T07:54:41.245245+00:00",
+ "meta": {
+  "id": "4rxi-8m8d",
+  "nombre": "HURTO PERSONAS",
+  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "actualizado": "2026-11-17T20:50:26+00:00",
+  "url": "https://www.datos.gov.co/d/4rxi-8m8d"
+ },
+ "filas": [
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "410"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "353"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "266"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "225"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "287"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "310"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "440"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "953"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "1113"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "1040"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "1132"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "961"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "784"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "712"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "583"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "416"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "1037"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "876"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "954"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "988"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "981"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "1111"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "939"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "806"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "761"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "997"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "697"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "649"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "631"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "598"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "681"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "864"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "918"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "690"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "11424"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "11350"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "9901"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "11970"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "11607"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "9147"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "10055"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "10742"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "10899"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "11851"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "12127"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "9431"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "9790"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "11287"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "11653"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "11677"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "9789"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "10777"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "11869"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "11274"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "11557"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "12228"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "5416"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "5700"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "11822"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "10787"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "9463"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "8726"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "8943"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "8370"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "9653"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "9653"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "8085"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "6559"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "634"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "590"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "494"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "559"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "611"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "676"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "567"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "604"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "590"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "544"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "549"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "491"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "468"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "451"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "441"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "465"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "484"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "377"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "439"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "410"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "576"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "478"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "447"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "347"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "379"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "391"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "440"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "380"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "402"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "355"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "432"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "470"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "416"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "285"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "2097"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "1968"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "1763"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "1884"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "1965"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "1708"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "1830"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "1900"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "1795"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "1745"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "1730"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "1607"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "1444"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "1435"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "1643"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "1641"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "1419"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "1201"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "1408"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "1367"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "1409"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "1623"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "1617"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "1778"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "1354"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "1060"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "1143"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "1151"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "1261"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "1092"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "1208"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "1052"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "1243"
+  },
+  {
+   "municipio": "CALI",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "1205"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "753"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "577"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "576"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "546"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "491"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "522"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "584"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "644"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "606"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "681"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "736"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "533"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "690"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "529"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "599"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "669"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "708"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "491"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "381"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "360"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "341"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "442"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "505"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "373"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "332"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "229"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "251"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "248"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "318"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "231"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "262"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "301"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "646"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "586"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "311"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "235"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "219"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "255"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "254"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "209"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "218"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "233"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "221"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "225"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "240"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "192"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "215"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "215"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "202"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "209"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "215"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "162"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "170"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "192"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "190"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "194"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "94"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "125"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "144"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "143"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "164"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "130"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "152"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "209"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "221"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "202"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "279"
+  },
+  {
+   "municipio": "CUCUTA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "281"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "483"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "423"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "415"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "395"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "411"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "392"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "342"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "361"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "351"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "331"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "333"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "325"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "316"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "277"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "304"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "325"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "325"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "405"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "346"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "384"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "421"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "467"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "440"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "451"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "444"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "382"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "404"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "333"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "433"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "442"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "352"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "401"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "449"
+  },
+  {
+   "municipio": "IBAGUE",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "425"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "2360"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "2274"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "2070"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "2364"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "2475"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "2164"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "2189"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "2322"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "2103"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "1895"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "1642"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "1314"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "1586"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "1803"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "2049"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "1888"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "2003"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "1809"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "1703"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "2287"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "2167"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "2722"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "2575"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "2332"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "2388"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "1913"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "2506"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "2234"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "2518"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "2086"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "2195"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "2260"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "1779"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "870"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "542"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "405"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "345"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "411"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "465"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "514"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "457"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "605"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "466"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "450"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "397"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "330"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "370"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "277"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "428"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "350"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "322"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "446"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "380"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "235"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "277"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "475"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "498"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "418"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "447"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "420"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "356"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "318"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "338"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "459"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "412"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "399"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "349"
+  },
+  {
+   "municipio": "NEIVA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "375"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "682"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "562"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "523"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "562"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "650"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "479"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "547"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "557"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "487"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "515"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "540"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "439"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "609"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "430"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "487"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "468"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "422"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "529"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "595"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "603"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "576"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "650"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "547"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "583"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "994"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "585"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "591"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "603"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "605"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "383"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "329"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "342"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "317"
+  },
+  {
+   "municipio": "PASTO",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "403"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "433"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "324"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "349"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "377"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "335"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "309"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "381"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "352"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "330"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "328"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "311"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "409"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "411"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "303"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "319"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "211"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "173"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "151"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "241"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "188"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "158"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "169"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "248"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "148"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "75"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "76"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "75"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "86"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "149"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "120"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "209"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "177"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "227"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "214"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "518"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "509"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "396"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "461"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "460"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "366"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "454"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "444"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "351"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "428"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "351"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "346"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "421"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "377"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "416"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "383"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "343"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "376"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "442"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "374"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "455"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "662"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "568"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "543"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "163"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "381"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "455"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "449"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "535"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "548"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "570"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "546"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "590"
+  },
+  {
+   "municipio": "SOACHA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "350"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "566"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "499"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "469"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "469"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "439"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "489"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "428"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "438"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "439"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "555"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "436"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "390"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "445"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "392"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "461"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "434"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "388"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "352"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "440"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "434"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "368"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "439"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "379"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "407"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "380"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "354"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "332"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "293"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "383"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "415"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "360"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "396"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "413"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "393"
+  }
+ ]
+}
