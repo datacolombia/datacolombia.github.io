@@ -1,0 +1,323 @@
+{
+ "codigo": "CR-011",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-15T07:40:00-05:00",
+ "seccion": "sociedad",
+ "codigo_seccion": "SEG",
+ "tema": "Hurto a personas en las ciudades, septiembre de 2026 frente a septiembre de 2025",
+ "enfoque": "territorio_ranking",
+ "territorio": "Colombia (ciudades)",
+ "sensible": false,
+ "periodo": "Septiembre de 2026, el último mes completo, frente a septiembre de 2025",
+ "datos_recientes": false,
+ "ultimo_dato": "2026-10-31",
+ "serie": "perspectiva",
+ "bolsillo": true,
+ "gancho": {
+  "tipo": "pregunta",
+  "texto": "¿Bajó el hurto en su ciudad? En el país, 16 % menos en septiembre; en Bogotá, 3.472 denuncias menos."
+ },
+ "giro": {
+  "tipo": 7,
+  "texto": "Cartagena sube 89 %, pero vuelve a su nivel de 2024: entre julio de 2025 y agosto de 2026 registró de 229 a 505 hurtos al mes."
+ },
+ "limite": {
+  "tipo": 1,
+  "texto": "Septiembre aún puede subir con denuncias tardías; octubre y noviembre todavía no están completos."
+ },
+ "pregunta_publico": "¿En su barrio se siente lo mismo que muestran los datos?",
+ "ab": null,
+ "cambio": "Gancho del plan (contraste Bogotá frente a Cartagena) pasa a pregunta, y el giro de tipo 3 (Cartagena del puesto 10 al 5) a tipo 7 (giro de método): la serie mensual de Cartagena muestra que septiembre de 2026 (646) vuelve al nivel de 2024 (606 en septiembre de 2024) después de catorce meses con cifras bajas (229–505), así que el +89 % no se titula como aumento. Sin fotos: no llegaron.",
+ "excepcion_fotos": "No llegaron fotos para el 15 de diciembre (plazo: 14 dic., 22:00) y el banco solo tiene una foto de cifras (datáfono) que no corresponde al tema; carrusel sin fotos, con diapositivas de gráfica y texto en su lugar.",
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4rxi-8m8d",
+   "nombre": "Hurto a personas",
+   "consulta": "datos/w51_hurto_muni_mes.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4rxi-8m8d",
+   "nombre": "Hurto a personas",
+   "consulta": "datos/hurto_mensual.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4rxi-8m8d",
+   "nombre": "Hurto a personas",
+   "consulta": "datos/cr011_hurto_ciudades_mensual.json"
+  }
+ ],
+ "texto_publicacion": "En septiembre de 2026, el último mes completo, se denunciaron 21.020 hurtos a personas en Colombia, 16 % menos que en septiembre de 2025 (25.132), según el Ministerio de Defensa Nacional. Bogotá registró 8.085, 3.472 menos (−30 %), y pasó del 46 % al 38 % del total del país. Cartagena sube 89 %, pero vuelve a su nivel de 2024 después de catorce meses con cifras bajas. La base cuenta denuncias por fecha del hecho; octubre y noviembre aún no están completos.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 15 dic. 2026.\n#DataColombia #Hurto #DatosAbiertos",
+ "texto_tiktok": "¿Bajó el hurto a personas en su ciudad? Septiembre de 2026 frente a 2025, ciudad por ciudad: Bogotá, Medellín, Cali, Cartagena, Cúcuta. Hurto en Colombia, seguridad ciudadana, denuncias. ¿En su barrio se siente lo mismo que muestran los datos?",
+ "texto_instagram": "En septiembre se denunciaron 16 % menos hurtos a personas que hace un año en Colombia.\nSon 4.112 denuncias menos en un mes, unas 137 menos cada día.\nEl mapa muestra los hurtos por departamento: Bogotá reúne el 38 % del país; hace un año, el 46 %. En Cartagena, el aumento de 89 % devuelve la cifra al nivel de 2024.\nSon denuncias, no todos los hurtos, y septiembre aún puede subir con registros tardíos.",
+ "texto_threads": "Hurto a personas, septiembre de 2026 frente a septiembre de 2025:\n1. Pasto −45 %\n2. Bogotá −30 %\n3. Bucaramanga −28 %\n4. Medellín −18 %\nSuben: Cartagena +89 % (vuelve a su nivel de 2024), Cúcuta +47 %, Santa Marta +44 %.\nColombia: −16 %.\n¿En su barrio se siente lo mismo que muestran los datos?",
+ "texto_facebook": "¿Bajó el hurto en Bogotá? Sí: 8.085 denuncias en septiembre, 3.472 menos que hace un año (−30 %).\nEn todo el país se denunciaron 21.020 hurtos a personas en septiembre de 2026, 16 % menos que en septiembre de 2025, según el Ministerio de Defensa Nacional. Bogotá pasó del 46 % al 38 % del total. Son denuncias por fecha del hecho; septiembre aún puede subir con registros tardíos.",
+ "hashtags": [
+  "#DataColombia",
+  "#Hurto",
+  "#DatosAbiertos"
+ ],
+ "expediente": {
+  "pregunta": "¿En qué ciudades bajó y en cuáles subió el hurto a personas en septiembre de 2026, el último mes completo, frente a septiembre de 2025?",
+  "metodo": "La base «Hurto a personas» (4rxi-8m8d) del Ministerio de Defensa Nacional, actualizada el 17 de noviembre de 2026, trae denuncias de hurto a personas con fecha del hecho, municipio y una columna de cantidad. Sumamos la cantidad por municipio y mes (no contamos filas). Septiembre de 2026 es el último mes completo: octubre llega parcial y noviembre no está. Comparamos septiembre de 2026 con septiembre de 2025 (y 2023 y 2024 como contexto) y revisamos la serie mensual de enero de 2024 a octubre de 2026 de las 13 ciudades con más casos. Cifras recalculadas con código el 15 de diciembre de 2026.",
+  "hallazgos": [
+   "Septiembre de 2026: 21.020 hurtos a personas en Colombia, 16,4 % menos que en septiembre de 2025 (25.132); en septiembre de 2024 fueron 26.501 y en 2023, 31.575.",
+   "Bogotá: 8.085 en septiembre de 2026 frente a 11.557 un año antes (−3.472, −30 %); su participación en el total pasa de 46 % a 38 %. En 2026 Bogotá registra entre 8.085 y 11.822 al mes, por debajo de los meses de 2025 (salvo noviembre y diciembre de 2025, con 5.416 y 5.700, valores atípicos).",
+   "Bajan también Pasto (576 a 317, −45 %), Bucaramanga (576 a 416, −28 %), Medellín (2.167 a 1.779, −18 %) y Cali (1.409 a 1.243, −12 %).",
+   "Suben Cartagena (341 a 646, +89 %), Cúcuta (190 a 279, +47 %), Santa Marta (158 a 227, +44 %), Soacha (455 a 590, +30 %) y Neiva (277 a 349, +26 %). Cartagena pasa del décimo al quinto lugar entre los municipios con más casos.",
+   "En Cartagena, septiembre de 2026 (646) es similar a septiembre de 2024 (606). Entre julio de 2025 y agosto de 2026 la ciudad registró entre 229 y 505 hurtos al mes, frente a 491–753 en 2024 y el primer semestre de 2025."
+  ],
+  "limitaciones": [
+   "Son denuncias registradas, no todos los hurtos: el delito que no se denuncia no aparece.",
+   "Septiembre aún puede subir con denuncias tardías; octubre y noviembre de 2026 no están completos y no se usan.",
+   "Las series mensuales de varias ciudades tienen meses atípicos (Bogotá en noviembre y diciembre de 2025, Cartagena de julio de 2025 a agosto de 2026, Santa Marta a comienzos de 2026). La base no permite saber si responden a cambios de registro o a variaciones reales; por eso el aumento de Cartagena no se presenta como un alza del delito.",
+   "Una comparación de un solo mes es volátil en ciudades con pocos casos."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "¿Bajó el hurto en su ciudad?",
+   "subtitulo": "Perspectiva · hurto a personas, septiembre de 2026 frente a 2025",
+   "cifra": "−16 %"
+  },
+  {
+   "tipo": "texto",
+   "ov": "Qué se mide",
+   "texto": "Hurtos a personas denunciados ante la Policía, contados por la fecha del hecho. [Septiembre de 2026] es el último mes completo; se compara con septiembre de 2025."
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Colombia · hurtos a personas en septiembre",
+   "big": 21020,
+   "desc": "[16 % menos] que en septiembre de 2025, cuando hubo 25.132",
+   "barras": [
+    [
+     "Sep. 2023",
+     31575
+    ],
+    [
+     "Sep. 2024",
+     26501
+    ],
+    [
+     "Sep. 2025",
+     25132
+    ],
+    [
+     "Sep. 2026",
+     21020
+    ]
+   ]
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Hurtos a personas por departamento · sep. 2026",
+   "texto": "[Bogotá] reúne el 38 % del país; hace un año, el 46 %",
+   "mapa3d": {
+    "BOGOTA": 8085,
+    "ANTIOQUIA": 2485,
+    "VALLE DEL CAUCA": 1658,
+    "CUNDINAMARCA": 1316,
+    "ATLANTICO": 1274,
+    "BOLIVAR": 735,
+    "SANTANDER": 720,
+    "TOLIMA": 627,
+    "META": 493,
+    "NARINO": 490,
+    "HUILA": 478,
+    "CAUCA": 444,
+    "NORTE DE SANTANDER": 384,
+    "BOYACA": 275,
+    "MAGDALENA": 271,
+    "CESAR": 270,
+    "RISARALDA": 202,
+    "CORDOBA": 141,
+    "CASANARE": 119,
+    "QUINDIO": 102,
+    "CALDAS": 99,
+    "CAQUETA": 79,
+    "LA GUAJIRA": 71,
+    "SUCRE": 70,
+    "ARAUCA": 41,
+    "PUTUMAYO": 23,
+    "GUAVIARE": 15,
+    "CHOCO": 15,
+    "AMAZONAS": 5,
+    "VICHADA": 2,
+    "GUAINIA": 2,
+    "VAUPES": 2
+   }
+  },
+  {
+   "tipo": "texto",
+   "ov": "Ciudades con más hurtos · sep. 2026 frente a 2025",
+   "texto": "Bajan Pasto −45 %, [Bogotá −30 %], Bucaramanga −28 % y Medellín −18 %. Suben Cartagena +89 %, Cúcuta +47 %, Santa Marta +44 % y Soacha +30 %."
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Cartagena · hurtos por mes, ene. 2024 a oct. 2026",
+   "texto": "Sube 89 %, pero [vuelve al nivel de 2024]: de julio de 2025 a agosto de 2026 registró entre 229 y 505 al mes",
+   "linea3d": [
+    [
+     "Ene. 2024",
+     753
+    ],
+    [
+     "Feb.",
+     577
+    ],
+    [
+     "Mar.",
+     576
+    ],
+    [
+     "Abr.",
+     546
+    ],
+    [
+     "May.",
+     491
+    ],
+    [
+     "Jun.",
+     522
+    ],
+    [
+     "Jul.",
+     584
+    ],
+    [
+     "Ago.",
+     644
+    ],
+    [
+     "Sep. 2024",
+     606
+    ],
+    [
+     "Oct.",
+     681
+    ],
+    [
+     "Nov.",
+     736
+    ],
+    [
+     "Dic.",
+     533
+    ],
+    [
+     "Ene. 2025",
+     690
+    ],
+    [
+     "Feb.",
+     529
+    ],
+    [
+     "Mar.",
+     599
+    ],
+    [
+     "Abr.",
+     669
+    ],
+    [
+     "May.",
+     708
+    ],
+    [
+     "Jun.",
+     491
+    ],
+    [
+     "Jul.",
+     381
+    ],
+    [
+     "Ago.",
+     360
+    ],
+    [
+     "Sep. 2025",
+     341
+    ],
+    [
+     "Oct.",
+     442
+    ],
+    [
+     "Nov.",
+     505
+    ],
+    [
+     "Dic.",
+     373
+    ],
+    [
+     "Ene. 2026",
+     332
+    ],
+    [
+     "Feb.",
+     229
+    ],
+    [
+     "Mar.",
+     251
+    ],
+    [
+     "Abr.",
+     248
+    ],
+    [
+     "May.",
+     318
+    ],
+    [
+     "Jun.",
+     231
+    ],
+    [
+     "Jul.",
+     262
+    ],
+    [
+     "Ago.",
+     301
+    ],
+    [
+     "Sep. 2026",
+     646
+    ],
+    [
+     "Oct. 2026",
+     586
+    ]
+   ],
+   "linea3d_marcas": [
+    8,
+    20,
+    32
+   ],
+   "linea3d_desde_cero": true
+  },
+  {
+   "tipo": "metodo",
+   "texto": "Son [denuncias], no todos los hurtos. Se cuentan por fecha del hecho: septiembre aún puede subir con registros tardíos; octubre y noviembre no están completos."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Ministerio de Defensa Nacional",
+   "conjunto": "Hurto a personas (4rxi-8m8d)",
+   "consulta": "15 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
