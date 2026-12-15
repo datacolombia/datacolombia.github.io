@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/qzsc-9esp.json?%24select=fecha_corte%2C+tipo_de_cr_dito%2C+producto_de_cr_dito%2C+sum%28montos_desembolsados%29+as+monto%2C+sum%28numero_de_creditos%29+as+creditos%2C+sum%28tasa_efectiva_promedio+%2A+montos_desembolsados%29+as+tasa_x_monto&%24where=upper%28producto_de_cr_dito%29+like+%27%25VIVIENDA%25%27+or+upper%28producto_de_cr_dito%29+like+%27%25HABITACIONAL%25%27&%24group=fecha_corte%2C+tipo_de_cr_dito%2C+producto_de_cr_dito&%24order=fecha_corte&%24limit=5000",
- "extraido": "2026-12-14T05:52:36.443757+00:00",
+ "extraido": "2026-12-15T02:10:32.881193+00:00",
  "meta": {
   "id": "qzsc-9esp",
   "nombre": "Tasas de interés activas por tipo de crédito – Últimos dos meses",
   "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
-  "actualizado": "2026-12-05T00:34:17+00:00",
+  "actualizado": "2026-12-14T15:25:36+00:00",
   "url": "https://www.datos.gov.co/d/qzsc-9esp"
  },
  "filas": [
@@ -1563,6 +1563,190 @@
    "monto": "12877571928.40",
    "creditos": "63",
    "tasa_x_monto": "95774611631.4177"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "monto": "47942360782",
+   "creditos": "27",
+   "tasa_x_monto": "703083989420.83"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "monto": "32863738956",
+   "creditos": "16",
+   "tasa_x_monto": "258711113310.64"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos)",
+   "monto": "41320003544",
+   "creditos": "35",
+   "tasa_x_monto": "599143694734.08"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en uvr)",
+   "monto": "50180962000",
+   "creditos": "25",
+   "tasa_x_monto": "369173462500.00"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial ordinario",
+   "producto_de_cr_dito": "Leasing financiero - financiación inmuebles diferente de habitacional",
+   "monto": "47886132052",
+   "creditos": "32",
+   "tasa_x_monto": "791375797260.48"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "monto": "37991396703",
+   "creditos": "21",
+   "tasa_x_monto": "276545344448.25"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos)",
+   "monto": "1165000000",
+   "creditos": "2",
+   "tasa_x_monto": "17416750000.00"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Comercial preferencial o corporativo",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "monto": "57510080056",
+   "creditos": "33",
+   "tasa_x_monto": "400951009876.00"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda no vis (colocación en pesos)",
+   "monto": "253788303149.03",
+   "creditos": "1116",
+   "tasa_x_monto": "3881672328205.9224"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda no vis (colocación en uvr)",
+   "monto": "24266350356.23",
+   "creditos": "95",
+   "tasa_x_monto": "213084923538.1040"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda vis (colocación en pesos)",
+   "monto": "202654631576.49",
+   "creditos": "1766",
+   "tasa_x_monto": "2912213478556.9369"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición de vivienda vis (colocación en uvr)",
+   "monto": "104283516371.72",
+   "creditos": "803",
+   "tasa_x_monto": "813581986705.9849"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional no vis (colocación en pesos)",
+   "monto": "77908059229",
+   "creditos": "192",
+   "tasa_x_monto": "1136857160735.10"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional no vis (colocación en uvr)",
+   "monto": "6222785223",
+   "creditos": "6",
+   "tasa_x_monto": "51709759341.30"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional vis (colocación en pesos)",
+   "monto": "6330269647",
+   "creditos": "43",
+   "tasa_x_monto": "85157134400.90"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Adquisición leasing habitacional vis (colocación en uvr)",
+   "monto": "290000000",
+   "creditos": "2",
+   "tasa_x_monto": "2349000000.0"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual no vis (colocación en pesos)",
+   "monto": "9986242552",
+   "creditos": "57",
+   "tasa_x_monto": "152791906564.33"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual no vis (colocación en uvr)",
+   "monto": "643877485",
+   "creditos": "4",
+   "tasa_x_monto": "6381944343.4"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual vis (colocación en pesos)",
+   "monto": "2461676115",
+   "creditos": "36",
+   "tasa_x_monto": "36877895384.5"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Construcción de vivienda individual vis (colocación en uvr)",
+   "monto": "169000000",
+   "creditos": "4",
+   "tasa_x_monto": "1547150000.00"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Libranza adquisición de vivienda diferente de vis (colocación en pesos)",
+   "monto": "10461839111.13",
+   "creditos": "27",
+   "tasa_x_monto": "93544274628.7462"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Libranza adquisición de vivienda vis (colocación en pesos)",
+   "monto": "3706546538.60",
+   "creditos": "29",
+   "tasa_x_monto": "33150036801.7120"
+  },
+  {
+   "fecha_corte": "2026-12-04T00:00:00.000",
+   "tipo_de_cr_dito": "Vivienda",
+   "producto_de_cr_dito": "Vivienda empleados",
+   "monto": "14395267977.22",
+   "creditos": "73",
+   "tasa_x_monto": "102891074187.400"
   }
  ]
 }
