@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/qzsc-9esp.json?%24select=fecha_corte%2C+tipo_de_cr_dito%2C+producto_de_cr_dito%2C+sum%28montos_desembolsados%29+as+monto%2C+sum%28numero_de_creditos%29+as+creditos%2C+sum%28tasa_efectiva_promedio+%2A+montos_desembolsados%29+as+tasa_x_monto&%24where=upper%28producto_de_cr_dito%29+like+%27%25VIVIENDA%25%27+or+upper%28producto_de_cr_dito%29+like+%27%25HABITACIONAL%25%27&%24group=fecha_corte%2C+tipo_de_cr_dito%2C+producto_de_cr_dito&%24order=fecha_corte&%24limit=5000",
- "extraido": "2026-12-15T08:04:06.753037+00:00",
+ "extraido": "2026-12-16T02:39:14.210429+00:00",
  "meta": {
   "id": "qzsc-9esp",
   "nombre": "Tasas de interés activas por tipo de crédito – Últimos dos meses",
   "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
-  "actualizado": "2026-12-14T15:25:36+00:00",
+  "actualizado": "2026-12-15T23:38:43+00:00",
   "url": "https://www.datos.gov.co/d/qzsc-9esp"
  },
  "filas": [
@@ -63,7 +63,7 @@
   {
    "fecha_corte": "2026-10-02T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos) ",
    "monto": "702000000",
    "creditos": "1",
    "tasa_x_monto": "10179000000.0"
@@ -71,7 +71,7 @@
   {
    "fecha_corte": "2026-10-02T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr) ",
    "monto": "61092420004",
    "creditos": "30",
    "tasa_x_monto": "440218061030.20"
@@ -79,7 +79,7 @@
   {
    "fecha_corte": "2026-10-02T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos) ",
    "monto": "497000000",
    "creditos": "1",
    "tasa_x_monto": "7430150000.00"
@@ -87,7 +87,7 @@
   {
    "fecha_corte": "2026-10-02T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr) ",
    "monto": "50901890929",
    "creditos": "26",
    "tasa_x_monto": "353173131277.85"
@@ -255,7 +255,7 @@
   {
    "fecha_corte": "2026-10-09T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr) ",
    "monto": "33760978084",
    "creditos": "21",
    "tasa_x_monto": "243381230151.00"
@@ -263,7 +263,7 @@
   {
    "fecha_corte": "2026-10-09T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr) ",
    "monto": "65364874263",
    "creditos": "39",
    "tasa_x_monto": "449366219528.58"
@@ -407,7 +407,7 @@
   {
    "fecha_corte": "2026-10-16T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos) ",
    "monto": "2200000000",
    "creditos": "2",
    "tasa_x_monto": "32350000000.00"
@@ -415,7 +415,7 @@
   {
    "fecha_corte": "2026-10-16T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr) ",
    "monto": "45990264960",
    "creditos": "26",
    "tasa_x_monto": "333423754976.00"
@@ -423,7 +423,7 @@
   {
    "fecha_corte": "2026-10-16T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr) ",
    "monto": "33871653144",
    "creditos": "26",
    "tasa_x_monto": "230390509248.48"
@@ -575,7 +575,7 @@
   {
    "fecha_corte": "2026-10-23T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos) ",
    "monto": "2000000000",
    "creditos": "1",
    "tasa_x_monto": "29900000000.00"
@@ -583,7 +583,7 @@
   {
    "fecha_corte": "2026-10-23T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr) ",
    "monto": "51997433664",
    "creditos": "30",
    "tasa_x_monto": "382959615896.00"
@@ -591,7 +591,7 @@
   {
    "fecha_corte": "2026-10-23T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr) ",
    "monto": "48731905403.6",
    "creditos": "38",
    "tasa_x_monto": "336476296585.840"
@@ -743,7 +743,7 @@
   {
    "fecha_corte": "2026-10-30T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr) ",
    "monto": "45467139399",
    "creditos": "31",
    "tasa_x_monto": "327047662842.25"
@@ -751,7 +751,7 @@
   {
    "fecha_corte": "2026-10-30T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos) ",
    "monto": "200000000",
    "creditos": "1",
    "tasa_x_monto": "2990000000.00"
@@ -759,7 +759,7 @@
   {
    "fecha_corte": "2026-10-30T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr) ",
    "monto": "47290107154",
    "creditos": "28",
    "tasa_x_monto": "333009390713.28"
@@ -919,7 +919,7 @@
   {
    "fecha_corte": "2026-11-06T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr) ",
    "monto": "42496500000",
    "creditos": "22",
    "tasa_x_monto": "304292475000.00"
@@ -927,7 +927,7 @@
   {
    "fecha_corte": "2026-11-06T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr) ",
    "monto": "40846346600",
    "creditos": "26",
    "tasa_x_monto": "295266245520.00"
@@ -1095,7 +1095,7 @@
   {
    "fecha_corte": "2026-11-13T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos) ",
    "monto": "884000000",
    "creditos": "1",
    "tasa_x_monto": "13215800000.00"
@@ -1103,7 +1103,7 @@
   {
    "fecha_corte": "2026-11-13T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr) ",
    "monto": "54294200700",
    "creditos": "28",
    "tasa_x_monto": "386300434900.00"
@@ -1111,7 +1111,7 @@
   {
    "fecha_corte": "2026-11-13T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr) ",
    "monto": "47253407992",
    "creditos": "32",
    "tasa_x_monto": "328202619204.80"
@@ -1263,7 +1263,7 @@
   {
    "fecha_corte": "2026-11-20T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr) ",
    "monto": "15734000000",
    "creditos": "10",
    "tasa_x_monto": "112319500000.00"
@@ -1271,7 +1271,7 @@
   {
    "fecha_corte": "2026-11-20T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos) ",
    "monto": "1289000000",
    "creditos": "2",
    "tasa_x_monto": "19081350000.00"
@@ -1279,7 +1279,7 @@
   {
    "fecha_corte": "2026-11-20T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr) ",
    "monto": "41641840000",
    "creditos": "29",
    "tasa_x_monto": "288461074000.00"
@@ -1431,7 +1431,7 @@
   {
    "fecha_corte": "2026-11-27T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en pesos) ",
    "monto": "1047000000",
    "creditos": "1",
    "tasa_x_monto": "15181500000.0"
@@ -1439,7 +1439,7 @@
   {
    "fecha_corte": "2026-11-27T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr) ",
    "monto": "32295500000",
    "creditos": "28",
    "tasa_x_monto": "233124140000.00"
@@ -1447,7 +1447,7 @@
   {
    "fecha_corte": "2026-11-27T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr) ",
    "monto": "120159654500",
    "creditos": "47",
    "tasa_x_monto": "829832059225.00"
@@ -1607,7 +1607,7 @@
   {
    "fecha_corte": "2026-12-04T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda no vis (colocación en uvr) ",
    "monto": "37991396703",
    "creditos": "21",
    "tasa_x_monto": "276545344448.25"
@@ -1615,7 +1615,7 @@
   {
    "fecha_corte": "2026-12-04T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda vis (colocación en pesos) ",
    "monto": "1165000000",
    "creditos": "2",
    "tasa_x_monto": "17416750000.00"
@@ -1623,7 +1623,7 @@
   {
    "fecha_corte": "2026-12-04T00:00:00.000",
    "tipo_de_cr_dito": "Comercial preferencial o corporativo",
-   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr)",
+   "producto_de_cr_dito": "Construcción de proyectos de vivienda  vis (colocación en uvr) ",
    "monto": "57510080056",
    "creditos": "33",
    "tasa_x_monto": "400951009876.00"

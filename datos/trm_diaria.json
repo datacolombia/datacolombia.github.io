@@ -10,12 +10,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/32sa-8pi3.json?%24select=vigenciadesde%2C+vigenciahasta%2C+valor&%24where=vigenciadesde+%3E%3D+%272025-11-01T00%3A00%3A00%27&%24order=vigenciadesde&%24limit=500",
- "extraido": "2026-12-15T08:04:16.553747+00:00",
+ "extraido": "2026-12-16T02:39:26.582681+00:00",
  "meta": {
   "id": "32sa-8pi3",
   "nombre": "Tasa de Cambio Representativa del Mercado- TRM",
   "entidad": "Superintendencia Financiera de Colombia - SUPERFINANCIERA, Bogotá D.C.",
-  "actualizado": "2026-12-14T23:05:18+00:00",
+  "actualizado": "2026-12-15T23:05:23+00:00",
   "url": "https://www.datos.gov.co/d/32sa-8pi3"
  },
  "filas": [
@@ -1318,6 +1318,11 @@
    "vigenciadesde": "2026-12-15T00:00:00.000",
    "vigenciahasta": "2026-12-15T00:00:00.000",
    "valor": "3502.5"
+  },
+  {
+   "vigenciadesde": "2026-12-16T00:00:00.000",
+   "vigenciahasta": "2026-12-16T00:00:00.000",
+   "valor": "3505.18"
   }
  ]
 }

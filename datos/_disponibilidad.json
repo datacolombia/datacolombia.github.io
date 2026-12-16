@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-15T08:00:44.363487+00:00",
+ "revisado": "2026-12-16T02:21:57.991565+00:00",
  "conjuntos": [
   {
    "n": 1,
@@ -69,14 +69,14 @@
    "id": "s54a-sgyg",
    "conjunto": "Precipitación",
    "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
-   "actualizado": "2026-12-14T20:53:45+00:00"
+   "actualizado": "2026-12-16T01:15:41+00:00"
   },
   {
    "n": 11,
    "id": "sbwg-7ju4",
    "conjunto": "Temperatura ambiente del aire",
    "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
-   "actualizado": "2026-12-14T20:54:16+00:00"
+   "actualizado": "2026-12-16T01:15:49+00:00"
   },
   {
    "n": 12,
