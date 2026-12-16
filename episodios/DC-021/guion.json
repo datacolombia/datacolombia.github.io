@@ -33,7 +33,7 @@
  },
  "pregunta_publico": "¿Usted está pagando un crédito de vivienda o lo está pensando?",
  "ab": null,
- "cambio": "Ya está publicada la semana al 4 de diciembre de 2026: se compara con la semana al 5 de diciembre de 2025 (12,80 %, no 12,31 % de la semana al 28 de noviembre), así que el gancho pasa a 12,8 %→15,1 % (+2,3 puntos) y el giro a unos 295.000 pesos más de cuota (no 361.000). La comparación de 4 semanas da +2,7 puntos (12,44 %→15,18 %), sin sesgo de la semana atípica del 28 nov. 2025. Orden de escenas según los siete pasos: la tarjeta comparar abre (gancho) y la línea 3D va en la escena 2 (evidencia). Sin foto: no llegó la de la lista y la sugerida del banco muestra la marca de un banco, que podría leerse como si el dato fuera de esa entidad. Sonido «pulso» en vez de «pad»: con pad la huella solo difería en 2 rasgos de DC-019 (revisor).",
+ "cambio": "Ya está publicada la semana al 4 de diciembre de 2026: se compara con la semana al 5 de diciembre de 2025 (12,80 %, no 12,31 % de la semana al 28 de noviembre), así que el gancho pasa a 12,8 %→15,1 % (+2,3 puntos) y el giro a unos 295.000 pesos más de cuota (no 361.000). La comparación de 4 semanas da +2,7 puntos (12,44 %→15,18 %), sin sesgo de la semana atípica del 28 nov. 2025. Orden de escenas según los siete pasos: la tarjeta comparar abre (gancho) y la línea 3D va en la escena 2 (evidencia). Sin foto: no llegó la de la lista y la sugerida del banco muestra la marca de un banco, que podría leerse como si el dato fuera de esa entidad. Sonido «pulso» en vez de «pad»: con pad la huella solo difería en 2 rasgos de DC-019 (revisor). Narración recortada a menos de 300 caracteres hablados: en la voz «casi 300.000 pesos» (en pantalla, 295.000).",
  "graficas": [
   {
    "escena": 1,
@@ -86,19 +86,19 @@
  },
  "escenas": [
   {
-   "narracion": "¿Cuánto más cuesta hoy un crédito de vivienda? En un año, la tasa pasó de 12,8 a 15,1 %.",
+   "narracion": "¿Cuánto más cuesta hoy un crédito de vivienda? La tasa pasó de 12,8 a 15,1 %.",
    "min": 5.5
   },
   {
-   "narracion": "Subió hasta agosto y desde entonces se mantiene cerca del 15 %.",
+   "narracion": "Subió hasta agosto y luego se estabilizó.",
    "min": 4.5
   },
   {
-   "narracion": "En 200 millones a 20 años, son unos 295.000 pesos más de cuota al mes.",
+   "narracion": "En 200 millones a 20 años, son casi 300.000 pesos más de cuota al mes.",
    "min": 5.0
   },
   {
-   "narracion": "Es la tasa de los créditos nuevos, no la de los que ya se pagan.",
+   "narracion": "Aplica a los créditos nuevos, no a los que ya se pagan.",
    "min": 4.0
   }
  ],
