@@ -1,0 +1,133 @@
+{
+ "codigo": "DC-021",
+ "estado": "listo",
+ "publicar_en": "2026-12-16T12:40:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Tasa de interés del crédito de vivienda: un año después",
+ "enfoque": "ultima_semana",
+ "territorio": "Colombia",
+ "seccion": "cifras",
+ "codigo_seccion": "ECO",
+ "serie": "dato-de-hoy",
+ "bolsillo": true,
+ "formato": "E",
+ "apertura": "portada",
+ "sonido": "pulso",
+ "duracion": "media",
+ "fondo": "marfil",
+ "transicion": "barrido",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-12-04",
+ "gancho": {
+  "tipo": "pregunta",
+  "texto": "¿Cuánto más cuesta hoy un crédito de vivienda? La tasa pasó de 12,8 % a 15,1 % en un año."
+ },
+ "giro": {
+  "tipo": 4,
+  "texto": "En un crédito de 200 millones a 20 años, equivale a unos 295.000 pesos más de cuota cada mes."
+ },
+ "limite": {
+  "tipo": 2,
+  "texto": "Es la tasa promedio de los créditos nuevos de esa semana, no la de los créditos que ya se están pagando."
+ },
+ "pregunta_publico": "¿Usted está pagando un crédito de vivienda o lo está pensando?",
+ "ab": null,
+ "cambio": "Ya está publicada la semana al 4 de diciembre de 2026: se compara con la semana al 5 de diciembre de 2025 (12,80 %, no 12,31 % de la semana al 28 de noviembre), así que el gancho pasa a 12,8 %→15,1 % (+2,3 puntos) y el giro a unos 295.000 pesos más de cuota (no 361.000). La comparación de 4 semanas da +2,7 puntos (12,44 %→15,18 %), sin sesgo de la semana atípica del 28 nov. 2025. Orden de escenas según los siete pasos: la tarjeta comparar abre (gancho) y la línea 3D va en la escena 2 (evidencia). Sin foto: no llegó la de la lista y la sugerida del banco muestra la marca de un banco, que podría leerse como si el dato fuera de esa entidad. Sonido «pulso» en vez de «pad»: con pad la huella solo difería en 2 rasgos de DC-019 (revisor).",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "comparar",
+   "contenido": "Antes y ahora: 12,8 % (semana al 5 dic. 2025) frente a 15,1 % (semana al 4 dic. 2026); +2,3 puntos"
+  },
+  {
+   "escena": 2,
+   "tipo": "linea3d",
+   "contenido": "Línea 3D: tasa del crédito de vivienda no VIS cada dos semanas, 5 dic. 2025 a 4 dic. 2026, marcas en el primer y el último punto"
+  },
+  {
+   "escena": 3,
+   "tipo": "cifra",
+   "contenido": "+295.000 pesos de cuota al mes en 200 millones a 20 años (cálculo propio)"
+  },
+  {
+   "escena": 4,
+   "tipo": "frase",
+   "contenido": "Créditos nuevos de la semana; VIS de 12,5 % a 14,3 %"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "qzsc-9esp",
+   "nombre": "Tasas de interés activas por tipo de crédito – Últimos dos meses",
+   "consulta": "datos/w51_tasas_vivienda_reciente.json"
+  },
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "w9zh-vetq",
+   "nombre": "Tasas de interés activas por tipo de crédito – Histórico",
+   "consulta": "datos/w51_tasas_vivienda_hist.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "¿Cuánto más cuesta",
+   "comprar vivienda?"
+  ],
+  "tema": "El dato de hoy · Vivienda",
+  "hallazgo_num": "15,1 %",
+  "hallazgo_txt": "tasa no VIS; hace un año, 12,8 %",
+  "periodo": "Semana al 4 dic. 2026",
+  "fecha": "16 dic. 2026",
+  "lectura": "Créditos nuevos en pesos, con leasing habitacional.",
+  "entidades": "Superintendencia Financiera de Colombia",
+  "grafica": 1
+ },
+ "escenas": [
+  {
+   "narracion": "¿Cuánto más cuesta hoy un crédito de vivienda? En un año, la tasa pasó de 12,8 a 15,1 %.",
+   "min": 5.5
+  },
+  {
+   "narracion": "Subió hasta agosto y desde entonces se mantiene cerca del 15 %.",
+   "min": 4.5
+  },
+  {
+   "narracion": "En 200 millones a 20 años, son unos 295.000 pesos más de cuota al mes.",
+   "min": 5.0
+  },
+  {
+   "narracion": "Es la tasa de los créditos nuevos, no la de los que ya se pagan.",
+   "min": 4.0
+  }
+ ],
+ "cierre": 2.0,
+ "hashtags": [
+  "#DataColombia",
+  "#Finanzas",
+  "#DatosAbiertos"
+ ],
+ "texto_publicacion": "La tasa promedio de los créditos nuevos para vivienda no VIS en pesos fue de 15,13 % en la semana al 4 de diciembre de 2026, frente a 12,80 % un año antes. En vivienda de interés social pasó de 12,47 % a 14,34 %. Desde agosto oscila entre 15,1 % y 15,4 %. En 200 millones a 20 años son unos 295.000 pesos más de cuota mensual (cálculo propio). Es el promedio ponderado por monto de los desembolsos semanales, con leasing habitacional.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 16 dic. 2026.\n#DataColombia #Finanzas #DatosAbiertos",
+ "texto_tiktok": "¿Cuánto más cuesta hoy un crédito de vivienda que hace un año? Tasa de interés, crédito hipotecario, vivienda Colombia. ¿Usted está pagando un crédito de vivienda o lo está pensando?",
+ "texto_instagram": "Un crédito nuevo para comprar vivienda cuesta hoy 2,3 puntos más que hace un año.\nEn la semana al 4 de diciembre de 2026, la tasa promedio de los créditos de vivienda no VIS en pesos fue de 15,13 % efectivo anual; un año antes, 12,80 %. En vivienda de interés social, de 12,47 % a 14,34 %.\nPara una familia que pide 200 millones a 20 años, eso equivale a unos 295.000 pesos más de cuota cada mes (cálculo propio, cuota fija, sin seguros).\nLa línea muestra la tasa semana a semana: subió de enero a agosto y desde entonces se mantiene entre 15,1 % y 15,4 %.\nEs la tasa de los desembolsos nuevos; no cambia la de los créditos ya pactados.",
+ "texto_threads": "Crédito de vivienda no VIS, tasa promedio de los créditos nuevos:\nSemana al 5 dic. 2025: 12,8 %\nSemana al 4 dic. 2026: 15,1 %\nEn 200 millones a 20 años son unos 295.000 pesos más de cuota al mes (cálculo propio). ¿Usted está pagando un crédito de vivienda o lo está pensando?",
+ "texto_facebook": "¿Cuesta más comprar vivienda con crédito en Colombia? Sí: la tasa de los créditos nuevos pasó de 12,8 % a 15,1 % en un año.\nEn la semana al 4 de diciembre de 2026, un crédito de 200 millones a 20 años tendría una cuota de unos 295.000 pesos más al mes que hace un año (cálculo propio). En vivienda de interés social la tasa pasó de 12,5 % a 14,3 %. Desde agosto se mantiene cerca de 15 %. No aplica a los créditos que ya se están pagando.",
+ "expediente": {
+  "pregunta": "¿Cuánto cuesta hoy un crédito para comprar vivienda frente a hace un año?",
+  "metodo": "Tasa efectiva anual promedio de los créditos de adquisición de vivienda en pesos (crédito hipotecario y leasing habitacional) desembolsados cada semana por los establecimientos vigilados, en los conjuntos Tasas de interés activas por tipo de crédito de la Superintendencia Financiera (histórico w9zh-vetq hasta el 25 sep. 2026 y últimos dos meses qzsc-9esp desde el 2 oct. 2026). Para cada semana se ponderó la tasa de cada entidad y producto por su monto desembolsado (suma de tasa × monto ÷ suma de monto), por separado para no VIS y VIS. No se incluyen créditos en UVR, libranza, construcción ni vivienda para empleados. Semana más reciente: corte al 4 de diciembre de 2026, comparada con la semana con corte al 5 de diciembre de 2025. La cuota es un cálculo propio ilustrativo: 200 millones a 240 meses, cuota fija, tasa mensual equivalente a la efectiva anual, sin seguros, subsidios ni cobertura de tasa.",
+  "hallazgos": [
+   "Vivienda no VIS: 15,13 % en la semana al 4 de diciembre de 2026 frente a 12,80 % en la semana al 5 de diciembre de 2025 (+2,33 puntos).",
+   "Vivienda VIS: 14,34 % frente a 12,47 % (+1,87 puntos).",
+   "Promedio de las últimas 4 semanas: no VIS 15,18 % (13 nov.–4 dic. 2026) frente a 12,44 % (14 nov.–5 dic. 2025); VIS 14,26 % frente a 12,10 %.",
+   "La tasa no VIS subió de 12,81 % en enero de 2026 a más de 15 % desde junio; desde agosto se mantiene entre 15,13 % y 15,40 %.",
+   "Cuota ilustrativa de 200 millones a 20 años: 2.216.867 pesos al 12,80 % y 2.512.095 pesos al 15,13 % (+295.228 pesos al mes)."
+  ],
+  "limitaciones": [
+   "Es la tasa de los créditos nuevos de cada semana; no cambia la de los créditos ya pactados a tasa fija.",
+   "El promedio depende de qué entidades desembolsaron más en la semana; por eso se muestra también el promedio de 4 semanas.",
+   "La cuota es un ejemplo: no incluye seguros, subsidios ni la cobertura de tasa del Gobierno, y no es una recomendación financiera.",
+   "Los datos describen la tasa; no explican por qué subió."
+  ]
+ }
+}

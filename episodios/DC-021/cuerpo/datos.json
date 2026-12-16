@@ -1,0 +1,159 @@
+{
+ "tema": "Tasa del crédito de vivienda, semana al 4 de diciembre de 2026",
+ "transicion": "barrido",
+ "tarjetas": [
+  {
+   "ov": "Crédito de vivienda no VIS · tasa anual",
+   "comparar": {
+    "a": {
+     "etiqueta": "Dic. 2025",
+     "valor": 12.8,
+     "sub": "tasa anual, semana al 5 dic."
+    },
+    "b": {
+     "etiqueta": "Dic. 2026",
+     "valor": 15.1,
+     "sub": "tasa anual, semana al 4 dic."
+    },
+    "delta": "+2,3 puntos"
+   },
+   "fondo": "marfil",
+   "dec": 1,
+   "suf": " %"
+  },
+  {
+   "ov": "Tasa semanal · vivienda no VIS · %",
+   "frase": "Desde agosto, cerca del [15 %]",
+   "fondo": "marfil",
+   "linea3d": [
+    [
+     "5 dic. 2025",
+     12.8
+    ],
+    [
+     "19 dic.",
+     12.81
+    ],
+    [
+     "2 ene.",
+     12.7
+    ],
+    [
+     "16 ene.",
+     12.72
+    ],
+    [
+     "30 ene.",
+     12.87
+    ],
+    [
+     "13 feb.",
+     13.32
+    ],
+    [
+     "27 feb.",
+     13.37
+    ],
+    [
+     "13 mar.",
+     13.66
+    ],
+    [
+     "27 mar.",
+     13.79
+    ],
+    [
+     "10 abr.",
+     13.97
+    ],
+    [
+     "24 abr.",
+     14.35
+    ],
+    [
+     "8 may.",
+     14.64
+    ],
+    [
+     "22 may.",
+     14.72
+    ],
+    [
+     "5 jun.",
+     15.0
+    ],
+    [
+     "19 jun.",
+     15.05
+    ],
+    [
+     "3 jul.",
+     15.05
+    ],
+    [
+     "17 jul.",
+     15.03
+    ],
+    [
+     "31 jul.",
+     15.12
+    ],
+    [
+     "14 ago.",
+     15.4
+    ],
+    [
+     "28 ago.",
+     15.31
+    ],
+    [
+     "11 sep.",
+     15.33
+    ],
+    [
+     "25 sep.",
+     15.38
+    ],
+    [
+     "9 oct.",
+     15.35
+    ],
+    [
+     "23 oct.",
+     15.36
+    ],
+    [
+     "6 nov.",
+     15.27
+    ],
+    [
+     "20 nov.",
+     15.2
+    ],
+    [
+     "4 dic. 2026",
+     15.13
+    ]
+   ],
+   "linea3d_marcas": [
+    0,
+    26
+   ],
+   "dec_linea": 1
+  },
+  {
+   "ov": "Cuota de 200 millones a 20 años",
+   "big": 295000,
+   "pre": "+$",
+   "dec": 0,
+   "suf": "",
+   "desc": "al mes: de 2,22 a 2,51 millones (cálculo propio, cuota fija)",
+   "fondo": "marfil"
+  },
+  {
+   "ov": "Cómo leer este dato",
+   "frase": "Son créditos [nuevos] de la semana. En VIS, de 12,5 % a 14,3 %.",
+   "fondo": "marfil"
+  }
+ ]
+}
