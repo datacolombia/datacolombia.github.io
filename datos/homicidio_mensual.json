@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/m8fd-ahd9.json?%24select=date_trunc_ym%28fecha_hecho%29+as+mes%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272023-01-01T00%3A00%3A00%27&%24group=mes&%24order=mes&%24limit=200",
- "extraido": "2026-12-16T02:22:10.515855+00:00",
+ "extraido": "2026-12-16T17:17:36.912587+00:00",
  "meta": {
   "id": "m8fd-ahd9",
   "nombre": "HOMICIDIO",
   "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
-  "actualizado": "2026-11-17T21:34:14+00:00",
+  "actualizado": "2026-12-16T15:19:39+00:00",
   "url": "https://www.datos.gov.co/d/m8fd-ahd9"
  },
  "filas": [
@@ -166,11 +166,11 @@
   },
   {
    "mes": "2026-01-01T00:00:00.000",
-   "casos": "1207"
+   "casos": "1209"
   },
   {
    "mes": "2026-02-01T00:00:00.000",
-   "casos": "1094"
+   "casos": "1096"
   },
   {
    "mes": "2026-03-01T00:00:00.000",
@@ -178,7 +178,7 @@
   },
   {
    "mes": "2026-04-01T00:00:00.000",
-   "casos": "1171"
+   "casos": "1174"
   },
   {
    "mes": "2026-05-01T00:00:00.000",
@@ -186,23 +186,27 @@
   },
   {
    "mes": "2026-06-01T00:00:00.000",
-   "casos": "1149"
+   "casos": "1152"
   },
   {
    "mes": "2026-07-01T00:00:00.000",
-   "casos": "1260"
+   "casos": "1264"
   },
   {
    "mes": "2026-08-01T00:00:00.000",
-   "casos": "1203"
+   "casos": "1207"
   },
   {
    "mes": "2026-09-01T00:00:00.000",
-   "casos": "982"
+   "casos": "991"
   },
   {
    "mes": "2026-10-01T00:00:00.000",
-   "casos": "1053"
+   "casos": "1068"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "1204"
   }
  ]
 }

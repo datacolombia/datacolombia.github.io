@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/uav5-b85g.json?%24select=date_trunc_ym%28fecha_hecho%29+as+mes%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272022-01-01T00%3A00%3A00%27&%24group=mes&%24order=mes&%24limit=200",
- "extraido": "2026-12-16T02:22:20.596387+00:00",
+ "extraido": "2026-12-16T17:18:55.242321+00:00",
  "meta": {
   "id": "uav5-b85g",
   "nombre": "HOMICIDIO EN ACCIDENTE DE TRÁNSITO",
   "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
-  "actualizado": "2026-11-17T21:26:32+00:00",
+  "actualizado": "2026-12-16T15:18:36+00:00",
   "url": "https://www.datos.gov.co/d/uav5-b85g"
  },
  "filas": [
@@ -214,43 +214,47 @@
   },
   {
    "mes": "2026-01-01T00:00:00.000",
-   "casos": "631"
+   "casos": "630"
   },
   {
    "mes": "2026-02-01T00:00:00.000",
-   "casos": "600"
+   "casos": "598"
   },
   {
    "mes": "2026-03-01T00:00:00.000",
-   "casos": "760"
+   "casos": "759"
   },
   {
    "mes": "2026-04-01T00:00:00.000",
-   "casos": "793"
+   "casos": "791"
   },
   {
    "mes": "2026-05-01T00:00:00.000",
-   "casos": "871"
+   "casos": "870"
   },
   {
    "mes": "2026-06-01T00:00:00.000",
-   "casos": "755"
+   "casos": "754"
   },
   {
    "mes": "2026-07-01T00:00:00.000",
-   "casos": "786"
+   "casos": "780"
   },
   {
    "mes": "2026-08-01T00:00:00.000",
-   "casos": "869"
+   "casos": "876"
   },
   {
    "mes": "2026-09-01T00:00:00.000",
-   "casos": "790"
+   "casos": "794"
   },
   {
    "mes": "2026-10-01T00:00:00.000",
-   "casos": "609"
+   "casos": "649"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "640"
   }
  ]
 }

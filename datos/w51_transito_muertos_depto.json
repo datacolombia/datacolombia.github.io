@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/uav5-b85g.json?%24select=departamento%2C+date_extract_y%28fecha_hecho%29+as+anio%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272025-01-01T00%3A00%3A00%27+and+date_extract_m%28fecha_hecho%29+%3C%3D+10&%24group=departamento%2C+anio&%24order=anio%2C+casos+desc&%24limit=500",
- "extraido": "2026-12-16T02:39:14.847576+00:00",
+ "extraido": "2026-12-16T17:55:47.049702+00:00",
  "meta": {
   "id": "uav5-b85g",
   "nombre": "HOMICIDIO EN ACCIDENTE DE TRÁNSITO",
   "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
-  "actualizado": "2026-11-17T21:26:32+00:00",
+  "actualizado": "2026-12-16T15:18:36+00:00",
   "url": "https://www.datos.gov.co/d/uav5-b85g"
  },
  "filas": [
@@ -183,27 +183,27 @@
   {
    "departamento": "ANTIOQUIA",
    "anio": "2026",
-   "casos": "1125"
+   "casos": "1129"
   },
   {
    "departamento": "VALLE DEL CAUCA",
    "anio": "2026",
-   "casos": "690"
+   "casos": "689"
   },
   {
    "departamento": "BOGOTA D.C.",
    "anio": "2026",
-   "casos": "612"
+   "casos": "628"
   },
   {
    "departamento": "CUNDINAMARCA",
    "anio": "2026",
-   "casos": "595"
+   "casos": "592"
   },
   {
    "departamento": "NORTE DE SANTANDER",
    "anio": "2026",
-   "casos": "383"
+   "casos": "385"
   },
   {
    "departamento": "SANTANDER",
@@ -218,37 +218,37 @@
   {
    "departamento": "META",
    "anio": "2026",
-   "casos": "322"
+   "casos": "323"
   },
   {
    "departamento": "BOLIVAR",
    "anio": "2026",
-   "casos": "312"
+   "casos": "313"
   },
   {
    "departamento": "CESAR",
    "anio": "2026",
-   "casos": "284"
+   "casos": "287"
   },
   {
    "departamento": "CAUCA",
    "anio": "2026",
-   "casos": "259"
+   "casos": "263"
   },
   {
    "departamento": "MAGDALENA",
    "anio": "2026",
-   "casos": "239"
-  },
-  {
-   "departamento": "CORDOBA",
-   "anio": "2026",
-   "casos": "232"
+   "casos": "238"
   },
   {
    "departamento": "ATLANTICO",
    "anio": "2026",
-   "casos": "231"
+   "casos": "230"
+  },
+  {
+   "departamento": "CORDOBA",
+   "anio": "2026",
+   "casos": "227"
   },
   {
    "departamento": "TOLIMA",
@@ -258,7 +258,7 @@
   {
    "departamento": "BOYACA",
    "anio": "2026",
-   "casos": "170"
+   "casos": "171"
   },
   {
    "departamento": "QUINDIO",
@@ -271,9 +271,14 @@
    "casos": "134"
   },
   {
+   "departamento": "RISARALDA",
+   "anio": "2026",
+   "casos": "131"
+  },
+  {
    "departamento": "LA GUAJIRA",
    "anio": "2026",
-   "casos": "126"
+   "casos": "130"
   },
   {
    "departamento": "NARIÑO",
@@ -281,14 +286,9 @@
    "casos": "121"
   },
   {
-   "departamento": "RISARALDA",
-   "anio": "2026",
-   "casos": "118"
-  },
-  {
    "departamento": "CALDAS",
    "anio": "2026",
-   "casos": "115"
+   "casos": "114"
   },
   {
    "departamento": "CASANARE",

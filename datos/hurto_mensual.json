@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/4rxi-8m8d.json?%24select=date_trunc_ym%28fecha_hecho%29+as+mes%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272023-01-01T00%3A00%3A00%27&%24group=mes&%24order=mes&%24limit=5000",
- "extraido": "2026-12-16T02:22:09.571830+00:00",
+ "extraido": "2026-12-16T17:17:19.446622+00:00",
  "meta": {
   "id": "4rxi-8m8d",
   "nombre": "HURTO PERSONAS",
   "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
-  "actualizado": "2026-11-17T20:50:26+00:00",
+  "actualizado": "2026-12-16T14:33:28+00:00",
   "url": "https://www.datos.gov.co/d/4rxi-8m8d"
  },
  "filas": [
@@ -166,43 +166,47 @@
   },
   {
    "mes": "2026-01-01T00:00:00.000",
-   "casos": "26325"
+   "casos": "26279"
   },
   {
    "mes": "2026-02-01T00:00:00.000",
-   "casos": "23294"
+   "casos": "23286"
   },
   {
    "mes": "2026-03-01T00:00:00.000",
-   "casos": "22814"
+   "casos": "22806"
   },
   {
    "mes": "2026-04-01T00:00:00.000",
-   "casos": "20662"
+   "casos": "20690"
   },
   {
    "mes": "2026-05-01T00:00:00.000",
-   "casos": "22262"
+   "casos": "22240"
   },
   {
    "mes": "2026-06-01T00:00:00.000",
-   "casos": "20490"
+   "casos": "20495"
   },
   {
    "mes": "2026-07-01T00:00:00.000",
-   "casos": "22407"
+   "casos": "22347"
   },
   {
    "mes": "2026-08-01T00:00:00.000",
-   "casos": "22669"
+   "casos": "22872"
   },
   {
    "mes": "2026-09-01T00:00:00.000",
-   "casos": "21020"
+   "casos": "21166"
   },
   {
    "mes": "2026-10-01T00:00:00.000",
-   "casos": "17522"
+   "casos": "20254"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "11534"
   }
  ]
 }

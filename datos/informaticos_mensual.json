@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/4v6r-wu98.json?%24select=date_trunc_ym%28fecha_hecho%29+as+mes%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272024-01-01T00%3A00%3A00%27&%24group=mes&%24order=mes&%24limit=200",
- "extraido": "2026-12-16T02:22:18.642055+00:00",
+ "extraido": "2026-12-16T17:18:46.578946+00:00",
  "meta": {
   "id": "4v6r-wu98",
   "nombre": "DELITOS INFORMÁTICOS",
   "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
-  "actualizado": "2026-11-17T21:08:28+00:00",
+  "actualizado": "2026-12-16T15:09:58+00:00",
   "url": "https://www.datos.gov.co/d/4v6r-wu98"
  },
  "filas": [
@@ -118,43 +118,47 @@
   },
   {
    "mes": "2026-01-01T00:00:00.000",
-   "casos": "6436"
+   "casos": "6455"
   },
   {
    "mes": "2026-02-01T00:00:00.000",
-   "casos": "7187"
+   "casos": "7215"
   },
   {
    "mes": "2026-03-01T00:00:00.000",
-   "casos": "9383"
+   "casos": "9407"
   },
   {
    "mes": "2026-04-01T00:00:00.000",
-   "casos": "9464"
+   "casos": "9491"
   },
   {
    "mes": "2026-05-01T00:00:00.000",
-   "casos": "9901"
+   "casos": "10002"
   },
   {
    "mes": "2026-06-01T00:00:00.000",
-   "casos": "8651"
+   "casos": "8732"
   },
   {
    "mes": "2026-07-01T00:00:00.000",
-   "casos": "8654"
+   "casos": "8801"
   },
   {
    "mes": "2026-08-01T00:00:00.000",
-   "casos": "8989"
+   "casos": "9440"
   },
   {
    "mes": "2026-09-01T00:00:00.000",
-   "casos": "7014"
+   "casos": "8050"
   },
   {
    "mes": "2026-10-01T00:00:00.000",
-   "casos": "5657"
+   "casos": "7780"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "6084"
   }
  ]
 }
