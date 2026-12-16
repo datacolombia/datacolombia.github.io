@@ -590,6 +590,56 @@
     "camara": "cortes",
     "sonido": "piano"
    }
+  },
+  {
+   "codigo": "DC-021",
+   "fecha": "2026-12-16",
+   "tema": "Tasa de interés del crédito de vivienda: un año después",
+   "datasets": [
+    "qzsc-9esp",
+    "w9zh-vetq"
+   ],
+   "enfoque": "ultima_semana",
+   "territorio": "Colombia",
+   "periodo": "Semana al 4 dic. 2026",
+   "hallazgo": "15,1 % tasa no VIS; hace un año, 12,8 %",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "comparar",
+     "contenido": "Antes y ahora: 12,8 % (semana al 5 dic. 2025) frente a 15,1 % (semana al 4 dic. 2026); +2,3 puntos"
+    },
+    {
+     "escena": 2,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: tasa del crédito de vivienda no VIS cada dos semanas, 5 dic. 2025 a 4 dic. 2026, marcas en el primer y el último punto"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "+295.000 pesos de cuota al mes en 200 millones a 20 años (cálculo propio)"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Créditos nuevos de la semana; VIS de 12,5 % a 14,3 %"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "cifras",
+   "huella": {
+    "formato": "E",
+    "grafica": "comparar",
+    "apertura": "portada",
+    "duracion": "media",
+    "escenas": "cortes",
+    "fondo": "marfil",
+    "camara": "cortes",
+    "sonido": "pulso"
+   }
   }
  ]
 }

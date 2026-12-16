@@ -1,0 +1,88 @@
+{
+ "codigo": "DC-021",
+ "duracion": 24.15,
+ "T": [
+  0.0,
+  7.12,
+  11.62,
+  17.6,
+  21.6
+ ],
+ "caps": [
+  [
+   0.25,
+   1.72,
+   "¿Cuánto más cuesta hoy"
+  ],
+  [
+   1.72,
+   3.18,
+   "un crédito de vivienda?"
+  ],
+  [
+   3.18,
+   6.98,
+   "La tasa pasó de 12,8 a 15,1 %."
+  ],
+  [
+   7.38,
+   8.74,
+   "Subió hasta agosto y"
+  ],
+  [
+   8.74,
+   10.01,
+   "luego se estabilizó."
+  ],
+  [
+   11.89,
+   14.88,
+   "En 200 millones a 20 años, son casi"
+  ],
+  [
+   14.88,
+   17.44,
+   "300.000 pesos más de cuota al mes."
+  ],
+  [
+   17.89,
+   19.7,
+   "Aplica a los créditos nuevos,"
+  ],
+  [
+   19.7,
+   21.35,
+   "no a los que ya se pagan."
+  ]
+ ],
+ "variante_musical": "Do# mayor · I-iii-IV-I · 73 BPM · arpegio lento · seno",
+ "texto_hablado": [
+  "¿Cuánto más cuesta hoy un crédito de vivienda? La tasa pasó de doce coma ocho a quince coma uno por ciento.",
+  "Subió hasta agosto y luego se estabilizó.",
+  "En doscientos millones a veinte años, son casi trescientos mil pesos más de cuota al mes.",
+  "Aplica a los créditos nuevos, no a los que ya se pagan."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-ECO-021",
+ "huella": {
+  "formato": "E",
+  "grafica": "comparar",
+  "apertura": "portada",
+  "duracion": "media",
+  "escenas": "cortes",
+  "fondo": "marfil",
+  "camara": "cortes",
+  "sonido": "pulso"
+ },
+ "miniatura_ms": 275,
+ "caracteres_voz": 295,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 24.15,
+  "lufs": -16.0,
+  "pico_dbfs": -3.3
+ },
+ "firma_video": 22.450000000000003
+}

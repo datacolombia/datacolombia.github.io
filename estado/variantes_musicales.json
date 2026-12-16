@@ -187,5 +187,14 @@
   "textura": "arpegio_lento",
   "timbre": "vidrio",
   "nombre": "Do# mayor · I-II-vi-V · 68 BPM · arpegio lento · vidrio"
+ },
+ "DC-021": {
+  "tonica": 1,
+  "modo": "mayor",
+  "prog": "I-iii-IV-I",
+  "bpm": 73,
+  "textura": "arpegio_lento",
+  "timbre": "seno",
+  "nombre": "Do# mayor · I-iii-IV-I · 73 BPM · arpegio lento · seno"
  }
 }
