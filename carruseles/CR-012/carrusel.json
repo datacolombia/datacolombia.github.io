@@ -1,0 +1,351 @@
+{
+ "codigo": "CR-012",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-17T07:40:00-05:00",
+ "seccion": "por_dentro",
+ "codigo_seccion": "TER",
+ "tema": "Muertes y lesionados en las vías por departamento",
+ "enfoque": "cruce",
+ "territorio": "Colombia (departamentos)",
+ "sensible": false,
+ "periodo": "Enero a octubre de 2026 (octubre, el último mes publicado en la base de lesiones, es preliminar) frente al mismo periodo de 2025; muertes por mes hasta noviembre de 2026 (preliminar)",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-11-30",
+ "serie": "perspectiva",
+ "bolsillo": true,
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "En Risaralda hay 19 lesionados por cada muerte en las vías; en La Guajira, menos de 2."
+ },
+ "giro": {
+  "tipo": 7,
+  "texto": "El dato inesperado es la base: una diferencia tan grande puede reflejar cómo se registran los lesionados en cada departamento, no solo qué tan graves son los accidentes."
+ },
+ "limite": {
+  "tipo": 1,
+  "texto": "Octubre y noviembre todavía pueden subir: los casos se registran por fecha del hecho y llegan con rezago."
+ },
+ "pregunta_publico": "¿Cómo son las vías que usted recorre en estas vacaciones?",
+ "ab": null,
+ "cambio": "La base de muertes (uav5-b85g) se actualizó el 16 dic.: octubre pasa de 609 a 649 muertes y ya trae noviembre (640, preliminar). Cifras recalculadas: Risaralda 19,3 lesionados por muerte (no 21,4), país 6,0 en enero–octubre (6,7 en 2025). Se suma un hallazgo: las muertes de enero a octubre suben 21 % y los lesionados 9 %. La línea llega a noviembre de 2026. La foto de la moto bajo una camioneta (CR-006) no se usa: muestra un accidente, y el plan pide no usar fotos de accidentes.",
+ "excepcion_fotos": "No llegaron fotos nuevas para el 17 de diciembre (plazo: 16 dic., 22:00) y el banco no tiene fotos de vías. De las del repositorio, vias_01.jpg y vias_noche_02.jpg son la misma imagen, y vias_moto_01.jpg muestra un accidente (el plan pide no usar fotos de accidentes). Carrusel con 1 foto (portada).",
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "uav5-b85g",
+   "nombre": "Homicidio en accidente de tránsito",
+   "consulta": "datos/w51_transito_muertos_depto.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "ntej-qq7v",
+   "nombre": "Lesiones en accidentes de tránsito",
+   "consulta": "datos/w51_transito_lesiones_depto.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "uav5-b85g",
+   "nombre": "Homicidio en accidente de tránsito",
+   "consulta": "datos/w51_transito_muertos_mes.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "ntej-qq7v",
+   "nombre": "Lesiones en accidentes de tránsito",
+   "consulta": "datos/w51_transito_lesiones_mes.json"
+  }
+ ],
+ "texto_publicacion": "Entre enero y octubre de 2026 la Policía registró 7.501 muertes y 45.201 lesionados en accidentes de tránsito en Colombia, 6 lesionados por cada muerte, según el Ministerio de Defensa Nacional. En 2025 eran 6,7: las muertes subieron 21 % y los lesionados, 9 %. Risaralda registra 19,3 lesionados por muerte y La Guajira, 1,7. Son casos registrados por fecha del hecho, en dos bases distintas; octubre es preliminar y la diferencia entre departamentos puede reflejar cómo se registran los lesionados.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 17 dic. 2026.\n#DataColombia #SeguridadVial #DatosAbiertos",
+ "texto_tiktok": "¿Cuántos lesionados deja cada muerte en las vías de su departamento? Enero a octubre de 2026, de Risaralda a La Guajira. Accidentes de tránsito, seguridad vial, muertes en carretera. ¿Cómo son las vías que usted recorre en estas vacaciones?",
+ "texto_instagram": "En las vías de Colombia hay 6 lesionados por cada persona que muere; hace un año eran casi 7.\nEntre enero y octubre de 2026 murieron 7.501 personas en accidentes de tránsito, casi 25 cada día, 21 % más que en 2025. Los lesionados subieron 9 %.\nEl mapa muestra los lesionados por cada muerte en cada departamento, con datos de la Policía publicados por el Ministerio de Defensa Nacional: Risaralda, 19,3; La Guajira, 1,7.\nUna diferencia tan grande puede reflejar cómo se registran los lesionados en cada lugar. Octubre aún es preliminar.",
+ "texto_threads": "Lesionados por cada muerte en accidentes de tránsito, enero a octubre de 2026:\n1. Risaralda 19,3\n2. Caldas 15,5\n3. Tolima 13,7\n4. Nariño 9,6\n5. Atlántico 8,7\nAl final: La Guajira 1,7, Putumayo 2,3, Arauca 2,5.\nColombia: 6,0 (6,7 en 2025).\n¿Cómo son las vías que usted recorre en estas vacaciones?",
+ "texto_facebook": "Risaralda: ¿cuántos lesionados deja cada muerte en sus vías? 19,3, la cifra más alta del país; en La Guajira, 1,7.\nEntre enero y octubre de 2026 la Policía registró 7.501 muertes y 45.201 lesionados en accidentes de tránsito en Colombia (6 lesionados por cada muerte), según el Ministerio de Defensa Nacional. Las muertes subieron 21 % frente a 2025. La diferencia entre departamentos puede reflejar cómo se registran los lesionados; octubre aún es preliminar.",
+ "hashtags": [
+  "#DataColombia",
+  "#SeguridadVial",
+  "#DatosAbiertos"
+ ],
+ "expediente": {
+  "pregunta": "¿Por cada persona que muere en un accidente de tránsito, cuántas resultan lesionadas, y cómo cambia entre departamentos?",
+  "metodo": "Cruzamos dos bases de la Policía publicadas por el Ministerio de Defensa Nacional: «Homicidio en accidente de tránsito» (uav5-b85g, actualizada el 16 de diciembre de 2026) y «Lesiones en accidentes de tránsito» (ntej-qq7v, actualizada el 17 de noviembre de 2026). Ambas traen fecha del hecho, departamento y una columna de cantidad: sumamos la cantidad (no contamos filas) por departamento y año, de enero a octubre de 2025 y de 2026, y por mes desde enero de 2022. La razón es lesionados registrados dividido entre muertes registradas. Para el mapa y el ranking solo se usan departamentos con 40 muertes o más en el periodo (26); Guainía y Vaupés no tienen muertes registradas. Cifras recalculadas con código el 17 de diciembre de 2026.",
+  "hallazgos": [
+   "Enero a octubre de 2026: 7.501 muertes y 45.201 lesionados en accidentes de tránsito, 6,0 lesionados por cada muerte. En el mismo periodo de 2025: 6.176 muertes y 41.298 lesionados (6,7); en 2024: 5.991 y 40.793 (6,8).",
+   "Las muertes de enero a octubre suben 21,5 % frente a 2025 y los lesionados, 9,5 %. Entre marzo y septiembre de 2026 hubo entre 754 y 876 muertes al mes; en 2022 a 2025 el máximo mensual fue 772 (diciembre de 2022).",
+   "Con noviembre (640, preliminar), 2026 suma 8.141 muertes en once meses, más que cualquiera de los años completos 2022 a 2025 (entre 7.126 y 7.584).",
+   "Lesionados por muerte, enero a octubre de 2026 (departamentos con 40 muertes o más): Risaralda 19,3 (2.526 y 131), Caldas 15,5, Tolima 13,7, Nariño 9,6, Atlántico 8,7; al final, Antioquia 3,5, Arauca 2,5, Putumayo 2,3 y La Guajira 1,7 (217 y 130). Bogotá: 4,6.",
+   "Sin restar octubre (enero a septiembre), la razón nacional es la misma: 6,0 en 2026 y 6,7 en 2025."
+  ],
+  "limitaciones": [
+   "Son casos registrados por la Policía, no todas las lesiones ni todas las muertes: no incluyen las atenciones en salud ni las muertes posteriores que no se registren como homicidio en accidente de tránsito.",
+   "Muertes y lesiones vienen de dos bases distintas, con fechas de actualización distintas: la de lesiones tiene corte del 17 de noviembre, así que octubre está incompleto en esa base.",
+   "Octubre y noviembre de 2026 son preliminares: los casos se registran por fecha del hecho y llegan con rezago (octubre pasó de 609 a 649 muertes entre dos actualizaciones).",
+   "Una diferencia tan grande entre departamentos puede reflejar distintas prácticas de registro de lesionados, no solo la gravedad de los accidentes; la base no permite separarlo.",
+   "El aumento de las muertes en 2026 también podría coincidir con cambios en el registro; la base no permite saberlo."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "En Risaralda, 19 lesionados por cada muerte en las vías; en La Guajira, menos de 2",
+   "subtitulo": "Perspectiva · tránsito, enero a octubre de 2026",
+   "cifra": "19,3",
+   "foto": "fotos/entrantes/2026-12-03/vias_01.jpg",
+   "lugar": "Colombia"
+  },
+  {
+   "tipo": "texto",
+   "ov": "Qué se mide",
+   "texto": "Muertes y lesionados en accidentes de tránsito que registra la Policía, por departamento y por la fecha del hecho. Se divide [lesionados entre muertes], de enero a octubre de 2026."
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Colombia · lesionados por cada muerte en las vías",
+   "big": 6.0,
+   "dec": 1,
+   "desc": "Enero a octubre de 2026; en el mismo periodo de 2025 eran [6,7]",
+   "barras": [
+    [
+     "2024",
+     6.8
+    ],
+    [
+     "2025",
+     6.7
+    ],
+    [
+     "2026",
+     6.0
+    ]
+   ],
+   "dec_barras": 1
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Lesionados por cada muerte · ene. a oct. 2026",
+   "texto": "[Risaralda], Caldas y Tolima tienen la razón más alta; La Guajira, Putumayo y Arauca, la más baja",
+   "mapa3d": {
+    "RISARALDA": 19.3,
+    "CALDAS": 15.5,
+    "TOLIMA": 13.7,
+    "NARIÑO": 9.6,
+    "ATLANTICO": 8.7,
+    "BOYACA": 8.5,
+    "VALLE DEL CAUCA": 7.8,
+    "BOLIVAR": 7.6,
+    "CUNDINAMARCA": 6.9,
+    "SANTANDER": 6.9,
+    "META": 5.9,
+    "CAQUETA": 5.8,
+    "CORDOBA": 5.7,
+    "QUINDIO": 5.2,
+    "CAUCA": 4.8,
+    "CASANARE": 4.7,
+    "BOGOTA": 4.6,
+    "HUILA": 4.5,
+    "NORTE DE SANTANDER": 3.8,
+    "SUCRE": 3.6,
+    "MAGDALENA": 3.6,
+    "ANTIOQUIA": 3.5,
+    "CESAR": 3.5,
+    "ARAUCA": 2.5,
+    "PUTUMAYO": 2.3,
+    "LA GUAJIRA": 1.7
+   },
+   "dec": 1
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Muertes en las vías por mes · ene. 2024 a nov. 2026",
+   "texto": "Las muertes suben más rápido: [+21 %] de enero a octubre; los lesionados, +9 %",
+   "linea3d": [
+    [
+     "Ene. 2024",
+     623
+    ],
+    [
+     "Feb.",
+     540
+    ],
+    [
+     "Mar.",
+     645
+    ],
+    [
+     "Abr.",
+     581
+    ],
+    [
+     "May.",
+     535
+    ],
+    [
+     "Jun.",
+     595
+    ],
+    [
+     "Jul.",
+     538
+    ],
+    [
+     "Ago. 2024",
+     595
+    ],
+    [
+     "Sep.",
+     675
+    ],
+    [
+     "Oct.",
+     664
+    ],
+    [
+     "Nov.",
+     505
+    ],
+    [
+     "Dic. 2024",
+     630
+    ],
+    [
+     "Ene. 2025",
+     624
+    ],
+    [
+     "Feb.",
+     429
+    ],
+    [
+     "Mar.",
+     626
+    ],
+    [
+     "Abr.",
+     588
+    ],
+    [
+     "May.",
+     565
+    ],
+    [
+     "Jun.",
+     732
+    ],
+    [
+     "Jul.",
+     670
+    ],
+    [
+     "Ago. 2025",
+     704
+    ],
+    [
+     "Sep.",
+     588
+    ],
+    [
+     "Oct.",
+     650
+    ],
+    [
+     "Nov.",
+     687
+    ],
+    [
+     "Dic. 2025",
+     700
+    ],
+    [
+     "Ene. 2026",
+     630
+    ],
+    [
+     "Feb.",
+     598
+    ],
+    [
+     "Mar.",
+     759
+    ],
+    [
+     "Abr.",
+     791
+    ],
+    [
+     "May.",
+     870
+    ],
+    [
+     "Jun.",
+     754
+    ],
+    [
+     "Jul.",
+     780
+    ],
+    [
+     "Ago. 2026",
+     876
+    ],
+    [
+     "Sep.",
+     794
+    ],
+    [
+     "Oct.",
+     649
+    ],
+    [
+     "Nov.",
+     640
+    ]
+   ],
+   "linea3d_marcas": [
+    0,
+    11,
+    23,
+    31
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "ov": "El dato inesperado es la base",
+   "big": 19.3,
+   "dec": 1,
+   "desc": "lesionados por muerte en [Risaralda]; 1,7 en La Guajira. Puede reflejar cómo se registran los lesionados",
+   "barras": [
+    [
+     "Risaralda",
+     19.3
+    ],
+    [
+     "Caldas",
+     15.5
+    ],
+    [
+     "Tolima",
+     13.7
+    ],
+    [
+     "La Guajira",
+     1.7
+    ]
+   ],
+   "dec_barras": 1,
+   "resaltar": 0
+  },
+  {
+   "tipo": "metodo",
+   "texto": "Son casos que [registra la Policía], en dos bases distintas. Se cuentan por fecha del hecho: octubre y noviembre todavía pueden subir. La diferencia entre departamentos no mide por sí sola qué vías son más peligrosas."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Ministerio de Defensa Nacional",
+   "conjunto": "Homicidio en accidente de tránsito (uav5-b85g) y Lesiones en accidentes de tránsito (ntej-qq7v)",
+   "consulta": "17 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
