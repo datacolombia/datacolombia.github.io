@@ -1,0 +1,6 @@
+[
+ {"nombre": "w51_bogota_entidades", "dataset": "jbjy-vk9h",
+  "params": {"$select": "nombre_entidad, date_trunc_ym(fecha_de_firma) as mes, count(*) as contratos",
+             "$where": "orden = 'Territorial' and upper(departamento) like '%BOGOT%' and ((fecha_de_firma >= '2025-11-01T00:00:00' and fecha_de_firma < '2025-12-01T00:00:00') or (fecha_de_firma >= '2026-10-01T00:00:00' and fecha_de_firma < '2026-12-01T00:00:00') or (fecha_de_firma >= '2026-01-01T00:00:00' and fecha_de_firma < '2026-02-01T00:00:00'))",
+             "$group": "nombre_entidad, mes", "$order": "contratos desc", "$limit": 5000}}
+]
