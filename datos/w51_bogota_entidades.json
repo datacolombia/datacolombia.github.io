@@ -1,0 +1,2379 @@
+{
+ "consulta": {
+  "nombre": "w51_bogota_entidades",
+  "dataset": "jbjy-vk9h",
+  "params": {
+   "$select": "nombre_entidad, date_trunc_ym(fecha_de_firma) as mes, count(*) as contratos",
+   "$where": "orden = 'Territorial' and upper(departamento) like '%BOGOT%' and ((fecha_de_firma >= '2025-11-01T00:00:00' and fecha_de_firma < '2025-12-01T00:00:00') or (fecha_de_firma >= '2026-10-01T00:00:00' and fecha_de_firma < '2026-12-01T00:00:00') or (fecha_de_firma >= '2026-01-01T00:00:00' and fecha_de_firma < '2026-02-01T00:00:00'))",
+   "$group": "nombre_entidad, mes",
+   "$order": "contratos desc",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=nombre_entidad%2C+date_trunc_ym%28fecha_de_firma%29+as+mes%2C+count%28%2A%29+as+contratos&%24where=orden+%3D+%27Territorial%27+and+upper%28departamento%29+like+%27%25BOGOT%25%27+and+%28%28fecha_de_firma+%3E%3D+%272025-11-01T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272025-12-01T00%3A00%3A00%27%29+or+%28fecha_de_firma+%3E%3D+%272026-10-01T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-01T00%3A00%3A00%27%29+or+%28fecha_de_firma+%3E%3D+%272026-01-01T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-02-01T00%3A00%3A00%27%29%29&%24group=nombre_entidad%2C+mes&%24order=contratos+desc&%24limit=5000",
+ "extraido": "2026-12-18T07:58:08.223128+00:00",
+ "meta": {
+  "id": "jbjy-vk9h",
+  "nombre": "SECOP II - Contratos Electrónicos",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-17T11:31:39+00:00",
+  "url": "https://www.datos.gov.co/d/jbjy-vk9h"
+ },
+ "filas": [
+  {
+   "nombre_entidad": "(Secretaría Distrital de Integración Social)",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "2902"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "2112"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR OCCIDENTE ESE.",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "2112"
+  },
+  {
+   "nombre_entidad": "(Secretaría Distrital de Integración Social)",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "1633"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE AMBIENTE",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "1282"
+  },
+  {
+   "nombre_entidad": "TRANSMILENIO S.A.",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "1272"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DE DESARROLLO URBANO",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "1241"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DISTRITAL DE MOVILIDAD",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "1123"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR E.S.E.**",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "1088"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DEL HABITAT-",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "990"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE GOBIERNO 1",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "963"
+  },
+  {
+   "nombre_entidad": "SECRETARIA GENERAL Y DE CERCANIA AL CIUDADANO",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "918"
+  },
+  {
+   "nombre_entidad": "IDRD - ENTIDAD OFICIAL.",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "907"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIO DE SALUD CENTRO ORIENTE E.S.E 1",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "907"
+  },
+  {
+   "nombre_entidad": "Jardín Botánico José Celestino Mutis",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "906"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL PARA LA PROTECCIÓN DE LA NIÑEZ Y LA JUVENTUD - IDIPRON*",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "901"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE LA MUJER",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "899"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO LOCAL DE BOSA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "839"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "833"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA- SECRETARIA DE SALUD",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "796"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE CIUDAD BOLIVAR //",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "795"
+  },
+  {
+   "nombre_entidad": "FONDO FINANCIERO DISTRITAL DE SALUD.",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "732"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE KENNEDY",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "728"
+  },
+  {
+   "nombre_entidad": "ALCALDÍA LOCAL DE SUBA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "665"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE DESARROLLO ECONOMICO - ALCALDIA BOGOTÁ",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "663"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE ENGATIVÁ",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "650"
+  },
+  {
+   "nombre_entidad": "CENTRAL ADMINISTRATIVA Y CONTABLE CENAC PERSONAL",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "577"
+  },
+  {
+   "nombre_entidad": "CAJA DE LA VIVIENDA POPULAR//",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "577"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DISTRITAL DE CULTURA; RECREACIÓN Y DEPORTE",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "561"
+  },
+  {
+   "nombre_entidad": "IDECUT",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "549"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE USME",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "540"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "524"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE PLANEACION",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "512"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE PROTECCION Y BIENESTAR ANIMAL",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "501"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA GENERAL DE LA ALCALDÍA MAYOR DE BOGOTÁ",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "496"
+  },
+  {
+   "nombre_entidad": "ORQUESTA FILARMONICA DE BOGOTA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "494"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE HACIENDA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "473"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL CUERPO OFICIAL DE BOMBEROS DE BOGOTA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "464"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE LA PARTICIPACIÓN Y ACCIÓN COMUNAL",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "462"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO ADMINISTRATIVO DE LA DEFENSORIA DEL ESPACIO PUBLICO",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "460"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE FONTIBON",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "448"
+  },
+  {
+   "nombre_entidad": "INDEPORTES CUNDINAMARCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "446"
+  },
+  {
+   "nombre_entidad": "CONTRALORIA DE BOGOTA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "445"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "430"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE USAQUEN",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "428"
+  },
+  {
+   "nombre_entidad": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR; LA CIENCIA Y LA TECNOLOGÍA; ATENEA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "417"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PÚBLICOS.",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "408"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA -SECRETARIA DE GOBIERNO",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "398"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DE CAMINOS Y CONSTRUCCIONES DE CUNDINAMARCA - ICCU",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "394"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE SUMAPAZ",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "392"
+  },
+  {
+   "nombre_entidad": "IDACO",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "389"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO LOCAL DE SANTA FE",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "379"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE TUNJUELITO",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "371"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR E.S.E.**",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "364"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR OCCIDENTE ESE.",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "360"
+  },
+  {
+   "nombre_entidad": "AGENCIA CATASTRAL DE CUNDINAMARCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "356"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE REHABILITACIÓN Y MANTENIMIENTO VIAL",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "352"
+  },
+  {
+   "nombre_entidad": "UAECD",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "337"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA - SECRETARÍA DE LO SOCIAL Y LA FAMILIA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "327"
+  },
+  {
+   "nombre_entidad": "AGENCIA DE COMERCIALIZACIÓN Y DE COMPETITIVIDAD PARA EL DESARROLLO REGIONAL  ACODER",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "326"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR OCCIDENTE ESE.",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "326"
+  },
+  {
+   "nombre_entidad": "(Secretaría Distrital de Integración Social)",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "323"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "318"
+  },
+  {
+   "nombre_entidad": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "295"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE TEUSAQUILLO(oficial)",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "290"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "285"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE PATRIMONIO CULTURAL",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "282"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE MARTIRES",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "278"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DE CAMINOS Y CONSTRUCCIONES DE CUNDINAMARCA - ICCU",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "266"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIO DE SALUD CENTRO ORIENTE E.S.E 1",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "259"
+  },
+  {
+   "nombre_entidad": "IDACO",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "256"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR E.S.E.**",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "254"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL PARA LA PROTECCIÓN DE LA NIÑEZ Y LA JUVENTUD - IDIPRON*",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "252"
+  },
+  {
+   "nombre_entidad": "IDRD - ENTIDAD OFICIAL.",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "249"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE ANTONIO NARIÑO",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "248"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR OCCIDENTE ESE.",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "243"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "240"
+  },
+  {
+   "nombre_entidad": "(Secretaría Distrital de Integración Social)",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "238"
+  },
+  {
+   "nombre_entidad": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "237"
+  },
+  {
+   "nombre_entidad": "EMPRESAS PÚBLICAS DE CUNDINAMARCA S.A. E.S.P.",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "231"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DE MOVILIDAD CONTEMPORANEA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "222"
+  },
+  {
+   "nombre_entidad": "FONDO FINANCIERO DISTRITAL DE SALUD.",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "219"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE GESTIÓN DE RIESGOS Y CAMBIO CLIMÁTICO - IDIGER",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "212"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIO DE SALUD CENTRO ORIENTE E.S.E 1",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "209"
+  },
+  {
+   "nombre_entidad": "EMPRESAS PÚBLICAS DE CUNDINAMARCA S.A. E.S.P.",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "192"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE TEUSAQUILLO(oficial)",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "187"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA- SECRETARIA DE SALUD",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "185"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL PARA LA PROTECCIÓN DE LA NIÑEZ Y LA JUVENTUD - IDIPRON*",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "181"
+  },
+  {
+   "nombre_entidad": "Región Metropolitana Bogotá Cundinamarca",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "179"
+  },
+  {
+   "nombre_entidad": "VEEDURIA DISTRITAL",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "178"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE PENSIONES DE CUNDINAMARCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "174"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO LOCAL DE LA CANDELARIA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "172"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARIA DEL AMBIENTE",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "171"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO DE PROYECTOS DE CUNDINAMARCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "169"
+  },
+  {
+   "nombre_entidad": "IDACO",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "168"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR E.S.E.**",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "166"
+  },
+  {
+   "nombre_entidad": "FONDO DE PRESTACIONES ECONOMICAS CESANTIAS Y PENSIONES",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "163"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "160"
+  },
+  {
+   "nombre_entidad": "CANAL CAPITAL",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "160"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL PARA LA PROTECCIÓN DE LA NIÑEZ Y LA JUVENTUD - IDIPRON*",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "158"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE TUNJUELITO",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "158"
+  },
+  {
+   "nombre_entidad": "SECRETARIA JURIDICA DISTRITAL.",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "154"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-UNIDAD ADMINISTRATIVA ESPECIAL PARA LA GESTION DEL RIESGO DE DESASTRES DE CUNDINAMARCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "153"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE TURISMO",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "153"
+  },
+  {
+   "nombre_entidad": "SUBRED INTEGRADA DE SERVICIO DE SALUD CENTRO ORIENTE E.S.E 1",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "149"
+  },
+  {
+   "nombre_entidad": "CANAL CAPITAL",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "141"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE PROTECCION Y BIENESTAR ANIMAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "141"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DE EDUCACION DEL DISTRITO",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "140"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DE EDUCACION DEL DISTRITO",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "140"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DISTRITAL DE MOVILIDAD",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "139"
+  },
+  {
+   "nombre_entidad": "EMPRESA DE RENOVACION Y DESARROLLO URBANO DE BOGOTA D.C",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "134"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DE VIVIENDA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "131"
+  },
+  {
+   "nombre_entidad": "IDRD - ENTIDAD OFICIAL.",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "129"
+  },
+  {
+   "nombre_entidad": "CONTRALORIA DE BOGOTA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "129"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DE PROSPECTIVA E INTEGRACIÓN TERRITORIAL",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "126"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DE EDUCACION DEL DISTRITO",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "123"
+  },
+  {
+   "nombre_entidad": "PARQUES NACIONALES NATURALES DE COLOMBIA - DIRECCION  TERRITORIAL AMAZONIA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "116"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE HACIENDA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "116"
+  },
+  {
+   "nombre_entidad": "IDACO",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "116"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DE TRANSFORMACIÓN DIGITAL - GOBERNACIÓN DE CUNDINAMARCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "115"
+  },
+  {
+   "nombre_entidad": "FONDO FINANCIERO DISTRITAL DE SALUD.",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "113"
+  },
+  {
+   "nombre_entidad": "FUNDACION GILBERTO ALZATE AVENDAÑO",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "112"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE LA PARTICIPACIÓN Y ACCIÓN COMUNAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "103"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE KENNEDY",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "102"
+  },
+  {
+   "nombre_entidad": "EFR SAS",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "101"
+  },
+  {
+   "nombre_entidad": "CORPORACIÓN SOCIAL DE CUNDINAMARCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "99"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE KENNEDY",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "96"
+  },
+  {
+   "nombre_entidad": "TERMINAL DE TRANSPORTE S.A",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "95"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE HACIENDA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "86"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "86"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE CIUDAD BOLIVAR //",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "84"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE FONTIBON",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "81"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE USAQUEN",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "80"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DE CAMINOS Y CONSTRUCCIONES DE CUNDINAMARCA - ICCU",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "80"
+  },
+  {
+   "nombre_entidad": "REGION ADMINISTRATIVA Y DE PLANEACION ESPECIAL - RAPE REGION CENTRAL",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "77"
+  },
+  {
+   "nombre_entidad": "AGENCIA CATASTRAL DE CUNDINAMARCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "77"
+  },
+  {
+   "nombre_entidad": "BENEFICENCIA DE CUNDINAMARCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "76"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE ENGATIVÁ",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "76"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "75"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA- SECRETARIA DE SALUD",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "74"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE TUNJUELITO",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "73"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE USAQUEN",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "73"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO ADMINISTRATIVO DE FUNCIÓN PÚBLICA DE CUNDINAMARCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "71"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE REHABILITACIÓN Y MANTENIMIENTO VIAL",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "70"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO ADMINISTRATIVO DEL SERVICIO CIVIL DISTRITAL",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "70"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE USME",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "69"
+  },
+  {
+   "nombre_entidad": "IDEP",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "68"
+  },
+  {
+   "nombre_entidad": "SECRETARIA GENERAL Y DE CERCANIA AL CIUDADANO",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "68"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DISTRITAL DE CULTURA; RECREACIÓN Y DEPORTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "67"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE LA PARTICIPACIÓN Y ACCIÓN COMUNAL",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "65"
+  },
+  {
+   "nombre_entidad": "AGENCIA REGIONAL DE MOVILIDAD",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "65"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE AMBIENTE",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "63"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "63"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE CIUDAD BOLIVAR //",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "63"
+  },
+  {
+   "nombre_entidad": "LOTERIA DE CUNDINAMARCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "62"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DISTRITAL DE CULTURA; RECREACIÓN Y DEPORTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "61"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE DESARROLLO ECONOMICO - ALCALDIA BOGOTÁ",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "61"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PÚBLICOS.",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "60"
+  },
+  {
+   "nombre_entidad": "IDRD - ENTIDAD OFICIAL.",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "59"
+  },
+  {
+   "nombre_entidad": "CANAL CAPITAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "58"
+  },
+  {
+   "nombre_entidad": "LOTERIA DE BOGOTA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "57"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE USME",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "56"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DISTRITAL DE MOVILIDAD",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "56"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE SUMAPAZ",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "55"
+  },
+  {
+   "nombre_entidad": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "55"
+  },
+  {
+   "nombre_entidad": "Jardín Botánico José Celestino Mutis",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "54"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "52"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA- SECRETARIA DE SALUD",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "50"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE ANTONIO NARIÑO",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "49"
+  },
+  {
+   "nombre_entidad": "FONDO FINANCIERO DISTRITAL DE SALUD.",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "48"
+  },
+  {
+   "nombre_entidad": "Departamento de Cundinamarca  Secretaría de Energías y Minería Sostenible",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "48"
+  },
+  {
+   "nombre_entidad": "TRANSMILENIO S.A.",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "47"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO LOCAL DE LA CANDELARIA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "47"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARIA DE CIENCIA;TECNOLOGÍA E INNOVACIÓN",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "46"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL CUERPO OFICIAL DE BOMBEROS DE BOGOTA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "46"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL CUERPO OFICIAL DE BOMBEROS DE BOGOTA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "45"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DISTRITAL DE MOVILIDAD",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "45"
+  },
+  {
+   "nombre_entidad": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "45"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE MARTIRES",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "45"
+  },
+  {
+   "nombre_entidad": "ALCALDÍA LOCAL DE SUBA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "44"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "43"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DE EDUCACION DEL DISTRITO",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "43"
+  },
+  {
+   "nombre_entidad": "CAJA DE LA VIVIENDA POPULAR//",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "43"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO DE PROYECTOS DE CUNDINAMARCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "43"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO LOCAL DE SANTA FE",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "43"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO LOCAL DE SANTA FE",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "42"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE PROTECCION Y BIENESTAR ANIMAL",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "41"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE FONTIBON",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "41"
+  },
+  {
+   "nombre_entidad": "ALCALDÍA LOCAL DE SUBA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "41"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE PROTECCION Y BIENESTAR ANIMAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "41"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL CUERPO OFICIAL DE BOMBEROS DE BOGOTA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "40"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE USME",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "39"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DEL HABITAT-",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "39"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PÚBLICOS.",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "38"
+  },
+  {
+   "nombre_entidad": "CANAL CAPITAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "38"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE TURISMO",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "38"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DISTRITAL DE CULTURA; RECREACIÓN Y DEPORTE",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "37"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DEL HABITAT-",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "37"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "36"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE HACIENDA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "36"
+  },
+  {
+   "nombre_entidad": "EFR SAS",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "36"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO DE PROYECTOS DE CUNDINAMARCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "36"
+  },
+  {
+   "nombre_entidad": "ORQUESTA FILARMONICA DE BOGOTA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "36"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO LOCAL DE LA CANDELARIA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "36"
+  },
+  {
+   "nombre_entidad": "IDECUT",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "36"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE ANTONIO NARIÑO",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "36"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE DESARROLLO ECONOMICO - ALCALDIA BOGOTÁ",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "35"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE KENNEDY",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "35"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PÚBLICOS.",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "35"
+  },
+  {
+   "nombre_entidad": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "34"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE TEUSAQUILLO(oficial)",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "33"
+  },
+  {
+   "nombre_entidad": ".SECRETARÍA DISTRITAL DE SALUD.",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "33"
+  },
+  {
+   "nombre_entidad": "TRANSMILENIO S.A.",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "33"
+  },
+  {
+   "nombre_entidad": "IDECUT",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "33"
+  },
+  {
+   "nombre_entidad": "CAJA DE LA VIVIENDA POPULAR//",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "33"
+  },
+  {
+   "nombre_entidad": "Jardín Botánico José Celestino Mutis",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "33"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE USAQUEN",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "32"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA GENERAL DE LA ALCALDÍA MAYOR DE BOGOTÁ",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "32"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARIA JURIDICA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "32"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE AMBIENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "31"
+  },
+  {
+   "nombre_entidad": "CONTRALORIA DE BOGOTA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "31"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE CIUDAD BOLIVAR //",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "31"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA GENERAL DE LA ALCALDÍA MAYOR DE BOGOTÁ",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "31"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE GESTIÓN DE RIESGOS Y CAMBIO CLIMÁTICO - IDIGER",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "30"
+  },
+  {
+   "nombre_entidad": "METRO DE BOGOTA SA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "30"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DE CAMINOS Y CONSTRUCCIONES DE CUNDINAMARCA - ICCU",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "30"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE LA PARTICIPACIÓN Y ACCIÓN COMUNAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "30"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DE TRANSFORMACIÓN DIGITAL - GOBERNACIÓN DE CUNDINAMARCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "29"
+  },
+  {
+   "nombre_entidad": "METRO DE BOGOTA SA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "29"
+  },
+  {
+   "nombre_entidad": "EMPRESAS PÚBLICAS DE CUNDINAMARCA S.A. E.S.P.",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "29"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DEL HABITAT-",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "29"
+  },
+  {
+   "nombre_entidad": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "29"
+  },
+  {
+   "nombre_entidad": "TRANSMILENIO S.A.",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "28"
+  },
+  {
+   "nombre_entidad": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR; LA CIENCIA Y LA TECNOLOGÍA; ATENEA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "28"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO LOCAL DE BOSA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "28"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA GENERAL DE LA ALCALDÍA MAYOR DE BOGOTÁ",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "28"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DE DESARROLLO URBANO",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "27"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DE DESARROLLO URBANO",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "27"
+  },
+  {
+   "nombre_entidad": "EMPRESA DE RENOVACION Y DESARROLLO URBANO DE BOGOTA D.C",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "27"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE GESTIÓN DE RIESGOS Y CAMBIO CLIMÁTICO - IDIGER",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "27"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO DE PROYECTOS DE CUNDINAMARCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "27"
+  },
+  {
+   "nombre_entidad": "SECRETARIA GENERAL Y DE CERCANIA AL CIUDADANO",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "26"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO LOCAL DE LA CANDELARIA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "26"
+  },
+  {
+   "nombre_entidad": "CONTRALORIA DE BOGOTA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "26"
+  },
+  {
+   "nombre_entidad": "Jardín Botánico José Celestino Mutis",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "25"
+  },
+  {
+   "nombre_entidad": "CASA DEL VALLE- GOBERNACION DEL VALLE",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "25"
+  },
+  {
+   "nombre_entidad": "OPERADORA DISTRITAL DE TRANSPORTE S.A.S.",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "25"
+  },
+  {
+   "nombre_entidad": "SECRETARIA GENERAL Y DE CERCANIA AL CIUDADANO",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "25"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARIA DEL AMBIENTE",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "24"
+  },
+  {
+   "nombre_entidad": "CAJA DE LA VIVIENDA POPULAR//",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "23"
+  },
+  {
+   "nombre_entidad": "IDECUT",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "23"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE PLANEACION",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "23"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA -SECRETARIA DE GOBIERNO",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "23"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "22"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE PLANEACION",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "21"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "21"
+  },
+  {
+   "nombre_entidad": "AGENCIA REGIONAL DE MOVILIDAD",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "21"
+  },
+  {
+   "nombre_entidad": "ALCALDÍA LOCAL DE SUBA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "21"
+  },
+  {
+   "nombre_entidad": "AGENCIA CATASTRAL DE CUNDINAMARCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "21"
+  },
+  {
+   "nombre_entidad": "REGIONAL DE ASEGURAMIENTO EN SALUD No. 1",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "21"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO LOCAL DE SANTA FE",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "21"
+  },
+  {
+   "nombre_entidad": "ORQUESTA FILARMONICA DE BOGOTA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "21"
+  },
+  {
+   "nombre_entidad": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR; LA CIENCIA Y LA TECNOLOGÍA; ATENEA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "21"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DE DESARROLLO URBANO",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "20"
+  },
+  {
+   "nombre_entidad": "CASA DEL VALLE- GOBERNACION DEL VALLE",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "20"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE LA MUJER",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "20"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE TUNJUELITO",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "20"
+  },
+  {
+   "nombre_entidad": "ORQUESTA FILARMONICA DE BOGOTA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "20"
+  },
+  {
+   "nombre_entidad": "OPERADORA DISTRITAL DE TRANSPORTE S.A.S.",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "20"
+  },
+  {
+   "nombre_entidad": "BENEFICENCIA DE CUNDINAMARCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "19"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE PLANEACION",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "19"
+  },
+  {
+   "nombre_entidad": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "19"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE DESARROLLO ECONOMICO - ALCALDIA BOGOTÁ",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "19"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE REHABILITACIÓN Y MANTENIMIENTO VIAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "19"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE SUMAPAZ",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "18"
+  },
+  {
+   "nombre_entidad": "INDEPORTES CUNDINAMARCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "18"
+  },
+  {
+   "nombre_entidad": "BENEFICENCIA DE CUNDINAMARCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "18"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE GESTIÓN DE RIESGOS Y CAMBIO CLIMÁTICO - IDIGER",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "18"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE PENSIONES DE CUNDINAMARCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "18"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE ANTONIO NARIÑO",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "17"
+  },
+  {
+   "nombre_entidad": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR; LA CIENCIA Y LA TECNOLOGÍA; ATENEA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "17"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE MARTIRES",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "17"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE SUMAPAZ",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "17"
+  },
+  {
+   "nombre_entidad": "METRO DE BOGOTA SA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "17"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO LOCAL DE BOSA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "17"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DE VIVIENDA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "16"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE ENGATIVÁ",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "16"
+  },
+  {
+   "nombre_entidad": "INDEPORTES CUNDINAMARCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "15"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE GOBIERNO 1",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "15"
+  },
+  {
+   "nombre_entidad": "EMPRESAS PÚBLICAS DE CUNDINAMARCA S.A. E.S.P.",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "15"
+  },
+  {
+   "nombre_entidad": "CENTRAL ADMINISTRATIVA Y CONTABLE CENAC PERSONAL",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "15"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "15"
+  },
+  {
+   "nombre_entidad": "REGIONAL DE ASEGURAMIENTO EN SALUD No. 1",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "15"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE TURISMO",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "14"
+  },
+  {
+   "nombre_entidad": "FONDO DE DESARROLLO LOCAL DE BOSA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "14"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE TEUSAQUILLO(oficial)",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "14"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "14"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE GOBIERNO 1",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "14"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE FONTIBON",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "13"
+  },
+  {
+   "nombre_entidad": "INDEPORTES CUNDINAMARCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "13"
+  },
+  {
+   "nombre_entidad": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "13"
+  },
+  {
+   "nombre_entidad": "REGIONAL DE ASEGURAMIENTO EN SALUD No. 1",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "13"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARIA DEL AMBIENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "13"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-UNIDAD ADMINISTRATIVA ESPECIAL PARA LA GESTION DEL RIESGO DE DESASTRES DE CUNDINAMARCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "12"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE PATRIMONIO CULTURAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "12"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE PATRIMONIO CULTURAL",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "12"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE PATRIMONIO CULTURAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "12"
+  },
+  {
+   "nombre_entidad": "METRO DE BOGOTA SA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "12"
+  },
+  {
+   "nombre_entidad": "AGENCIA CATASTRAL DE CUNDINAMARCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "12"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE GOBIERNO 1",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "11"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "11"
+  },
+  {
+   "nombre_entidad": "EMPRESA DE RENOVACION Y DESARROLLO URBANO DE BOGOTA D.C",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "11"
+  },
+  {
+   "nombre_entidad": "VEEDURIA DISTRITAL",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "11"
+  },
+  {
+   "nombre_entidad": "IDEP",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "10"
+  },
+  {
+   "nombre_entidad": "AGENCIA DE COMERCIALIZACIÓN Y DE COMPETITIVIDAD PARA EL DESARROLLO REGIONAL  ACODER",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "10"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA -SECRETARIA DE GOBIERNO",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "10"
+  },
+  {
+   "nombre_entidad": "TERMINAL DE TRANSPORTE S.A",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "10"
+  },
+  {
+   "nombre_entidad": "REGION ADMINISTRATIVA Y DE PLANEACION ESPECIAL - RAPE REGION CENTRAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "10"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA -SECRETARIA DE GOBIERNO",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "10"
+  },
+  {
+   "nombre_entidad": "AGENCIA DE COMERCIALIZACIÓN Y DE COMPETITIVIDAD PARA EL DESARROLLO REGIONAL  ACODER",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "9"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA - SECRETARÍA DE LO SOCIAL Y LA FAMILIA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "9"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA - SECRETARÍA DE LO SOCIAL Y LA FAMILIA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "9"
+  },
+  {
+   "nombre_entidad": "BENEFICENCIA DE CUNDINAMARCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "9"
+  },
+  {
+   "nombre_entidad": "TERMINAL DE TRANSPORTE S.A",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "9"
+  },
+  {
+   "nombre_entidad": "CENTRAL ADMINISTRATIVA Y CONTABLE CENAC PERSONAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "9"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE AMBIENTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "8"
+  },
+  {
+   "nombre_entidad": "SECRETARIA JURIDICA DISTRITAL.",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "8"
+  },
+  {
+   "nombre_entidad": "LOTERIA DE BOGOTA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "8"
+  },
+  {
+   "nombre_entidad": "REGIÓN ADMINISTRATIVA Y DE PLANIFICACIÓN RAP-LLANOS",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "8"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO ADMINISTRATIVO DE LA DEFENSORIA DEL ESPACIO PUBLICO",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "8"
+  },
+  {
+   "nombre_entidad": "Departamento de Cundinamarca  Secretaría de Energías y Minería Sostenible",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "8"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DE TRANSFORMACIÓN DIGITAL - GOBERNACIÓN DE CUNDINAMARCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "7"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO ADMINISTRATIVO DEL SERVICIO CIVIL DISTRITAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "7"
+  },
+  {
+   "nombre_entidad": "FUNDACION GILBERTO ALZATE AVENDAÑO",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "7"
+  },
+  {
+   "nombre_entidad": "EFR SAS",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "7"
+  },
+  {
+   "nombre_entidad": "FUNDACION GILBERTO ALZATE AVENDAÑO",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "7"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE MARTIRES",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "7"
+  },
+  {
+   "nombre_entidad": "CORPORACIÓN SOCIAL DE CUNDINAMARCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "7"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARIA DE CIENCIA;TECNOLOGÍA E INNOVACIÓN",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "7"
+  },
+  {
+   "nombre_entidad": "EMPRESA DE RENOVACION Y DESARROLLO URBANO DE BOGOTA D.C",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "7"
+  },
+  {
+   "nombre_entidad": "REGION ADMINISTRATIVA Y DE PLANEACION ESPECIAL - RAPE REGION CENTRAL",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "7"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA - SECRETARÍA DE LO SOCIAL Y LA FAMILIA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "7"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE LA MUJER",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "7"
+  },
+  {
+   "nombre_entidad": "UAECD",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "6"
+  },
+  {
+   "nombre_entidad": "Región Metropolitana Bogotá Cundinamarca",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "6"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE PENSIONES DE CUNDINAMARCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "6"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DISTRITAL DE TURISMO",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "6"
+  },
+  {
+   "nombre_entidad": "EFR SAS",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "6"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE REHABILITACIÓN Y MANTENIMIENTO VIAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "6"
+  },
+  {
+   "nombre_entidad": "VEEDURIA DISTRITAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "6"
+  },
+  {
+   "nombre_entidad": "FONDO DE PRESTACIONES ECONOMICAS CESANTIAS Y PENSIONES",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "6"
+  },
+  {
+   "nombre_entidad": "TERMINAL DE TRANSPORTE S.A",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "6"
+  },
+  {
+   "nombre_entidad": "AGENCIA DE COMERCIALIZACIÓN Y DE COMPETITIVIDAD PARA EL DESARROLLO REGIONAL  ACODER",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "6"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DISTRITAL DE LA MUJER",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "6"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DE PROSPECTIVA E INTEGRACIÓN TERRITORIAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "6"
+  },
+  {
+   "nombre_entidad": "Región Metropolitana",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "6"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DE VIVIENDA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "6"
+  },
+  {
+   "nombre_entidad": "SECRETARIA JURIDICA DISTRITAL.",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "5"
+  },
+  {
+   "nombre_entidad": "COLEGIO SAN AGUSTÍN I.E.D.",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "5"
+  },
+  {
+   "nombre_entidad": "COLEGIO FRANCISCO DE PAULA SANTANDER IED",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "5"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DE MOVILIDAD CONTEMPORANEA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "5"
+  },
+  {
+   "nombre_entidad": "Región Metropolitana Bogotá Cundinamarca",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "5"
+  },
+  {
+   "nombre_entidad": "INSTITUCION EDUCATIVA DISTRITAL MANUELA AYALA DE GAITAN",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "5"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO ADMINISTRATIVO DE LA DEFENSORIA DEL ESPACIO PUBLICO",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "5"
+  },
+  {
+   "nombre_entidad": "Departamento de Cundinamarca  Secretaría de Energías y Minería Sostenible",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "5"
+  },
+  {
+   "nombre_entidad": "UAECD",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "5"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "5"
+  },
+  {
+   "nombre_entidad": "INSTITUCION EDUCATIVA DISTRITAL MANUELA AYALA DE GAITAN",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "5"
+  },
+  {
+   "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE PENSIONES DE CUNDINAMARCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "5"
+  },
+  {
+   "nombre_entidad": "FONDO DE PRESTACIONES ECONOMICAS CESANTIAS Y PENSIONES",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "5"
+  },
+  {
+   "nombre_entidad": "LOTERIA DE CUNDINAMARCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "REGION ADMINISTRATIVA Y DE PLANEACION ESPECIAL - RAPE REGION CENTRAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "COLEGIO JOHN F KENNEDY IED",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARIA JURIDICA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO ADMINISTRATIVO DEL SERVICIO CIVIL DISTRITAL",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "CONTRALORIA DE CUNDINAMARCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARIA DE CIENCIA;TECNOLOGÍA E INNOVACIÓN",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "COLEGIO SAN AGUSTÍN I.E.D.",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "CONTRALORIA DE CUNDINAMARCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO ADMINISTRATIVO DE FUNCIÓN PÚBLICA DE CUNDINAMARCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO ADMINISTRATIVO DE LA DEFENSORIA DEL ESPACIO PUBLICO",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "AGENCIA REGIONAL DE MOVILIDAD",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DE VIVIENDA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "PARQUES NACIONALES NATURALES DE COLOMBIA - DIRECCION  TERRITORIAL AMAZONIA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "FUNDACION GILBERTO ALZATE AVENDAÑO",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "LOTERIA DE CUNDINAMARCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "COLEGIO JOSE MANUEL RESTREPO IED",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "4"
+  },
+  {
+   "nombre_entidad": "VEEDURIA DISTRITAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DE MOVILIDAD CONTEMPORANEA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DE PROSPECTIVA E INTEGRACIÓN TERRITORIAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARIA JURIDICA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO ADMINISTRATIVO DEL SERVICIO CIVIL DISTRITAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "INPEC-CARCEL Y PENITENCIARIA DE MEDIA SEGURIDAD DE BOGOTA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DE PROSPECTIVA E INTEGRACIÓN TERRITORIAL",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "Departamento de Cundinamarca  Secretaría de Energías y Minería Sostenible",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "CONTRALORIA DE CUNDINAMARCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "LOTERIA DE BOGOTA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARIA JURIDICA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DE TRANSFORMACIÓN DIGITAL - GOBERNACIÓN DE CUNDINAMARCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "CORPORACIÓN SOCIAL DE CUNDINAMARCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "LOTERIA DE CUNDINAMARCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "COLEGIO JOHN F KENNEDY IED",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "CENTRAL ADMINISTRATIVA Y CONTABLE CENAC PERSONAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "COLEGIO FERNANDO GONZALEZ OCHOA IED",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "UAECD",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "IDEP",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "Colegio María Josefa Canelones I.E.D.",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "REGIÓN ADMINISTRATIVA Y DE PLANIFICACIÓN RAP-LLANOS",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "ALCALDIA LOCAL DE ENGATIVÁ",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-UNIDAD ADMINISTRATIVA ESPECIAL PARA LA GESTION DEL RIESGO DE DESASTRES DE CUNDINAMARCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "COLEGIO DE CULTURA POPULAR IED",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "LOTERIA DE BOGOTA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "Región Metropolitana Bogotá Cundinamarca",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DE MOVILIDAD CONTEMPORANEA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "3"
+  },
+  {
+   "nombre_entidad": "AUTORIDADES TRADICIONALES INDIGENAS DE COLOMBIA11",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "ENTIDAD DE GESTION ADMINISTRATIVA Y TECNICA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "COLEGIO SAN AGUSTÍN I.E.D.",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "COLEGIO FRANCISCO DE PAULA SANTANDER IED",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "COLEGIO DE CULTURA POPULAR IED",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO ADMINISTRATIVO DE FUNCIÓN PÚBLICA DE CUNDINAMARCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "COLEGIO RAFAEL URIBE URIBE IED.",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "IPYBAC",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "COLEGIO SAN ISIDRO SUR ORIENTAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "PARQUES NACIONALES NATURALES DE COLOMBIA - DIRECCION  TERRITORIAL AMAZONIA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "COLEGIO SAN ISIDRO SUR ORIENTAL",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "COLEGIO FERNANDO GONZALEZ OCHOA IED",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "INSTITUCION EDUCATIVA DISTRITAL MARCO ANTONIO CARREÑO SILVA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "COLEGIO VILLAMAR IED",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "COLEGIO DE CULTURA POPULAR IED",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "SECRETARIA JURIDICA DISTRITAL.",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "Colegio María Josefa Canelones I.E.D.",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "CORPORACIÓN SOCIAL DE CUNDINAMARCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "AGENCIA REGIONAL DE MOVILIDAD",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "FONDO DE PRESTACIONES ECONOMICAS CESANTIAS Y PENSIONES",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "OPERADORA DISTRITAL DE TRANSPORTE S.A.S.",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "IDEP",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARIA DE CIENCIA;TECNOLOGÍA E INNOVACIÓN",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "COLEGIO FERNANDO GONZALEZ OCHOA IED",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "ENTIDAD DE GESTION ADMINISTRATIVA Y TECNICA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "COLEGIO NELSON MANDELA IED",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "2"
+  },
+  {
+   "nombre_entidad": "COLEGIO FRANCISCO DE PAULA SANTANDER IED",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO POLICARPA SALAVARRIETA INSTITUCION EDUCATIVA DISTRITAL",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO GABRIEL BETANCOURT MEJIA I.E.D",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO JOHN F KENNEDY IED",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO GENERAL GUSTAVO ROJAS PINILLA IED",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "Colegio María Josefa Canelones I.E.D.",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO GENERAL SANTANDER INSTITUCION EDUCATIVA DISTRITAL LOC 10",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO QUIROGA ALIANZA IED",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "IPYBAC",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO LUIS LOPEZ DE MESA IED",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "REGIONAL DE ASEGURAMIENTO EN SALUD No. 1",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "INPEC-CARCEL Y PENITENCIARIA DE MEDIA SEGURIDAD DE BOGOTA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO GABRIEL BETANCOURT MEJIA I.E.D",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "ENTIDAD DE GESTION ADMINISTRATIVA Y TECNICA",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO ADMINISTRATIVO DE FUNCIÓN PÚBLICA DE CUNDINAMARCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO VILLAMAR IED",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-UNIDAD ADMINISTRATIVA ESPECIAL PARA LA GESTION DEL RIESGO DE DESASTRES DE CUNDINAMARCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "INSTITUCION EDUCATIVA DISTRITAL MANUELA AYALA DE GAITAN",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO VILLAMAR IED",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO NELSON MANDELA IED",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO GENERAL GUSTAVO ROJAS PINILLA IED",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARIA DEL AMBIENTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "CONTRALORIA DE CUNDINAMARCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO FRANCISCO DE PAULA SANTANDER IED",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "INSTITUCION EDUCATIVA DISTRITAL NACIONES UNIDAS",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "IPYBAC",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO FERNANDO GONZALEZ OCHOA IED",
+   "mes": "2026-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "INSTITUCION EDUCATIVA DISTRITAL MANUELA AYALA DE GAITAN",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "INPEC-CARCEL Y PENITENCIARIA DE MEDIA SEGURIDAD DE BOGOTA",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO QUIROGA ALIANZA IED",
+   "mes": "2025-11-01T00:00:00.000",
+   "contratos": "1"
+  },
+  {
+   "nombre_entidad": "COLEGIO LUIS LOPEZ DE MESA IED",
+   "mes": "2026-01-01T00:00:00.000",
+   "contratos": "1"
+  }
+ ]
+}
