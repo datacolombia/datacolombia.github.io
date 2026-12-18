@@ -1,0 +1,84 @@
+{
+ "tema": "Contratos firmados por entidades territoriales con sede en Bogotá, noviembre de 2026",
+ "transicion": "fundido",
+ "tarjetas": [
+  {
+   "ov": "Entidades territoriales en Bogotá · noviembre",
+   "big": 3857,
+   "dec": 0,
+   "suf": "",
+   "desc": "contratos firmados en nov. 2026; 8.120 en nov. 2025 (−52,5 %)",
+   "fondo": "navy"
+  },
+  {
+   "ov": "Contratos firmados por mes · 2025 y 2026",
+   "frase": "Enero de 2026: [46.279] contratos",
+   "fondo": "navy",
+   "dec": 0,
+   "histograma3d": {
+    "filas": [
+     "2025",
+     "2026"
+    ],
+    "columnas": [
+     "ene.",
+     "feb.",
+     "mar.",
+     "abr.",
+     "may.",
+     "jun.",
+     "jul.",
+     "ago.",
+     "sep.",
+     "oct.",
+     "nov."
+    ],
+    "valores": [
+     [
+      19327,
+      22671,
+      13648,
+      8038,
+      6172,
+      3889,
+      4623,
+      4608,
+      7863,
+      10482,
+      8120
+     ],
+     [
+      46279,
+      5834,
+      1317,
+      1415,
+      1158,
+      3084,
+      9633,
+      8992,
+      7622,
+      5324,
+      3857
+     ]
+    ]
+   },
+   "histograma3d_foco": [
+    1,
+    0
+   ]
+  },
+  {
+   "ov": "Contratación directa · febrero a mayo",
+   "big": 70,
+   "dec": 0,
+   "suf": "",
+   "desc": "contratos directos en 2026; 39.254 en los mismos meses de 2025",
+   "fondo": "navy"
+  },
+  {
+   "ov": "Cómo leer este dato",
+   "frase": "Noviembre [puede subir]: hay contratos que se cargan días después de firmarlos.",
+   "fondo": "navy"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "codigo": "DC-022",
+ "estado": "listo",
+ "publicar_en": "2026-12-18T12:40:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Contratómetro: contratos firmados por entidades territoriales con sede en Bogotá en noviembre",
+ "enfoque": "contratacion",
+ "territorio": "Bogotá",
+ "seccion": "por_dentro",
+ "codigo_seccion": "TER",
+ "serie": "contratometro",
+ "bolsillo": false,
+ "formato": "H",
+ "apertura": "portada",
+ "sonido": "pulso",
+ "duracion": "larga",
+ "fondo": "navy",
+ "transicion": "fundido",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-11-30",
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "Las entidades territoriales con sede en Bogotá firmaron 3.857 contratos en noviembre: menos de la mitad que hace un año."
+ },
+ "giro": {
+  "tipo": 6,
+  "texto": "La Ley de Garantías prohíbe la contratación directa en los cuatro meses previos a la elección presidencial; de febrero a mayo de 2026 se firmaron 70 contratos directos (39.254 en los mismos meses de 2025)."
+ },
+ "causa_documentada": {
+  "fuente": "Ley 996 de 2005, artículo 33, según Colombia Compra Eficiente, conceptos C-178 de 2026 (restricción desde el 31 de enero de 2026) y C-459 de 2026: https://relatoria.colombiacompra.gov.co/conceptos/c-178-de-2026/"
+ },
+ "limite": {
+  "tipo": 1,
+  "texto": "Noviembre puede subir: algunas entidades cargan sus contratos días después de firmarlos."
+ },
+ "pregunta_publico": "¿Qué entidad de su ciudad quiere ver en el Contratómetro?",
+ "ab": null,
+ "cambio": "Universo precisado: el filtro (orden territorial, departamento Distrito Capital) incluye entidades del Distrito y algunas de la Gobernación de Cundinamarca con sede en Bogotá (599 de los 3.857 contratos de noviembre), así que se dice «entidades territoriales con sede en Bogotá» y no «entidades del Distrito». Norma verificada el 18 dic. en Colombia Compra Eficiente (conceptos C-178 y C-459 de 2026). Orden de escenas según los siete pasos: la cifra abre (gancho), el histograma 3D va en la escena 2 (evidencia) con foco en enero de 2026, que es lo que lee la voz; la escena 3 (giro) muestra los 70 contratos directos de febrero a mayo. Sin foto: no llegó la del Palacio Liévano y el banco no tiene una del tema.",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "cifra",
+   "contenido": "3.857 contratos en noviembre de 2026 frente a 8.120 en noviembre de 2025 (−52,5 %)"
+  },
+  {
+   "escena": 2,
+   "tipo": "histograma3d",
+   "contenido": "Contratos firmados por mes, 2025 y 2026 (enero a noviembre), foco en enero de 2026 (46.279)"
+  },
+  {
+   "escena": 3,
+   "tipo": "cifra",
+   "contenido": "70 contratos directos de febrero a mayo de 2026; 39.254 en 2025"
+  },
+  {
+   "escena": 4,
+   "tipo": "frase",
+   "contenido": "Noviembre puede subir por cargue tardío"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "jbjy-vk9h",
+   "nombre": "SECOP II - Contratos Electrónicos",
+   "consulta": "datos/w51_bogota_contratos_mes.json"
+  },
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "jbjy-vk9h",
+   "nombre": "SECOP II - Contratos Electrónicos (por entidad)",
+   "consulta": "datos/w51_bogota_entidades.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "Contratos: menos",
+   "de la mitad"
+  ],
+  "tema": "Contratómetro · Bogotá",
+  "hallazgo_num": "3.857",
+  "hallazgo_txt": "contratos en nov. 2026; 8.120 en nov. 2025",
+  "periodo": "Noviembre de 2026",
+  "fecha": "18 dic. 2026",
+  "lectura": "Entidades territoriales con sede en Bogotá.",
+  "entidades": "Colombia Compra Eficiente",
+  "grafica": 1
+ },
+ "escenas": [
+  {
+   "narracion": "En noviembre, las entidades territoriales en Bogotá firmaron menos de la mitad de contratos que hace un año.",
+   "min": 7.0
+  },
+  {
+   "narracion": "Enero sobresale, con más de 46.000.",
+   "min": 7.0
+  },
+  {
+   "narracion": "La Ley de Garantías prohíbe la contratación directa antes de elegir presidente: de febrero a mayo, casi ninguna.",
+   "min": 7.5
+  },
+  {
+   "narracion": "Noviembre aún puede subir.",
+   "min": 4.0
+  }
+ ],
+ "cierre": 2.5,
+ "hashtags": [
+  "#DataColombia",
+  "#SECOP",
+  "#Bogotá"
+ ],
+ "texto_publicacion": "Las entidades públicas territoriales con sede en Bogotá firmaron 3.857 contratos en noviembre de 2026 en el SECOP II, frente a 8.120 en noviembre de 2025 (−52,5 %). La contratación directa fue el 62 % (74 % un año antes). En enero firmaron 46.279. De febrero a mayo se firmaron 70 contratos directos, en el periodo en que la Ley 996 de 2005 prohíbe esa modalidad antes de la elección presidencial, según Colombia Compra Eficiente. Son contratos electrónicos por fecha de firma; noviembre puede subir por cargue tardío.\nFuente: Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, datos abiertos en www.datos.gov.co. Consulta: 18 dic. 2026.\n#DataColombia #SECOP #Bogotá",
+ "texto_tiktok": "¿Cuántos contratos firmaron las entidades públicas en Bogotá en noviembre? Contratación pública, SECOP, Ley de Garantías. ¿Qué entidad de su ciudad quiere ver en el Contratómetro?",
+ "texto_instagram": "Las entidades territoriales con sede en Bogotá firmaron menos de la mitad de los contratos de hace un año.\nEn noviembre de 2026 registraron 3.857 contratos en el SECOP II; en noviembre de 2025, 8.120. Más de la mitad de esa diferencia está en una entidad: la Secretaría Distrital de Integración Social pasó de 2.902 a 238.\nEl histograma muestra los contratos por mes en 2025 y 2026: enero de 2026 sobresale con 46.279, y de febrero a mayo la contratación directa casi desaparece (70 contratos), en el periodo en que la Ley de Garantías la prohíbe antes de la elección presidencial.\nNoviembre puede subir: hay entidades que cargan sus contratos días después de firmarlos.",
+ "texto_threads": "Contratos firmados por entidades territoriales con sede en Bogotá (SECOP II):\nNoviembre de 2025: 8.120\nNoviembre de 2026: 3.857\nEnero de 2026: 46.279\nContratación directa de febrero a mayo de 2026: 70, durante la restricción de la Ley de Garantías.\n¿Qué entidad de su ciudad quiere ver en el Contratómetro?",
+ "texto_facebook": "Bogotá: ¿contrataron menos las entidades públicas en noviembre? Sí: 3.857 contratos, menos de la mitad que en noviembre de 2025 (8.120).\nSon las entidades territoriales con sede en Bogotá en el SECOP II. La mayor baja está en la Secretaría Distrital de Integración Social (de 2.902 a 238). En enero se firmaron 46.279 contratos y de febrero a mayo apenas 70 por contratación directa, durante la restricción de la Ley de Garantías. Noviembre puede subir por cargue tardío.",
+ "expediente": {
+  "pregunta": "¿Cuántos contratos firmaron las entidades públicas territoriales con sede en Bogotá en noviembre de 2026 y cómo se compara con 2025?",
+  "metodo": "Conteo de contratos del conjunto SECOP II - Contratos Electrónicos (jbjy-vk9h) por mes de fecha de firma, filtrando orden «Territorial» y departamento que contiene «Bogot» (Distrito Capital de Bogotá), enero de 2025 a noviembre de 2026. La contratación directa es la modalidad «Contratación directa» (no incluye «Contratación Directa (con ofertas)»). El desglose por entidad sale de una segunda consulta para noviembre de 2025, enero de 2026, octubre y noviembre de 2026. Cifras calculadas con código a partir de las consultas, extraídas el 18 dic. 2026.",
+  "hallazgos": [
+   "Noviembre de 2026: 3.857 contratos; noviembre de 2025: 8.120 (−52,5 %). Octubre también cae: 5.324 frente a 10.482.",
+   "Contratación directa en noviembre: 2.390 (62 %); en noviembre de 2025, 6.019 (74 %).",
+   "La Secretaría Distrital de Integración Social pasó de 2.902 contratos en noviembre de 2025 a 238 en noviembre de 2026: 2.664 de los 4.263 contratos de diferencia.",
+   "Enero de 2026: 46.279 contratos (19.327 en enero de 2025), 39.060 por contratación directa.",
+   "De febrero a mayo de 2026 se firmaron 70 contratos por contratación directa (39.254 en los mismos meses de 2025). La Ley 996 de 2005, artículo 33, prohíbe la contratación directa de todos los entes del Estado durante los cuatro meses anteriores a la elección presidencial y hasta la segunda vuelta; según Colombia Compra Eficiente (concepto C-178 de 2026), desde el 31 de enero de 2026.",
+   "Enero a noviembre: 94.515 contratos en 2026 frente a 109.441 en 2025 (−13,6 %)."
+  ],
+  "limitaciones": [
+   "Noviembre puede subir: algunas entidades cargan sus contratos días después de firmarlos.",
+   "El filtro incluye entidades del Distrito y algunas del departamento de Cundinamarca con sede en Bogotá (599 contratos en noviembre de 2026 y 1.191 en noviembre de 2025).",
+   "Cuenta contratos, no su valor ni su ejecución: no dice si se cumplieron ni cuánto se pagó. No se usa el valor por posibles cifras atípicas.",
+   "La base no permite saber por qué bajó noviembre; la mayor concentración de contratos en enero aparece junto a la restricción de la Ley de Garantías, pero los datos no dicen si los contratos de enero son más largos."
+  ]
+ }
+}
