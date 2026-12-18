@@ -196,5 +196,14 @@
   "textura": "arpegio_lento",
   "timbre": "seno",
   "nombre": "Do# mayor · I-iii-IV-I · 73 BPM · arpegio lento · seno"
+ },
+ "DC-022": {
+  "tonica": 1,
+  "modo": "mayor",
+  "prog": "I-vi-ii-V",
+  "bpm": 78,
+  "textura": "arpegio_lento",
+  "timbre": "cristal",
+  "nombre": "Do# mayor · I-vi-ii-V · 78 BPM · arpegio lento · cristal"
  }
 }

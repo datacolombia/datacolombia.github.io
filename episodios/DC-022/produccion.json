@@ -1,0 +1,93 @@
+{
+ "codigo": "DC-022",
+ "duracion": 28.55,
+ "T": [
+  0.0,
+  7.0,
+  14.0,
+  21.5,
+  25.5
+ ],
+ "caps": [
+  [
+   0.25,
+   1.95,
+   "En noviembre, las entidades"
+  ],
+  [
+   1.95,
+   3.33,
+   "territoriales en Bogotá"
+  ],
+  [
+   3.33,
+   4.89,
+   "firmaron menos de la mitad"
+  ],
+  [
+   4.89,
+   6.56,
+   "de contratos que hace un año."
+  ],
+  [
+   7.27,
+   10.13,
+   "Enero sobresale, con más de 46.000."
+  ],
+  [
+   14.31,
+   15.78,
+   "La Ley de Garantías prohíbe"
+  ],
+  [
+   15.78,
+   17.22,
+   "la contratación directa"
+  ],
+  [
+   17.22,
+   18.89,
+   "antes de elegir presidente:"
+  ],
+  [
+   18.89,
+   20.97,
+   "de febrero a mayo, casi ninguna."
+  ],
+  [
+   21.77,
+   23.99,
+   "Noviembre aún puede subir."
+  ]
+ ],
+ "variante_musical": "Do# mayor · I-vi-ii-V · 78 BPM · arpegio lento · cristal",
+ "texto_hablado": [
+  "En noviembre, las entidades territoriales en Bogotá firmaron menos de la mitad de contratos que hace un año.",
+  "Enero sobresale, con más de cuarenta y seis mil.",
+  "La Ley de Garantías prohíbe la contratación directa antes de elegir presidente: de febrero a mayo, casi ninguna.",
+  "Noviembre aún puede subir."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-TER-022",
+ "huella": {
+  "formato": "H",
+  "grafica": "cifra",
+  "apertura": "portada",
+  "duracion": "larga",
+  "escenas": "cortes",
+  "fondo": "navy",
+  "camara": "cortes",
+  "sonido": "pulso"
+ },
+ "miniatura_ms": 275,
+ "caracteres_voz": 297,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 28.55,
+  "lufs": -16.0,
+  "pico_dbfs": -3.4
+ },
+ "firma_video": 26.35
+}

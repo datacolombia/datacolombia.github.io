@@ -1,0 +1,22 @@
+{
+ "estado": "programado",
+ "buffer": {
+  "threads": {
+   "id": "6b24e9a94242b7afb6389929",
+   "dueAt": "2026-12-18T17:40:00.000Z",
+   "canal": "datosquecuentan"
+  },
+  "tiktok": {
+   "id": "6b24e9aa081fd37b14b07bf5",
+   "dueAt": "2026-12-18T17:40:00.000Z",
+   "canal": "datacol"
+  },
+  "instagram": {
+   "id": "6b24e9aa93eccca857c0b0f0",
+   "dueAt": "2026-12-18T17:40:00.000Z",
+   "canal": "datosquecuentan"
+  }
+ },
+ "video_url": "https://datacolombia.github.io/videos/DC-022.mp4",
+ "buffer_firma": "a98f46d5f25b1201"
+}

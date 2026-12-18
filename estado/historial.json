@@ -640,6 +640,55 @@
     "camara": "cortes",
     "sonido": "pulso"
    }
+  },
+  {
+   "codigo": "DC-022",
+   "fecha": "2026-12-18",
+   "tema": "Contratómetro: contratos firmados por entidades territoriales con sede en Bogotá en noviembre",
+   "datasets": [
+    "jbjy-vk9h"
+   ],
+   "enfoque": "contratacion",
+   "territorio": "Bogotá",
+   "periodo": "Noviembre de 2026",
+   "hallazgo": "3.857 contratos en nov. 2026; 8.120 en nov. 2025",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "cifra",
+     "contenido": "3.857 contratos en noviembre de 2026 frente a 8.120 en noviembre de 2025 (−52,5 %)"
+    },
+    {
+     "escena": 2,
+     "tipo": "histograma3d",
+     "contenido": "Contratos firmados por mes, 2025 y 2026 (enero a noviembre), foco en enero de 2026 (46.279)"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "70 contratos directos de febrero a mayo de 2026; 39.254 en 2025"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Noviembre puede subir por cargue tardío"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "por_dentro",
+   "huella": {
+    "formato": "H",
+    "grafica": "cifra",
+    "apertura": "portada",
+    "duracion": "larga",
+    "escenas": "cortes",
+    "fondo": "navy",
+    "camara": "cortes",
+    "sonido": "pulso"
+   }
   }
  ]
 }
