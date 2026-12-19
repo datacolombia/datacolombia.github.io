@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=date_trunc_ym%28fecha_de_firma%29+as+mes%2C+departamento%2C+orden%2C+modalidad_de_contratacion%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272025-01-01T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-01T00%3A00%3A00%27+and+upper%28departamento%29+like+%27%25BOGOT%25%27&%24group=mes%2C+departamento%2C+orden%2C+modalidad_de_contratacion&%24order=mes&%24limit=5000",
- "extraido": "2026-12-18T12:54:22.813964+00:00",
+ "extraido": "2026-12-19T07:58:35.637171+00:00",
  "meta": {
   "id": "jbjy-vk9h",
   "nombre": "SECOP II - Contratos Electrónicos",
