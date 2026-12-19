@@ -1,0 +1,13 @@
+[
+ {"nombre": "cr013_detenidos_consulado", "dataset": "e97j-vuf7",
+  "params": {"$select": "fecha_publicaci_n, consulado, sum(cantidad) as personas",
+   "$where": "fecha_publicaci_n in ('2025-11-01','2026-10-09','2026-12-01')",
+   "$group": "fecha_publicaci_n, consulado", "$order": "fecha_publicaci_n", "$limit": 5000}},
+ {"nombre": "cr013_detenidos_extradicion_situacion", "dataset": "e97j-vuf7",
+  "params": {"$select": "fecha_publicaci_n, extraditado_y_o_repatriado, situaci_n_jur_dica, g_nero, sum(cantidad) as personas",
+   "$where": "fecha_publicaci_n in ('2025-11-01','2026-10-09','2026-12-01')",
+   "$group": "fecha_publicaci_n, extraditado_y_o_repatriado, situaci_n_jur_dica, g_nero", "$order": "fecha_publicaci_n", "$limit": 5000}},
+ {"nombre": "cr013_detenidos_delito_cortes", "dataset": "e97j-vuf7",
+  "params": {"$select": "fecha_publicaci_n, delito, sum(cantidad) as personas",
+   "$group": "fecha_publicaci_n, delito", "$order": "fecha_publicaci_n", "$limit": 20000}}
+]
