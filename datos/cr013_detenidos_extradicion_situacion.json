@@ -1,0 +1,696 @@
+{
+ "consulta": {
+  "nombre": "cr013_detenidos_extradicion_situacion",
+  "dataset": "e97j-vuf7",
+  "params": {
+   "$select": "fecha_publicaci_n, extraditado_y_o_repatriado, situaci_n_jur_dica, g_nero, sum(cantidad) as personas",
+   "$where": "fecha_publicaci_n in ('2025-11-01','2026-10-09','2026-12-01')",
+   "$group": "fecha_publicaci_n, extraditado_y_o_repatriado, situaci_n_jur_dica, g_nero",
+   "$order": "fecha_publicaci_n",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/e97j-vuf7.json?%24select=fecha_publicaci_n%2C+extraditado_y_o_repatriado%2C+situaci_n_jur_dica%2C+g_nero%2C+sum%28cantidad%29+as+personas&%24where=fecha_publicaci_n+in+%28%272025-11-01%27%2C%272026-10-09%27%2C%272026-12-01%27%29&%24group=fecha_publicaci_n%2C+extraditado_y_o_repatriado%2C+situaci_n_jur_dica%2C+g_nero&%24order=fecha_publicaci_n&%24limit=5000",
+ "extraido": "2026-12-19T07:58:51.841284+00:00",
+ "meta": {
+  "id": "e97j-vuf7",
+  "nombre": "Colombianos detenidos en el exterior",
+  "entidad": "Ministerio de Relaciones Exteriores - MinExterior, Bogotá D.C.",
+  "actualizado": "2026-12-01T06:00:21+00:00",
+  "url": "https://www.datos.gov.co/d/e97j-vuf7"
+ },
+ "filas": [
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "FEMENINO",
+   "personas": "1295"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "MASCULINO",
+   "personas": "9210"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN ESPERA DE DEPORTACI�N",
+   "g_nero": "FEMENINO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "REPATRIACION",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "MASCULINO",
+   "personas": "6"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "FEMENINO",
+   "personas": "27"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "DESCONOCIDO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN ESPERA DE DEPORTACI�N",
+   "g_nero": "MASCULINO",
+   "personas": "9"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "FEMENINO",
+   "personas": "1486"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "FEMENINO",
+   "personas": "30"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "FEMENINO",
+   "personas": "236"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "DESCONOCIDO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "MASCULINO",
+   "personas": "10"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "MASCULINO",
+   "personas": "381"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "MASCULINO",
+   "personas": "503"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "DESCONOCIDO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "MASCULINO",
+   "personas": "11164"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "OTRO",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN ESPERA DE DEPORTACI�N",
+   "g_nero": "FEMENINO",
+   "personas": "118"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "MASCULINO",
+   "personas": "301"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "MASCULINO",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN ESPERA DE DEPORTACI�N",
+   "g_nero": "MASCULINO",
+   "personas": "485"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "NO REPORTA - CONFIDENCIALIDAD ESTATAL",
+   "g_nero": "MASCULINO",
+   "personas": "545"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "FEMENINO",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "NO_BINARIO",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "NO REPORTA - CONFIDENCIALIDAD ESTATAL",
+   "g_nero": "FEMENINO",
+   "personas": "3"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "NO REPORTA - CONFIDENCIALIDAD ESTATAL",
+   "g_nero": "MASCULINO",
+   "personas": "16"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "FEMENINO",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "FEMENINO",
+   "personas": "15"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "OTRO",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "NO REPORTA - CONFIDENCIALIDAD ESTATAL",
+   "g_nero": "FEMENINO",
+   "personas": "146"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "OTRO",
+   "personas": "3"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "MASCULINO",
+   "personas": "1577"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "MASCULINO",
+   "personas": "448"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "FEMENINO",
+   "personas": "28"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "NO_BINARIO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "NO REPORTA - CONFIDENCIALIDAD ESTATAL",
+   "g_nero": "FEMENINO",
+   "personas": "3"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "FEMENINO",
+   "personas": "20"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "MASCULINO",
+   "personas": "1848"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "FEMENINO",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "MASCULINO",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "DESCONOCIDO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "OTRO",
+   "personas": "6"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "FEMENINO",
+   "personas": "42"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "NO REPORTA - CONFIDENCIALIDAD ESTATAL",
+   "g_nero": "MASCULINO",
+   "personas": "620"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "MASCULINO",
+   "personas": "488"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "FEMENINO",
+   "personas": "1510"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "DESCONOCIDO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "MASCULINO",
+   "personas": "11542"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "FEMENINO",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "MASCULINO",
+   "personas": "378"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "OTRO",
+   "personas": "3"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "NO REPORTA - CONFIDENCIALIDAD ESTATAL",
+   "g_nero": "FEMENINO",
+   "personas": "167"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "MASCULINO",
+   "personas": "9282"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "NO REPORTA - CONFIDENCIALIDAD ESTATAL",
+   "g_nero": "MASCULINO",
+   "personas": "17"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN ESPERA DE DEPORTACI�N",
+   "g_nero": "FEMENINO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "FEMENINO",
+   "personas": "1295"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "REPATRIACION",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "MASCULINO",
+   "personas": "5"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "DESCONOCIDO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN ESPERA DE DEPORTACI�N",
+   "g_nero": "MASCULINO",
+   "personas": "588"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN ESPERA DE DEPORTACI�N",
+   "g_nero": "FEMENINO",
+   "personas": "132"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "OTRO",
+   "personas": "3"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "FEMENINO",
+   "personas": "277"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN ESPERA DE DEPORTACI�N",
+   "g_nero": "MASCULINO",
+   "personas": "8"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "MASCULINO",
+   "personas": "10"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN ESPERA DE DEPORTACI�N",
+   "g_nero": "MASCULINO",
+   "personas": "8"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "NO REPORTA - CONFIDENCIALIDAD ESTATAL",
+   "g_nero": "MASCULINO",
+   "personas": "640"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "FEMENINO",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "FEMENINO",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "NO REPORTA - CONFIDENCIALIDAD ESTATAL",
+   "g_nero": "MASCULINO",
+   "personas": "17"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "MASCULINO",
+   "personas": "1871"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "FEMENINO",
+   "personas": "19"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "MASCULINO",
+   "personas": "11681"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN ESPERA DE DEPORTACI�N",
+   "g_nero": "MASCULINO",
+   "personas": "593"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "MASCULINO",
+   "personas": "9364"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "OTRO",
+   "personas": "6"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "MASCULINO",
+   "personas": "448"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "NO REPORTA - CONFIDENCIALIDAD ESTATAL",
+   "g_nero": "FEMENINO",
+   "personas": "3"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN ESPERA DE DEPORTACI�N",
+   "g_nero": "FEMENINO",
+   "personas": "133"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "MASCULINO",
+   "personas": "10"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "DESCONOCIDO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "FEMENINO",
+   "personas": "284"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "DESCONOCIDO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "DESCONOCIDO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "FEMENINO",
+   "personas": "1290"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "MASCULINO",
+   "personas": "493"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "MASCULINO",
+   "personas": "379"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN ESPERA DE DEPORTACI�N",
+   "g_nero": "FEMENINO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "FEMENINO",
+   "personas": "1528"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "OTRO",
+   "personas": "3"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "NO_BINARIO",
+   "personas": "3"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "NO REPORTA - CONFIDENCIALIDAD ESTATAL",
+   "g_nero": "FEMENINO",
+   "personas": "171"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EXTRADITADO",
+   "g_nero": "MASCULINO",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN JUICIO",
+   "g_nero": "FEMENINO",
+   "personas": "28"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "REPATRIACION",
+   "situaci_n_jur_dica": "CONDENADO",
+   "g_nero": "MASCULINO",
+   "personas": "5"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "DESCONOCIDO",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "OTRO",
+   "personas": "3"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "extraditado_y_o_repatriado": "EXTRADICION",
+   "situaci_n_jur_dica": "EN INVESTIGACI�N",
+   "g_nero": "FEMENINO",
+   "personas": "41"
+  }
+ ]
+}

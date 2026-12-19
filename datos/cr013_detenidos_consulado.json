@@ -1,0 +1,1809 @@
+{
+ "consulta": {
+  "nombre": "cr013_detenidos_consulado",
+  "dataset": "e97j-vuf7",
+  "params": {
+   "$select": "fecha_publicaci_n, consulado, sum(cantidad) as personas",
+   "$where": "fecha_publicaci_n in ('2025-11-01','2026-10-09','2026-12-01')",
+   "$group": "fecha_publicaci_n, consulado",
+   "$order": "fecha_publicaci_n",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/e97j-vuf7.json?%24select=fecha_publicaci_n%2C+consulado%2C+sum%28cantidad%29+as+personas&%24where=fecha_publicaci_n+in+%28%272025-11-01%27%2C%272026-10-09%27%2C%272026-12-01%27%29&%24group=fecha_publicaci_n%2C+consulado&%24order=fecha_publicaci_n&%24limit=5000",
+ "extraido": "2026-12-19T07:58:51.184105+00:00",
+ "meta": {
+  "id": "e97j-vuf7",
+  "nombre": "Colombianos detenidos en el exterior",
+  "entidad": "Ministerio de Relaciones Exteriores - MinExterior, Bogotá D.C.",
+  "actualizado": "2026-12-01T06:00:21+00:00",
+  "url": "https://www.datos.gov.co/d/e97j-vuf7"
+ },
+ "filas": [
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. MANAOS",
+   "personas": "84"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SAN JUAN PTO RICO",
+   "personas": "76"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SEVILLA",
+   "personas": "449"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. TABATINGA",
+   "personas": "39"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. PANAMA",
+   "personas": "2301"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. CALGARY",
+   "personas": "13"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. LISBOA",
+   "personas": "36"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. HOUSTON",
+   "personas": "946"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. MOSCU",
+   "personas": "25"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. TULCAN",
+   "personas": "116"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SAN CARLOS DE ZULIA",
+   "personas": "89"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. BUENOS AIRES",
+   "personas": "686"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. MEXICO",
+   "personas": "1037"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. IQUITOS",
+   "personas": "67"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SAN ANT DE TACHIRA",
+   "personas": "254"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. VANCOUVER",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. PARIS",
+   "personas": "235"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. LONDRES",
+   "personas": "171"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. BRASILIA",
+   "personas": "61"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. BOSTON",
+   "personas": "53"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. MANAGUA",
+   "personas": "13"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SEUL",
+   "personas": "3"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. AMSTERDAM",
+   "personas": "24"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "BTA. ASISTENCIA",
+   "personas": "1002"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. ORLANDO",
+   "personas": "736"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. PUERTO ESPA�A",
+   "personas": "19"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. VALENCIA ESP",
+   "personas": "428"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. LA HAYA",
+   "personas": "59"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. PUERTO AYACUCHO",
+   "personas": "45"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. TOKIO",
+   "personas": "129"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. ABU DHABI",
+   "personas": "30"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SAN FRANCISCO",
+   "personas": "51"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. KINGSTON",
+   "personas": "7"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. MILAN",
+   "personas": "142"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. WASHINGTON",
+   "personas": "89"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. ATLANTA",
+   "personas": "463"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. NEWARK",
+   "personas": "344"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. MANILA",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. ROMA",
+   "personas": "266"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. BERNA",
+   "personas": "13"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. ANKARA",
+   "personas": "73"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. GUATEMALA",
+   "personas": "22"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SAN SALVADOR",
+   "personas": "264"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. BARINAS",
+   "personas": "61"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. VIENA",
+   "personas": "7"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. BILBAO",
+   "personas": "117"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. GUADALAJARA",
+   "personas": "177"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. PALMA DE MALLORCA",
+   "personas": "174"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. RABAT",
+   "personas": "5"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. MADRID",
+   "personas": "3391"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. LA HABANA",
+   "personas": "83"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. OTTAWA",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. ESTOCOLMO",
+   "personas": "29"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SYDNEY",
+   "personas": "30"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. HANOI",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. ACRA",
+   "personas": "7"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. CARACAS",
+   "personas": "512"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. EL AMPARO",
+   "personas": "14"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. ASUNCION",
+   "personas": "38"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SHANGHAI",
+   "personas": "7"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. LA PAZ",
+   "personas": "241"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. JAKARTA",
+   "personas": "5"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. NUEVA YORK",
+   "personas": "238"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. BEIRUT",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. BERLIN",
+   "personas": "11"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "DESCONOCIDA",
+   "personas": "72"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. QUITO",
+   "personas": "479"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. TORONTO",
+   "personas": "35"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. MACHIQUES",
+   "personas": "30"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. VARSOVIA",
+   "personas": "26"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. ANTOFAGASTA",
+   "personas": "629"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. MONTEVIDEO",
+   "personas": "36"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. ESTAMBUL",
+   "personas": "8"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. NUEVA DELHI",
+   "personas": "15"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. MIAMI",
+   "personas": "233"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. LAS PALMAS DE G.C",
+   "personas": "235"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SAO PAULO",
+   "personas": "222"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. BARCELONA",
+   "personas": "778"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. CANCUN",
+   "personas": "63"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "SC. TEL AVIV",
+   "personas": "42"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. TEGUCIGALPA",
+   "personas": "62"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. KUALA LUMPUR",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SAN JOSE",
+   "personas": "616"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. PRETORIA",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. FRANKFURT",
+   "personas": "52"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. GUAYAQUIL",
+   "personas": "791"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. EL CAIRO",
+   "personas": "23"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. TEL AVIV",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. WILLEMSTAD",
+   "personas": "46"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. STO DOM COLORADOS",
+   "personas": "50"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. ARUBA",
+   "personas": "34"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. NUEVA LOJA",
+   "personas": "304"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. BEIJING",
+   "personas": "48"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. LIMA",
+   "personas": "1065"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SANTO DOMINGO",
+   "personas": "154"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. BANGKOK",
+   "personas": "22"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. ESMERALDAS",
+   "personas": "89"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. COLON",
+   "personas": "353"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. BUDAPEST",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. GUANGZHOU",
+   "personas": "54"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SANTIAGO",
+   "personas": "1644"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. CANBERRA",
+   "personas": "12"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. HONG KONG",
+   "personas": "34"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. OSLO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. MERIDA VEN",
+   "personas": "56"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. BARQUISIMETO",
+   "personas": "253"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. LOS ANGELES",
+   "personas": "324"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. MARACAIBO",
+   "personas": "331"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SINGAPUR",
+   "personas": "5"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. PUERTO LA CRUZ",
+   "personas": "49"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. CHICAGO",
+   "personas": "110"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. PUERTO ORDAZ",
+   "personas": "308"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. VALENCIA VEN",
+   "personas": "514"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. NAIROBI",
+   "personas": "7"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. AUCKLAND",
+   "personas": "14"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. SAN CRISTOBAL",
+   "personas": "1106"
+  },
+  {
+   "fecha_publicaci_n": "2025-11-01",
+   "consulado": "C. BRUSELAS",
+   "personas": "20"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. BUDAPEST",
+   "personas": "3"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. MEXICO",
+   "personas": "1101"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SINGAPUR",
+   "personas": "6"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. PUERTO AYACUCHO",
+   "personas": "54"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. TOKIO",
+   "personas": "133"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. TULCAN",
+   "personas": "122"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SAN JUAN PTO RICO",
+   "personas": "76"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. WILLEMSTAD",
+   "personas": "48"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. BRUSELAS",
+   "personas": "22"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SHANGHAI",
+   "personas": "8"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. VIENA",
+   "personas": "7"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SYDNEY",
+   "personas": "31"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. LA HAYA",
+   "personas": "55"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. FRANKFURT",
+   "personas": "36"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. ORLANDO",
+   "personas": "739"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. LIMA",
+   "personas": "900"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. VALENCIA VEN",
+   "personas": "514"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. LA HABANA",
+   "personas": "68"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. JAKARTA",
+   "personas": "6"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. MILAN",
+   "personas": "151"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. CANCUN",
+   "personas": "142"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. PUERTO ESPA�A",
+   "personas": "19"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. GUADALAJARA",
+   "personas": "240"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. IQUITOS",
+   "personas": "78"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. VANCOUVER",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. OSLO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. KINGSTON",
+   "personas": "8"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. GUAYAQUIL",
+   "personas": "464"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SANTO DOMINGO",
+   "personas": "154"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. CHICAGO",
+   "personas": "124"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. HOUSTON",
+   "personas": "945"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. QUITO",
+   "personas": "409"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SAN ANT DE TACHIRA",
+   "personas": "294"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. NUEVA DELHI",
+   "personas": "16"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. BARINAS",
+   "personas": "61"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. PALMA DE MALLORCA",
+   "personas": "174"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. NUEVA LOJA",
+   "personas": "290"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. VALENCIA ESP",
+   "personas": "227"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. BARCELONA",
+   "personas": "792"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. MANAOS",
+   "personas": "128"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "SC. TEL AVIV",
+   "personas": "42"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. MADRID",
+   "personas": "3518"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. MARACAIBO",
+   "personas": "369"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. LAS PALMAS DE G.C",
+   "personas": "257"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. PRETORIA",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. PUERTO ORDAZ",
+   "personas": "324"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. KUALA LUMPUR",
+   "personas": "8"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. ARUBA",
+   "personas": "29"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. LA PAZ",
+   "personas": "369"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SAN JOSE",
+   "personas": "622"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. BUENOS AIRES",
+   "personas": "680"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. MONTERREY",
+   "personas": "35"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. ANTOFAGASTA",
+   "personas": "873"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. NAIROBI",
+   "personas": "7"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. HANOI",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. BEIRUT",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. BARQUISIMETO",
+   "personas": "258"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SEVILLA",
+   "personas": "493"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. BRASILIA",
+   "personas": "61"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. PANAMA",
+   "personas": "2385"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. ASUNCION",
+   "personas": "38"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. RIO DE JANEIRO",
+   "personas": "83"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. EL AMPARO",
+   "personas": "14"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. CANBERRA",
+   "personas": "12"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SEUL",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. OTTAWA",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. TORONTO",
+   "personas": "35"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SAN FRANCISCO",
+   "personas": "87"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. BOSTON",
+   "personas": "53"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. MERIDA VEN",
+   "personas": "56"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "BTA. ASISTENCIA",
+   "personas": "1137"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. ANKARA",
+   "personas": "72"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. MOSCU",
+   "personas": "39"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. GUANGZHOU",
+   "personas": "54"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. STO DOM COLORADOS",
+   "personas": "52"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. LONDRES",
+   "personas": "173"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. AMSTERDAM",
+   "personas": "24"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. PUERTO LA CRUZ",
+   "personas": "49"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. MANILA",
+   "personas": "3"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. NUEVA YORK",
+   "personas": "298"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. EL CAIRO",
+   "personas": "25"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. ABU DHABI",
+   "personas": "31"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. CALGARY",
+   "personas": "13"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. MACHIQUES",
+   "personas": "29"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. ESTAMBUL",
+   "personas": "22"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. RABAT",
+   "personas": "5"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SANTIAGO",
+   "personas": "1767"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "DESCONOCIDA",
+   "personas": "72"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. ACRA",
+   "personas": "7"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. HONG KONG",
+   "personas": "33"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. TEGUCIGALPA",
+   "personas": "52"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. TABATINGA",
+   "personas": "39"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. GUATEMALA",
+   "personas": "26"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. TEL AVIV",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. COLON",
+   "personas": "267"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. ROMA",
+   "personas": "283"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SAO PAULO",
+   "personas": "358"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. VARSOVIA",
+   "personas": "122"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. MANAGUA",
+   "personas": "13"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. BILBAO",
+   "personas": "125"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. CARACAS",
+   "personas": "644"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. MIAMI",
+   "personas": "243"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. ATLANTA",
+   "personas": "464"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. ESTOCOLMO",
+   "personas": "29"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. BERNA",
+   "personas": "15"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SAN CRISTOBAL",
+   "personas": "1106"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. MONTEVIDEO",
+   "personas": "42"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. LOS ANGELES",
+   "personas": "323"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SAN SALVADOR",
+   "personas": "137"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. GUASDUALITO",
+   "personas": "35"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. BANGKOK",
+   "personas": "29"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. AUCKLAND",
+   "personas": "12"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. BERLIN",
+   "personas": "12"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. NEWARK",
+   "personas": "440"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. LISBOA",
+   "personas": "48"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. SAN CARLOS DE ZULIA",
+   "personas": "89"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. PARIS",
+   "personas": "263"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. ESMERALDAS",
+   "personas": "101"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. BEIJING",
+   "personas": "48"
+  },
+  {
+   "fecha_publicaci_n": "2026-10-09",
+   "consulado": "C. WASHINGTON",
+   "personas": "91"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. BILBAO",
+   "personas": "128"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. CANCUN",
+   "personas": "136"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. RABAT",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. BEIJING",
+   "personas": "48"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SANTIAGO",
+   "personas": "1781"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SAN JOSE",
+   "personas": "624"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. BUDAPEST",
+   "personas": "7"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. PUERTO LA CRUZ",
+   "personas": "49"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. VANCOUVER",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. RIO DE JANEIRO",
+   "personas": "86"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. ESMERALDAS",
+   "personas": "102"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. IQUITOS",
+   "personas": "79"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. KINGSTON",
+   "personas": "8"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. MILAN",
+   "personas": "153"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SHANGHAI",
+   "personas": "8"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. TABATINGA",
+   "personas": "44"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. TULCAN",
+   "personas": "122"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. LIMA",
+   "personas": "910"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. ABU DHABI",
+   "personas": "32"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. MACHIQUES",
+   "personas": "29"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. NUEVA DELHI",
+   "personas": "15"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. BARCELONA",
+   "personas": "792"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. VALENCIA ESP",
+   "personas": "230"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. ESTAMBUL",
+   "personas": "29"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. MIAMI",
+   "personas": "243"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. PUERTO ORDAZ",
+   "personas": "317"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. MONTERREY",
+   "personas": "78"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. QUITO",
+   "personas": "397"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. ACRA",
+   "personas": "7"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. NUEVA LOJA",
+   "personas": "289"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. PRETORIA",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. MERIDA VEN",
+   "personas": "53"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. COLON",
+   "personas": "270"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. MANAGUA",
+   "personas": "13"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. HOUSTON",
+   "personas": "945"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. CARACAS",
+   "personas": "648"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. STO DOM COLORADOS",
+   "personas": "52"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. HANOI",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. LONDRES",
+   "personas": "175"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. CANBERRA",
+   "personas": "12"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. BUENOS AIRES",
+   "personas": "675"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. MEXICO",
+   "personas": "1124"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. BEIRUT",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. LA PAZ",
+   "personas": "410"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. TEGUCIGALPA",
+   "personas": "53"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. BERNA",
+   "personas": "15"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. PUERTO AYACUCHO",
+   "personas": "54"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. TORONTO",
+   "personas": "34"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. FRANKFURT",
+   "personas": "41"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SEUL",
+   "personas": "2"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. OSLO",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. WASHINGTON",
+   "personas": "91"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. MONTEVIDEO",
+   "personas": "42"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. BARINAS",
+   "personas": "61"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. OTTAWA",
+   "personas": "1"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. TEL AVIV",
+   "personas": "4"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SANTO DOMINGO",
+   "personas": "154"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. VIENA",
+   "personas": "7"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. WILLEMSTAD",
+   "personas": "48"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. KUALA LUMPUR",
+   "personas": "8"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "SC. TEL AVIV",
+   "personas": "42"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. ARUBA",
+   "personas": "29"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SAN CRISTOBAL",
+   "personas": "1043"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "BTA. ASISTENCIA",
+   "personas": "1136"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. JAKARTA",
+   "personas": "6"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. EL AMPARO",
+   "personas": "14"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. NEWARK",
+   "personas": "443"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SAN ANT DE TACHIRA",
+   "personas": "304"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. PARIS",
+   "personas": "267"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. GUATEMALA",
+   "personas": "25"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. NUEVA YORK",
+   "personas": "298"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SINGAPUR",
+   "personas": "5"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. LA HABANA",
+   "personas": "68"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. PUERTO ESPA�A",
+   "personas": "19"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. CALGARY",
+   "personas": "13"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. AUCKLAND",
+   "personas": "13"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. LA HAYA",
+   "personas": "52"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. GUANGZHOU",
+   "personas": "51"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. GUADALAJARA",
+   "personas": "225"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. PALMA DE MALLORCA",
+   "personas": "175"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. ATLANTA",
+   "personas": "464"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. BERLIN",
+   "personas": "12"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. MADRID",
+   "personas": "3562"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SEVILLA",
+   "personas": "498"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. HONG KONG",
+   "personas": "33"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. AMSTERDAM",
+   "personas": "24"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. BOSTON",
+   "personas": "53"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. TOKIO",
+   "personas": "133"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. MANAOS",
+   "personas": "134"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. ASUNCION",
+   "personas": "42"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. GUASDUALITO",
+   "personas": "35"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. BRUSELAS",
+   "personas": "22"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. VARSOVIA",
+   "personas": "138"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SAN JUAN PTO RICO",
+   "personas": "76"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SYDNEY",
+   "personas": "31"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. PANAMA",
+   "personas": "2383"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SAN CARLOS DE ZULIA",
+   "personas": "89"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. LISBOA",
+   "personas": "59"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. ANKARA",
+   "personas": "72"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. MOSCU",
+   "personas": "49"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. ROMA",
+   "personas": "291"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. ANTOFAGASTA",
+   "personas": "882"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. NAIROBI",
+   "personas": "7"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. EL CAIRO",
+   "personas": "24"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. BANGKOK",
+   "personas": "29"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. ESTOCOLMO",
+   "personas": "29"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. ORLANDO",
+   "personas": "744"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. VALENCIA VEN",
+   "personas": "514"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. LAS PALMAS DE G.C",
+   "personas": "261"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. BRASILIA",
+   "personas": "61"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SAN FRANCISCO",
+   "personas": "92"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. GUAYAQUIL",
+   "personas": "514"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "DESCONOCIDA",
+   "personas": "72"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. CHICAGO",
+   "personas": "131"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. MANILA",
+   "personas": "3"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. BARQUISIMETO",
+   "personas": "271"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SAO PAULO",
+   "personas": "391"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. SAN SALVADOR",
+   "personas": "136"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. MARACAIBO",
+   "personas": "370"
+  },
+  {
+   "fecha_publicaci_n": "2026-12-01",
+   "consulado": "C. LOS ANGELES",
+   "personas": "323"
+  }
+ ]
+}
