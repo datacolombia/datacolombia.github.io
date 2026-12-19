@@ -1,0 +1,313 @@
+{
+ "codigo": "CR-013",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-19T10:40:00-05:00",
+ "seccion": "sociedad",
+ "codigo_seccion": "SOC",
+ "tema": "Colombianos detenidos en el exterior",
+ "enfoque": "modalidad",
+ "territorio": "Exterior",
+ "sensible": false,
+ "periodo": "Corte del 1 de diciembre de 2026, el último publicado, frente al corte del 1 de noviembre de 2025; delitos en los cortes de diciembre de 2023, diciembre de 2024, noviembre de 2025 y diciembre de 2026",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-12-01",
+ "serie": "dato-de-hoy",
+ "bolsillo": false,
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "29.033 colombianos están detenidos en el exterior: 1.447 más que en el corte de noviembre de 2025."
+ },
+ "giro": {
+  "tipo": 2,
+  "texto": "Lo inesperado está dentro de la cifra: 4 de cada 10 están detenidos por narcotráfico, aunque su peso bajó del 44 % al 41 % desde diciembre de 2023."
+ },
+ "limite": {
+  "tipo": 3,
+  "texto": "La base no dice desde cuándo están detenidos ni en qué país está la cárcel: registra el consulado que atiende cada caso."
+ },
+ "pregunta_publico": "¿Qué le gustaría saber sobre los colombianos en el exterior?",
+ "ab": null,
+ "cambio": "Límite del plan (tipo 3, «la base no dice cuántos fueron condenados») cambiado: la base sí trae la situación jurídica (13.495 condenados, 46,5 %). Nuevo límite tipo 3: no dice desde cuándo están detenidos ni el país de la cárcel (la columna «país de prisión» de los cortes recientes trae la condición de extradición). Sin mapa 3D (no hay país confiable y el mapa es por departamentos): histograma 3D delito × corte, como preveía el plan. Gancho: «hace un año» → «el corte de noviembre de 2025» (no hubo cortes entre noviembre de 2025 y octubre de 2026). Se suman el ranking de consulados y la situación jurídica (consulta cr013).",
+ "excepcion_fotos": "No llegaron fotos para el 19 de diciembre (plazo: 18 dic., 22:00) y el banco solo tiene una foto de un datáfono, que no corresponde al tema. Carrusel sin fotos.",
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Relaciones Exteriores",
+   "dataset": "e97j-vuf7",
+   "nombre": "Colombianos detenidos en el exterior",
+   "consulta": "datos/w51_detenidos_corte_pais.json"
+  },
+  {
+   "entidad": "Ministerio de Relaciones Exteriores",
+   "dataset": "e97j-vuf7",
+   "nombre": "Colombianos detenidos en el exterior",
+   "consulta": "datos/cr013_detenidos_delito_cortes.json"
+  },
+  {
+   "entidad": "Ministerio de Relaciones Exteriores",
+   "dataset": "e97j-vuf7",
+   "nombre": "Colombianos detenidos en el exterior",
+   "consulta": "datos/cr013_detenidos_consulado.json"
+  },
+  {
+   "entidad": "Ministerio de Relaciones Exteriores",
+   "dataset": "e97j-vuf7",
+   "nombre": "Colombianos detenidos en el exterior",
+   "consulta": "datos/cr013_detenidos_extradicion_situacion.json"
+  }
+ ],
+ "texto_publicacion": "Al 1 de diciembre de 2026, 29.033 colombianos estaban detenidos en el exterior, según el Ministerio de Relaciones Exteriores: 1.447 más que en el corte del 1 de noviembre de 2025 (+5,2 %). El 41 % lo está por narcotráfico (11.911); en diciembre de 2023 era el 44 %. Homicidio o tentativa pasó de 1.291 a 1.568 en tres años. Son personas que reportan los consulados en cada corte, y detenido no es condenado: el 46 % tiene condena. Entre noviembre de 2025 y octubre de 2026 no se publicaron cortes.\nFuente: Ministerio de Relaciones Exteriores, datos abiertos en www.datos.gov.co. Consulta: 19 dic. 2026.\n#DataColombia #ColombianosEnElExterior #DatosAbiertos",
+ "texto_tiktok": "¿Cuántos colombianos están detenidos en otros países y por qué delitos? 29.033 al 1 de diciembre de 2026. Colombianos en el exterior, Cancillería, detenidos. ¿Qué le gustaría saber sobre los colombianos en el exterior?",
+ "texto_instagram": "29.033 colombianos están detenidos en otros países, 1.447 más que en noviembre de 2025.\nEs como si toda la población de un municipio pequeño estuviera en cárceles fuera del país. 4 de cada 10 están detenidos por narcotráfico; en 2023 eran casi 4,5.\nLa línea muestra el total en cada corte desde enero de 2024 y el histograma, los delitos más frecuentes en cuatro cortes, con datos de los consulados publicados por el Ministerio de Relaciones Exteriores.\nDetenido no es condenado: el 46 % tiene condena. La base no dice desde cuándo están detenidos.",
+ "texto_threads": "Colombianos detenidos en el exterior al 1 de diciembre de 2026: 29.033 (27.586 en noviembre de 2025).\nPor delito:\n1. Narcotráfico 11.911 (41 %)\n2. Robo o hurto 3.340\n3. Homicidio o tentativa 1.568\n4. Delitos sexuales 946\n5. Porte ilegal de armas 683\nEl 46 % tiene condena.\n¿Qué le gustaría saber sobre los colombianos en el exterior?",
+ "texto_facebook": "Madrid, Panamá y Santiago de Chile: ¿dónde están los colombianos detenidos fuera del país? Los consulados en esas tres ciudades atienden 7.726 de los 29.033 casos.\nAl 1 de diciembre de 2026 había 29.033 colombianos detenidos en el exterior, 1.447 más que en noviembre de 2025, según el Ministerio de Relaciones Exteriores. El 41 % lo está por narcotráfico. Detenido no es condenado: el 46 % tiene condena.",
+ "hashtags": [
+  "#DataColombia",
+  "#ColombianosEnElExterior",
+  "#DatosAbiertos"
+ ],
+ "expediente": {
+  "pregunta": "¿Cuántos colombianos están detenidos en el exterior, por qué delitos y cómo cambió frente a los cortes anteriores?",
+  "metodo": "La base «Colombianos detenidos en el exterior» (e97j-vuf7) del Ministerio de Relaciones Exteriores publica, en cada fecha de corte (columna «fecha de publicación»), las personas detenidas que reportan los consulados, con una columna de cantidad: sumamos la cantidad (no contamos filas) por corte, por delito, por consulado, por situación jurídica y por género. El corte más reciente es el del 1 de diciembre de 2026 (base actualizada ese día). Se compara con el corte del 1 de noviembre de 2025, el anterior más cercano a un año (no hay cortes entre noviembre de 2025 y el 9 de octubre de 2026), y los delitos con los cortes de diciembre de 2023 y diciembre de 2024. Los cortes de enero de 2022 y enero de 2023 están duplicados en la base y no se usan. Cifras recalculadas con código el 19 de diciembre de 2026.",
+  "hallazgos": [
+   "Al 1 de diciembre de 2026: 29.033 colombianos detenidos en el exterior; 28.733 el 9 de octubre de 2026 y 27.586 el 1 de noviembre de 2025 (+1.447, +5,2 %). En enero de 2024 eran 26.342.",
+   "Narcotráfico: 11.911 (41,0 %); robo o hurto 3.340 (11,5 %); homicidio o tentativa 1.568 (5,4 %); otros 1.543; delitos sexuales 946; porte ilegal de armas 683; sin dato del delito («desconocido») 4.016 (13,8 %) y 1.077 por confidencialidad estatal.",
+   "El peso del narcotráfico baja: 44,4 % en diciembre de 2023 (11.716 de 26.390), 42,2 % en diciembre de 2024, 41,5 % en noviembre de 2025 y 41,0 % en diciembre de 2026. Homicidio o tentativa pasa de 1.291 a 1.568 (+21,5 %) entre diciembre de 2023 y diciembre de 2026. Porte ilegal de armas: de 506 a 683 en el mismo periodo; delitos sexuales, de 789 a 946.",
+   "Situación jurídica al 1 de diciembre de 2026: 13.495 condenados (46,5 %), 11.388 en investigación (39,2 %), 2.565 en juicio (8,8 %), 735 en espera de deportación y 831 sin reporte por confidencialidad estatal. Mujeres: 3.504 (12,1 %).",
+   "Consulados con más casos: Madrid 3.562, Panamá 2.383, Santiago de Chile 1.781, Ciudad de México 1.124 y San Cristóbal 1.043; 1.136 casos figuran con «BTA. ASISTENCIA» (atención desde Bogotá). Con condición de extradición: 1.446 (1.295 en noviembre de 2025)."
+  ],
+  "limitaciones": [
+   "Es una foto en cada corte, no un conteo de detenciones nuevas: no dice cuántas personas entraron o salieron de prisión entre cortes ni desde cuándo están detenidas.",
+   "Los cortes son irregulares: entre el 1 de noviembre de 2025 y el 9 de octubre de 2026 no se publicó ninguno.",
+   "En los cortes recientes la columna «país de prisión» trae la condición de extradición; por eso se usa el consulado que atiende el caso, que no siempre coincide con el país de la cárcel.",
+   "Detenido no es condenado: más de la mitad está en investigación, en juicio o en espera de deportación.",
+   "La cifra depende de lo que reportan los consulados; casi 14 % no tiene el delito registrado."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "Colombianos detenidos en el exterior: [1.447 más] que en noviembre de 2025",
+   "subtitulo": "El dato de hoy · corte del 1 de diciembre de 2026",
+   "cifra": "29.033"
+  },
+  {
+   "tipo": "texto",
+   "ov": "Qué se mide",
+   "texto": "Colombianos [privados de la libertad en otros países] que reportan los consulados al Ministerio de Relaciones Exteriores. Cada corte es una foto en una fecha: el más reciente es del 1 de diciembre de 2026."
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Detenidos en el exterior · cortes de ene. 2024 a dic. 2026",
+   "texto": "De 26.342 a [29.033]; entre noviembre de 2025 y octubre de 2026 no se publicaron cortes",
+   "linea3d": [
+    [
+     "Ene. 2024",
+     26342
+    ],
+    [
+     "Feb.",
+     26434
+    ],
+    [
+     "Mar.",
+     26479
+    ],
+    [
+     "Abr.",
+     26506
+    ],
+    [
+     "May.",
+     26549
+    ],
+    [
+     "Jun.",
+     26575
+    ],
+    [
+     "Jul.",
+     26764
+    ],
+    [
+     "Ago.",
+     26906
+    ],
+    [
+     "Sep.",
+     26235
+    ],
+    [
+     "Oct.",
+     26443
+    ],
+    [
+     "Dic.",
+     26776
+    ],
+    [
+     "Ene. 2025",
+     26762
+    ],
+    [
+     "Feb.",
+     26866
+    ],
+    [
+     "Mar.",
+     27075
+    ],
+    [
+     "Abr.",
+     27227
+    ],
+    [
+     "May.",
+     27389
+    ],
+    [
+     "Ago.",
+     27746
+    ],
+    [
+     "Sep.",
+     27911
+    ],
+    [
+     "Oct.",
+     27804
+    ],
+    [
+     "Nov. 2025",
+     27586
+    ],
+    [
+     "Oct. 2026",
+     28733
+    ],
+    [
+     "Dic. 2026",
+     29033
+    ]
+   ],
+   "linea3d_marcas": [
+    0,
+    21
+   ]
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Otros delitos frecuentes en cada corte",
+   "texto": "Homicidio o tentativa pasa de 1.291 a [1.568] (+21 %) desde diciembre de 2023; porte de armas, de 506 a 683",
+   "histograma3d": {
+    "filas": [
+     "Dic. 23",
+     "Dic. 24",
+     "Nov. 25",
+     "Dic. 26"
+    ],
+    "columnas": [
+     "Robo",
+     "Homicidio",
+     "Sexuales",
+     "Armas"
+    ],
+    "valores": [
+     [
+      3194,
+      1291,
+      789,
+      506
+     ],
+     [
+      3248,
+      1380,
+      847,
+      560
+     ],
+     [
+      3248,
+      1483,
+      887,
+      592
+     ],
+     [
+      3340,
+      1568,
+      946,
+      683
+     ]
+    ]
+   },
+   "histograma3d_foco": [
+    3,
+    1
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Lo inesperado está dentro de la cifra",
+   "big": 41,
+   "suf": " %",
+   "desc": "está detenido por [narcotráfico]: 11.911 de 29.033. En diciembre de 2023 era el 44 %",
+   "barras": [
+    [
+     "Narcotráfico",
+     11911
+    ],
+    [
+     "Robo o hurto",
+     3340
+    ],
+    [
+     "Homicidio",
+     1568
+    ],
+    [
+     "Sexuales",
+     946
+    ]
+   ],
+   "resaltar": 0
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Consulado que atiende el caso · 1 dic. 2026",
+   "big": 3562,
+   "desc": "detenidos atiende el consulado en [Madrid]; siguen Panamá y Santiago de Chile",
+   "barras": [
+    [
+     "Madrid",
+     3562
+    ],
+    [
+     "Panamá",
+     2383
+    ],
+    [
+     "Santiago",
+     1781
+    ],
+    [
+     "México",
+     1124
+    ]
+   ],
+   "resaltar": 0,
+   "barras2d": true
+  },
+  {
+   "tipo": "metodo",
+   "texto": "Detenido no es condenado: [46 %] tiene condena, 39 % está en investigación y 9 % en juicio. La base no dice desde cuándo están detenidos ni el país de la cárcel: registra el consulado que atiende cada caso."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Ministerio de Relaciones Exteriores",
+   "conjunto": "Colombianos detenidos en el exterior (e97j-vuf7)",
+   "consulta": "19 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
