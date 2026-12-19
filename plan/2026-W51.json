@@ -614,7 +614,9 @@
      "Fachada de la Cancillería o de un consulado, plano general"
     ],
     "plazo": "2026-12-18 22:00"
-   }
+   },
+   "cambio": "Límite del plan (tipo 3, «la base no dice cuántos fueron condenados») cambiado: la base sí trae la situación jurídica (13.495 condenados, 46,5 %). Nuevo límite tipo 3: no dice desde cuándo están detenidos ni el país de la cárcel (la columna «país de prisión» de los cortes recientes trae la condición de extradición). Sin mapa 3D (no hay país confiable y el mapa es por departamentos): histograma 3D delito × corte, como preveía el plan. Gancho: «hace un año» → «el corte de noviembre de 2025» (no hubo cortes entre noviembre de 2025 y octubre de 2026). Se suman el ranking de consulados y la situación jurídica (consulta cr013).",
+   "codigo": "CR-013"
   },
   {
    "fecha": "2026-12-20",
