@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=date_trunc_ym%28fecha_de_firma%29+as+mes%2C+departamento%2C+orden%2C+modalidad_de_contratacion%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272025-01-01T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-01T00%3A00%3A00%27+and+upper%28departamento%29+like+%27%25BOGOT%25%27&%24group=mes%2C+departamento%2C+orden%2C+modalidad_de_contratacion&%24order=mes&%24limit=5000",
- "extraido": "2026-12-19T12:17:27.783241+00:00",
+ "extraido": "2026-12-20T07:58:49.568855+00:00",
  "meta": {
   "id": "jbjy-vk9h",
   "nombre": "SECOP II - Contratos Electrónicos",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-12-18T10:13:36+00:00",
+  "actualizado": "2026-12-19T18:22:39+00:00",
   "url": "https://www.datos.gov.co/d/jbjy-vk9h"
  },
  "filas": [
@@ -122,7 +122,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "34",
-   "valor": "2000048004.30"
+   "valor": "1999586652.30"
   },
   {
    "mes": "2025-01-01T00:00:00.000",
@@ -962,7 +962,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "8856",
-   "valor": "859871572587.52"
+   "valor": "859481310087.52"
   },
   {
    "mes": "2025-05-01T00:00:00.000",
@@ -1274,7 +1274,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "1147",
-   "valor": "167547342250.89"
+   "valor": "167617342250.89"
   },
   {
    "mes": "2025-06-01T00:00:00.000",
@@ -1506,7 +1506,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "1239",
-   "valor": "108924858508.11"
+   "valor": "108924654033.11"
   },
   {
    "mes": "2025-07-01T00:00:00.000",
@@ -1706,7 +1706,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
    "contratos": "167",
-   "valor": "108351009042.39"
+   "valor": "108351009042.32"
   },
   {
    "mes": "2025-08-01T00:00:00.000",
@@ -1738,7 +1738,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "3198",
-   "valor": "527107956441.28"
+   "valor": "527139056441.28"
   },
   {
    "mes": "2025-08-01T00:00:00.000",
@@ -1786,7 +1786,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "111",
-   "valor": "4353772388.45"
+   "valor": "4352460388.45"
   },
   {
    "mes": "2025-08-01T00:00:00.000",
@@ -1938,7 +1938,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "599",
-   "valor": "24736748065.11"
+   "valor": "24736748065.09"
   },
   {
    "mes": "2025-09-01T00:00:00.000",
@@ -1978,7 +1978,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "4684",
-   "valor": "420404744453.9"
+   "valor": "420475464098.9"
   },
   {
    "mes": "2025-09-01T00:00:00.000",
@@ -2050,7 +2050,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Selección abreviada subasta inversa",
    "contratos": "87",
-   "valor": "108338150306.98"
+   "valor": "108391156308.98"
   },
   {
    "mes": "2025-10-01T00:00:00.000",
@@ -2218,7 +2218,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "4913",
-   "valor": "696554893961.88"
+   "valor": "696577073961.88"
   },
   {
    "mes": "2025-10-01T00:00:00.000",
@@ -2234,7 +2234,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "4995",
-   "valor": "257549703951"
+   "valor": "257566524856"
   },
   {
    "mes": "2025-10-01T00:00:00.000",
@@ -2362,7 +2362,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "8935",
-   "valor": "1898078642618.78"
+   "valor": "1898115442618.78"
   },
   {
    "mes": "2025-11-01T00:00:00.000",
@@ -2370,7 +2370,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
    "contratos": "192",
-   "valor": "720309068883.20"
+   "valor": "723959454481.20"
   },
   {
    "mes": "2025-11-01T00:00:00.000",
@@ -2410,7 +2410,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "562",
-   "valor": "24298509649.02"
+   "valor": "24297186481.02"
   },
   {
    "mes": "2025-11-01T00:00:00.000",
@@ -2482,7 +2482,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Licitación pública",
    "contratos": "42",
-   "valor": "146457685296.32"
+   "valor": "147167685296.32"
   },
   {
    "mes": "2025-11-01T00:00:00.000",
@@ -2578,7 +2578,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "4122",
-   "valor": "2850644833712.61"
+   "valor": "2850684946865.61"
   },
   {
    "mes": "2025-12-01T00:00:00.000",
@@ -2586,7 +2586,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
    "contratos": "182",
-   "valor": "5788355304081.59"
+   "valor": "5787802841681.59"
   },
   {
    "mes": "2025-12-01T00:00:00.000",
@@ -2594,7 +2594,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "1236",
-   "valor": "1210077077722.42"
+   "valor": "1210077847340.42"
   },
   {
    "mes": "2025-12-01T00:00:00.000",
@@ -2618,7 +2618,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Licitación pública",
    "contratos": "42",
-   "valor": "103520129461.00"
+   "valor": "103619515480.00"
   },
   {
    "mes": "2025-12-01T00:00:00.000",
@@ -2634,7 +2634,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "673",
-   "valor": "29247854859.88"
+   "valor": "29247851853.35"
   },
   {
    "mes": "2025-12-01T00:00:00.000",
@@ -2666,7 +2666,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Concurso de méritos abierto",
    "contratos": "185",
-   "valor": "363314241522.89"
+   "valor": "364137593784.89"
   },
   {
    "mes": "2025-12-01T00:00:00.000",
@@ -2674,7 +2674,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "3539",
-   "valor": "190231589377.00"
+   "valor": "190295889377.00"
   },
   {
    "mes": "2025-12-01T00:00:00.000",
@@ -2722,7 +2722,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "298",
-   "valor": "11491100738.89"
+   "valor": "11506451738.89"
   },
   {
    "mes": "2025-12-01T00:00:00.000",
@@ -2786,7 +2786,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "84757",
-   "valor": "7348979000261.72"
+   "valor": "7344725965363.61"
   },
   {
    "mes": "2026-01-01T00:00:00.000",
@@ -2794,7 +2794,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
    "contratos": "428",
-   "valor": "2133640084527.58"
+   "valor": "2136640084527.58"
   },
   {
    "mes": "2026-01-01T00:00:00.000",
@@ -2802,7 +2802,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "5365",
-   "valor": "1202353694263.60"
+   "valor": "1201091416820.60"
   },
   {
    "mes": "2026-01-01T00:00:00.000",
@@ -2818,7 +2818,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "20",
-   "valor": "1105844911"
+   "valor": "1118844911"
   },
   {
    "mes": "2026-01-01T00:00:00.000",
@@ -2858,7 +2858,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "39060",
-   "valor": "2497596167071.41"
+   "valor": "2499124342423.41"
   },
   {
    "mes": "2026-01-01T00:00:00.000",
@@ -2874,7 +2874,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "7183",
-   "valor": "495235493030.57"
+   "valor": "495645493030.57"
   },
   {
    "mes": "2026-01-01T00:00:00.000",
@@ -2986,7 +2986,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "471",
-   "valor": "115858434763.05"
+   "valor": "115866814763.05"
   },
   {
    "mes": "2026-02-01T00:00:00.000",
@@ -2994,7 +2994,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
    "contratos": "50",
-   "valor": "266036828228"
+   "valor": "266056828228"
   },
   {
    "mes": "2026-02-01T00:00:00.000",
@@ -3058,7 +3058,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Selección abreviada subasta inversa",
    "contratos": "33",
-   "valor": "39938257143.8"
+   "valor": "40973282140.8"
   },
   {
    "mes": "2026-02-01T00:00:00.000",
@@ -3226,7 +3226,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "300",
-   "valor": "72492346206.38"
+   "valor": "72498738884.38"
   },
   {
    "mes": "2026-03-01T00:00:00.000",
@@ -3282,7 +3282,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Selección abreviada subasta inversa",
    "contratos": "83",
-   "valor": "127367142560.06"
+   "valor": "129267142560.06"
   },
   {
    "mes": "2026-03-01T00:00:00.000",
@@ -3314,7 +3314,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "1138",
-   "valor": "173550578451"
+   "valor": "173553044253"
   },
   {
    "mes": "2026-03-01T00:00:00.000",
@@ -3322,7 +3322,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
    "contratos": "43",
-   "valor": "31784718268"
+   "valor": "31824718268"
   },
   {
    "mes": "2026-03-01T00:00:00.000",
@@ -3394,7 +3394,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "340",
-   "valor": "33956480824.10"
+   "valor": "33972790388.10"
   },
   {
    "mes": "2026-04-01T00:00:00.000",
@@ -3434,7 +3434,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Licitación pública",
    "contratos": "25",
-   "valor": "129760876704.45"
+   "valor": "130067429090.45"
   },
   {
    "mes": "2026-04-01T00:00:00.000",
@@ -3458,7 +3458,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "593",
-   "valor": "27829707980.24"
+   "valor": "27832240380.24"
   },
   {
    "mes": "2026-04-01T00:00:00.000",
@@ -3482,7 +3482,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Selección abreviada subasta inversa",
    "contratos": "117",
-   "valor": "189486473391.92"
+   "valor": "189876473391.92"
   },
   {
    "mes": "2026-04-01T00:00:00.000",
@@ -3546,7 +3546,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "112",
-   "valor": "3912067041.88"
+   "valor": "3919067041.88"
   },
   {
    "mes": "2026-04-01T00:00:00.000",
@@ -3674,7 +3674,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "610",
-   "valor": "27188495823.04"
+   "valor": "27225211683.09"
   },
   {
    "mes": "2026-05-01T00:00:00.000",
@@ -3778,7 +3778,7 @@
    "orden": "Corporación Autónoma",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "76",
-   "valor": "10864021293"
+   "valor": "11799353106"
   },
   {
    "mes": "2026-06-01T00:00:00.000",
@@ -3826,7 +3826,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
    "contratos": "45",
-   "valor": "31223895899.88"
+   "valor": "31173929429.55"
   },
   {
    "mes": "2026-06-01T00:00:00.000",
@@ -3842,7 +3842,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Licitación pública",
    "contratos": "20",
-   "valor": "266769475707.99"
+   "valor": "262287321276.13"
   },
   {
    "mes": "2026-06-01T00:00:00.000",
@@ -3858,7 +3858,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "669",
-   "valor": "26910876825.24"
+   "valor": "26924876825.24"
   },
   {
    "mes": "2026-06-01T00:00:00.000",
@@ -3866,7 +3866,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
    "contratos": "177",
-   "valor": "208701101664.41"
+   "valor": "208861730776.76"
   },
   {
    "mes": "2026-06-01T00:00:00.000",
@@ -3882,7 +3882,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Selección abreviada subasta inversa",
    "contratos": "228",
-   "valor": "268225031263.93"
+   "valor": "268522781263.93"
   },
   {
    "mes": "2026-06-01T00:00:00.000",
@@ -3898,7 +3898,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "1528",
-   "valor": "69664482654"
+   "valor": "69698553334"
   },
   {
    "mes": "2026-06-01T00:00:00.000",
@@ -3938,7 +3938,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Licitación pública",
    "contratos": "19",
-   "valor": "76517730833"
+   "valor": "76626273226"
   },
   {
    "mes": "2026-06-01T00:00:00.000",
@@ -3986,7 +3986,7 @@
    "orden": "Corporación Autónoma",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "1756",
-   "valor": "64288716233"
+   "valor": "64298703111"
   },
   {
    "mes": "2026-07-01T00:00:00.000",
@@ -4026,7 +4026,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "11049",
-   "valor": "714589102771.24"
+   "valor": "729850848433.28"
   },
   {
    "mes": "2026-07-01T00:00:00.000",
@@ -4042,7 +4042,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "1486",
-   "valor": "320067861540.52"
+   "valor": "338886627300.52"
   },
   {
    "mes": "2026-07-01T00:00:00.000",
@@ -4050,7 +4050,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
    "contratos": "48",
-   "valor": "333941892347.06"
+   "valor": "344918803655.06"
   },
   {
    "mes": "2026-07-01T00:00:00.000",
@@ -4082,7 +4082,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "671",
-   "valor": "33402989299.07"
+   "valor": "33477708184.07"
   },
   {
    "mes": "2026-07-01T00:00:00.000",
@@ -4106,7 +4106,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Selección abreviada subasta inversa",
    "contratos": "193",
-   "valor": "196019176678.54"
+   "valor": "196456676678.54"
   },
   {
    "mes": "2026-07-01T00:00:00.000",
@@ -4122,7 +4122,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "7956",
-   "valor": "599932677705.94"
+   "valor": "600166911556.94"
   },
   {
    "mes": "2026-07-01T00:00:00.000",
@@ -4138,7 +4138,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "1272",
-   "valor": "67909104543"
+   "valor": "67990376543"
   },
   {
    "mes": "2026-07-01T00:00:00.000",
@@ -4194,7 +4194,7 @@
    "orden": "Corporación Autónoma",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "550",
-   "valor": "23354567133.55"
+   "valor": "23356496333.55"
   },
   {
    "mes": "2026-08-01T00:00:00.000",
@@ -4234,7 +4234,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "4485",
-   "valor": "207079163262.89"
+   "valor": "207181028665.56"
   },
   {
    "mes": "2026-08-01T00:00:00.000",
@@ -4250,7 +4250,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "980",
-   "valor": "133634817917.94"
+   "valor": "133631899277.94"
   },
   {
    "mes": "2026-08-01T00:00:00.000",
@@ -4282,7 +4282,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "429",
-   "valor": "17118774934.21"
+   "valor": "17116410934.21"
   },
   {
    "mes": "2026-08-01T00:00:00.000",
@@ -4290,7 +4290,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
    "contratos": "142",
-   "valor": "121664605794.95"
+   "valor": "121893680794.95"
   },
   {
    "mes": "2026-08-01T00:00:00.000",
@@ -4322,7 +4322,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "6765",
-   "valor": "356435230384.99"
+   "valor": "356786714268.99"
   },
   {
    "mes": "2026-08-01T00:00:00.000",
@@ -4330,7 +4330,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
    "contratos": "21",
-   "valor": "73712544232"
+   "valor": "75803783541"
   },
   {
    "mes": "2026-08-01T00:00:00.000",
@@ -4338,7 +4338,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "1871",
-   "valor": "51440504818.5"
+   "valor": "51597702963.5"
   },
   {
    "mes": "2026-08-01T00:00:00.000",
@@ -4378,7 +4378,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
    "contratos": "43",
-   "valor": "40089900971.28"
+   "valor": "40239900971.28"
   },
   {
    "mes": "2026-08-01T00:00:00.000",
@@ -4434,7 +4434,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "2941",
-   "valor": "284668930470.36"
+   "valor": "287382360816.36"
   },
   {
    "mes": "2026-09-01T00:00:00.000",
@@ -4482,7 +4482,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "449",
-   "valor": "17931210273.09"
+   "valor": "17936202127.09"
   },
   {
    "mes": "2026-09-01T00:00:00.000",
@@ -4490,7 +4490,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
    "contratos": "134",
-   "valor": "78024385585.41"
+   "valor": "78060767585.41"
   },
   {
    "mes": "2026-09-01T00:00:00.000",
@@ -4498,7 +4498,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Selección abreviada subasta inversa",
    "contratos": "163",
-   "valor": "152034151717.59"
+   "valor": "153050151717.59"
   },
   {
    "mes": "2026-09-01T00:00:00.000",
@@ -4514,7 +4514,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "5330",
-   "valor": "242211564566"
+   "valor": "242510246717"
   },
   {
    "mes": "2026-09-01T00:00:00.000",
@@ -4530,7 +4530,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "1917",
-   "valor": "37847936755"
+   "valor": "37884930898"
   },
   {
    "mes": "2026-09-01T00:00:00.000",
@@ -4658,7 +4658,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "5801",
-   "valor": "515924312832.25"
+   "valor": "518724001605.25"
   },
   {
    "mes": "2026-10-01T00:00:00.000",
@@ -4674,7 +4674,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "469",
-   "valor": "125949561374"
+   "valor": "125988223461"
   },
   {
    "mes": "2026-10-01T00:00:00.000",
@@ -4722,7 +4722,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
    "contratos": "94",
-   "valor": "107579847123.23"
+   "valor": "108104352401.18"
   },
   {
    "mes": "2026-10-01T00:00:00.000",
@@ -4738,7 +4738,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Selección abreviada subasta inversa",
    "contratos": "178",
-   "valor": "204907538295.71"
+   "valor": "205185011018.71"
   },
   {
    "mes": "2026-10-01T00:00:00.000",
@@ -4754,7 +4754,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "3805",
-   "valor": "188714194057.67"
+   "valor": "188847105973.67"
   },
   {
    "mes": "2026-10-01T00:00:00.000",
@@ -4770,7 +4770,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "1131",
-   "valor": "22528260058.57"
+   "valor": "22530635367.57"
   },
   {
    "mes": "2026-10-01T00:00:00.000",
@@ -4890,7 +4890,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "5526",
-   "valor": "2332894104400.28"
+   "valor": "2332884348075.61"
   },
   {
    "mes": "2026-11-01T00:00:00.000",
@@ -4898,7 +4898,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
    "contratos": "73",
-   "valor": "129703587291.36"
+   "valor": "129419950402.28"
   },
   {
    "mes": "2026-11-01T00:00:00.000",
@@ -4906,7 +4906,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "293",
-   "valor": "70583349009.06"
+   "valor": "70587410129.06"
   },
   {
    "mes": "2026-11-01T00:00:00.000",
@@ -4946,7 +4946,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "451",
-   "valor": "19067249630.63"
+   "valor": "19094472888.63"
   },
   {
    "mes": "2026-11-01T00:00:00.000",
@@ -4962,7 +4962,7 @@
    "orden": "Nacional",
    "modalidad_de_contratacion": "Selección abreviada subasta inversa",
    "contratos": "171",
-   "valor": "258971403787.60"
+   "valor": "259022646136.12"
   },
   {
    "mes": "2026-11-01T00:00:00.000",
@@ -4978,7 +4978,7 @@
    "orden": "Territorial",
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "2390",
-   "valor": "2152088328370.79"
+   "valor": "2152112958803.79"
   },
   {
    "mes": "2026-11-01T00:00:00.000",
