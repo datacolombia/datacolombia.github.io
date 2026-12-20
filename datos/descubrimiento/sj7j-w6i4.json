@@ -2,13 +2,13 @@
  "id": "sj7j-w6i4",
  "nombre": "Mantenimiento obra",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 5.04965,
+ "puntaje": 5.05195,
  "en_catalogo": false,
  "busqueda": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
  "url": "https://www.datos.gov.co/d/sj7j-w6i4",
  "descripcion": "Información Básica de los proveedores registrados en SECOP II",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 229,
+ "vistas_mes": 230,
  "categoria": "Educación",
  "fechas": [
   "fecha_creacion"
@@ -16,17 +16,17 @@
  "_anios": [],
  "familia": "CONTRATACION MUNICIPIO DE CUCUTA SECOP II",
  "columnas": {
-  "departamento": "Text",
-  "municipio": "Text",
+  "fecha_creacion": "Calendar date",
   "codigo_categoria_principal": "Text",
+  "municipio": "Text",
   "descripcion_categoria_principal": "Text",
-  "nombre": "Text",
-  "nit": "Text",
   "tipo_empresa": "Text",
   "espyme": "Text",
-  "ubicacion": "Text",
   "pais": "Text",
-  "fecha_creacion": "Calendar date"
+  "ubicacion": "Text",
+  "nit": "Text",
+  "nombre": "Text",
+  "departamento": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_creacion",
@@ -43,5 +43,5 @@
   ],
   "filas_total": 12
  },
- "extraido": "2026-12-14T12:24:06.336060+00:00"
+ "extraido": "2026-12-20T07:54:03.530030+00:00"
 }

@@ -2,13 +2,13 @@
  "id": "sgfv-3yp8",
  "nombre": "Velocidad del Viento",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.2193499999999995,
+ "puntaje": 4.20785,
  "en_catalogo": false,
  "busqueda": "calidad del aire",
  "url": "https://www.datos.gov.co/d/sgfv-3yp8",
  "descripcion": "Contiene datos de humedad del aire registrada a 2 metros y cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM).",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 832,
+ "vistas_mes": 803,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
@@ -16,18 +16,18 @@
  "_anios": [],
  "familia": "calidad del aire",
  "columnas": {
-  "codigosensor": "Text",
-  "unidadmedida": "Text",
-  "fechaobservacion": "Calendar date",
+  "latitud": "Number",
   "zonahidrografica": "Text",
+  "codigoestacion": "Text",
+  "unidadmedida": "Text",
+  "nombreestacion": "Text",
+  "valorobservado": "Number",
+  "fechaobservacion": "Calendar date",
   "municipio": "Text",
   "departamento": "Text",
+  "codigosensor": "Text",
   "longitud": "Number",
-  "valorobservado": "Number",
-  "codigoestacion": "Text",
-  "latitud": "Number",
-  "descripcionsensor": "Text",
-  "nombreestacion": "Text"
+  "descripcionsensor": "Text"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -57,7 +57,7 @@
    "2026-09": 1577496,
    "2026-10": 1750512,
    "2026-11": 1520218,
-   "2026-12": 732466
+   "2026-12": 1099921
   },
   "variacion_interanual_3m": 0.5,
   "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
@@ -65,44 +65,44 @@
    "mes": "2024-12",
    "z": 2.05
   },
-  "ultimo_mes_vs_anio_anterior_pct": -60.3,
+  "ultimo_mes_vs_anio_anterior_pct": -40.3,
   "ultimo_mes_posible_preliminar": true,
   "categoria": "departamento",
   "top_12_meses": [
    [
     "ANTIOQUIA",
-    1485431
+    1446851
    ],
    [
     "CUNDINAMARCA",
-    1085726
+    1051387
    ],
    [
     "BOYACÁ",
-    1077884
+    1048268
    ],
    [
     "SANTANDER",
-    869998
+    847294
    ],
    [
     "Antioquia",
-    739364
+    779321
    ],
    [
     "NARIÑO",
-    720359
+    703157
    ],
    [
     "TOLIMA",
-    605721
+    587734
    ],
    [
     "Boyacá",
-    557122
+    587309
    ]
   ],
-  "filas_total": 180051132
+  "filas_total": 180418587
  },
- "extraido": "2026-12-14T12:24:06.336060+00:00"
+ "extraido": "2026-12-20T07:54:03.530030+00:00"
 }

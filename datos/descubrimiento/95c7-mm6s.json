@@ -2,24 +2,25 @@
  "id": "95c7-mm6s",
  "nombre": "TRATA DE PERSONAS",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.297,
+ "puntaje": 3.891,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/95c7-mm6s",
  "descripcion": "Trata de personas: se incluyen dos delitos (tráfico de migrantes, trata de personas), comprendidos en el Título III del Capitulo quinto del Código penal. Estos delitos se consideraron debido a su relación con la autonomía personal, especialmente en las zonas de frontera.\n\n•\tTráfico de migrantes (Art",
- "dias_desde_actualizacion": 26,
- "vistas_mes": 173,
+ "dias_desde_actualizacion": 3,
+ "vistas_mes": 170,
  "categoria": "Seguridad y Defensa",
  "fechas": [
   "fecha_hecho"
  ],
+ "_anios": [],
  "familia": "Seguridad y Defensa",
  "columnas": {
-  "municipio": "Text",
-  "cod_depto": "Text",
-  "fecha_hecho": "Calendar date",
-  "cantidad": "Number",
   "descripcion_conducta": "Text",
+  "cantidad": "Number",
+  "cod_depto": "Text",
+  "municipio": "Text",
+  "fecha_hecho": "Calendar date",
   "departamento": "Text",
   "cod_muni": "Text"
  },
@@ -43,58 +44,59 @@
    "2026-01": 39,
    "2026-02": 65,
    "2026-03": 63,
-   "2026-04": 49,
+   "2026-04": 48,
    "2026-05": 61,
-   "2026-06": 41,
-   "2026-07": 43,
+   "2026-06": 44,
+   "2026-07": 51,
    "2026-08": 29,
-   "2026-09": 23,
-   "2026-10": 7
+   "2026-09": 32,
+   "2026-10": 12,
+   "2026-11": 10
   },
-  "variacion_interanual_3m": -9.2,
-  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "variacion_interanual_3m": 1.9,
+  "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
   "mes_atipico": {
    "mes": "2026-02",
-   "z": 2.09
+   "z": 2.04
   },
-  "ultimo_mes_vs_anio_anterior_pct": -65.0,
+  "ultimo_mes_vs_anio_anterior_pct": -44.4,
   "ultimo_mes_posible_preliminar": true,
   "categoria": "departamento",
   "top_12_meses": [
    [
     "BOGOTA D.C.",
-    224
+    246
    ],
    [
     "ANTIOQUIA",
-    39
+    41
    ],
    [
     "NORTE DE SANTANDER",
-    29
+    30
    ],
    [
     "VALLE DEL CAUCA",
     21
    ],
    [
+    "BOLIVAR",
+    16
+   ],
+   [
     "CESAR",
     15
    ],
    [
-    "BOLIVAR",
-    14
+    "CUNDINAMARCA",
+    11
    ],
    [
     "SANTANDER",
-    10
-   ],
-   [
-    "CUNDINAMARCA",
-    8
+    11
    ]
   ],
-  "filas_total": 5320
+  "filas_total": 5354
  },
- "extraido": "2026-12-14T12:07:01.516437+00:00"
+ "extraido": "2026-12-20T07:54:03.530030+00:00"
 }

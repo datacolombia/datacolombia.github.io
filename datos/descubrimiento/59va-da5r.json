@@ -2,13 +2,13 @@
  "id": "59va-da5r",
  "nombre": "Beneficiarios del portafolio de servicios de bienestar universitario  ESAP",
  "entidad": "Escuela Superior de Administración Pública - ESAP, Bogotá D.C.",
- "puntaje": 4.386,
+ "puntaje": 4.382,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/59va-da5r",
  "descripcion": "Corresponde a la relación de estamentos (estudiantes, docentes, personal administrativo y graduados) beneficiados en cada uno de los servicios ofertados.\n\nNos interesa conocer su opinión sobre nuestros conjuntos de datos. Lo invitamos a diligenciar esta breve encuesta de satisfacción de datos abiert",
- "dias_desde_actualizacion": 3,
- "vistas_mes": 86,
+ "dias_desde_actualizacion": 9,
+ "vistas_mes": 85,
  "categoria": "Educación",
  "fechas": [],
  "anual": true,
@@ -17,19 +17,19 @@
  ],
  "familia": "Educación",
  "columnas": {
-  "mes": "Text",
   "canal_del_portafolio": "Text",
-  "estamento": "Text",
-  "actividad": "Text",
-  "metodologia_de_programa_del_estudiante": "Text",
-  "rea": "Text",
-  "programa_de_bienestar": "Text",
+  "mes": "Text",
   "linea_tematica": "Text",
-  "uso_del_servicio": "Number",
-  "periodo": "Text",
-  "servicio": "Text",
+  "programa_de_bienestar": "Text",
+  "id": "Text",
+  "rea": "Text",
   "territorial": "Text",
-  "id": "Text"
+  "actividad": "Text",
+  "estamento": "Text",
+  "uso_del_servicio": "Number",
+  "metodologia_de_programa_del_estudiante": "Text",
+  "servicio": "Text",
+  "periodo": "Text"
  },
  "perfil": {
   "columna_anio": "periodo",
@@ -48,5 +48,5 @@
   },
   "filas_total": 267347
  },
- "extraido": "2026-12-14T12:24:06.336060+00:00"
+ "extraido": "2026-12-20T07:54:03.530030+00:00"
 }

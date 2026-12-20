@@ -1,0 +1,53 @@
+{
+ "id": "savz-ht9t",
+ "nombre": "Estudiantes Matriculados en Programas Académicos - Institución Universitaria Colegio Mayor de Antioquia",
+ "entidad": "Colegio Mayor de Antioquia Institución Universitaria, Antioquia",
+ "puntaje": 4.292,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/savz-ht9t",
+ "descripcion": "Este conjunto de datos proporciona información sobre los estudiantes matriculados en los diferentes programas académicos de la Institución Universitaria Colegio Mayor de Antioquia. Incluye detalles sobre el año, semestre de matrícula, programa académico, y características generales de la población e",
+ "dias_desde_actualizacion": 23,
+ "vistas_mes": 70,
+ "categoria": "Educación",
+ "fechas": [],
+ "anual": true,
+ "_anios": [
+  "a_o"
+ ],
+ "familia": "Educación",
+ "columnas": {
+  "cod_dane": "Number",
+  "sexo_biologico": "Text",
+  "a_o": "Number",
+  "pais": "Text",
+  "departamento": "Text",
+  "tipo_inscripcion": "Text",
+  "c_digo_ies": "Number",
+  "semestre": "Number",
+  "municipio": "Text",
+  "nombre_ies": "Text",
+  "programa_consecutivo": "Number",
+  "programa": "Text"
+ },
+ "perfil": {
+  "columna_anio": "a_o",
+  "serie_anual": {
+   "2026": 6720
+  },
+  "ultimo_anio": 2026,
+  "categoria": "departamento",
+  "top_ultimo_anio": [
+   [
+    "ANTIOQUIA",
+    6621
+   ],
+   [
+    null,
+    99
+   ]
+  ],
+  "filas_total": 6720
+ },
+ "extraido": "2026-12-20T07:54:03.530030+00:00"
+}

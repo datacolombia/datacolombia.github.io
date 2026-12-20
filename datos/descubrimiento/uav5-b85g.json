@@ -2,13 +2,13 @@
  "id": "uav5-b85g",
  "nombre": "HOMICIDIO EN ACCIDENTE DE TRÁNSITO",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.75935,
+ "puntaje": 4.4597,
  "en_catalogo": false,
  "busqueda": "accidentes de tránsito",
  "url": "https://www.datos.gov.co/d/uav5-b85g",
  "descripcion": "homicidio no intencional como resultado de un comportamiento negligente, temerario o descuidado durante la utilización de un vehículo que no esté dirigido intencionalmente\na la víctima. Se mide en víctimas",
- "dias_desde_actualizacion": 26,
- "vistas_mes": 156,
+ "dias_desde_actualizacion": 3,
+ "vistas_mes": 163,
  "categoria": "Seguridad y Defensa",
  "fechas": [
   "fecha_hecho"
@@ -16,12 +16,12 @@
  "_anios": [],
  "familia": "accidentes de tránsito",
  "columnas": {
-  "cod_depto": "Text",
-  "fecha_hecho": "Calendar date",
   "departamento": "Text",
   "cod_muni": "Text",
-  "cantidad": "Number",
-  "municipio": "Text"
+  "fecha_hecho": "Calendar date",
+  "cod_depto": "Text",
+  "municipio": "Text",
+  "cantidad": "Number"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
@@ -40,61 +40,62 @@
    "2025-10": 640,
    "2025-11": 667,
    "2025-12": 671,
-   "2026-01": 623,
-   "2026-02": 595,
-   "2026-03": 749,
-   "2026-04": 778,
-   "2026-05": 841,
-   "2026-06": 734,
-   "2026-07": 772,
-   "2026-08": 849,
-   "2026-09": 765,
-   "2026-10": 595
+   "2026-01": 621,
+   "2026-02": 593,
+   "2026-03": 748,
+   "2026-04": 776,
+   "2026-05": 840,
+   "2026-06": 733,
+   "2026-07": 768,
+   "2026-08": 850,
+   "2026-09": 769,
+   "2026-10": 629,
+   "2026-11": 621
   },
-  "variacion_interanual_3m": 15.8,
-  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "variacion_interanual_3m": 7.1,
+  "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
   "mes_atipico": {
    "mes": "2026-08",
-   "z": 1.81
+   "z": 1.88
   },
-  "ultimo_mes_vs_anio_anterior_pct": -7.0,
+  "ultimo_mes_vs_anio_anterior_pct": -6.9,
   "ultimo_mes_posible_preliminar": false,
   "categoria": "departamento",
   "top_12_meses": [
    [
     "ANTIOQUIA",
-    1165
+    1226
    ],
    [
     "VALLE DEL CAUCA",
-    726
+    776
    ],
    [
     "BOGOTA D.C.",
-    647
+    701
    ],
    [
     "CUNDINAMARCA",
-    605
+    627
    ],
    [
     "SANTANDER",
-    394
+    426
    ],
    [
     "NORTE DE SANTANDER",
-    377
+    402
    ],
    [
     "HUILA",
-    347
+    389
    ],
    [
-    "BOLIVAR",
-    317
+    "META",
+    335
    ]
   ],
-  "filas_total": 129049
+  "filas_total": 129696
  },
- "extraido": "2026-12-14T12:24:06.336060+00:00"
+ "extraido": "2026-12-20T07:54:03.530030+00:00"
 }

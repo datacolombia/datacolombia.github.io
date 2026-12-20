@@ -2,36 +2,36 @@
  "id": "r6z2-wg4w",
  "nombre": "Pueba COVID Mayo 2020",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 5.953549999999999,
+ "puntaje": 5.96965,
  "en_catalogo": false,
  "busqueda": "SECOP II Contratos Electrónicos",
  "url": "https://www.datos.gov.co/d/r6z2-wg4w",
  "descripcion": "Información de los contratos registrados en SECOP II desde su lanzamiento",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 93,
+ "vistas_mes": 96,
  "categoria": "Gastos Gubernamentales",
  "fechas": [
-  "fecha_de_firma",
   "fecha_inicio_liquidacion",
-  "fecha_fin_liquidacion"
+  "fecha_fin_liquidacion",
+  "fecha_de_firma"
  ],
  "_anios": [],
  "familia": "SECOP II Contratos Electrónicos",
  "columnas": {
   "descripcion_del_proceso": "Text",
-  "justificacion_modalidad_de": "Text",
-  "fecha_de_firma": "Calendar date",
-  "nit_entidad": "Number",
-  "documento_proveedor": "Text",
-  "nombre_entidad": "Text",
   "tipo_de_contrato": "Text",
+  "fecha_inicio_liquidacion": "Calendar date",
+  "nombre_entidad": "Text",
+  "proveedor_adjudicado": "Text",
+  "nit_entidad": "Number",
   "modalidad_de_contratacion": "Text",
+  "referencia_del_contrato": "Text",
+  "documento_proveedor": "Text",
+  "fecha_fin_liquidacion": "Calendar date",
+  "fecha_de_firma": "Calendar date",
   "codigo_entidad": "Number",
   "valor_del_contrato": "Number",
-  "referencia_del_contrato": "Text",
-  "fecha_inicio_liquidacion": "Calendar date",
-  "fecha_fin_liquidacion": "Calendar date",
-  "proveedor_adjudicado": "Text"
+  "justificacion_modalidad_de": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_de_firma",
@@ -60,25 +60,26 @@
    "2026-08": 12,
    "2026-09": 11,
    "2026-10": 7,
-   "2026-11": 17
+   "2026-11": 17,
+   "2026-12": 6
   },
   "variacion_interanual_3m": -53.9,
   "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
   "mes_atipico": {
    "mes": "2026-01",
-   "z": 2.72
+   "z": 2.78
   },
-  "ultimo_mes_vs_anio_anterior_pct": -39.3,
+  "ultimo_mes_vs_anio_anterior_pct": -76.0,
   "ultimo_mes_posible_preliminar": true,
   "categoria": "tipo_de_contrato",
   "top_12_meses": [
    [
     "Prestación de servicios",
-    124
+    129
    ],
    [
     "Decreto 092 de 2017",
-    32
+    31
    ],
    [
     "Compraventa",
@@ -89,7 +90,7 @@
     1
    ]
   ],
-  "filas_total": 17130
+  "filas_total": 17136
  },
- "extraido": "2026-12-14T12:24:06.336060+00:00"
+ "extraido": "2026-12-20T07:54:03.530030+00:00"
 }

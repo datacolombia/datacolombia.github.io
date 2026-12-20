@@ -2,13 +2,13 @@
  "id": "wns8-p38i",
  "nombre": "SIVIGILA",
  "entidad": "Instituto Nacional de Salud - INS, Bogotá D.C.",
- "puntaje": 4.813899999999999,
+ "puntaje": 4.7909,
  "en_catalogo": false,
  "busqueda": "SIVIGILA eventos de interés en salud pública",
  "url": "https://www.datos.gov.co/d/wns8-p38i",
  "descripcion": "Sistema Nacional de Vigilancia en Salud Pública -SIVIGILA, que se ha creado para realizar la provisión en forma sistemática y oportuna, de información sobre la dinámica de los eventos que afecten o puedan afectar la salud de la población colombiana",
- "dias_desde_actualizacion": 40,
- "vistas_mes": 369,
+ "dias_desde_actualizacion": 46,
+ "vistas_mes": 347,
  "categoria": "Salud y Protección Social",
  "fechas": [],
  "anual": true,
@@ -17,15 +17,15 @@
  ],
  "familia": "SIVIGILA eventos de interés en salud pública",
  "columnas": {
-  "semana": "Number",
-  "conteo": "Number",
-  "municipio_ocurrencia": "Text",
   "cod_eve": "Number",
   "nombre_evento": "Text",
+  "municipio_ocurrencia": "Text",
+  "cod_dpto_o": "Number",
+  "ano": "Number",
   "departamento_ocurrencia": "Text",
   "cod_mun_o": "Number",
-  "ano": "Number",
-  "cod_dpto_o": "Number"
+  "conteo": "Number",
+  "semana": "Number"
  },
  "perfil": {
   "columna_anio": "ano",
@@ -74,5 +74,5 @@
   ],
   "filas_total": 671766
  },
- "extraido": "2026-12-14T12:24:06.336060+00:00"
+ "extraido": "2026-12-20T07:54:03.530030+00:00"
 }

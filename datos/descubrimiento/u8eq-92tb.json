@@ -2,27 +2,28 @@
  "id": "u8eq-92tb",
  "nombre": "MASACRES",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.221,
+ "puntaje": 3.858,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/u8eq-92tb",
  "descripcion": "No es un tipo penal, es una categoría especial para hacer un seguimiento al fenómeno. Se entiende por masacre el homicidio intencional y simultáneo de 3 o más personas en estado de indefensión en iguales circunstancias de tiempo, modo y lugar, por el mismo autor y que se distingue por la exposición ",
- "dias_desde_actualizacion": 26,
- "vistas_mes": 350,
+ "dias_desde_actualizacion": 3,
+ "vistas_mes": 416,
  "categoria": "Seguridad y Defensa",
  "fechas": [
   "fecha_hecho"
  ],
+ "_anios": [],
  "familia": "Seguridad y Defensa",
  "columnas": {
-  "victimas": "Number",
   "zona": "Text",
-  "casos": "Number",
+  "victimas": "Number",
   "cod_muni": "Text",
-  "fecha_hecho": "Calendar date",
+  "departamento": "Text",
   "municipio": "Text",
+  "fecha_hecho": "Calendar date",
   "cod_depto": "Text",
-  "departamento": "Text"
+  "casos": "Number"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
@@ -50,20 +51,25 @@
    "2026-07": 5,
    "2026-08": 10,
    "2026-09": 7,
-   "2026-10": 5
+   "2026-10": 5,
+   "2026-11": 9
   },
-  "variacion_interanual_3m": -21.4,
-  "periodo_variacion": "2026-08…2026-10 vs 2025-08…2025-10",
+  "variacion_interanual_3m": 5.0,
+  "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
   "mes_atipico": {
    "mes": "2026-03",
-   "z": 2.43
+   "z": 2.48
   },
-  "ultimo_mes_vs_anio_anterior_pct": 0.0,
+  "ultimo_mes_vs_anio_anterior_pct": 12.5,
   "ultimo_mes_posible_preliminar": false,
   "categoria": "departamento",
   "top_12_meses": [
    [
     "VALLE DEL CAUCA",
+    12
+   ],
+   [
+    "ANTIOQUIA",
     11
    ],
    [
@@ -71,16 +77,12 @@
     10
    ],
    [
+    "NORTE DE SANTANDER",
+    10
+   ],
+   [
     "ATLANTICO",
     9
-   ],
-   [
-    "ANTIOQUIA",
-    9
-   ],
-   [
-    "NORTE DE SANTANDER",
-    8
    ],
    [
     "NARIÑO",
@@ -88,14 +90,14 @@
    ],
    [
     "TOLIMA",
-    4
+    5
    ],
    [
-    "CESAR",
+    "SANTANDER",
     4
    ]
   ],
-  "filas_total": 456
+  "filas_total": 465
  },
- "extraido": "2026-12-14T12:07:01.516437+00:00"
+ "extraido": "2026-12-20T07:54:03.530030+00:00"
 }

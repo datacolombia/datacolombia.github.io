@@ -2,31 +2,32 @@
  "id": "ccvq-rp9s",
  "nombre": "Temperatura Máxima del Aire",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.05375,
+ "puntaje": 4.05605,
  "en_catalogo": false,
  "busqueda": "calidad del aire",
  "url": "https://www.datos.gov.co/d/ccvq-rp9s",
  "descripcion": "Contiene datos de la temperatura máxima del aire registrada cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM)",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 488,
+ "vistas_mes": 490,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
  ],
+ "_anios": [],
  "familia": "calidad del aire",
  "columnas": {
-  "codigosensor": "Text",
-  "descripcionsensor": "Text",
-  "longitud": "Number",
-  "municipio": "Text",
-  "valorobservado": "Number",
-  "fechaobservacion": "Calendar date",
-  "departamento": "Text",
   "unidadmedida": "Text",
+  "descripcionsensor": "Text",
   "nombreestacion": "Text",
   "latitud": "Number",
+  "longitud": "Number",
+  "codigosensor": "Text",
+  "valorobservado": "Number",
   "codigoestacion": "Text",
-  "zonahidrografica": "Text"
+  "departamento": "Text",
+  "fechaobservacion": "Calendar date",
+  "zonahidrografica": "Text",
+  "municipio": "Text"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -56,7 +57,7 @@
    "2026-09": 194973,
    "2026-10": 216032,
    "2026-11": 195592,
-   "2026-12": 94050
+   "2026-12": 140949
   },
   "variacion_interanual_3m": -9.7,
   "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
@@ -64,44 +65,44 @@
    "mes": "2025-01",
    "z": 2.36
   },
-  "ultimo_mes_vs_anio_anterior_pct": -62.3,
+  "ultimo_mes_vs_anio_anterior_pct": -43.5,
   "ultimo_mes_posible_preliminar": true,
   "categoria": "departamento",
   "top_12_meses": [
    [
     "ANTIOQUIA",
-    178363
+    173770
    ],
    [
     "BOYACÁ",
-    163821
+    159397
    ],
    [
     "CUNDINAMARCA",
-    158491
+    153763
    ],
    [
     "SANTANDER",
-    133699
-   ],
-   [
-    "TOLIMA",
-    101493
-   ],
-   [
-    "NARIÑO",
-    100337
+    129838
    ],
    [
     "Antioquia",
-    94927
+    100109
+   ],
+   [
+    "TOLIMA",
+    98553
+   ],
+   [
+    "NARIÑO",
+    98092
    ],
    [
     "HUILA",
-    94130
+    91331
    ]
   ],
-  "filas_total": 28204139
+  "filas_total": 28251038
  },
- "extraido": "2026-12-14T12:07:01.516437+00:00"
+ "extraido": "2026-12-20T07:54:03.530030+00:00"
 }
