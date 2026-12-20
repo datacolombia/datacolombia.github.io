@@ -1,0 +1,221 @@
+{
+ "codigo": "CR-014",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-20T10:40:00-05:00",
+ "seccion": "detras",
+ "codigo_seccion": "MET",
+ "tema": "Cuántas estaciones miden la lluvia y qué cambia en el dato",
+ "enfoque": "proporcion",
+ "territorio": "Colombia",
+ "sensible": false,
+ "periodo": "7 al 13 de diciembre de 2026 (última semana cerrada, lunes a domingo) frente a los mismos días de 2025",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-12-13",
+ "amplia": "DC-020",
+ "serie": "perspectiva",
+ "bolsillo": false,
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "Hace un año 613 estaciones reportaban lluvia en estos días; en 2026, 537."
+ },
+ "giro": {
+  "tipo": 7,
+  "texto": "El dato inesperado es la base: sumando todas las estaciones, 2025 parece casi tres veces más lluvioso; con las mismas 297 estaciones y control de calidad, la lluvia fue casi igual."
+ },
+ "limite": {
+  "tipo": 2,
+  "texto": "Son estaciones automáticas del IDEAM, no el promedio climatológico oficial."
+ },
+ "pregunta_publico": "¿Qué otro dato le gustaría que le explicáramos cómo se mide?",
+ "ab": null,
+ "cambio": "Periodo ampliado del 7–12 al 7–13 de diciembre (la base ya trae el domingo 13: semana cerrada completa). Cifras recalculadas: 613 estaciones en 2025 (612 con el sensor 0240 más una que solo tiene el 0257), 537 en 2026 y 462 en los dos años. Control de calidad igual al de DC-020 (días completos, lecturas ≥ 80 % de la mediana, sin días de más de 250 mm y sin lluvia cero en los 14 días): 297 comparables, no 359. Giro reformulado con ese resultado: sin control 70,0 frente a 26,8 mm; con control y misma muestra 18,4 frente a 18,3 mm. Se suma Bogotá: 68 estaciones en 2025 y 10 en 2026.",
+ "excepcion_fotos": "No llegaron fotos para el 20 de diciembre (plazo: 19 dic., 22:00; la última entrega es del 6 dic.) y el banco solo tiene una foto de un datáfono, que no corresponde al tema. Carrusel sin fotos.",
+ "fuentes": [
+  {
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+   "dataset": "s54a-sgyg",
+   "nombre": "Precipitación",
+   "consulta": "datos/w51_lluvia_dic2026_estacion_dia.json"
+  },
+  {
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+   "dataset": "s54a-sgyg",
+   "nombre": "Precipitación",
+   "consulta": "datos/w51_lluvia_dic2025_estacion_dia.json"
+  }
+ ],
+ "texto_publicacion": "Del 7 al 13 de diciembre de 2026 reportaron lluvia 537 estaciones automáticas, frente a 613 en los mismos días de 2025; solo 462 aparecen en los dos años. Sumadas todas, 2025 promedia 70,0 milímetros por estación y 2026, 26,8. Con control de calidad y las mismas 297 estaciones, la diferencia desaparece: 18,4 frente a 18,3. En Bogotá reportaron 68 estaciones en 2025 y 10 en 2026. Son mediciones de estaciones automáticas, no el promedio climatológico oficial.\nFuente: Instituto de Hidrología, Meteorología y Estudios Ambientales, datos abiertos en www.datos.gov.co. Consulta: 20 dic. 2026.\n#DataColombia #IDEAM #DatosAbiertos",
+ "texto_tiktok": "¿Llovió menos que hace un año? Depende de qué estaciones se comparen: con las mismas 297, 18,4 frente a 18,3 milímetros. Lluvia en Colombia, IDEAM, estaciones meteorológicas. ¿Qué otro dato le gustaría que le explicáramos cómo se mide?",
+ "texto_instagram": "Con las mismas estaciones, la lluvia de esta semana de diciembre fue casi igual a la de 2025.\nDel 7 al 13 de diciembre reportaron 537 estaciones automáticas del IDEAM; en esos días de 2025, 613. Solo 462 están en los dos años: de cada 4 estaciones de 2025, 1 no aparece en 2026.\nLas barras muestran qué estaciones coinciden y el histograma, la lluvia diaria promedio en las 297 estaciones comparables: 18,4 milímetros en 2025 y 18,3 en 2026.\nSumando todas sin control, 2025 daría 70,0 milímetros: una sola estación registró 24.278 en siete días. Son estaciones automáticas, no el promedio climatológico oficial.",
+ "texto_threads": "Lluvia del 7 al 13 de diciembre, promedio por estación automática:\nTodas las estaciones, sin control: 70,0 mm en 2025 y 26,8 en 2026.\nLas mismas 297 estaciones, con control de calidad: 18,4 y 18,3.\nEl resultado cambia con la muestra: 613 estaciones reportaron en 2025, 537 en 2026 y solo 462 en los dos años.\n¿Qué otro dato le gustaría que le explicáramos cómo se mide?",
+ "texto_facebook": "Bogotá: ¿cuántas estaciones automáticas reportan lluvia? 10 del 7 al 13 de diciembre de 2026; en esos días de 2025 eran 68.\nEn el país reportaron 537 estaciones, frente a 613 hace un año, y solo 462 aparecen en los dos años, según los datos abiertos del Instituto de Hidrología, Meteorología y Estudios Ambientales. Con las mismas 297 estaciones y control de calidad, la lluvia fue casi igual: 18,4 milímetros por estación en 2025 y 18,3 en 2026.",
+ "hashtags": [
+  "#DataColombia",
+  "#IDEAM",
+  "#DatosAbiertos"
+ ],
+ "expediente": {
+  "pregunta": "¿Cuántas estaciones automáticas reportan lluvia frente a hace un año y qué cambia en las cifras según las estaciones que se comparen?",
+  "metodo": "Conjunto Precipitación (s54a-sgyg) del IDEAM: lecturas de las estaciones automáticas. Sumamos por estación y día la precipitación y contamos las lecturas (consultas w51_lluvia_dic2026 y w51_lluvia_dic2025, del 30 de noviembre al 13 de diciembre de cada año). Sensor 0240 (0257 solo si la estación no tiene el 0240). Una estación «reporta» si tiene al menos un día con datos entre el 7 y el 13 de diciembre. Control de calidad, igual al de DC-014, DC-017 y DC-020: se descartan las estaciones sin datos en alguno de los siete días, con algún día por debajo del 80 % de su número mediano de lecturas diarias, con algún día de más de 250 mm o con lluvia cero en los 14 días consultados (posible sensor sin registro). Comparables: estaciones que pasan el control en los dos años. Los nombres de los departamentos se normalizan (mayúsculas y tildes cambian entre años). Cifras recalculadas con código el 20 de diciembre de 2026.",
+  "hallazgos": [
+   "Estaciones que reportaron lluvia del 7 al 13 de diciembre: 613 en 2025 y 537 en 2026. En los dos años: 462; solo en 2025: 151; solo en 2026: 75. Por día: entre 595 y 604 en 2025 y entre 522 y 528 en 2026.",
+   "Bogotá: 68 estaciones en 2025 y 10 en 2026 (58 menos); también bajan Santander (48 a 33), Cundinamarca (52 a 41) y Boyacá (58 a 50). Antioquia sube de 59 a 67.",
+   "Promedio por estación sin control, con todas las que reportan: 70,0 mm en 2025 (613 estaciones) y 26,8 mm en 2026 (537). Una estación de La Guajira suma 24.278 mm en los siete días de 2025.",
+   "Con control de calidad pasan 480 estaciones en 2025 y 406 en 2026; 297 están en los dos años. En ellas, el promedio fue 18,4 mm en 2025 y 18,3 mm en 2026; la mediana, 5,8 y 8,7 mm. 129 de las 297 registraron menos lluvia que en 2025.",
+   "Lluvia diaria promedio en las 297 comparables: 2025: 3,8 · 2,2 · 4,5 · 1,6 · 1,2 · 3,2 · 2,0 mm; 2026: 4,5 · 2,2 · 1,4 · 5,4 · 2,3 · 1,1 · 1,4 mm (del lunes 7 al domingo 13)."
+  ],
+  "limitaciones": [
+   "Son estaciones automáticas del IDEAM, no el promedio climatológico oficial ni la red completa de medición del país.",
+   "La base no dice por qué una estación deja de reportar o aparece (mantenimiento, transmisión, cambio de código o de red).",
+   "El control de calidad descarta valores extremos que podrían ser lluvias reales muy intensas; con otro umbral las cifras cambian.",
+   "Las fechas coinciden (7 al 13 de diciembre), pero los días de la semana no: el 7 de diciembre de 2025 fue domingo."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "Estaciones que miden la lluvia: [613] hace un año, 537 hoy",
+   "subtitulo": "Perspectiva · 7 al 13 de diciembre de 2026",
+   "cifra": "537"
+  },
+  {
+   "tipo": "texto",
+   "ov": "Qué se mide",
+   "texto": "La lluvia que registran cada día las [estaciones automáticas del IDEAM] y que se publica en datos abiertos. Comparamos la semana del 7 al 13 de diciembre de 2026 con los mismos días de 2025."
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Estaciones que reportaron · 7 al 13 de diciembre",
+   "big": 462,
+   "desc": "estaciones aparecen [en los dos años]; 151 de 2025 faltan y hay 75 nuevas",
+   "barras": [
+    [
+     "Solo 2025",
+     151
+    ],
+    [
+     "Ambos",
+     462
+    ],
+    [
+     "Solo 2026",
+     75
+    ]
+   ],
+   "resaltar": 1
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Estaciones menos que en 2025, por departamento",
+   "big": 10,
+   "desc": "estaciones en [Bogotá] en 2026; en esos días de 2025 eran 68",
+   "barras": [
+    [
+     "Bogotá",
+     58
+    ],
+    [
+     "Santander",
+     15
+    ],
+    [
+     "Cundinamarca",
+     11
+    ],
+    [
+     "Boyacá",
+     8
+    ]
+   ],
+   "resaltar": 0,
+   "barras2d": true
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Lluvia diaria promedio · las mismas 297 estaciones (mm)",
+   "texto": "Con la misma muestra, la semana suma [18,4 mm] en 2025 y [18,3 mm] en 2026",
+   "dec": 1,
+   "histograma3d": {
+    "filas": [
+     "2025",
+     "2026"
+    ],
+    "columnas": [
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13"
+    ],
+    "valores": [
+     [
+      3.8,
+      2.2,
+      4.5,
+      1.6,
+      1.2,
+      3.2,
+      2.0
+     ],
+     [
+      4.5,
+      2.2,
+      1.4,
+      5.4,
+      2.3,
+      1.1,
+      1.4
+     ]
+    ]
+   },
+   "histograma3d_foco": [
+    1,
+    3
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "ov": "El dato inesperado es la base",
+   "big": 70,
+   "suf": " mm",
+   "desc": "promediaría 2025 con [todas las estaciones], sin control de calidad",
+   "barras": [
+    [
+     "2025, todas",
+     70.0
+    ],
+    [
+     "2026, todas",
+     26.8
+    ],
+    [
+     "2025, 297",
+     18.4
+    ],
+    [
+     "2026, 297",
+     18.3
+    ]
+   ],
+   "dec_barras": 1,
+   "resaltar": 0,
+   "barras2d": true
+  },
+  {
+   "tipo": "metodo",
+   "texto": "Son estaciones automáticas del IDEAM, [no el promedio climatológico oficial]. Comparamos solo estaciones con los siete días completos y sin valores extremos. La base no dice por qué una estación deja de reportar."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+   "conjunto": "Precipitación (s54a-sgyg)",
+   "consulta": "20 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

@@ -731,7 +731,8 @@
      "Pantalla o computador con una tabla de datos abiertos (detalle, sin información personal)"
     ],
     "plazo": "2026-12-19 22:00"
-   }
+   },
+   "cambio": "Producido como CR-014. Periodo ampliado del 7–12 al 7–13 de diciembre (la base ya trae el domingo 13: semana cerrada completa). Cifras recalculadas: 613 estaciones en 2025 (612 con el sensor 0240 más una que solo tiene el 0257), 537 en 2026 y 462 en los dos años. Control de calidad igual al de DC-020 (días completos, lecturas ≥ 80 % de la mediana, sin días de más de 250 mm y sin lluvia cero en los 14 días): 297 comparables, no 359. Giro reformulado con ese resultado: sin control 70,0 frente a 26,8 mm; con control y misma muestra 18,4 frente a 18,3 mm. Se suma Bogotá: 68 estaciones en 2025 y 10 en 2026."
   }
  ]
 }
