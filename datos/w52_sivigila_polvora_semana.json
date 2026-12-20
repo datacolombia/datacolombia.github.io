@@ -1,0 +1,804 @@
+{
+ "consulta": {
+  "nombre": "w52_sivigila_polvora_semana",
+  "dataset": "wns8-p38i",
+  "params": {
+   "$select": "ano, semana, sum(conteo) as casos",
+   "$where": "upper(nombre_evento) like '%POLVORA%' or upper(nombre_evento) like '%PÓLVORA%'",
+   "$group": "ano, semana",
+   "$order": "ano, semana",
+   "$limit": 2000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/wns8-p38i.json?%24select=ano%2C+semana%2C+sum%28conteo%29+as+casos&%24where=upper%28nombre_evento%29+like+%27%25POLVORA%25%27+or+upper%28nombre_evento%29+like+%27%25P%C3%93LVORA%25%27&%24group=ano%2C+semana&%24order=ano%2C+semana&%24limit=2000",
+ "extraido": "2026-12-20T20:52:59.857371+00:00",
+ "meta": {
+  "id": "wns8-p38i",
+  "nombre": "SIVIGILA",
+  "entidad": "Instituto Nacional de Salud - INS, Bogotá D.C.",
+  "actualizado": "2026-11-04T00:56:14+00:00",
+  "url": "https://www.datos.gov.co/d/wns8-p38i"
+ },
+ "filas": [
+  {
+   "ano": "2022",
+   "semana": "1",
+   "casos": "62"
+  },
+  {
+   "ano": "2022",
+   "semana": "2",
+   "casos": "20"
+  },
+  {
+   "ano": "2022",
+   "semana": "3",
+   "casos": "10"
+  },
+  {
+   "ano": "2022",
+   "semana": "4",
+   "casos": "11"
+  },
+  {
+   "ano": "2022",
+   "semana": "5",
+   "casos": "10"
+  },
+  {
+   "ano": "2022",
+   "semana": "6",
+   "casos": "14"
+  },
+  {
+   "ano": "2022",
+   "semana": "7",
+   "casos": "12"
+  },
+  {
+   "ano": "2022",
+   "semana": "8",
+   "casos": "14"
+  },
+  {
+   "ano": "2022",
+   "semana": "9",
+   "casos": "8"
+  },
+  {
+   "ano": "2022",
+   "semana": "10",
+   "casos": "16"
+  },
+  {
+   "ano": "2022",
+   "semana": "11",
+   "casos": "11"
+  },
+  {
+   "ano": "2022",
+   "semana": "12",
+   "casos": "11"
+  },
+  {
+   "ano": "2022",
+   "semana": "13",
+   "casos": "4"
+  },
+  {
+   "ano": "2022",
+   "semana": "14",
+   "casos": "7"
+  },
+  {
+   "ano": "2022",
+   "semana": "15",
+   "casos": "11"
+  },
+  {
+   "ano": "2022",
+   "semana": "16",
+   "casos": "14"
+  },
+  {
+   "ano": "2022",
+   "semana": "17",
+   "casos": "10"
+  },
+  {
+   "ano": "2022",
+   "semana": "18",
+   "casos": "6"
+  },
+  {
+   "ano": "2022",
+   "semana": "19",
+   "casos": "11"
+  },
+  {
+   "ano": "2022",
+   "semana": "20",
+   "casos": "5"
+  },
+  {
+   "ano": "2022",
+   "semana": "21",
+   "casos": "5"
+  },
+  {
+   "ano": "2022",
+   "semana": "22",
+   "casos": "8"
+  },
+  {
+   "ano": "2022",
+   "semana": "23",
+   "casos": "9"
+  },
+  {
+   "ano": "2022",
+   "semana": "24",
+   "casos": "13"
+  },
+  {
+   "ano": "2022",
+   "semana": "25",
+   "casos": "24"
+  },
+  {
+   "ano": "2022",
+   "semana": "26",
+   "casos": "19"
+  },
+  {
+   "ano": "2022",
+   "semana": "27",
+   "casos": "15"
+  },
+  {
+   "ano": "2022",
+   "semana": "28",
+   "casos": "20"
+  },
+  {
+   "ano": "2022",
+   "semana": "29",
+   "casos": "24"
+  },
+  {
+   "ano": "2022",
+   "semana": "30",
+   "casos": "13"
+  },
+  {
+   "ano": "2022",
+   "semana": "31",
+   "casos": "17"
+  },
+  {
+   "ano": "2022",
+   "semana": "32",
+   "casos": "12"
+  },
+  {
+   "ano": "2022",
+   "semana": "33",
+   "casos": "9"
+  },
+  {
+   "ano": "2022",
+   "semana": "34",
+   "casos": "20"
+  },
+  {
+   "ano": "2022",
+   "semana": "35",
+   "casos": "5"
+  },
+  {
+   "ano": "2022",
+   "semana": "36",
+   "casos": "11"
+  },
+  {
+   "ano": "2022",
+   "semana": "37",
+   "casos": "10"
+  },
+  {
+   "ano": "2022",
+   "semana": "38",
+   "casos": "8"
+  },
+  {
+   "ano": "2022",
+   "semana": "39",
+   "casos": "15"
+  },
+  {
+   "ano": "2022",
+   "semana": "40",
+   "casos": "6"
+  },
+  {
+   "ano": "2022",
+   "semana": "41",
+   "casos": "12"
+  },
+  {
+   "ano": "2022",
+   "semana": "42",
+   "casos": "11"
+  },
+  {
+   "ano": "2022",
+   "semana": "43",
+   "casos": "11"
+  },
+  {
+   "ano": "2022",
+   "semana": "44",
+   "casos": "14"
+  },
+  {
+   "ano": "2022",
+   "semana": "45",
+   "casos": "34"
+  },
+  {
+   "ano": "2022",
+   "semana": "46",
+   "casos": "17"
+  },
+  {
+   "ano": "2022",
+   "semana": "47",
+   "casos": "24"
+  },
+  {
+   "ano": "2022",
+   "semana": "48",
+   "casos": "60"
+  },
+  {
+   "ano": "2022",
+   "semana": "49",
+   "casos": "236"
+  },
+  {
+   "ano": "2022",
+   "semana": "50",
+   "casos": "78"
+  },
+  {
+   "ano": "2022",
+   "semana": "51",
+   "casos": "160"
+  },
+  {
+   "ano": "2022",
+   "semana": "52",
+   "casos": "328"
+  },
+  {
+   "ano": "2023",
+   "semana": "1",
+   "casos": "336"
+  },
+  {
+   "ano": "2023",
+   "semana": "2",
+   "casos": "20"
+  },
+  {
+   "ano": "2023",
+   "semana": "3",
+   "casos": "15"
+  },
+  {
+   "ano": "2023",
+   "semana": "4",
+   "casos": "16"
+  },
+  {
+   "ano": "2023",
+   "semana": "5",
+   "casos": "22"
+  },
+  {
+   "ano": "2023",
+   "semana": "6",
+   "casos": "13"
+  },
+  {
+   "ano": "2023",
+   "semana": "7",
+   "casos": "18"
+  },
+  {
+   "ano": "2023",
+   "semana": "8",
+   "casos": "16"
+  },
+  {
+   "ano": "2023",
+   "semana": "9",
+   "casos": "8"
+  },
+  {
+   "ano": "2023",
+   "semana": "10",
+   "casos": "12"
+  },
+  {
+   "ano": "2023",
+   "semana": "11",
+   "casos": "12"
+  },
+  {
+   "ano": "2023",
+   "semana": "12",
+   "casos": "3"
+  },
+  {
+   "ano": "2023",
+   "semana": "13",
+   "casos": "9"
+  },
+  {
+   "ano": "2023",
+   "semana": "14",
+   "casos": "7"
+  },
+  {
+   "ano": "2023",
+   "semana": "15",
+   "casos": "9"
+  },
+  {
+   "ano": "2023",
+   "semana": "16",
+   "casos": "9"
+  },
+  {
+   "ano": "2023",
+   "semana": "17",
+   "casos": "11"
+  },
+  {
+   "ano": "2023",
+   "semana": "18",
+   "casos": "6"
+  },
+  {
+   "ano": "2023",
+   "semana": "19",
+   "casos": "10"
+  },
+  {
+   "ano": "2023",
+   "semana": "20",
+   "casos": "14"
+  },
+  {
+   "ano": "2023",
+   "semana": "21",
+   "casos": "8"
+  },
+  {
+   "ano": "2023",
+   "semana": "22",
+   "casos": "7"
+  },
+  {
+   "ano": "2023",
+   "semana": "23",
+   "casos": "13"
+  },
+  {
+   "ano": "2023",
+   "semana": "24",
+   "casos": "8"
+  },
+  {
+   "ano": "2023",
+   "semana": "25",
+   "casos": "18"
+  },
+  {
+   "ano": "2023",
+   "semana": "26",
+   "casos": "13"
+  },
+  {
+   "ano": "2023",
+   "semana": "27",
+   "casos": "18"
+  },
+  {
+   "ano": "2023",
+   "semana": "28",
+   "casos": "12"
+  },
+  {
+   "ano": "2023",
+   "semana": "29",
+   "casos": "55"
+  },
+  {
+   "ano": "2023",
+   "semana": "30",
+   "casos": "19"
+  },
+  {
+   "ano": "2023",
+   "semana": "31",
+   "casos": "13"
+  },
+  {
+   "ano": "2023",
+   "semana": "32",
+   "casos": "21"
+  },
+  {
+   "ano": "2023",
+   "semana": "33",
+   "casos": "21"
+  },
+  {
+   "ano": "2023",
+   "semana": "34",
+   "casos": "11"
+  },
+  {
+   "ano": "2023",
+   "semana": "35",
+   "casos": "9"
+  },
+  {
+   "ano": "2023",
+   "semana": "36",
+   "casos": "10"
+  },
+  {
+   "ano": "2023",
+   "semana": "37",
+   "casos": "11"
+  },
+  {
+   "ano": "2023",
+   "semana": "38",
+   "casos": "20"
+  },
+  {
+   "ano": "2023",
+   "semana": "39",
+   "casos": "15"
+  },
+  {
+   "ano": "2023",
+   "semana": "40",
+   "casos": "13"
+  },
+  {
+   "ano": "2023",
+   "semana": "41",
+   "casos": "11"
+  },
+  {
+   "ano": "2023",
+   "semana": "42",
+   "casos": "10"
+  },
+  {
+   "ano": "2023",
+   "semana": "43",
+   "casos": "17"
+  },
+  {
+   "ano": "2023",
+   "semana": "44",
+   "casos": "33"
+  },
+  {
+   "ano": "2023",
+   "semana": "45",
+   "casos": "33"
+  },
+  {
+   "ano": "2023",
+   "semana": "46",
+   "casos": "32"
+  },
+  {
+   "ano": "2023",
+   "semana": "47",
+   "casos": "15"
+  },
+  {
+   "ano": "2023",
+   "semana": "48",
+   "casos": "65"
+  },
+  {
+   "ano": "2023",
+   "semana": "49",
+   "casos": "280"
+  },
+  {
+   "ano": "2023",
+   "semana": "50",
+   "casos": "85"
+  },
+  {
+   "ano": "2023",
+   "semana": "51",
+   "casos": "67"
+  },
+  {
+   "ano": "2023",
+   "semana": "52",
+   "casos": "261"
+  },
+  {
+   "ano": "2024",
+   "semana": "1",
+   "casos": "596"
+  },
+  {
+   "ano": "2024",
+   "semana": "2",
+   "casos": "32"
+  },
+  {
+   "ano": "2024",
+   "semana": "3",
+   "casos": "26"
+  },
+  {
+   "ano": "2024",
+   "semana": "4",
+   "casos": "22"
+  },
+  {
+   "ano": "2024",
+   "semana": "5",
+   "casos": "22"
+  },
+  {
+   "ano": "2024",
+   "semana": "6",
+   "casos": "10"
+  },
+  {
+   "ano": "2024",
+   "semana": "7",
+   "casos": "14"
+  },
+  {
+   "ano": "2024",
+   "semana": "8",
+   "casos": "11"
+  },
+  {
+   "ano": "2024",
+   "semana": "9",
+   "casos": "8"
+  },
+  {
+   "ano": "2024",
+   "semana": "10",
+   "casos": "12"
+  },
+  {
+   "ano": "2024",
+   "semana": "11",
+   "casos": "18"
+  },
+  {
+   "ano": "2024",
+   "semana": "12",
+   "casos": "15"
+  },
+  {
+   "ano": "2024",
+   "semana": "13",
+   "casos": "8"
+  },
+  {
+   "ano": "2024",
+   "semana": "14",
+   "casos": "11"
+  },
+  {
+   "ano": "2024",
+   "semana": "15",
+   "casos": "7"
+  },
+  {
+   "ano": "2024",
+   "semana": "16",
+   "casos": "3"
+  },
+  {
+   "ano": "2024",
+   "semana": "17",
+   "casos": "9"
+  },
+  {
+   "ano": "2024",
+   "semana": "18",
+   "casos": "9"
+  },
+  {
+   "ano": "2024",
+   "semana": "19",
+   "casos": "14"
+  },
+  {
+   "ano": "2024",
+   "semana": "20",
+   "casos": "7"
+  },
+  {
+   "ano": "2024",
+   "semana": "21",
+   "casos": "49"
+  },
+  {
+   "ano": "2024",
+   "semana": "22",
+   "casos": "10"
+  },
+  {
+   "ano": "2024",
+   "semana": "23",
+   "casos": "5"
+  },
+  {
+   "ano": "2024",
+   "semana": "24",
+   "casos": "15"
+  },
+  {
+   "ano": "2024",
+   "semana": "25",
+   "casos": "7"
+  },
+  {
+   "ano": "2024",
+   "semana": "26",
+   "casos": "23"
+  },
+  {
+   "ano": "2024",
+   "semana": "27",
+   "casos": "12"
+  },
+  {
+   "ano": "2024",
+   "semana": "28",
+   "casos": "17"
+  },
+  {
+   "ano": "2024",
+   "semana": "29",
+   "casos": "45"
+  },
+  {
+   "ano": "2024",
+   "semana": "30",
+   "casos": "21"
+  },
+  {
+   "ano": "2024",
+   "semana": "31",
+   "casos": "13"
+  },
+  {
+   "ano": "2024",
+   "semana": "32",
+   "casos": "7"
+  },
+  {
+   "ano": "2024",
+   "semana": "33",
+   "casos": "14"
+  },
+  {
+   "ano": "2024",
+   "semana": "34",
+   "casos": "30"
+  },
+  {
+   "ano": "2024",
+   "semana": "35",
+   "casos": "6"
+  },
+  {
+   "ano": "2024",
+   "semana": "36",
+   "casos": "13"
+  },
+  {
+   "ano": "2024",
+   "semana": "37",
+   "casos": "11"
+  },
+  {
+   "ano": "2024",
+   "semana": "38",
+   "casos": "13"
+  },
+  {
+   "ano": "2024",
+   "semana": "39",
+   "casos": "17"
+  },
+  {
+   "ano": "2024",
+   "semana": "40",
+   "casos": "21"
+  },
+  {
+   "ano": "2024",
+   "semana": "41",
+   "casos": "17"
+  },
+  {
+   "ano": "2024",
+   "semana": "42",
+   "casos": "20"
+  },
+  {
+   "ano": "2024",
+   "semana": "43",
+   "casos": "10"
+  },
+  {
+   "ano": "2024",
+   "semana": "44",
+   "casos": "18"
+  },
+  {
+   "ano": "2024",
+   "semana": "45",
+   "casos": "39"
+  },
+  {
+   "ano": "2024",
+   "semana": "46",
+   "casos": "18"
+  },
+  {
+   "ano": "2024",
+   "semana": "47",
+   "casos": "15"
+  },
+  {
+   "ano": "2024",
+   "semana": "48",
+   "casos": "40"
+  },
+  {
+   "ano": "2024",
+   "semana": "49",
+   "casos": "248"
+  },
+  {
+   "ano": "2024",
+   "semana": "50",
+   "casos": "213"
+  },
+  {
+   "ano": "2024",
+   "semana": "51",
+   "casos": "80"
+  },
+  {
+   "ano": "2024",
+   "semana": "52",
+   "casos": "291"
+  }
+ ]
+}

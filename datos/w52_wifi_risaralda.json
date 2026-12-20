@@ -1,0 +1,6351 @@
+{
+ "consulta": {
+  "nombre": "w52_wifi_risaralda",
+  "dataset": "y8sd-5gra",
+  "params": {
+   "$select": "municipio, zona_wifi, mes, ano, sum(conexiones) as conexiones, count(*) as filas",
+   "$group": "municipio, zona_wifi, mes, ano",
+   "$order": "ano, mes",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/y8sd-5gra.json?%24select=municipio%2C+zona_wifi%2C+mes%2C+ano%2C+sum%28conexiones%29+as+conexiones%2C+count%28%2A%29+as+filas&%24group=municipio%2C+zona_wifi%2C+mes%2C+ano&%24order=ano%2C+mes&%24limit=5000",
+ "extraido": "2026-12-20T20:53:38.251068+00:00",
+ "meta": {
+  "id": "y8sd-5gra",
+  "nombre": "Estadísticas de conexiones a las Zonas WiFi Gratuitas por municipio y ubicación departamento de Risaralda",
+  "entidad": "Gobernación de Risaralda",
+  "actualizado": "2026-12-14T14:29:05+00:00",
+  "url": "https://www.datos.gov.co/d/y8sd-5gra"
+ },
+ "filas": [
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAM",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "4925",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PINOS/GUAMOS",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "4031",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "Parque cancha Ligelly",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1106",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "GALERÍA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "7453",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA FLORIDA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2999",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "GALERÍA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "11578",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SANTA ANA ALTA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "306",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "CEDRALITO",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1199",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PIO – XII",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2629",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PARQUE LOS LAGOS",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2409",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "BATERO",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1797",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "JORDANÍA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1853",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "ARABIA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1491",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "EL ESPAÑOL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1474",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PUERTO CALDAS LA Y",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2233",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTACIÓN VILLEGAS",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2036",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LAS COLONIAS",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "6103",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PRIMAVERA AZUL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "4426",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL VERGEL BAJO",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "171",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "VILLA GLADYS",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "3006",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "UTP",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2085",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "TRIBUNAS",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "4018",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "9884",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "VILLA CLARET",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1323",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "TAPARCAL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1694",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "CAMPIÑA HOGAR COLOMBIANO",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2265",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "BARRIOS UNIDOS",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1411",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "LA BOMBONERA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "3234",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA CECILIA PARQUE PRINCIPAL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "11176",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "LA BRETAÑA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1823",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "TAMBORES",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1867",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "GALICIA BARRIO LA ESPERANZA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1973",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTRELLA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "901",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "6247",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA BOLIVAR IRRA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2622",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA ESNEDA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "3556",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2334",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "GALERÍA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "3061",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PERALONSO",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "773",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "POLIDEPORTIVO LA HERMOSA ETB",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "5148",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "13151",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "HOSPITAL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "4256",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "EL AGUACATE",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "395",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA LA PAZ",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "7565",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PUEBLO SOL BAJO",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2782",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SAN CLEMENTE",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2747",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "LA MARÌA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2634",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAMILO TORRES",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "6220",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE EL HUECO",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "4098",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "3144",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SANTA ANA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "3976",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "13812",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "EL RAYO",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1623",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "COLUMBIA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1192",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE LOS FUNDADORES",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "6852",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CIBI",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "6124",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA MARIANA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "9423",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "LA PLAZUELA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "7389",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE LINEAL SOPINGA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2359",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2845",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SAN JUDAS",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1002",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PITAL DE COMBIA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1281",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "7221",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "EL BALSO",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1645",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PATINODROMO",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "3136",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA TERESA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2504",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PATIO BONITO",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1352",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "SAN ANTONIO DEL CHAMÍ",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1923",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "6845",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "VILLA ALEXANDRA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1597",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "UNISARC",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "513",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "ESTACIÓN PEREIRA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2248",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "7803",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE FUNDADORES",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "6782",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA CARBONERA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "4627",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL PARAISO",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "166",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "ALCALDÍA",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "21172",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "TRAVESIAS",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "2150",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "MILÁN",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "904",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "ALCALDÍA PARQUE PRINCIPAL",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "8356",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "BARRIO LIBERTADOR",
+   "mes": "Abril",
+   "ano": "2026",
+   "conexiones": "1238",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA TERESA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "938",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "TAMBORES",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1148",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CIBI",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "6718",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "4016",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PARQUE LOS LAGOS",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "2109",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTACIÓN VILLEGAS",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "3573",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAMILO TORRES",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "7001",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "CEDRALITO",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1409",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "LA MARÌA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "3048",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "EL BALSO",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1709",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "VILLA GLADYS",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "4631",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1342",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "TRIBUNAS",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "6889",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SAN CLEMENTE",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "3811",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "SAN ANTONIO DEL CHAMÍ",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1247",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PRIMAVERA AZUL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "5183",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "LA BRETAÑA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "2825",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "GALERÍA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "3520",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "BATERO",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "3434",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "10968",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PINOS/GUAMOS",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "4194",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PERALONSO",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "432",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "ESTACIÓN PEREIRA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "3531",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "ALCALDÍA PARQUE PRINCIPAL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "9248",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "GALICIA BARRIO LA ESPERANZA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "2879",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA BOLIVAR IRRA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "4741",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SANTA ANA ALTA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "279",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "EL AGUACATE",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "164",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PIO – XII",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "3002",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL VERGEL BAJO",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "292",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "9723",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "GALERÍA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "12144",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PUEBLO SOL BAJO",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "2411",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "15346",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SANTA ANA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "3671",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "HOSPITAL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "5252",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA CARBONERA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "4773",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "6496",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "BARRIOS UNIDOS",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1665",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA ESNEDA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "3419",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "TAPARCAL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "4210",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "BARRIO LIBERTADOR",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "2763",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE LOS FUNDADORES",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "3228",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "POLIDEPORTIVO LA HERMOSA ETB",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "7186",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "ARABIA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1236",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "VILLA CLARET",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "587",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "ALCALDÍA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "15029",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PATIO BONITO",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "2976",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "570",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE FUNDADORES",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "6028",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PITAL DE COMBIA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1464",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA CECILIA PARQUE PRINCIPAL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "13639",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "LA BOMBONERA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "4152",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LAS COLONIAS",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "14456",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE LINEAL SOPINGA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "2802",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL PARAISO",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "204",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "UTP",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "764",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE EL HUECO",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "3456",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "JORDANÍA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1373",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "Parque cancha Ligelly",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1120",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "UNISARC",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "230",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "COLUMBIA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1042",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "2254",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PUERTO CALDAS LA Y",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "2003",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "VILLA ALEXANDRA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1254",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "TRAVESIAS",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "2073",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "8787",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA LA PAZ",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "9425",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "GALERÍA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "6923",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTRELLA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "992",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA MARIANA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "11244",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "EL ESPAÑOL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1168",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "MILÁN",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "888",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "15087",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "CAMPIÑA HOGAR COLOMBIANO",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "2202",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SAN JUDAS",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1388",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "LA PLAZUELA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "5903",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PATINODROMO",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1339",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAM",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "5511",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "EL RAYO",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "1210",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA FLORIDA",
+   "mes": "Agosto",
+   "ano": "2026",
+   "conexiones": "4300",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PRIMAVERA AZUL",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "232",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "VILLA GLADYS",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "166",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "LA MARÌA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "122",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "COLUMBIA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "4",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "GALERÍA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "299",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "VILLA CLARET",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "155",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTACIÓN VILLEGAS",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "71",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA LA PAZ",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "383",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE LOS FUNDADORES",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "303",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "445",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "ESTACIÓN PEREIRA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "80",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SANTA ANA ALTA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "5",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "BATERO",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "186",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "TRIBUNAS",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "190",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA FLORIDA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "178",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAMILO TORRES",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "274",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "GALERÍA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "412",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAM",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "202",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA CECILIA PARQUE PRINCIPAL",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "375",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PATINODROMO",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "120",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PINOS/GUAMOS",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "170",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "Parque cancha Ligelly",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "69",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "GALERÍA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "563",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "JORDANÍA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "63",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "UTP",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "27",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "883",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "SAN ANTONIO DEL CHAMÍ",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "238",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PIO – XII",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "120",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "387",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PUERTO CALDAS LA Y",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "107",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "1",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "UNISARC",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "12",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "LA BOMBONERA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "106",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "246",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE FUNDADORES",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "309",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE LINEAL SOPINGA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "100",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL PARAISO",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "4",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "ALCALDÍA PARQUE PRINCIPAL",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "372",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "HOSPITAL",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "287",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "EL AGUACATE",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "1",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "EL BALSO",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "15",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "VILLA ALEXANDRA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "11",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PUEBLO SOL BAJO",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "150",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "CAMPIÑA HOGAR COLOMBIANO",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "80",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "TRAVESIAS",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "138",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA ESNEDA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "113",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "EL RAYO",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "143",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SAN JUDAS",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "21",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "229",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PARQUE LOS LAGOS",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "70",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "LA BRETAÑA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "113",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "CEDRALITO",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "74",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SAN CLEMENTE",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "104",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "BARRIO LIBERTADOR",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "132",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "ARABIA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "78",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "MILÁN",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "1",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA MARIANA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "387",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA BOLIVAR IRRA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "235",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE EL HUECO",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "132",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "363",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "BARRIOS UNIDOS",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "54",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "GALICIA BARRIO LA ESPERANZA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "65",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "ALCALDÍA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "988",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "624",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "TAMBORES",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "174",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "LA PLAZUELA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "249",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTRELLA",
+   "mes": "Febrero",
+   "ano": "2026",
+   "conexiones": "53",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PARQUE LOS LAGOS",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "1846",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PINOS/GUAMOS",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "6033",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "TRIBUNAS",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "6178",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA LA PAZ",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "12511",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "679",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "EL AGUACATE",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "224",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE LINEAL SOPINGA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "5291",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTACIÓN VILLEGAS",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "3684",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PRIMAVERA AZUL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "7474",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE FUNDADORES",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "8656",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "Parque cancha Ligelly",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "966",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "VILLA CLARET",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "761",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "10401",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "20291",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "EL ESPAÑOL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "2017",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "ARABIA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "1572",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "MILÁN",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "952",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA MARIANA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "14882",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE EL HUECO",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "5313",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL VERGEL BAJO",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "184",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "CEDRALITO",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "909",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA CARBONERA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "6303",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL PARAISO",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "187",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "JORDANÍA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "2237",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PUERTO CALDAS LA Y",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "3410",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "UTP",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "1476",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "6361",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "BARRIO LIBERTADOR",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "4740",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA BOLIVAR IRRA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "6511",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PATIO BONITO",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "2430",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PITAL DE COMBIA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "1629",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "TAPARCAL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "4691",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "LA MARÌA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "2005",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SAN CLEMENTE",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "4503",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "10179",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "TRAVESIAS",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "2377",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "GALERÍA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "4975",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PATINODROMO",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "3978",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA FLORIDA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "4594",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "VILLA ALEXANDRA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "2083",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAMILO TORRES",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "10453",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "GALERÍA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "17009",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "4639",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "ALCALDÍA PARQUE PRINCIPAL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "12859",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "LA BOMBONERA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "7075",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "EL RAYO",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "1637",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "ESTACIÓN PEREIRA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "3477",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CIBI",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "11233",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA CECILIA PARQUE PRINCIPAL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "16617",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "EL BALSO",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "2807",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "HOSPITAL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "6584",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "SAN ANTONIO DEL CHAMÍ",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "2498",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTRELLA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "1110",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "GALERÍA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "9847",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SANTA ANA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "4947",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PUEBLO SOL BAJO",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "3783",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LAS COLONIAS",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "13076",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "13037",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "UNISARC",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "358",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE LOS FUNDADORES",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "6713",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "TAMBORES",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "2030",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "LA PLAZUELA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "10160",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA TERESA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "3205",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "GALICIA BARRIO LA ESPERANZA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "3094",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "20498",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "BATERO",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "4376",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SAN JUDAS",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "2496",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SANTA ANA ALTA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "837",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "3679",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA ESNEDA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "4209",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "BARRIOS UNIDOS",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "2121",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "LA BRETAÑA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "3049",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "VILLA GLADYS",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "4282",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "POLIDEPORTIVO LA HERMOSA ETB",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "9151",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PIO – XII",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "4940",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "20008",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAM",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "7599",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "COLUMBIA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "1568",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "ALCALDÍA",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "31595",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "CAMPIÑA HOGAR COLOMBIANO",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "2934",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PERALONSO",
+   "mes": "Julio",
+   "ano": "2026",
+   "conexiones": "482",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "19304",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "807",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PITAL DE COMBIA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "2101",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "EL AGUACATE",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "521",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PRIMAVERA AZUL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "6405",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PATINODROMO",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "3520",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "HOSPITAL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "6464",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "TRAVESIAS",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "2361",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA CECILIA PARQUE PRINCIPAL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "18797",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA CARBONERA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "6315",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PIO – XII",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "4551",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "COLUMBIA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "1487",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAMILO TORRES",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "10194",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "8752",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "LA PLAZUELA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "9312",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "CAMPIÑA HOGAR COLOMBIANO",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "2812",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "EL RAYO",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "2171",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PATIO BONITO",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "1869",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "BARRIO LIBERTADOR",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "4334",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "GALERÍA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "8973",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SANTA ANA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "4465",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "BATERO",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "3661",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "VILLA ALEXANDRA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "1564",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "TAPARCAL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "2870",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SAN CLEMENTE",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "3413",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "GALERÍA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "5657",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "EL BALSO",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "3233",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "UTP",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "1443",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SAN JUDAS",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "1994",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "POLIDEPORTIVO LA HERMOSA ETB",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "6676",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA MARIANA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "14862",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PUERTO CALDAS LA Y",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "4216",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SANTA ANA ALTA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "718",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "14983",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "VILLA GLADYS",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "4210",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PERALONSO",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "614",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA ESNEDA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "4807",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "TRIBUNAS",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "5892",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAM",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "7262",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "JORDANÍA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "2392",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "VILLA CLARET",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "1242",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "4379",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTACIÓN VILLEGAS",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "3416",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA BOLIVAR IRRA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "5053",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "17488",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "GALERÍA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "15769",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "UNISARC",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "397",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA LA PAZ",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "13036",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "EL ESPAÑOL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "1583",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "BARRIOS UNIDOS",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "1796",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PUEBLO SOL BAJO",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "3475",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PARQUE LOS LAGOS",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "2884",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "6143",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE LOS FUNDADORES",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "6908",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "ARABIA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "1849",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "LA BOMBONERA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "6118",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PINOS/GUAMOS",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "5563",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LAS COLONIAS",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "13957",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "GALICIA BARRIO LA ESPERANZA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "3221",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "ALCALDÍA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "30319",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "ALCALDÍA PARQUE PRINCIPAL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "11551",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "3194",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "TAMBORES",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "2053",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "SAN ANTONIO DEL CHAMÍ",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "1832",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "Parque cancha Ligelly",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "919",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "LA MARÌA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "2128",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE LINEAL SOPINGA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "4751",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL VERGEL BAJO",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "482",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE FUNDADORES",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "6382",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "19565",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CIBI",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "11085",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA TERESA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "2788",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "MILÁN",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "732",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "LA BRETAÑA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "2427",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "ESTACIÓN PEREIRA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "2987",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL PARAISO",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "188",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE EL HUECO",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "5931",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTRELLA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "1127",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "19312",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "CEDRALITO",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "1467",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA FLORIDA",
+   "mes": "Junio",
+   "ano": "2026",
+   "conexiones": "4732",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA FLORIDA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "3705",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL VERGEL BAJO",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "387",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA MARIANA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "10548",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SANTA ANA ALTA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "243",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1439",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE EL HUECO",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "3903",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PUEBLO SOL BAJO",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "444",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAMILO TORRES",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "7147",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PUERTO CALDAS LA Y",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2230",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "CAMPIÑA HOGAR COLOMBIANO",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2256",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL PARAISO",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "138",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "4805",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "VILLA GLADYS",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2738",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "LA MARÌA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "3135",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "BATERO",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2788",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE FUNDADORES",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "4291",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "GALERÍA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "3348",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PRIMAVERA AZUL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "5178",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "LA PLAZUELA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "6135",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA BOLIVAR IRRA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "3943",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "EL AGUACATE",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "581",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PARQUE LOS LAGOS",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2804",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "GALERÍA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "11220",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "JORDANÍA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2430",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA CARBONERA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "3460",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "SAN ANTONIO DEL CHAMÍ",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2975",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PATINODROMO",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2881",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PINOS/GUAMOS",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "3924",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTACIÓN VILLEGAS",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1794",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "TRIBUNAS",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "4199",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "LA BRETAÑA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2179",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAM",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "5095",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LAS COLONIAS",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "3195",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1609",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "7797",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PIO – XII",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1764",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "UTP",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2107",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "ARABIA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1835",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "Parque cancha Ligelly",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1199",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "4799",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "6040",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "ALCALDÍA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "23829",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "8850",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SANTA ANA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1132",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "LA BOMBONERA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1940",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "ALCALDÍA PARQUE PRINCIPAL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "8662",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE LOS FUNDADORES",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "7898",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "5227",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "HOSPITAL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "4894",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "UNISARC",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "897",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "TAPARCAL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1418",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "12027",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA TERESA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "336",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "EL RAYO",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2642",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "EL BALSO",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2279",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "15019",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA ESNEDA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "4790",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "BARRIO LIBERTADOR",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2135",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "EL ESPAÑOL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1689",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SAN JUDAS",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1987",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "MILÁN",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "372",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "TRAVESIAS",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2574",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "GALERÍA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "8161",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "TAMBORES",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1012",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTRELLA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1056",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "CEDRALITO",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1426",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA LA PAZ",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "9187",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SAN CLEMENTE",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "3137",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "COLUMBIA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "354",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE LINEAL SOPINGA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1592",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "VILLA ALEXANDRA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1788",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "GALICIA BARRIO LA ESPERANZA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1825",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "BARRIOS UNIDOS",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1425",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "VILLA CLARET",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2216",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA CECILIA PARQUE PRINCIPAL",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "8364",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PATIO BONITO",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "1371",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "ESTACIÓN PEREIRA",
+   "mes": "Marzo",
+   "ano": "2026",
+   "conexiones": "2337",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "16",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LAS COLONIAS",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "13587",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "ARABIA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "1741",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PIO – XII",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "3624",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "EL RAYO",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "2113",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA CARBONERA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "6457",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE EL HUECO",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "6147",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "GALERÍA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "5128",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "ALCALDÍA PARQUE PRINCIPAL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "11167",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "COLUMBIA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "1867",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA TERESA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "515",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SANTA ANA ALTA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "428",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "UTP",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "1820",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE LINEAL SOPINGA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "3422",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA MARIANA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "13022",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "ALCALDÍA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "30909",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA CECILIA PARQUE PRINCIPAL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "18563",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE FUNDADORES",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "6169",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "15651",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "POLIDEPORTIVO LA HERMOSA ETB",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "7228",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "TRIBUNAS",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "5872",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PATINODROMO",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "3910",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "7476",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTACIÓN VILLEGAS",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "2821",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "VILLA CLARET",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "1465",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PUEBLO SOL BAJO",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "3635",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SANTA ANA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "5015",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "LA MARÌA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "3442",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA LA PAZ",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "11670",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "4142",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PITAL DE COMBIA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "2562",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "CEDRALITO",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "1593",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "UNISARC",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "731",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL PARAISO",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "226",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "LA PLAZUELA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "10248",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "EL AGUACATE",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "303",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SAN CLEMENTE",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "3559",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "GALICIA BARRIO LA ESPERANZA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "2711",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "9823",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE LOS FUNDADORES",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "8461",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "GALERÍA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "16571",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "VILLA GLADYS",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "3847",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAMILO TORRES",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "9368",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "9632",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "TAPARCAL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "1397",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "GALERÍA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "10268",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PRIMAVERA AZUL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "5939",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "CAMPIÑA HOGAR COLOMBIANO",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "2818",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "SAN ANTONIO DEL CHAMÍ",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "1482",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "14045",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "TRAVESIAS",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "2748",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "BARRIOS UNIDOS",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "1954",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "LA BRETAÑA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "2103",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SAN JUDAS",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "2723",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "LA BOMBONERA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "4613",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "MILÁN",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "934",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PUERTO CALDAS LA Y",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "3964",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PATIO BONITO",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "1818",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "EL BALSO",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "905",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAM",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "6275",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "EL ESPAÑOL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "1964",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL VERGEL BAJO",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "581",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA BOLIVAR IRRA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "5041",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CIBI",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "8662",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "VILLA ALEXANDRA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "1905",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PARQUE LOS LAGOS",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "2823",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "19715",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA ESNEDA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "5558",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "20969",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "TAMBORES",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "2789",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PINOS/GUAMOS",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "5650",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "Parque cancha Ligelly",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "1100",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "BARRIO LIBERTADOR",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "2236",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA FLORIDA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "4185",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "JORDANÍA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "1980",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "11723",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "ESTACIÓN PEREIRA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "2444",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "HOSPITAL",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "6224",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PERALONSO",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "892",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTRELLA",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "1141",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "BATERO",
+   "mes": "Mayo",
+   "ano": "2026",
+   "conexiones": "3083",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTACIÓN VILLEGAS",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "13622",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA FLORIDA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2218",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "GALICIA BARRIO LA ESPERANZA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "1890",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "993",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SANTA ANA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "156",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "255",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "GALERÍA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "1482",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "HOSPITAL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "4111",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "10939",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "LA BOMBONERA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2497",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "GALERÍA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "20159",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PERALONSO",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "575",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "EL BALSO",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "5151",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SANTA ANA ALTA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "3584",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "TAMBORES",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "1367",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "MILÁN",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "757",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "ARABIA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "7684",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PITAL DE COMBIA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "737",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL VERGEL BAJO",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "1482",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PATIO BONITO",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "3060",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PINOS/GUAMOS",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "12320",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "COLUMBIA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "4796",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "BATERO",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "4375",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA LA PAZ",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "3041",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "VILLA GLADYS",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "609",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "1928",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA CARBONERA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "5208",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "VILLA CLARET",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "0",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "CEDRALITO",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2050",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PARQUE LOS LAGOS",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "3470",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "EL RAYO",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "4860",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "GALERÍA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "6291",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE FUNDADORES",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2131",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE LOS FUNDADORES",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "1229",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA ESNEDA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "1173",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAMILO TORRES",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "4092",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LAS COLONIAS",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2480",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA MARIANA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "1446",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2567",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "ALCALDÍA PARQUE PRINCIPAL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "3152",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE LINEAL SOPINGA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2583",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "4269",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "POLIDEPORTIVO LA HERMOSA ETB",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "7811",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2264",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2919",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "BARRIO LIBERTADOR",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "9519",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE EL HUECO",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "1771",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PUERTO CALDAS LA Y",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "526",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL PARAISO",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "3478",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "LA BRETAÑA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "19387",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "TRAVESIAS",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "8933",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA CECILIA PARQUE PRINCIPAL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2292",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "TRIBUNAS",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2408",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "LA PLAZUELA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "8589",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAM",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2458",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SAN CLEMENTE",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "536",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "LA MARÌA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "1417",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2376",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PRIMAVERA AZUL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "4013",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTRELLA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "3041",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "BARRIOS UNIDOS",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "4831",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "ESTACIÓN PEREIRA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "5149",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "SAN ANTONIO DEL CHAMÍ",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "24",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA BOLIVAR IRRA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "7998",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PIO – XII",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "3",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "1890",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PUEBLO SOL BAJO",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "188",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SAN JUDAS",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "1070",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "JORDANÍA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "3811",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CIBI",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "45",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "UTP",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "867",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA TERESA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "0",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "EL AGUACATE",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "5945",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "VILLA ALEXANDRA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "175",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "Parque cancha Ligelly",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2425",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "EL ESPAÑOL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "10039",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "CAMPIÑA HOGAR COLOMBIANO",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "9337",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "UNISARC",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "3123",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PATINODROMO",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "2975",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "TAPARCAL",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "512",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "ALCALDÍA",
+   "mes": "Noviembre",
+   "ano": "2026",
+   "conexiones": "3824",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "VILLA CLARET",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "26",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAMILO TORRES",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "9622",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "LA MARÌA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "4529",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "CAMPIÑA HOGAR COLOMBIANO",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "1332",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA CARBONERA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "5960",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "5618",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "7395",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PINOS/GUAMOS",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "5575",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "BARRIOS UNIDOS",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "1690",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "VILLA GLADYS",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "3040",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTACIÓN VILLEGAS",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "4120",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "UNISARC",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "939",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PARQUE LOS LAGOS",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "2249",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SAN JUDAS",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "1602",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "ALCALDÍA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "28678",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "GALERÍA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "14604",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "EL RAYO",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "1209",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "POLIDEPORTIVO LA HERMOSA ETB",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "9243",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "UTP",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "1294",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PERALONSO",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "859",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "TRAVESIAS",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "2283",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "TAPARCAL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "1367",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "Parque cancha Ligelly",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "1061",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL PARAISO",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "201",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "EL AGUACATE",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "168",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA FLORIDA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "1159",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA CECILIA PARQUE PRINCIPAL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "17192",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SANTA ANA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "4083",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "12887",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PIO – XII",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "3837",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "VILLA ALEXANDRA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "1233",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA TERESA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "1742",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE EL HUECO",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "4042",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA LA PAZ",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "11462",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "MILÁN",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "1010",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PITAL DE COMBIA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "2574",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "LA PLAZUELA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "6011",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA ESNEDA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "4540",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "BATERO",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "3510",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "GALERÍA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "3585",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA MARIANA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "14088",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "EL ESPAÑOL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "2273",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "LA BOMBONERA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "3830",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "BARRIO LIBERTADOR",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "2313",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA BOLIVAR IRRA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "6877",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAM",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "6517",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "LA BRETAÑA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "2397",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SAN CLEMENTE",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "3466",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "TRIBUNAS",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "9323",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "COLUMBIA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "918",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PUEBLO SOL BAJO",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "3120",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PUERTO CALDAS LA Y",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "1708",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "4850",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "SAN ANTONIO DEL CHAMÍ",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "76",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "ARABIA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "604",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "12211",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE FUNDADORES",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "7382",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PATIO BONITO",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "3222",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "6498",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE LINEAL SOPINGA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "3621",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PATINODROMO",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "2417",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LAS COLONIAS",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "14167",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "4926",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CIBI",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "5865",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "2839",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "HOSPITAL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "6122",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "TAMBORES",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "1565",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE LOS FUNDADORES",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "4941",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SANTA ANA ALTA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "164",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "CEDRALITO",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "2172",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTRELLA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "569",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "17500",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "ALCALDÍA PARQUE PRINCIPAL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "9950",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "ESTACIÓN PEREIRA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "3546",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL VERGEL BAJO",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "645",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "EL BALSO",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "2639",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "GALICIA BARRIO LA ESPERANZA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "2722",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PRIMAVERA AZUL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "6092",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "17970",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "GALERÍA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "6794",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "JORDANÍA",
+   "mes": "Octubre",
+   "ano": "2026",
+   "conexiones": "1721",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "7184",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PINOS/GUAMOS",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "2172",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "JORDANÍA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "260",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "VILLA CLARET",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "212",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "COLUMBIA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "581",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "CEDRALITO",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1492",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "ALCALDÍA PARQUE PRINCIPAL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "3589",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA TERESA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "268",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SAN JUDAS",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "695",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "SANTA CECILIA PARQUE PRINCIPAL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "7239",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "TAMBORES",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "594",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "SANTA ANA ALTA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "211",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PATIO BONITO",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1591",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "VILLA GLADYS",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "766",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PRIMAVERA AZUL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "2429",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PIO – XII",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1912",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "BARRIOS UNIDOS",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "620",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE EL HUECO",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1451",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "EL BALSO",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "896",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "GALICIA BARRIO LA ESPERANZA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "765",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "LA BOMBONERA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1985",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAMILO TORRES",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "4478",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "VILLA ALEXANDRA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "675",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CAM",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "2008",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PATINODROMO",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "239",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "2396",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA ESNEDA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "2153",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL PARAISO",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "134",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "3522",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "GALERÍA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1678",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "LA BRETAÑA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1202",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "ARABIA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "408",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "727",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "CAMPIÑA HOGAR COLOMBIANO",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "866",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pueblo Rico",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "5773",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PUERTO CALDAS LA Y",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "673",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "LA PLAZUELA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "2605",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA LA PAZ",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "3700",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "UNISARC",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "227",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTRELLA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "315",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "TRIBUNAS",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "2958",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "GALERÍA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1358",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA FLORIDA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1615",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Celia",
+   "zona_wifi": "Parque cancha Ligelly",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "587",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "5030",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "EL ESPAÑOL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1063",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "MILÁN",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "469",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE LOS FUNDADORES",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "2080",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "863",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "PLAZA BOLIVAR IRRA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "3404",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "BARRIO LIBERTADOR",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1143",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "EL VERGEL BAJO",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "490",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "3446",
+   "filas": "1"
+  },
+  {
+   "municipio": "Apia",
+   "zona_wifi": "LA MARÌA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1748",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "POLIDEPORTIVO LA HERMOSA ETB",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "2932",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1393",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "PITAL DE COMBIA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1166",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santuario",
+   "zona_wifi": "PERALONSO",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "295",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SAN CLEMENTE",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1145",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "GALERÍA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "3741",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "CIBI",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1823",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "TRAVESIAS",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "906",
+   "filas": "1"
+  },
+  {
+   "municipio": "Santa Rosa",
+   "zona_wifi": "ALCALDÍA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "8802",
+   "filas": "1"
+  },
+  {
+   "municipio": "Belen De Umbria",
+   "zona_wifi": "PARQUE PRINCIPAL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "2044",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "ESTACIÓN VILLEGAS",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1584",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LA CARBONERA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "2033",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PUEBLO SOL BAJO",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "823",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "EL AGUACATE",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "55",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "EL RAYO",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "811",
+   "filas": "1"
+  },
+  {
+   "municipio": "Guatica",
+   "zona_wifi": "SANTA ANA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1628",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "UTP",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "80",
+   "filas": "1"
+  },
+  {
+   "municipio": "Mistrato",
+   "zona_wifi": "SAN ANTONIO DEL CHAMÍ",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1339",
+   "filas": "1"
+  },
+  {
+   "municipio": "Pereira",
+   "zona_wifi": "LAS COLONIAS",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "5651",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE LINEAL SOPINGA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1376",
+   "filas": "1"
+  },
+  {
+   "municipio": "La Virginia",
+   "zona_wifi": "PARQUE FUNDADORES",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "2003",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "LA MARIANA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "5013",
+   "filas": "1"
+  },
+  {
+   "municipio": "Dosquebradas",
+   "zona_wifi": "PARQUE LOS LAGOS",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1617",
+   "filas": "1"
+  },
+  {
+   "municipio": "Quinchia",
+   "zona_wifi": "BATERO",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "2399",
+   "filas": "1"
+  },
+  {
+   "municipio": "Balboa",
+   "zona_wifi": "HOSPITAL",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "1630",
+   "filas": "1"
+  },
+  {
+   "municipio": "Marsella",
+   "zona_wifi": "ESTACIÓN PEREIRA",
+   "mes": "Septiembre",
+   "ano": "2026",
+   "conexiones": "2369",
+   "filas": "1"
+  }
+ ]
+}

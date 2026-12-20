@@ -1,0 +1,174 @@
+{
+ "consulta": {
+  "nombre": "w52_contratos_semana_entidades",
+  "dataset": "jbjy-vk9h",
+  "params": {
+   "$select": "nombre_entidad, departamento, count(*) as contratos, sum(valor_del_contrato) as valor",
+   "$where": "fecha_de_firma >= '2026-12-14T00:00:00' and fecha_de_firma < '2026-12-21T00:00:00'",
+   "$group": "nombre_entidad, departamento",
+   "$order": "valor desc",
+   "$limit": 25
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=nombre_entidad%2C+departamento%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272026-12-14T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-21T00%3A00%3A00%27&%24group=nombre_entidad%2C+departamento&%24order=valor+desc&%24limit=25",
+ "extraido": "2026-12-20T20:53:36.925708+00:00",
+ "meta": {
+  "id": "jbjy-vk9h",
+  "nombre": "SECOP II - Contratos Electrónicos",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-20T18:21:00+00:00",
+  "url": "https://www.datos.gov.co/d/jbjy-vk9h"
+ },
+ "filas": [
+  {
+   "nombre_entidad": "INSTITUTO PARA EL DESARROLLO DE ANTIOQUIA IDEA",
+   "departamento": "Antioquia",
+   "contratos": "6",
+   "valor": "1728700739254"
+  },
+  {
+   "nombre_entidad": "Empresa Distrital de Desarrollo y Renovación Urbano Sostenible de Santa Marta- EDUS",
+   "departamento": "Magdalena",
+   "contratos": "1",
+   "valor": "410758596204"
+  },
+  {
+   "nombre_entidad": "ENTerritorio S.A",
+   "departamento": "Distrito Capital de Bogotá",
+   "contratos": "9",
+   "valor": "225681447884.16"
+  },
+  {
+   "nombre_entidad": "MUNICIPIO DE MANIZALES",
+   "departamento": "Caldas",
+   "contratos": "7",
+   "valor": "198396010419"
+  },
+  {
+   "nombre_entidad": "ALCALDÍA MUNICIPAL DE TIPACOQUE",
+   "departamento": "Boyacá",
+   "contratos": "1",
+   "valor": "178120000000"
+  },
+  {
+   "nombre_entidad": "FUERZA AEROESPACIAL COLOMBIANA",
+   "departamento": "Distrito Capital de Bogotá",
+   "contratos": "14",
+   "valor": "128705289439"
+  },
+  {
+   "nombre_entidad": "GOBERNACIÓN DE BOYACÁ",
+   "departamento": "Boyacá",
+   "contratos": "115",
+   "valor": "80200121260.35"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CORDOBA",
+   "departamento": "Córdoba",
+   "contratos": "10",
+   "valor": "62201044645.36"
+  },
+  {
+   "nombre_entidad": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+   "departamento": "Antioquia",
+   "contratos": "14",
+   "valor": "53129953059"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE ANTIOQUIA//",
+   "departamento": "Antioquia",
+   "contratos": "32",
+   "valor": "49557355814.76"
+  },
+  {
+   "nombre_entidad": "SECRETARIA DE EDUCACION DE CALI",
+   "departamento": "Valle del Cauca",
+   "contratos": "1",
+   "valor": "44158359647"
+  },
+  {
+   "nombre_entidad": "GOBERNACION DEL MAGDALENA",
+   "departamento": "Magdalena",
+   "contratos": "17",
+   "valor": "42152872948"
+  },
+  {
+   "nombre_entidad": "DESAJ CUNDINAMARCA - AMAZONAS",
+   "departamento": "Distrito Capital de Bogotá",
+   "contratos": "85",
+   "valor": "41457716484"
+  },
+  {
+   "nombre_entidad": "HOSPITAL CENTRAL DE LA POLICIA",
+   "departamento": "Distrito Capital de Bogotá",
+   "contratos": "36",
+   "valor": "38848843789.92"
+  },
+  {
+   "nombre_entidad": "MUNICIPIO DE RIONEGRO",
+   "departamento": "Antioquia",
+   "contratos": "3",
+   "valor": "36073514193"
+  },
+  {
+   "nombre_entidad": "GOBERNACION DE SUCRE",
+   "departamento": "Sucre",
+   "contratos": "9",
+   "valor": "35293187090"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA- SECRETARIA DE SALUD",
+   "departamento": "Distrito Capital de Bogotá",
+   "contratos": "18",
+   "valor": "35141186000"
+  },
+  {
+   "nombre_entidad": "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN RAFAEL DE TUNJA",
+   "departamento": "Boyacá",
+   "contratos": "2",
+   "valor": "35119053755"
+  },
+  {
+   "nombre_entidad": "MINISTERIO DE EDUCACION NACIONAL (MEN)",
+   "departamento": "Distrito Capital de Bogotá",
+   "contratos": "6",
+   "valor": "34411075159"
+  },
+  {
+   "nombre_entidad": "GOBERNACIÓN DE RISARALDA**",
+   "departamento": "Risaralda",
+   "contratos": "18",
+   "valor": "29395477919"
+  },
+  {
+   "nombre_entidad": "SECRETARÍA DISTRITAL DE CULTURA; RECREACIÓN Y DEPORTE",
+   "departamento": "Distrito Capital de Bogotá",
+   "contratos": "4",
+   "valor": "24538296235"
+  },
+  {
+   "nombre_entidad": "FISCALÍA GENERAL DE LA NACIÓN REGIONAL PACÍFICO",
+   "departamento": "Valle del Cauca",
+   "contratos": "3",
+   "valor": "23302460363"
+  },
+  {
+   "nombre_entidad": "INSTITUTO DE CAMINOS Y CONSTRUCCIONES DE CUNDINAMARCA - ICCU",
+   "departamento": "Distrito Capital de Bogotá",
+   "contratos": "62",
+   "valor": "23253750741"
+  },
+  {
+   "nombre_entidad": "FISCALÍA GENERAL DE LA NACIÓN REGIONAL CARIBE",
+   "departamento": "Atlántico",
+   "contratos": "4",
+   "valor": "22931641974"
+  },
+  {
+   "nombre_entidad": "FONDO NACIONAL DEL AHORRO S.A.",
+   "departamento": "Distrito Capital de Bogotá",
+   "contratos": "2",
+   "valor": "21911635923"
+  }
+ ]
+}

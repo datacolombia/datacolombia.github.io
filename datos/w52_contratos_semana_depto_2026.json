@@ -1,0 +1,189 @@
+{
+ "consulta": {
+  "nombre": "w52_contratos_semana_depto_2026",
+  "dataset": "jbjy-vk9h",
+  "params": {
+   "$select": "departamento, count(*) as contratos, sum(valor_del_contrato) as valor",
+   "$where": "fecha_de_firma >= '2026-12-14T00:00:00' and fecha_de_firma < '2026-12-21T00:00:00'",
+   "$group": "departamento",
+   "$order": "contratos desc",
+   "$limit": 100
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=departamento%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272026-12-14T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-21T00%3A00%3A00%27&%24group=departamento&%24order=contratos+desc&%24limit=100",
+ "extraido": "2026-12-20T20:53:00.801524+00:00",
+ "meta": {
+  "id": "jbjy-vk9h",
+  "nombre": "SECOP II - Contratos Electrónicos",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-20T18:21:00+00:00",
+  "url": "https://www.datos.gov.co/d/jbjy-vk9h"
+ },
+ "filas": [
+  {
+   "departamento": "Distrito Capital de Bogotá",
+   "contratos": "1447",
+   "valor": "935478399390.53"
+  },
+  {
+   "departamento": "Antioquia",
+   "contratos": "751",
+   "valor": "1997878984780.61"
+  },
+  {
+   "departamento": "Valle del Cauca",
+   "contratos": "523",
+   "valor": "120275077296.19"
+  },
+  {
+   "departamento": "Santander",
+   "contratos": "484",
+   "valor": "53729952755.49"
+  },
+  {
+   "departamento": "Cundinamarca",
+   "contratos": "471",
+   "valor": "45637187118.58"
+  },
+  {
+   "departamento": "Boyacá",
+   "contratos": "399",
+   "valor": "333340766356.73"
+  },
+  {
+   "departamento": "Magdalena",
+   "contratos": "307",
+   "valor": "462375959131.04"
+  },
+  {
+   "departamento": "No Definido",
+   "contratos": "208",
+   "valor": "43499907960.45"
+  },
+  {
+   "departamento": "Huila",
+   "contratos": "202",
+   "valor": "27671745559.44"
+  },
+  {
+   "departamento": "Tolima",
+   "contratos": "180",
+   "valor": "45097028516.53"
+  },
+  {
+   "departamento": "Caldas",
+   "contratos": "160",
+   "valor": "209940766027.8"
+  },
+  {
+   "departamento": "Casanare",
+   "contratos": "160",
+   "valor": "22568112206.90"
+  },
+  {
+   "departamento": "Bolívar",
+   "contratos": "156",
+   "valor": "23086923715.31"
+  },
+  {
+   "departamento": "Cauca",
+   "contratos": "152",
+   "valor": "17700168408"
+  },
+  {
+   "departamento": "Atlántico",
+   "contratos": "144",
+   "valor": "64406585741.38"
+  },
+  {
+   "departamento": "Meta",
+   "contratos": "124",
+   "valor": "27326500041.76"
+  },
+  {
+   "departamento": "Norte de Santander",
+   "contratos": "119",
+   "valor": "30413720137.40"
+  },
+  {
+   "departamento": "Nariño",
+   "contratos": "111",
+   "valor": "21722573561.68"
+  },
+  {
+   "departamento": "Risaralda",
+   "contratos": "97",
+   "valor": "56507544928"
+  },
+  {
+   "departamento": "Quindío",
+   "contratos": "75",
+   "valor": "18615216322.35"
+  },
+  {
+   "departamento": "Arauca",
+   "contratos": "67",
+   "valor": "7184991888.43"
+  },
+  {
+   "departamento": "Putumayo",
+   "contratos": "60",
+   "valor": "5668696398.98"
+  },
+  {
+   "departamento": "Caquetá",
+   "contratos": "58",
+   "valor": "6772904742.04"
+  },
+  {
+   "departamento": "Cesar",
+   "contratos": "55",
+   "valor": "20703244736.48"
+  },
+  {
+   "departamento": "La Guajira",
+   "contratos": "31",
+   "valor": "4994562107"
+  },
+  {
+   "departamento": "Córdoba",
+   "contratos": "28",
+   "valor": "64055220420.36"
+  },
+  {
+   "departamento": "Chocó",
+   "contratos": "24",
+   "valor": "8124672632"
+  },
+  {
+   "departamento": "Sucre",
+   "contratos": "22",
+   "valor": "35978794718"
+  },
+  {
+   "departamento": "Amazonas",
+   "contratos": "20",
+   "valor": "1687781230.16"
+  },
+  {
+   "departamento": "Vichada",
+   "contratos": "15",
+   "valor": "788145900"
+  },
+  {
+   "departamento": "San Andrés, Providencia y Santa Catalina",
+   "contratos": "9",
+   "valor": "363495293"
+  },
+  {
+   "departamento": "Guainía",
+   "contratos": "4",
+   "valor": "66224000"
+  },
+  {
+   "departamento": "Guaviare",
+   "contratos": "2",
+   "valor": "219000000"
+  }
+ ]
+}

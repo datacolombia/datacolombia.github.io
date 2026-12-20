@@ -1,0 +1,564 @@
+{
+ "consulta": {
+  "nombre": "w52_sivigila_polvora_depto",
+  "dataset": "wns8-p38i",
+  "params": {
+   "$select": "departamento_ocurrencia, ano, sum(conteo) as casos, count(*) as filas",
+   "$where": "upper(nombre_evento) like '%POLVORA%' or upper(nombre_evento) like '%PÓLVORA%'",
+   "$group": "departamento_ocurrencia, ano",
+   "$order": "ano",
+   "$limit": 2000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/wns8-p38i.json?%24select=departamento_ocurrencia%2C+ano%2C+sum%28conteo%29+as+casos%2C+count%28%2A%29+as+filas&%24where=upper%28nombre_evento%29+like+%27%25POLVORA%25%27+or+upper%28nombre_evento%29+like+%27%25P%C3%93LVORA%25%27&%24group=departamento_ocurrencia%2C+ano&%24order=ano&%24limit=2000",
+ "extraido": "2026-12-20T20:52:56.957097+00:00",
+ "meta": {
+  "id": "wns8-p38i",
+  "nombre": "SIVIGILA",
+  "entidad": "Instituto Nacional de Salud - INS, Bogotá D.C.",
+  "actualizado": "2026-11-04T00:56:14+00:00",
+  "url": "https://www.datos.gov.co/d/wns8-p38i"
+ },
+ "filas": [
+  {
+   "departamento_ocurrencia": "AMAZONAS",
+   "ano": "2022",
+   "casos": "1",
+   "filas": "1"
+  },
+  {
+   "departamento_ocurrencia": "ANTIOQUIA",
+   "ano": "2022",
+   "casos": "157",
+   "filas": "108"
+  },
+  {
+   "departamento_ocurrencia": "ARAUCA",
+   "ano": "2022",
+   "casos": "4",
+   "filas": "4"
+  },
+  {
+   "departamento_ocurrencia": "ATLANTICO",
+   "ano": "2022",
+   "casos": "45",
+   "filas": "27"
+  },
+  {
+   "departamento_ocurrencia": "BOGOTA",
+   "ano": "2022",
+   "casos": "94",
+   "filas": "17"
+  },
+  {
+   "departamento_ocurrencia": "BOLIVAR",
+   "ano": "2022",
+   "casos": "76",
+   "filas": "43"
+  },
+  {
+   "departamento_ocurrencia": "BOYACA",
+   "ano": "2022",
+   "casos": "40",
+   "filas": "36"
+  },
+  {
+   "departamento_ocurrencia": "CALDAS",
+   "ano": "2022",
+   "casos": "33",
+   "filas": "28"
+  },
+  {
+   "departamento_ocurrencia": "CAQUETA",
+   "ano": "2022",
+   "casos": "9",
+   "filas": "8"
+  },
+  {
+   "departamento_ocurrencia": "CASANARE",
+   "ano": "2022",
+   "casos": "4",
+   "filas": "4"
+  },
+  {
+   "departamento_ocurrencia": "CAUCA",
+   "ano": "2022",
+   "casos": "107",
+   "filas": "81"
+  },
+  {
+   "departamento_ocurrencia": "CESAR",
+   "ano": "2022",
+   "casos": "51",
+   "filas": "42"
+  },
+  {
+   "departamento_ocurrencia": "CHOCO",
+   "ano": "2022",
+   "casos": "21",
+   "filas": "17"
+  },
+  {
+   "departamento_ocurrencia": "CORDOBA",
+   "ano": "2022",
+   "casos": "57",
+   "filas": "41"
+  },
+  {
+   "departamento_ocurrencia": "CUNDINAMARCA",
+   "ano": "2022",
+   "casos": "54",
+   "filas": "50"
+  },
+  {
+   "departamento_ocurrencia": "EXTERIOR",
+   "ano": "2022",
+   "casos": "3",
+   "filas": "3"
+  },
+  {
+   "departamento_ocurrencia": "GUAJIRA",
+   "ano": "2022",
+   "casos": "50",
+   "filas": "33"
+  },
+  {
+   "departamento_ocurrencia": "GUAVIARE",
+   "ano": "2022",
+   "casos": "13",
+   "filas": "7"
+  },
+  {
+   "departamento_ocurrencia": "HUILA",
+   "ano": "2022",
+   "casos": "46",
+   "filas": "34"
+  },
+  {
+   "departamento_ocurrencia": "MAGDALENA",
+   "ano": "2022",
+   "casos": "46",
+   "filas": "39"
+  },
+  {
+   "departamento_ocurrencia": "META",
+   "ano": "2022",
+   "casos": "24",
+   "filas": "20"
+  },
+  {
+   "departamento_ocurrencia": "NARIÑO",
+   "ano": "2022",
+   "casos": "161",
+   "filas": "92"
+  },
+  {
+   "departamento_ocurrencia": "NORTE SANTANDER",
+   "ano": "2022",
+   "casos": "115",
+   "filas": "62"
+  },
+  {
+   "departamento_ocurrencia": "PUTUMAYO",
+   "ano": "2022",
+   "casos": "13",
+   "filas": "12"
+  },
+  {
+   "departamento_ocurrencia": "QUINDIO",
+   "ano": "2022",
+   "casos": "16",
+   "filas": "11"
+  },
+  {
+   "departamento_ocurrencia": "RISARALDA",
+   "ano": "2022",
+   "casos": "24",
+   "filas": "18"
+  },
+  {
+   "departamento_ocurrencia": "SANTANDER",
+   "ano": "2022",
+   "casos": "83",
+   "filas": "56"
+  },
+  {
+   "departamento_ocurrencia": "SUCRE",
+   "ano": "2022",
+   "casos": "14",
+   "filas": "12"
+  },
+  {
+   "departamento_ocurrencia": "TOLIMA",
+   "ano": "2022",
+   "casos": "69",
+   "filas": "50"
+  },
+  {
+   "departamento_ocurrencia": "VALLE",
+   "ano": "2022",
+   "casos": "85",
+   "filas": "62"
+  },
+  {
+   "departamento_ocurrencia": "AMAZONAS",
+   "ano": "2023",
+   "casos": "1",
+   "filas": "1"
+  },
+  {
+   "departamento_ocurrencia": "ANTIOQUIA",
+   "ano": "2023",
+   "casos": "199",
+   "filas": "115"
+  },
+  {
+   "departamento_ocurrencia": "ARAUCA",
+   "ano": "2023",
+   "casos": "7",
+   "filas": "7"
+  },
+  {
+   "departamento_ocurrencia": "ATLANTICO",
+   "ano": "2023",
+   "casos": "51",
+   "filas": "27"
+  },
+  {
+   "departamento_ocurrencia": "BOGOTA",
+   "ano": "2023",
+   "casos": "127",
+   "filas": "22"
+  },
+  {
+   "departamento_ocurrencia": "BOLIVAR",
+   "ano": "2023",
+   "casos": "108",
+   "filas": "78"
+  },
+  {
+   "departamento_ocurrencia": "BOYACA",
+   "ano": "2023",
+   "casos": "58",
+   "filas": "47"
+  },
+  {
+   "departamento_ocurrencia": "CALDAS",
+   "ano": "2023",
+   "casos": "42",
+   "filas": "30"
+  },
+  {
+   "departamento_ocurrencia": "CAQUETA",
+   "ano": "2023",
+   "casos": "10",
+   "filas": "10"
+  },
+  {
+   "departamento_ocurrencia": "CASANARE",
+   "ano": "2023",
+   "casos": "8",
+   "filas": "7"
+  },
+  {
+   "departamento_ocurrencia": "CAUCA",
+   "ano": "2023",
+   "casos": "97",
+   "filas": "81"
+  },
+  {
+   "departamento_ocurrencia": "CESAR",
+   "ano": "2023",
+   "casos": "46",
+   "filas": "39"
+  },
+  {
+   "departamento_ocurrencia": "CHOCO",
+   "ano": "2023",
+   "casos": "33",
+   "filas": "24"
+  },
+  {
+   "departamento_ocurrencia": "CORDOBA",
+   "ano": "2023",
+   "casos": "56",
+   "filas": "42"
+  },
+  {
+   "departamento_ocurrencia": "CUNDINAMARCA",
+   "ano": "2023",
+   "casos": "80",
+   "filas": "62"
+  },
+  {
+   "departamento_ocurrencia": "EXTERIOR",
+   "ano": "2023",
+   "casos": "1",
+   "filas": "1"
+  },
+  {
+   "departamento_ocurrencia": "GUAJIRA",
+   "ano": "2023",
+   "casos": "42",
+   "filas": "31"
+  },
+  {
+   "departamento_ocurrencia": "GUAVIARE",
+   "ano": "2023",
+   "casos": "3",
+   "filas": "3"
+  },
+  {
+   "departamento_ocurrencia": "HUILA",
+   "ano": "2023",
+   "casos": "47",
+   "filas": "32"
+  },
+  {
+   "departamento_ocurrencia": "MAGDALENA",
+   "ano": "2023",
+   "casos": "72",
+   "filas": "61"
+  },
+  {
+   "departamento_ocurrencia": "META",
+   "ano": "2023",
+   "casos": "24",
+   "filas": "17"
+  },
+  {
+   "departamento_ocurrencia": "NARIÑO",
+   "ano": "2023",
+   "casos": "197",
+   "filas": "107"
+  },
+  {
+   "departamento_ocurrencia": "NORTE SANTANDER",
+   "ano": "2023",
+   "casos": "101",
+   "filas": "67"
+  },
+  {
+   "departamento_ocurrencia": "PUTUMAYO",
+   "ano": "2023",
+   "casos": "32",
+   "filas": "22"
+  },
+  {
+   "departamento_ocurrencia": "QUINDIO",
+   "ano": "2023",
+   "casos": "13",
+   "filas": "12"
+  },
+  {
+   "departamento_ocurrencia": "RISARALDA",
+   "ano": "2023",
+   "casos": "19",
+   "filas": "13"
+  },
+  {
+   "departamento_ocurrencia": "SANTANDER",
+   "ano": "2023",
+   "casos": "81",
+   "filas": "64"
+  },
+  {
+   "departamento_ocurrencia": "SUCRE",
+   "ano": "2023",
+   "casos": "38",
+   "filas": "26"
+  },
+  {
+   "departamento_ocurrencia": "TOLIMA",
+   "ano": "2023",
+   "casos": "70",
+   "filas": "42"
+  },
+  {
+   "departamento_ocurrencia": "VALLE",
+   "ano": "2023",
+   "casos": "127",
+   "filas": "75"
+  },
+  {
+   "departamento_ocurrencia": "ANTIOQUIA",
+   "ano": "2024",
+   "casos": "231",
+   "filas": "142"
+  },
+  {
+   "departamento_ocurrencia": "ARAUCA",
+   "ano": "2024",
+   "casos": "6",
+   "filas": "5"
+  },
+  {
+   "departamento_ocurrencia": "ATLANTICO",
+   "ano": "2024",
+   "casos": "95",
+   "filas": "40"
+  },
+  {
+   "departamento_ocurrencia": "BOGOTA",
+   "ano": "2024",
+   "casos": "181",
+   "filas": "24"
+  },
+  {
+   "departamento_ocurrencia": "BOLIVAR",
+   "ano": "2024",
+   "casos": "146",
+   "filas": "84"
+  },
+  {
+   "departamento_ocurrencia": "BOYACA",
+   "ano": "2024",
+   "casos": "50",
+   "filas": "36"
+  },
+  {
+   "departamento_ocurrencia": "CALDAS",
+   "ano": "2024",
+   "casos": "51",
+   "filas": "31"
+  },
+  {
+   "departamento_ocurrencia": "CAQUETA",
+   "ano": "2024",
+   "casos": "9",
+   "filas": "9"
+  },
+  {
+   "departamento_ocurrencia": "CASANARE",
+   "ano": "2024",
+   "casos": "10",
+   "filas": "9"
+  },
+  {
+   "departamento_ocurrencia": "CAUCA",
+   "ano": "2024",
+   "casos": "153",
+   "filas": "100"
+  },
+  {
+   "departamento_ocurrencia": "CESAR",
+   "ano": "2024",
+   "casos": "58",
+   "filas": "39"
+  },
+  {
+   "departamento_ocurrencia": "CHOCO",
+   "ano": "2024",
+   "casos": "25",
+   "filas": "19"
+  },
+  {
+   "departamento_ocurrencia": "CORDOBA",
+   "ano": "2024",
+   "casos": "86",
+   "filas": "57"
+  },
+  {
+   "departamento_ocurrencia": "CUNDINAMARCA",
+   "ano": "2024",
+   "casos": "140",
+   "filas": "72"
+  },
+  {
+   "departamento_ocurrencia": "EXTERIOR",
+   "ano": "2024",
+   "casos": "6",
+   "filas": "6"
+  },
+  {
+   "departamento_ocurrencia": "GUAJIRA",
+   "ano": "2024",
+   "casos": "47",
+   "filas": "34"
+  },
+  {
+   "departamento_ocurrencia": "GUAVIARE",
+   "ano": "2024",
+   "casos": "9",
+   "filas": "6"
+  },
+  {
+   "departamento_ocurrencia": "HUILA",
+   "ano": "2024",
+   "casos": "59",
+   "filas": "32"
+  },
+  {
+   "departamento_ocurrencia": "MAGDALENA",
+   "ano": "2024",
+   "casos": "63",
+   "filas": "51"
+  },
+  {
+   "departamento_ocurrencia": "META",
+   "ano": "2024",
+   "casos": "28",
+   "filas": "18"
+  },
+  {
+   "departamento_ocurrencia": "NARIÑO",
+   "ano": "2024",
+   "casos": "200",
+   "filas": "102"
+  },
+  {
+   "departamento_ocurrencia": "NORTE SANTANDER",
+   "ano": "2024",
+   "casos": "135",
+   "filas": "72"
+  },
+  {
+   "departamento_ocurrencia": "PUTUMAYO",
+   "ano": "2024",
+   "casos": "32",
+   "filas": "21"
+  },
+  {
+   "departamento_ocurrencia": "QUINDIO",
+   "ano": "2024",
+   "casos": "19",
+   "filas": "14"
+  },
+  {
+   "departamento_ocurrencia": "RISARALDA",
+   "ano": "2024",
+   "casos": "29",
+   "filas": "22"
+  },
+  {
+   "departamento_ocurrencia": "SAN ANDRES",
+   "ano": "2024",
+   "casos": "2",
+   "filas": "1"
+  },
+  {
+   "departamento_ocurrencia": "SANTANDER",
+   "ano": "2024",
+   "casos": "88",
+   "filas": "60"
+  },
+  {
+   "departamento_ocurrencia": "SUCRE",
+   "ano": "2024",
+   "casos": "28",
+   "filas": "24"
+  },
+  {
+   "departamento_ocurrencia": "TOLIMA",
+   "ano": "2024",
+   "casos": "104",
+   "filas": "65"
+  },
+  {
+   "departamento_ocurrencia": "VALLE",
+   "ano": "2024",
+   "casos": "122",
+   "filas": "61"
+  }
+ ]
+}

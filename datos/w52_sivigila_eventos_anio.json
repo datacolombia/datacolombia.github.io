@@ -1,0 +1,1430 @@
+{
+ "consulta": {
+  "nombre": "w52_sivigila_eventos_anio",
+  "dataset": "wns8-p38i",
+  "params": {
+   "$select": "cod_eve, nombre_evento, ano, sum(conteo) as casos, count(*) as filas",
+   "$group": "cod_eve, nombre_evento, ano",
+   "$order": "ano, cod_eve",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/wns8-p38i.json?%24select=cod_eve%2C+nombre_evento%2C+ano%2C+sum%28conteo%29+as+casos%2C+count%28%2A%29+as+filas&%24group=cod_eve%2C+nombre_evento%2C+ano&%24order=ano%2C+cod_eve&%24limit=5000",
+ "extraido": "2026-12-20T20:52:54.501586+00:00",
+ "meta": {
+  "id": "wns8-p38i",
+  "nombre": "SIVIGILA",
+  "entidad": "Instituto Nacional de Salud - INS, Bogotá D.C.",
+  "actualizado": "2026-11-04T00:56:14+00:00",
+  "url": "https://www.datos.gov.co/d/wns8-p38i"
+ },
+ "filas": [
+  {
+   "cod_eve": "100",
+   "nombre_evento": "ACCIDENTE OFIDICO",
+   "ano": "2022",
+   "casos": "5628",
+   "filas": "4726"
+  },
+  {
+   "cod_eve": "110",
+   "nombre_evento": "BAJO PESO AL NACER",
+   "ano": "2022",
+   "casos": "21217",
+   "filas": "8605"
+  },
+  {
+   "cod_eve": "112",
+   "nombre_evento": "MORTALIDAD POR DESNUTRICIÓN",
+   "ano": "2022",
+   "casos": "347",
+   "filas": "317"
+  },
+  {
+   "cod_eve": "113",
+   "nombre_evento": "DESNUTRICIÓN AGUDA EN MENORES DE 5 AÑOS",
+   "ano": "2022",
+   "casos": "21337",
+   "filas": "8647"
+  },
+  {
+   "cod_eve": "205",
+   "nombre_evento": "CHAGAS",
+   "ano": "2022",
+   "casos": "386",
+   "filas": "276"
+  },
+  {
+   "cod_eve": "210",
+   "nombre_evento": "DENGUE",
+   "ano": "2022",
+   "casos": "65691",
+   "filas": "12513"
+  },
+  {
+   "cod_eve": "217",
+   "nombre_evento": "CHIKUNGUNYA",
+   "ano": "2022",
+   "casos": "81",
+   "filas": "73"
+  },
+  {
+   "cod_eve": "220",
+   "nombre_evento": "DENGUE GRAVE",
+   "ano": "2022",
+   "casos": "1340",
+   "filas": "980"
+  },
+  {
+   "cod_eve": "298",
+   "nombre_evento": "EVENTO ADVERSO SEGUIDO A LA VACUNACION.",
+   "ano": "2022",
+   "casos": "215",
+   "filas": "175"
+  },
+  {
+   "cod_eve": "300",
+   "nombre_evento": "AGRESIONES POR ANIMALES POTENCIALMENTE TRANSMISORES DE RABIA",
+   "ano": "2022",
+   "casos": "150268",
+   "filas": "31906"
+  },
+  {
+   "cod_eve": "305",
+   "nombre_evento": "TRACOMA",
+   "ano": "2022",
+   "casos": "4",
+   "filas": "4"
+  },
+  {
+   "cod_eve": "320",
+   "nombre_evento": "FIEBRE TIFOIDEA Y PARATIFOIDEA",
+   "ano": "2022",
+   "casos": "55",
+   "filas": "54"
+  },
+  {
+   "cod_eve": "330",
+   "nombre_evento": "HEPATITIS A",
+   "ano": "2022",
+   "casos": "1458",
+   "filas": "593"
+  },
+  {
+   "cod_eve": "340",
+   "nombre_evento": "HEPATITIS B",
+   "ano": "2022",
+   "casos": "2594",
+   "filas": "1836"
+  },
+  {
+   "cod_eve": "341",
+   "nombre_evento": "HEPATITIS C",
+   "ano": "2022",
+   "casos": "1063",
+   "filas": "516"
+  },
+  {
+   "cod_eve": "343",
+   "nombre_evento": "HIPOTIROIDISMO CONGENITO",
+   "ano": "2022",
+   "casos": "455",
+   "filas": "408"
+  },
+  {
+   "cod_eve": "345",
+   "nombre_evento": "ESI - IRAG (VIGILANCIA CENTINELA)",
+   "ano": "2022",
+   "casos": "8001",
+   "filas": "2289"
+  },
+  {
+   "cod_eve": "348",
+   "nombre_evento": "INFECCION RESPIRATORIA AGUDA GRAVE IRAG INUSITADA",
+   "ano": "2022",
+   "casos": "107290",
+   "filas": "12667"
+  },
+  {
+   "cod_eve": "356",
+   "nombre_evento": "INTENTO DE SUICIDIO",
+   "ano": "2022",
+   "casos": "37359",
+   "filas": "12296"
+  },
+  {
+   "cod_eve": "360",
+   "nombre_evento": "INTOXICACION POR PLAGUICIDAS",
+   "ano": "2022",
+   "casos": "6561",
+   "filas": "4994"
+  },
+  {
+   "cod_eve": "370",
+   "nombre_evento": "INTOXICACION POR FARMACOS",
+   "ano": "2022",
+   "casos": "22216",
+   "filas": "7475"
+  },
+  {
+   "cod_eve": "380",
+   "nombre_evento": "INTOXICACION POR METANOL",
+   "ano": "2022",
+   "casos": "246",
+   "filas": "161"
+  },
+  {
+   "cod_eve": "390",
+   "nombre_evento": "INTOXICACION POR METALES PESADOS",
+   "ano": "2022",
+   "casos": "51",
+   "filas": "48"
+  },
+  {
+   "cod_eve": "400",
+   "nombre_evento": "INTOXICACION POR SOLVENTES",
+   "ano": "2022",
+   "casos": "1078",
+   "filas": "892"
+  },
+  {
+   "cod_eve": "410",
+   "nombre_evento": "INTOXICACION POR OTRAS SUSTANCIAS QUIMICAS",
+   "ano": "2022",
+   "casos": "5351",
+   "filas": "3154"
+  },
+  {
+   "cod_eve": "412",
+   "nombre_evento": "INTOXICACION POR MONOXIDO DE CARBONO Y OTROS GASES",
+   "ano": "2022",
+   "casos": "916",
+   "filas": "398"
+  },
+  {
+   "cod_eve": "414",
+   "nombre_evento": "INTOXICACION POR SUSTANCIAS PSICOACTIVAS",
+   "ano": "2022",
+   "casos": "8140",
+   "filas": "2927"
+  },
+  {
+   "cod_eve": "420",
+   "nombre_evento": "LEISHMANIASIS CUTANEA",
+   "ano": "2022",
+   "casos": "5649",
+   "filas": "3556"
+  },
+  {
+   "cod_eve": "430",
+   "nombre_evento": "LEISHMANIASIS MUCOSA",
+   "ano": "2022",
+   "casos": "93",
+   "filas": "90"
+  },
+  {
+   "cod_eve": "440",
+   "nombre_evento": "LEISHMANIASIS VISCERAL",
+   "ano": "2022",
+   "casos": "13",
+   "filas": "13"
+  },
+  {
+   "cod_eve": "450",
+   "nombre_evento": "LEPRA",
+   "ano": "2022",
+   "casos": "326",
+   "filas": "311"
+  },
+  {
+   "cod_eve": "452",
+   "nombre_evento": "LESIONES POR ARTEFACTOS EXPLOSIVOS (PÓLVORA Y MINAS ANTIPERSONAL)",
+   "ano": "2022",
+   "casos": "1515",
+   "filas": "1018"
+  },
+  {
+   "cod_eve": "455",
+   "nombre_evento": "LEPTOSPIROSIS",
+   "ano": "2022",
+   "casos": "246",
+   "filas": "234"
+  },
+  {
+   "cod_eve": "456",
+   "nombre_evento": "LEUCEMIA AGUDA PEDIATRICA LINFOIDE",
+   "ano": "2022",
+   "casos": "543",
+   "filas": "476"
+  },
+  {
+   "cod_eve": "457",
+   "nombre_evento": "LEUCEMIA AGUDA PEDIATRICA MIELOIDE",
+   "ano": "2022",
+   "casos": "99",
+   "filas": "94"
+  },
+  {
+   "cod_eve": "459",
+   "nombre_evento": "CANCER INFANTIL",
+   "ano": "2022",
+   "casos": "1129",
+   "filas": "862"
+  },
+  {
+   "cod_eve": "460",
+   "nombre_evento": "MALARIA ASOCIADA (FORMAS MIXTAS)",
+   "ano": "2022",
+   "casos": "697",
+   "filas": "473"
+  },
+  {
+   "cod_eve": "470",
+   "nombre_evento": "MALARIA FALCIPARUM",
+   "ano": "2022",
+   "casos": "27663",
+   "filas": "3078"
+  },
+  {
+   "cod_eve": "490",
+   "nombre_evento": "MALARIA VIVAX",
+   "ano": "2022",
+   "casos": "44146",
+   "filas": "5178"
+  },
+  {
+   "cod_eve": "495",
+   "nombre_evento": "MALARIA COMPLICADA",
+   "ano": "2022",
+   "casos": "1037",
+   "filas": "794"
+  },
+  {
+   "cod_eve": "500",
+   "nombre_evento": "MENINGITIS  MENINGOCOCCICA",
+   "ano": "2022",
+   "casos": "54",
+   "filas": "54"
+  },
+  {
+   "cod_eve": "510",
+   "nombre_evento": "MENINGITIS POR HAEMOPHILUS INFLUENZAE",
+   "ano": "2022",
+   "casos": "63",
+   "filas": "58"
+  },
+  {
+   "cod_eve": "520",
+   "nombre_evento": "MENINGITIS POR NEUMOCOCO",
+   "ano": "2022",
+   "casos": "234",
+   "filas": "198"
+  },
+  {
+   "cod_eve": "530",
+   "nombre_evento": "MENINGITIS TUBERCULOSA",
+   "ano": "2022",
+   "casos": "441",
+   "filas": "370"
+  },
+  {
+   "cod_eve": "540",
+   "nombre_evento": "MORTALIDAD POR MALARIA",
+   "ano": "2022",
+   "casos": "18",
+   "filas": "18"
+  },
+  {
+   "cod_eve": "549",
+   "nombre_evento": "MORBILIDAD MATERNA EXTREMA",
+   "ano": "2022",
+   "casos": "33539",
+   "filas": "12102"
+  },
+  {
+   "cod_eve": "550",
+   "nombre_evento": "MORTALIDAD MATERNA",
+   "ano": "2022",
+   "casos": "484",
+   "filas": "456"
+  },
+  {
+   "cod_eve": "560",
+   "nombre_evento": "MORTALIDAD PERINATAL Y NEONATAL TARDÍA",
+   "ano": "2022",
+   "casos": "8603",
+   "filas": "5044"
+  },
+  {
+   "cod_eve": "580",
+   "nombre_evento": "MORTALIDAD POR DENGUE",
+   "ano": "2022",
+   "casos": "85",
+   "filas": "83"
+  },
+  {
+   "cod_eve": "590",
+   "nombre_evento": "MORTALIDAD POR EDA 0-4 AÑOS",
+   "ano": "2022",
+   "casos": "89",
+   "filas": "87"
+  },
+  {
+   "cod_eve": "600",
+   "nombre_evento": "MORTALIDAD POR IRA",
+   "ano": "2022",
+   "casos": "420",
+   "filas": "347"
+  },
+  {
+   "cod_eve": "620",
+   "nombre_evento": "PAROTIDITIS",
+   "ano": "2022",
+   "casos": "4727",
+   "filas": "2183"
+  },
+  {
+   "cod_eve": "735",
+   "nombre_evento": "ANOMALIAS CONGENITAS",
+   "ano": "2022",
+   "casos": "9241",
+   "filas": "4445"
+  },
+  {
+   "cod_eve": "740",
+   "nombre_evento": "SIFILIS CONGENITA",
+   "ano": "2022",
+   "casos": "1886",
+   "filas": "1355"
+  },
+  {
+   "cod_eve": "750",
+   "nombre_evento": "SIFILIS GESTACIONAL",
+   "ano": "2022",
+   "casos": "10933",
+   "filas": "5522"
+  },
+  {
+   "cod_eve": "760",
+   "nombre_evento": "TETANOS ACCIDENTAL",
+   "ano": "2022",
+   "casos": "31",
+   "filas": "31"
+  },
+  {
+   "cod_eve": "770",
+   "nombre_evento": "TETANOS NEONATAL",
+   "ano": "2022",
+   "casos": "3",
+   "filas": "3"
+  },
+  {
+   "cod_eve": "800",
+   "nombre_evento": "TOS FERINA",
+   "ano": "2022",
+   "casos": "111",
+   "filas": "58"
+  },
+  {
+   "cod_eve": "810",
+   "nombre_evento": "TUBERCULOSIS EXTRA PULMONAR",
+   "ano": "2022",
+   "casos": "1965",
+   "filas": "1219"
+  },
+  {
+   "cod_eve": "820",
+   "nombre_evento": "TUBERCULOSIS PULMONAR",
+   "ano": "2022",
+   "casos": "15189",
+   "filas": "5619"
+  },
+  {
+   "cod_eve": "825",
+   "nombre_evento": "TUBERCULOSIS FÁRMACORRESISTENTE",
+   "ano": "2022",
+   "casos": "473",
+   "filas": "389"
+  },
+  {
+   "cod_eve": "831",
+   "nombre_evento": "VARICELA INDIVIDUAL",
+   "ano": "2022",
+   "casos": "22667",
+   "filas": "7848"
+  },
+  {
+   "cod_eve": "850",
+   "nombre_evento": "VIH/SIDA/MORTALIDAD POR SIDA",
+   "ano": "2022",
+   "casos": "19183",
+   "filas": "5828"
+  },
+  {
+   "cod_eve": "875",
+   "nombre_evento": "VCM VIF VSX",
+   "ano": "2022",
+   "casos": "140694",
+   "filas": "26727"
+  },
+  {
+   "cod_eve": "895",
+   "nombre_evento": "ZIKA",
+   "ano": "2022",
+   "casos": "68",
+   "filas": "58"
+  },
+  {
+   "cod_eve": "100",
+   "nombre_evento": "ACCIDENTE OFIDICO",
+   "ano": "2023",
+   "casos": "6231",
+   "filas": "5115"
+  },
+  {
+   "cod_eve": "112",
+   "nombre_evento": "MORTALIDAD POR DESNUTRICIÓN",
+   "ano": "2023",
+   "casos": "301",
+   "filas": "283"
+  },
+  {
+   "cod_eve": "113",
+   "nombre_evento": "DESNUTRICIÓN AGUDA EN MENORES DE 5 AÑOS",
+   "ano": "2023",
+   "casos": "23286",
+   "filas": "9533"
+  },
+  {
+   "cod_eve": "155",
+   "nombre_evento": "CÁNCER DE LA MAMA Y CUELLO UTERINO",
+   "ano": "2023",
+   "casos": "18150",
+   "filas": "5433"
+  },
+  {
+   "cod_eve": "205",
+   "nombre_evento": "CHAGAS",
+   "ano": "2023",
+   "casos": "1242",
+   "filas": "569"
+  },
+  {
+   "cod_eve": "210",
+   "nombre_evento": "DENGUE",
+   "ano": "2023",
+   "casos": "126411",
+   "filas": "17730"
+  },
+  {
+   "cod_eve": "217",
+   "nombre_evento": "CHIKUNGUNYA",
+   "ano": "2023",
+   "casos": "51",
+   "filas": "46"
+  },
+  {
+   "cod_eve": "220",
+   "nombre_evento": "DENGUE GRAVE",
+   "ano": "2023",
+   "casos": "1721",
+   "filas": "1321"
+  },
+  {
+   "cod_eve": "298",
+   "nombre_evento": "EVENTO ADVERSO SEGUIDO A LA VACUNACION.",
+   "ano": "2023",
+   "casos": "463",
+   "filas": "320"
+  },
+  {
+   "cod_eve": "300",
+   "nombre_evento": "AGRESIONES POR ANIMALES POTENCIALMENTE TRANSMISORES DE RABIA",
+   "ano": "2023",
+   "casos": "174336",
+   "filas": "34350"
+  },
+  {
+   "cod_eve": "310",
+   "nombre_evento": "FIEBRE AMARILLA",
+   "ano": "2023",
+   "casos": "2",
+   "filas": "2"
+  },
+  {
+   "cod_eve": "320",
+   "nombre_evento": "FIEBRE TIFOIDEA Y PARATIFOIDEA",
+   "ano": "2023",
+   "casos": "83",
+   "filas": "71"
+  },
+  {
+   "cod_eve": "330",
+   "nombre_evento": "HEPATITIS A",
+   "ano": "2023",
+   "casos": "2593",
+   "filas": "871"
+  },
+  {
+   "cod_eve": "340",
+   "nombre_evento": "HEPATITIS B",
+   "ano": "2023",
+   "casos": "2545",
+   "filas": "1710"
+  },
+  {
+   "cod_eve": "341",
+   "nombre_evento": "HEPATITIS C",
+   "ano": "2023",
+   "casos": "1512",
+   "filas": "672"
+  },
+  {
+   "cod_eve": "343",
+   "nombre_evento": "HIPOTIROIDISMO CONGENITO",
+   "ano": "2023",
+   "casos": "431",
+   "filas": "377"
+  },
+  {
+   "cod_eve": "345",
+   "nombre_evento": "ESI - IRAG (VIGILANCIA CENTINELA)",
+   "ano": "2023",
+   "casos": "8297",
+   "filas": "2351"
+  },
+  {
+   "cod_eve": "348",
+   "nombre_evento": "INFECCION RESPIRATORIA AGUDA GRAVE IRAG INUSITADA",
+   "ano": "2023",
+   "casos": "72558",
+   "filas": "10243"
+  },
+  {
+   "cod_eve": "356",
+   "nombre_evento": "INTENTO DE SUICIDIO",
+   "ano": "2023",
+   "casos": "40850",
+   "filas": "12803"
+  },
+  {
+   "cod_eve": "360",
+   "nombre_evento": "INTOXICACION POR PLAGUICIDAS",
+   "ano": "2023",
+   "casos": "6872",
+   "filas": "5216"
+  },
+  {
+   "cod_eve": "370",
+   "nombre_evento": "INTOXICACION POR FARMACOS",
+   "ano": "2023",
+   "casos": "24036",
+   "filas": "7735"
+  },
+  {
+   "cod_eve": "380",
+   "nombre_evento": "INTOXICACION POR METANOL",
+   "ano": "2023",
+   "casos": "194",
+   "filas": "166"
+  },
+  {
+   "cod_eve": "390",
+   "nombre_evento": "INTOXICACION POR METALES PESADOS",
+   "ano": "2023",
+   "casos": "47",
+   "filas": "43"
+  },
+  {
+   "cod_eve": "400",
+   "nombre_evento": "INTOXICACION POR SOLVENTES",
+   "ano": "2023",
+   "casos": "1048",
+   "filas": "866"
+  },
+  {
+   "cod_eve": "410",
+   "nombre_evento": "INTOXICACION POR OTRAS SUSTANCIAS QUIMICAS",
+   "ano": "2023",
+   "casos": "6056",
+   "filas": "3393"
+  },
+  {
+   "cod_eve": "412",
+   "nombre_evento": "INTOXICACION POR MONOXIDO DE CARBONO Y OTROS GASES",
+   "ano": "2023",
+   "casos": "1441",
+   "filas": "493"
+  },
+  {
+   "cod_eve": "414",
+   "nombre_evento": "INTOXICACION POR SUSTANCIAS PSICOACTIVAS",
+   "ano": "2023",
+   "casos": "8593",
+   "filas": "2917"
+  },
+  {
+   "cod_eve": "420",
+   "nombre_evento": "LEISHMANIASIS CUTANEA",
+   "ano": "2023",
+   "casos": "4830",
+   "filas": "3235"
+  },
+  {
+   "cod_eve": "430",
+   "nombre_evento": "LEISHMANIASIS MUCOSA",
+   "ano": "2023",
+   "casos": "91",
+   "filas": "89"
+  },
+  {
+   "cod_eve": "440",
+   "nombre_evento": "LEISHMANIASIS VISCERAL",
+   "ano": "2023",
+   "casos": "6",
+   "filas": "6"
+  },
+  {
+   "cod_eve": "450",
+   "nombre_evento": "LEPRA",
+   "ano": "2023",
+   "casos": "302",
+   "filas": "290"
+  },
+  {
+   "cod_eve": "452",
+   "nombre_evento": "LESIONES POR ARTEFACTOS EXPLOSIVOS (PÓLVORA Y MINAS ANTIPERSONAL)",
+   "ano": "2023",
+   "casos": "1790",
+   "filas": "1165"
+  },
+  {
+   "cod_eve": "455",
+   "nombre_evento": "LEPTOSPIROSIS",
+   "ano": "2023",
+   "casos": "228",
+   "filas": "201"
+  },
+  {
+   "cod_eve": "456",
+   "nombre_evento": "LEUCEMIA AGUDA PEDIATRICA LINFOIDE",
+   "ano": "2023",
+   "casos": "533",
+   "filas": "489"
+  },
+  {
+   "cod_eve": "457",
+   "nombre_evento": "LEUCEMIA AGUDA PEDIATRICA MIELOIDE",
+   "ano": "2023",
+   "casos": "78",
+   "filas": "77"
+  },
+  {
+   "cod_eve": "459",
+   "nombre_evento": "CANCER INFANTIL",
+   "ano": "2023",
+   "casos": "1138",
+   "filas": "889"
+  },
+  {
+   "cod_eve": "460",
+   "nombre_evento": "MALARIA ASOCIADA (FORMAS MIXTAS)",
+   "ano": "2023",
+   "casos": "1050",
+   "filas": "624"
+  },
+  {
+   "cod_eve": "470",
+   "nombre_evento": "MALARIA FALCIPARUM",
+   "ano": "2023",
+   "casos": "37521",
+   "filas": "3266"
+  },
+  {
+   "cod_eve": "490",
+   "nombre_evento": "MALARIA VIVAX",
+   "ano": "2023",
+   "casos": "65305",
+   "filas": "5996"
+  },
+  {
+   "cod_eve": "495",
+   "nombre_evento": "MALARIA COMPLICADA",
+   "ano": "2023",
+   "casos": "1580",
+   "filas": "1154"
+  },
+  {
+   "cod_eve": "500",
+   "nombre_evento": "MENINGITIS  MENINGOCOCCICA",
+   "ano": "2023",
+   "casos": "97",
+   "filas": "86"
+  },
+  {
+   "cod_eve": "510",
+   "nombre_evento": "MENINGITIS POR HAEMOPHILUS INFLUENZAE",
+   "ano": "2023",
+   "casos": "74",
+   "filas": "70"
+  },
+  {
+   "cod_eve": "520",
+   "nombre_evento": "MENINGITIS POR NEUMOCOCO",
+   "ano": "2023",
+   "casos": "271",
+   "filas": "239"
+  },
+  {
+   "cod_eve": "530",
+   "nombre_evento": "MENINGITIS TUBERCULOSA",
+   "ano": "2023",
+   "casos": "414",
+   "filas": "350"
+  },
+  {
+   "cod_eve": "540",
+   "nombre_evento": "MORTALIDAD POR MALARIA",
+   "ano": "2023",
+   "casos": "23",
+   "filas": "23"
+  },
+  {
+   "cod_eve": "549",
+   "nombre_evento": "MORBILIDAD MATERNA EXTREMA",
+   "ano": "2023",
+   "casos": "33479",
+   "filas": "11967"
+  },
+  {
+   "cod_eve": "550",
+   "nombre_evento": "MORTALIDAD MATERNA",
+   "ano": "2023",
+   "casos": "472",
+   "filas": "452"
+  },
+  {
+   "cod_eve": "560",
+   "nombre_evento": "MORTALIDAD PERINATAL Y NEONATAL TARDÍA",
+   "ano": "2023",
+   "casos": "7059",
+   "filas": "4316"
+  },
+  {
+   "cod_eve": "580",
+   "nombre_evento": "MORTALIDAD POR DENGUE",
+   "ano": "2023",
+   "casos": "118",
+   "filas": "117"
+  },
+  {
+   "cod_eve": "590",
+   "nombre_evento": "MORTALIDAD POR EDA 0-4 AÑOS",
+   "ano": "2023",
+   "casos": "132",
+   "filas": "127"
+  },
+  {
+   "cod_eve": "600",
+   "nombre_evento": "MORTALIDAD POR IRA",
+   "ano": "2023",
+   "casos": "381",
+   "filas": "362"
+  },
+  {
+   "cod_eve": "620",
+   "nombre_evento": "PAROTIDITIS",
+   "ano": "2023",
+   "casos": "5295",
+   "filas": "2572"
+  },
+  {
+   "cod_eve": "735",
+   "nombre_evento": "ANOMALIAS CONGENITAS",
+   "ano": "2023",
+   "casos": "10160",
+   "filas": "4864"
+  },
+  {
+   "cod_eve": "739",
+   "nombre_evento": "SÍNDROME INFLAMATORIO MULTISISTÉMICO EN NIÑOS ASOCIADO A SARS-COV2",
+   "ano": "2023",
+   "casos": "24",
+   "filas": "24"
+  },
+  {
+   "cod_eve": "740",
+   "nombre_evento": "SIFILIS CONGENITA",
+   "ano": "2023",
+   "casos": "1479",
+   "filas": "1167"
+  },
+  {
+   "cod_eve": "750",
+   "nombre_evento": "SIFILIS GESTACIONAL",
+   "ano": "2023",
+   "casos": "10200",
+   "filas": "5219"
+  },
+  {
+   "cod_eve": "760",
+   "nombre_evento": "TETANOS ACCIDENTAL",
+   "ano": "2023",
+   "casos": "27",
+   "filas": "27"
+  },
+  {
+   "cod_eve": "800",
+   "nombre_evento": "TOS FERINA",
+   "ano": "2023",
+   "casos": "54",
+   "filas": "53"
+  },
+  {
+   "cod_eve": "810",
+   "nombre_evento": "TUBERCULOSIS EXTRA PULMONAR",
+   "ano": "2023",
+   "casos": "2291",
+   "filas": "1357"
+  },
+  {
+   "cod_eve": "820",
+   "nombre_evento": "TUBERCULOSIS PULMONAR",
+   "ano": "2023",
+   "casos": "17322",
+   "filas": "6166"
+  },
+  {
+   "cod_eve": "825",
+   "nombre_evento": "TUBERCULOSIS FÁRMACORRESISTENTE",
+   "ano": "2023",
+   "casos": "593",
+   "filas": "477"
+  },
+  {
+   "cod_eve": "831",
+   "nombre_evento": "VARICELA INDIVIDUAL",
+   "ano": "2023",
+   "casos": "31613",
+   "filas": "9854"
+  },
+  {
+   "cod_eve": "850",
+   "nombre_evento": "VIH/SIDA/MORTALIDAD POR SIDA",
+   "ano": "2023",
+   "casos": "20654",
+   "filas": "6264"
+  },
+  {
+   "cod_eve": "875",
+   "nombre_evento": "VCM VIF VSX",
+   "ano": "2023",
+   "casos": "158313",
+   "filas": "27814"
+  },
+  {
+   "cod_eve": "880",
+   "nombre_evento": "VIRUELA SÍMICA (MONKEYPOX)",
+   "ano": "2023",
+   "casos": "89",
+   "filas": "58"
+  },
+  {
+   "cod_eve": "895",
+   "nombre_evento": "ZIKA",
+   "ano": "2023",
+   "casos": "47",
+   "filas": "44"
+  },
+  {
+   "cod_eve": "100",
+   "nombre_evento": "ACCIDENTE OFIDICO",
+   "ano": "2024",
+   "casos": "5787",
+   "filas": "4880"
+  },
+  {
+   "cod_eve": "112",
+   "nombre_evento": "MORTALIDAD POR DESNUTRICIÓN",
+   "ano": "2024",
+   "casos": "227",
+   "filas": "217"
+  },
+  {
+   "cod_eve": "113",
+   "nombre_evento": "DESNUTRICIÓN AGUDA EN MENORES DE 5 AÑOS",
+   "ano": "2024",
+   "casos": "24221",
+   "filas": "9969"
+  },
+  {
+   "cod_eve": "155",
+   "nombre_evento": "CÁNCER DE LA MAMA Y CUELLO UTERINO",
+   "ano": "2024",
+   "casos": "17347",
+   "filas": "5631"
+  },
+  {
+   "cod_eve": "205",
+   "nombre_evento": "CHAGAS",
+   "ano": "2024",
+   "casos": "907",
+   "filas": "646"
+  },
+  {
+   "cod_eve": "210",
+   "nombre_evento": "DENGUE",
+   "ano": "2024",
+   "casos": "309627",
+   "filas": "26253"
+  },
+  {
+   "cod_eve": "217",
+   "nombre_evento": "CHIKUNGUNYA",
+   "ano": "2024",
+   "casos": "54",
+   "filas": "51"
+  },
+  {
+   "cod_eve": "220",
+   "nombre_evento": "DENGUE GRAVE",
+   "ano": "2024",
+   "casos": "3016",
+   "filas": "1967"
+  },
+  {
+   "cod_eve": "290",
+   "nombre_evento": "ENCEFALITIS EQUINA VENEZOLANA EN HUMANOS",
+   "ano": "2024",
+   "casos": "1",
+   "filas": "1"
+  },
+  {
+   "cod_eve": "298",
+   "nombre_evento": "EVENTO ADVERSO SEGUIDO A LA VACUNACION.",
+   "ano": "2024",
+   "casos": "19",
+   "filas": "16"
+  },
+  {
+   "cod_eve": "300",
+   "nombre_evento": "AGRESIONES POR ANIMALES POTENCIALMENTE TRANSMISORES DE RABIA",
+   "ano": "2024",
+   "casos": "180220",
+   "filas": "34882"
+  },
+  {
+   "cod_eve": "305",
+   "nombre_evento": "TRACOMA",
+   "ano": "2024",
+   "casos": "27",
+   "filas": "7"
+  },
+  {
+   "cod_eve": "310",
+   "nombre_evento": "FIEBRE AMARILLA",
+   "ano": "2024",
+   "casos": "23",
+   "filas": "19"
+  },
+  {
+   "cod_eve": "320",
+   "nombre_evento": "FIEBRE TIFOIDEA Y PARATIFOIDEA",
+   "ano": "2024",
+   "casos": "71",
+   "filas": "66"
+  },
+  {
+   "cod_eve": "330",
+   "nombre_evento": "HEPATITIS A",
+   "ano": "2024",
+   "casos": "4392",
+   "filas": "1036"
+  },
+  {
+   "cod_eve": "340",
+   "nombre_evento": "HEPATITIS B",
+   "ano": "2024",
+   "casos": "2600",
+   "filas": "1747"
+  },
+  {
+   "cod_eve": "341",
+   "nombre_evento": "HEPATITIS C",
+   "ano": "2024",
+   "casos": "1893",
+   "filas": "753"
+  },
+  {
+   "cod_eve": "343",
+   "nombre_evento": "HIPOTIROIDISMO CONGENITO",
+   "ano": "2024",
+   "casos": "383",
+   "filas": "327"
+  },
+  {
+   "cod_eve": "345",
+   "nombre_evento": "ESI - IRAG (VIGILANCIA CENTINELA)",
+   "ano": "2024",
+   "casos": "8121",
+   "filas": "2169"
+  },
+  {
+   "cod_eve": "346",
+   "nombre_evento": "IRA POR VIRUS NUEVO",
+   "ano": "2024",
+   "casos": "26360",
+   "filas": "4596"
+  },
+  {
+   "cod_eve": "348",
+   "nombre_evento": "INFECCION RESPIRATORIA AGUDA GRAVE IRAG INUSITADA",
+   "ano": "2024",
+   "casos": "1083",
+   "filas": "752"
+  },
+  {
+   "cod_eve": "356",
+   "nombre_evento": "INTENTO DE SUICIDIO",
+   "ano": "2024",
+   "casos": "38769",
+   "filas": "12722"
+  },
+  {
+   "cod_eve": "360",
+   "nombre_evento": "INTOXICACION POR PLAGUICIDAS",
+   "ano": "2024",
+   "casos": "6729",
+   "filas": "5081"
+  },
+  {
+   "cod_eve": "370",
+   "nombre_evento": "INTOXICACION POR FARMACOS",
+   "ano": "2024",
+   "casos": "23078",
+   "filas": "7750"
+  },
+  {
+   "cod_eve": "380",
+   "nombre_evento": "INTOXICACION POR METANOL",
+   "ano": "2024",
+   "casos": "145",
+   "filas": "126"
+  },
+  {
+   "cod_eve": "390",
+   "nombre_evento": "INTOXICACION POR METALES PESADOS",
+   "ano": "2024",
+   "casos": "74",
+   "filas": "54"
+  },
+  {
+   "cod_eve": "400",
+   "nombre_evento": "INTOXICACION POR SOLVENTES",
+   "ano": "2024",
+   "casos": "1066",
+   "filas": "880"
+  },
+  {
+   "cod_eve": "410",
+   "nombre_evento": "INTOXICACION POR OTRAS SUSTANCIAS QUIMICAS",
+   "ano": "2024",
+   "casos": "5837",
+   "filas": "3324"
+  },
+  {
+   "cod_eve": "412",
+   "nombre_evento": "INTOXICACION POR MONOXIDO DE CARBONO Y OTROS GASES",
+   "ano": "2024",
+   "casos": "1103",
+   "filas": "487"
+  },
+  {
+   "cod_eve": "414",
+   "nombre_evento": "INTOXICACION POR SUSTANCIAS PSICOACTIVAS",
+   "ano": "2024",
+   "casos": "8447",
+   "filas": "2952"
+  },
+  {
+   "cod_eve": "420",
+   "nombre_evento": "LEISHMANIASIS CUTANEA",
+   "ano": "2024",
+   "casos": "5925",
+   "filas": "3687"
+  },
+  {
+   "cod_eve": "430",
+   "nombre_evento": "LEISHMANIASIS MUCOSA",
+   "ano": "2024",
+   "casos": "102",
+   "filas": "102"
+  },
+  {
+   "cod_eve": "440",
+   "nombre_evento": "LEISHMANIASIS VISCERAL",
+   "ano": "2024",
+   "casos": "7",
+   "filas": "7"
+  },
+  {
+   "cod_eve": "450",
+   "nombre_evento": "LEPRA",
+   "ano": "2024",
+   "casos": "252",
+   "filas": "239"
+  },
+  {
+   "cod_eve": "452",
+   "nombre_evento": "LESIONES POR ARTEFACTOS EXPLOSIVOS (PÓLVORA Y MINAS ANTIPERSONAL)",
+   "ano": "2024",
+   "casos": "2212",
+   "filas": "1256"
+  },
+  {
+   "cod_eve": "455",
+   "nombre_evento": "LEPTOSPIROSIS",
+   "ano": "2024",
+   "casos": "233",
+   "filas": "218"
+  },
+  {
+   "cod_eve": "456",
+   "nombre_evento": "LEUCEMIA AGUDA PEDIATRICA LINFOIDE",
+   "ano": "2024",
+   "casos": "522",
+   "filas": "462"
+  },
+  {
+   "cod_eve": "457",
+   "nombre_evento": "LEUCEMIA AGUDA PEDIATRICA MIELOIDE",
+   "ano": "2024",
+   "casos": "126",
+   "filas": "121"
+  },
+  {
+   "cod_eve": "459",
+   "nombre_evento": "CANCER INFANTIL",
+   "ano": "2024",
+   "casos": "1062",
+   "filas": "836"
+  },
+  {
+   "cod_eve": "460",
+   "nombre_evento": "MALARIA ASOCIADA (FORMAS MIXTAS)",
+   "ano": "2024",
+   "casos": "2249",
+   "filas": "865"
+  },
+  {
+   "cod_eve": "470",
+   "nombre_evento": "MALARIA FALCIPARUM",
+   "ano": "2024",
+   "casos": "45218",
+   "filas": "3466"
+  },
+  {
+   "cod_eve": "490",
+   "nombre_evento": "MALARIA VIVAX",
+   "ano": "2024",
+   "casos": "78258",
+   "filas": "6456"
+  },
+  {
+   "cod_eve": "495",
+   "nombre_evento": "MALARIA COMPLICADA",
+   "ano": "2024",
+   "casos": "1846",
+   "filas": "1158"
+  },
+  {
+   "cod_eve": "500",
+   "nombre_evento": "MENINGITIS  MENINGOCOCCICA",
+   "ano": "2024",
+   "casos": "100",
+   "filas": "93"
+  },
+  {
+   "cod_eve": "510",
+   "nombre_evento": "MENINGITIS POR HAEMOPHILUS INFLUENZAE",
+   "ano": "2024",
+   "casos": "74",
+   "filas": "68"
+  },
+  {
+   "cod_eve": "520",
+   "nombre_evento": "MENINGITIS POR NEUMOCOCO",
+   "ano": "2024",
+   "casos": "305",
+   "filas": "260"
+  },
+  {
+   "cod_eve": "530",
+   "nombre_evento": "MENINGITIS TUBERCULOSA",
+   "ano": "2024",
+   "casos": "412",
+   "filas": "353"
+  },
+  {
+   "cod_eve": "540",
+   "nombre_evento": "MORTALIDAD POR MALARIA",
+   "ano": "2024",
+   "casos": "26",
+   "filas": "25"
+  },
+  {
+   "cod_eve": "549",
+   "nombre_evento": "MORBILIDAD MATERNA EXTREMA",
+   "ano": "2024",
+   "casos": "33181",
+   "filas": "11798"
+  },
+  {
+   "cod_eve": "550",
+   "nombre_evento": "MORTALIDAD MATERNA",
+   "ano": "2024",
+   "casos": "377",
+   "filas": "358"
+  },
+  {
+   "cod_eve": "560",
+   "nombre_evento": "MORTALIDAD PERINATAL Y NEONATAL TARDÍA",
+   "ano": "2024",
+   "casos": "5924",
+   "filas": "3716"
+  },
+  {
+   "cod_eve": "580",
+   "nombre_evento": "MORTALIDAD POR DENGUE",
+   "ano": "2024",
+   "casos": "284",
+   "filas": "270"
+  },
+  {
+   "cod_eve": "590",
+   "nombre_evento": "MORTALIDAD POR EDA 0-4 AÑOS",
+   "ano": "2024",
+   "casos": "135",
+   "filas": "122"
+  },
+  {
+   "cod_eve": "600",
+   "nombre_evento": "MORTALIDAD POR IRA",
+   "ano": "2024",
+   "casos": "336",
+   "filas": "321"
+  },
+  {
+   "cod_eve": "620",
+   "nombre_evento": "PAROTIDITIS",
+   "ano": "2024",
+   "casos": "5293",
+   "filas": "2588"
+  },
+  {
+   "cod_eve": "735",
+   "nombre_evento": "ANOMALIAS CONGENITAS",
+   "ano": "2024",
+   "casos": "10879",
+   "filas": "4768"
+  },
+  {
+   "cod_eve": "739",
+   "nombre_evento": "SÍNDROME INFLAMATORIO MULTISISTÉMICO EN NIÑOS ASOCIADO A SARS-COV2",
+   "ano": "2024",
+   "casos": "23",
+   "filas": "22"
+  },
+  {
+   "cod_eve": "740",
+   "nombre_evento": "SIFILIS CONGENITA",
+   "ano": "2024",
+   "casos": "1097",
+   "filas": "915"
+  },
+  {
+   "cod_eve": "750",
+   "nombre_evento": "SIFILIS GESTACIONAL",
+   "ano": "2024",
+   "casos": "9748",
+   "filas": "5110"
+  },
+  {
+   "cod_eve": "760",
+   "nombre_evento": "TETANOS ACCIDENTAL",
+   "ano": "2024",
+   "casos": "23",
+   "filas": "23"
+  },
+  {
+   "cod_eve": "770",
+   "nombre_evento": "TETANOS NEONATAL",
+   "ano": "2024",
+   "casos": "1",
+   "filas": "1"
+  },
+  {
+   "cod_eve": "800",
+   "nombre_evento": "TOS FERINA",
+   "ano": "2024",
+   "casos": "84",
+   "filas": "72"
+  },
+  {
+   "cod_eve": "810",
+   "nombre_evento": "TUBERCULOSIS EXTRA PULMONAR",
+   "ano": "2024",
+   "casos": "2388",
+   "filas": "1409"
+  },
+  {
+   "cod_eve": "820",
+   "nombre_evento": "TUBERCULOSIS PULMONAR",
+   "ano": "2024",
+   "casos": "18523",
+   "filas": "6386"
+  },
+  {
+   "cod_eve": "825",
+   "nombre_evento": "TUBERCULOSIS FÁRMACORRESISTENTE",
+   "ano": "2024",
+   "casos": "609",
+   "filas": "472"
+  },
+  {
+   "cod_eve": "831",
+   "nombre_evento": "VARICELA INDIVIDUAL",
+   "ano": "2024",
+   "casos": "24919",
+   "filas": "8375"
+  },
+  {
+   "cod_eve": "850",
+   "nombre_evento": "VIH/SIDA/MORTALIDAD POR SIDA",
+   "ano": "2024",
+   "casos": "19927",
+   "filas": "6112"
+  },
+  {
+   "cod_eve": "875",
+   "nombre_evento": "VCM VIF VSX",
+   "ano": "2024",
+   "casos": "164141",
+   "filas": "28384"
+  },
+  {
+   "cod_eve": "880",
+   "nombre_evento": "VIRUELA SÍMICA (MONKEYPOX)",
+   "ano": "2024",
+   "casos": "138",
+   "filas": "87"
+  },
+  {
+   "cod_eve": "895",
+   "nombre_evento": "ZIKA",
+   "ano": "2024",
+   "casos": "37",
+   "filas": "36"
+  }
+ ]
+}
