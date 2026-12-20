@@ -1,0 +1,725 @@
+{
+ "semana": "2026-W52",
+ "desde": "2026-12-21",
+ "hasta": "2026-12-27",
+ "generado": "2026-12-20T16:30:00-05:00",
+ "fase": 1,
+ "nota": "Plan con datos consultados el 20 dic. 2026 (consultas/plan_w52.json). Una pieza al día con el patrón semanal (lun, mié y vie reel 12:40; mar y jue carrusel 07:40; sáb y dom carrusel 10:40). Fuera de la ventana de cierre: periodos recientes; el jueves usa una base anual (SIVIGILA, hasta 2024). Temas del descubrimiento: lesiones por artefactos explosivos (jueves), zonas WiFi de Risaralda (sábado) y TRM (domingo). La serie «Lo que los datos no cuentan» va el miércoles 23 (cada 2 semanas desde la 50). Primera semana con campos de relato obligatorios (avisos en la 52, errores desde la 53). Sin preguntas del público en plan/notas.md. Secciones: AMB, SEG, MET, SOC, TER, CIE y ECO (la sección CIE no tenía piezas en las 3 semanas anteriores).",
+ "dias": [
+  {
+   "fecha": "2026-12-21",
+   "dia": "lunes",
+   "hora": "12:40",
+   "pieza": "video",
+   "formato": "A",
+   "seccion": "ambiente",
+   "codigo_seccion": "AMB",
+   "serie": "dato-de-hoy",
+   "bolsillo": false,
+   "tema": "Temperatura de la semana del 14 al 20 de diciembre frente a la misma semana de 2025",
+   "enfoque": "ultima_semana",
+   "territorio": "Colombia (departamentos)",
+   "fuentes": [
+    {
+     "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+     "dataset": "sbwg-7ju4",
+     "consulta": "datos/w52_temp_dic2026_estacion_dia.json"
+    },
+    {
+     "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+     "dataset": "sbwg-7ju4",
+     "consulta": "datos/w52_temp_dic2025_estacion_dia.json"
+    }
+   ],
+   "pregunta": "¿Qué tan caliente fue la semana antes de Navidad frente a la misma semana de 2025?",
+   "periodo": "Semana del 14 al 20 de diciembre de 2026 (última semana cerrada; al planificar la base llega hasta el 19) frente al 14–20 de diciembre de 2025, mismas estaciones",
+   "datos_recientes": true,
+   "hallazgo_preliminar": "Temperatura media diaria por estación (estaciones automáticas con al menos 12 lecturas al día y 5 días; se descartan lecturas de 0,0 °C y mayores de 45 °C): 22,7 °C del 14 al 19 de diciembre de 2026 (322 estaciones). En las 269 estaciones que midieron ambos años, la semana fue 2,0 °C más cálida que la del 14 al 19 de diciembre de 2025 (mediana de la diferencia +2,0 °C) y 264 de 269 registraron más calor. Frente a la semana anterior (7–12 dic.), +0,8 °C (271 de 310 estaciones más cálidas). Departamentos más cálidos: Bolívar 29,9 °C, Atlántico 29,7, Córdoba 29,7; más frescos: Caldas 15,7, Bogotá 16,0, Cundinamarca 16,6. Máximas: Chiriguaná (Cesar) 41,2 °C el 14 dic.; Puerto Libertador (Córdoba) 40,4 °C.",
+   "estado_datos": "verificado 20 dic. con datos consultados (hasta el 19 dic.). Por verificar: la estación de El Carmen de Bolívar (43,5 °C de máxima y mínimas nocturnas de 29–30 °C) parece atípica y queda fuera de la cifra de máximas hasta revisarla; completar el domingo 20 al producir",
+   "gancho": {
+    "tipo": "contraste",
+    "texto": "La semana antes de Navidad fue 2 grados más cálida que la misma semana de 2025: 264 de 269 estaciones midieron más calor."
+   },
+   "giro": {
+    "tipo": 2,
+    "texto": "Lo inesperado está dentro de la cifra: no lo arrastran unas pocas estaciones; de 269 que midieron ambos años, 264 registraron más calor."
+   },
+   "limite": {
+    "tipo": 1,
+    "texto": "Los datos del IDEAM llegan con rezago: el domingo 20 puede completarse después y mover el promedio unas décimas."
+   },
+   "pregunta_publico": "¿Cómo ha sentido usted el calor en su ciudad esta semana?",
+   "ab": null,
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "mapa3d",
+     "contenido": "Mapa 3D: temperatura media por estación del 14 al 20 de diciembre, por departamento con al menos 3 estaciones (leyenda: Bolívar, Atlántico, Córdoba)"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "+2,0 °C frente a la misma semana de 2025 (269 estaciones comunes)"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "264 de 269 estaciones más cálidas que hace un año"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Límite: el domingo 20 puede completarse después"
+    }
+   ],
+   "sonido": "piano",
+   "duracion": "corta",
+   "fondo": "marfil",
+   "transicion": "corte",
+   "apertura": "portada",
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Temperatura",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "No atribuir el calor a El Niño ni al cambio climático: la base no lo documenta. Comparar solo estaciones comunes. Revisar la estación atípica de El Carmen de Bolívar. DC-020 (14 dic.) y CR-014 (20 dic.) usaron la lluvia (s54a-sgyg): aquí la temperatura, otro conjunto.",
+   "alternativa": "Temperatura máxima por departamento de la misma semana (sbwg-7ju4, enfoque territorio_ranking) o, si la base no se actualiza, la semana del 7 al 13 de diciembre frente a la del 30 nov. al 6 dic.",
+   "foto": {
+    "opcional": true,
+    "minimo": 1,
+    "lista": [
+     "Portada: cielo despejado al mediodía sobre la ciudad o una calle con sombra marcada, vertical, sin rostros"
+    ],
+    "plazo": "2026-12-20 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-22",
+   "dia": "martes",
+   "hora": "07:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "sociedad",
+   "codigo_seccion": "SEG",
+   "serie": "dato-de-hoy",
+   "bolsillo": true,
+   "tema": "Carrusel: hurto a personas por día de la semana y qué pasa en Nochebuena y Navidad",
+   "enfoque": "dia_semana",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "4rxi-8m8d",
+     "consulta": "datos/w52_hurto_dia.json"
+    }
+   ],
+   "pregunta": "¿Qué día de la semana se registran más hurtos a personas y cómo se comportan el 24 y el 25 de diciembre?",
+   "periodo": "Octubre de 2026, último mes completo (noviembre está incompleto: 11.534 casos frente a 20.254 en octubre); diciembre de 2024 y 2025 como ciclo anterior",
+   "datos_recientes": true,
+   "hallazgo_preliminar": "Octubre de 2026: 20.254 hurtos a personas (suma de la columna cantidad). Promedio por día: viernes 746, sábado 737, jueves 680; lunes 541 y domingo 570 (el viernes, 38 % más que el lunes). Diciembre: promedio diario de 726 en 2024 y 647 en 2025; el 24 de diciembre se registraron 458 (2024) y 539 (2025), y el 25, 353 y 372, de los días con menos casos del mes. Diciembre tuvo menos casos que noviembre en 2024 (22.506 frente a 27.079) y en 2025 (20.065 frente a 20.682). Enero a octubre de 2026: 222.435, 10,5 % menos que en 2025 (248.627).",
+   "estado_datos": "verificado 20 dic. con datos consultados. Por verificar: la caída de octubre de 2026 frente a octubre de 2025 (−29 %) puede reflejar rezago o cambios de registro; no usarla como titular",
+   "gancho": {
+    "tipo": "pregunta",
+    "texto": "¿Qué día le pueden robar más? En octubre, el viernes: 746 hurtos por día, frente a 541 el lunes."
+   },
+   "giro": {
+    "tipo": 5,
+    "texto": "En 2024 y 2025, el 24 y el 25 de diciembre estuvieron entre los días con menos hurtos registrados del mes (353 y 372 el día de Navidad)."
+   },
+   "limite": {
+    "tipo": 1,
+    "texto": "Noviembre todavía está incompleto: las denuncias se suman por fecha del hecho y llegan con rezago, por eso se usa octubre."
+   },
+   "pregunta_publico": "¿Usted toma precauciones distintas en diciembre?",
+   "ab": null,
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Portada con foto: 746 hurtos por día los viernes de octubre"
+    },
+    {
+     "escena": 2,
+     "tipo": "texto",
+     "contenido": "Qué se mide: hurtos a personas registrados por la Policía, por fecha del hecho, octubre de 2026"
+    },
+    {
+     "escena": 3,
+     "tipo": "histograma3d",
+     "contenido": "Histograma 3D: hurtos por día, filas = semanas de octubre de 2026, columnas = lunes a domingo, foco en los viernes"
+    },
+    {
+     "escena": 4,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 5,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: hurtos por día del 1 de diciembre de 2025 al 6 de enero de 2026, marcas en el 24, el 25 y el 31 de diciembre"
+    },
+    {
+     "escena": 6,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 7,
+     "tipo": "cifra",
+     "contenido": "Giro: Navidad 2025, 372 hurtos frente a 647 de promedio diario en diciembre"
+    },
+    {
+     "escena": 8,
+     "tipo": "metodo",
+     "contenido": "Casos denunciados (suma de cantidad, no filas); fecha del hecho; noviembre incompleto"
+    },
+    {
+     "escena": 9,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 10,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Hurto",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "No sugerir que en Navidad «no roban»: son casos denunciados y el día festivo puede tener menos denuncias. CR-011 (15 dic.) hizo el ranking de ciudades: aquí el día de la semana. Sin fotos de personas identificables.",
+   "alternativa": "Homicidios por día de la semana en octubre de 2026 (m8fd-ahd9, dia_semana), con el mismo giro de diciembre si los datos lo sostienen.",
+   "foto": {
+    "opcional": false,
+    "minimo": 3,
+    "lista": [
+     "Portada: calle comercial con luces navideñas al anochecer, vertical, sin rostros reconocibles",
+     "Detalle: mano guardando el celular en un bolsillo delantero o en un bolso cerrado",
+     "Cámara de vigilancia en un poste o fachada, con el cielo de fondo"
+    ],
+    "plazo": "2026-12-21 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-23",
+   "dia": "miércoles",
+   "hora": "12:40",
+   "pieza": "video",
+   "formato": "G",
+   "seccion": "detras",
+   "codigo_seccion": "MET",
+   "serie": "no-cuentan",
+   "bolsillo": true,
+   "tema": "Lo que los datos no cuentan: la estafa no está en la base de delitos informáticos",
+   "enfoque": "proporcion",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Ministerio de Defensa Nacional",
+     "dataset": "4v6r-wu98",
+     "consulta": "datos/w52_informaticos_conducta_mes.json"
+    }
+   ],
+   "pregunta": "¿Qué cuenta, y qué no, la base de delitos informáticos en plena temporada de compras?",
+   "periodo": "Enero a octubre de 2026 (octubre, último mes completo; noviembre preliminar con 6.084 casos frente a 7.780 en octubre)",
+   "datos_recientes": true,
+   "hallazgo_preliminar": "Enero a octubre de 2026: 85.373 delitos informáticos (suma de cantidad; 60.318 en el mismo periodo de 2025). Todos corresponden a 10 conductas de los artículos 269A a 269J del Código Penal (Ley 1273 de 2009). Hurto por medios informáticos (269I): 49.516, el 58 %; acceso abusivo (269A) 15.740 (18,4 %); violación de datos personales (269F) 9.663 (11,3 %); transferencia no consentida de activos (269J) 5.716, que pasó de 2.534 en 2025. No aparece ninguna fila de estafa (artículo 246 del Código Penal): una estafa cometida por internet no se cuenta en esta base.",
+   "estado_datos": "verificado 20 dic. con datos consultados (lista completa de conductas). Por verificar al producir: el texto oficial de la Ley 1273 de 2009 y del artículo 246 en la Secretaría del Senado (secretariasenado.gov.co) para citarlos en el expediente",
+   "gancho": {
+    "tipo": "contraste",
+    "texto": "85.373 delitos informáticos en 2026 y ninguno es una estafa: la base no la incluye."
+   },
+   "giro": {
+    "tipo": 7,
+    "texto": "El dato inesperado es la base: cuenta artículos del Código Penal, no tipos de fraude; la estafa por internet se registra como estafa, en otro delito."
+   },
+   "limite": {
+    "tipo": 1,
+    "texto": "Octubre y noviembre todavía pueden subir: los casos se registran por fecha del hecho y llegan con rezago."
+   },
+   "pregunta_publico": "¿Usted sabe ante qué delito denunciar un fraude por internet?",
+   "ab": null,
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "item",
+     "contenido": "1 · Solo 10 conductas de la Ley 1273 de 2009 (artículos 269A a 269J)"
+    },
+    {
+     "escena": 2,
+     "tipo": "barras3d",
+     "contenido": "Barras 3D: casos por conducta, enero a octubre de 2026 (hurto por medios informáticos 49.516; acceso abusivo 15.740; datos personales 9.663; transferencia no consentida 5.716; suplantación de sitios web 3.151)"
+    },
+    {
+     "escena": 3,
+     "tipo": "item",
+     "contenido": "2 · La estafa (artículo 246) no está: va en otro delito"
+    },
+    {
+     "escena": 4,
+     "tipo": "item",
+     "contenido": "3 · Casi 6 de cada 10 casos son hurto por medios informáticos (58 %)"
+    }
+   ],
+   "sonido": "pad",
+   "duracion": "larga",
+   "fondo": "navy",
+   "transicion": "corte",
+   "apertura": "portada",
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#FraudeDigital",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "No decir cuántas estafas por internet hay: la base no lo permite. No dar consejos legales; solo describir qué cuenta la base. DC-018 (9 dic.) trató el rezago del último mes con este conjunto: aquí la definición de lo que cuenta. Hasta 45 s y 550 caracteres hablados (serie «Lo que los datos no cuentan»).",
+   "alternativa": "Lo que los datos no cuentan: filas frente a casos en la base de hurto (4rxi-8m8d, cantidad mayor que 1 por fila), en el reel del viernes si el miércoles no se sostiene.",
+   "foto": {
+    "opcional": true,
+    "minimo": 1,
+    "lista": [
+     "Portada: celular sobre una mesa con una pantalla de pago o de mensajes genérica, sin datos personales ni marcas"
+    ],
+    "plazo": "2026-12-22 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-24",
+   "dia": "jueves",
+   "hora": "07:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "sociedad",
+   "codigo_seccion": "SOC",
+   "serie": "perspectiva",
+   "bolsillo": false,
+   "tema": "Carrusel: lesiones por pólvora y artefactos explosivos, la temporada de diciembre y enero (SIVIGILA)",
+   "enfoque": "territorio_ranking",
+   "territorio": "Colombia (departamentos)",
+   "fuentes": [
+    {
+     "entidad": "Instituto Nacional de Salud",
+     "dataset": "wns8-p38i",
+     "consulta": "datos/w52_sivigila_polvora_semana.json"
+    },
+    {
+     "entidad": "Instituto Nacional de Salud",
+     "dataset": "wns8-p38i",
+     "consulta": "datos/w52_sivigila_polvora_depto.json"
+    },
+    {
+     "entidad": "Instituto Nacional de Salud",
+     "dataset": "wns8-p38i",
+     "consulta": "datos/w52_sivigila_eventos_anio.json"
+    }
+   ],
+   "pregunta": "¿Qué parte de las lesiones por pólvora y explosivos del año se notifica en la temporada de diciembre y enero, y en qué departamentos?",
+   "periodo": "2022 a 2024 por año completo; 2024 es el último año publicado",
+   "datos_recientes": false,
+   "ultimo_dato": "2024-12-31",
+   "hallazgo_preliminar": "Evento 452 de SIVIGILA, «lesiones por artefactos explosivos (pólvora y minas antipersonal)», suma de la columna conteo: 1.515 casos en 2022, 1.790 en 2023 y 2.212 en 2024 (+46 % en dos años). En 2024, la semana epidemiológica 1 (primera de enero) y las semanas 49 a 52 (diciembre) sumaron 1.428 casos, el 65 % del año. Semana 1: 62 (2022), 336 (2023), 596 (2024). Departamentos en 2024: Antioquia 231, Nariño 200, Bogotá 181, Cauca 153, Bolívar 146.",
+   "estado_datos": "verificado 20 dic. con datos consultados (tema del descubrimiento, base anual: datos_recientes false). Por verificar: la base no separa pólvora de minas antipersonal; confirmar al producir con el boletín oficial del Instituto Nacional de Salud (ins.gov.co) qué parte del evento es pólvora y citarlo solo si es de fuente oficial",
+   "gancho": {
+    "tipo": "contraste",
+    "texto": "En 2024, 65 % de las lesiones por pólvora y explosivos del año se notificaron en cinco semanas de diciembre y enero."
+   },
+   "giro": {
+    "tipo": 2,
+    "texto": "Lo inesperado está dentro de la cifra: el evento suma pólvora y minas antipersonal; la concentración en diciembre y enero apunta a la temporada, pero la base no las separa."
+   },
+   "limite": {
+    "tipo": 2,
+    "texto": "Son casos notificados al sistema de vigilancia en salud, y el evento junta pólvora y minas: no es solo pólvora."
+   },
+   "pregunta_publico": "¿En su municipio se permite la venta de pólvora en estas fiestas?",
+   "ab": null,
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Portada con foto: 65 % del año en cinco semanas"
+    },
+    {
+     "escena": 2,
+     "tipo": "texto",
+     "contenido": "Qué se mide: lesiones por artefactos explosivos notificadas a SIVIGILA, 2022 a 2024"
+    },
+    {
+     "escena": 3,
+     "tipo": "histograma3d",
+     "contenido": "Histograma 3D: casos por semana epidemiológica (filas: 2022, 2023, 2024; columnas: semanas 1, 2, 48 a 52), foco en la semana 1 de 2024 (596)"
+    },
+    {
+     "escena": 4,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 5,
+     "tipo": "mapa3d",
+     "contenido": "Mapa 3D: casos de 2024 por departamento de ocurrencia (leyenda: Antioquia, Nariño, Bogotá)"
+    },
+    {
+     "escena": 6,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 7,
+     "tipo": "cifra",
+     "contenido": "Giro: 1.515 → 2.212 casos de 2022 a 2024; el evento incluye minas antipersonal"
+    },
+    {
+     "escena": 8,
+     "tipo": "metodo",
+     "contenido": "Suma de conteo (la base ya viene agregada por semana y municipio); casos notificados; 2024, último año publicado"
+    },
+    {
+     "escena": 9,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 10,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#SaludPública",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "No mostrar lesionados, niños ni pólvora encendida; no relatar casos individuales. No afirmar que la pólvora explica el aumento: el evento incluye minas. Base anual hasta 2024: decirlo en pantalla («datos hasta 2024»). Si la revisión lo vuelve tema de víctimas del conflicto, pasar a la alternativa.",
+   "alternativa": "Carrusel: conexiones a las zonas WiFi gratuitas de Risaralda por mes (y8sd-5gra) y pasar al sábado la temperatura máxima por municipio (sbwg-7ju4, territorio_ranking).",
+   "foto": {
+    "opcional": false,
+    "minimo": 3,
+    "lista": [
+     "Portada: luces navideñas en un parque o una calle de noche, vertical, sin pólvora encendida",
+     "Aviso o valla de una campaña contra la pólvora en la calle o en una entidad pública",
+     "Fachada de un centro de salud o servicio de urgencias por fuera, sin personas identificables"
+    ],
+    "plazo": "2026-12-23 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-25",
+   "dia": "viernes",
+   "hora": "12:40",
+   "pieza": "video",
+   "formato": "E",
+   "seccion": "por_dentro",
+   "codigo_seccion": "TER",
+   "serie": "contratometro",
+   "bolsillo": false,
+   "tema": "Contratómetro: contratos firmados por el Estado en la semana antes de Navidad",
+   "enfoque": "territorio_ranking",
+   "territorio": "Colombia (departamentos)",
+   "fuentes": [
+    {
+     "entidad": "Agencia Nacional de Contratación Pública",
+     "dataset": "jbjy-vk9h",
+     "consulta": "datos/w52_contratos_semana_depto_2026.json"
+    },
+    {
+     "entidad": "Agencia Nacional de Contratación Pública",
+     "dataset": "jbjy-vk9h",
+     "consulta": "datos/w52_contratos_semana_depto_2025.json"
+    },
+    {
+     "entidad": "Agencia Nacional de Contratación Pública",
+     "dataset": "jbjy-vk9h",
+     "consulta": "datos/w52_contratos_dia.json"
+    }
+   ],
+   "pregunta": "¿Cuántos contratos firmaron las entidades públicas en la semana del 14 al 20 de diciembre, frente a la misma semana de 2025, y dónde?",
+   "periodo": "Semana del 14 al 20 de diciembre de 2026 (última semana cerrada) frente al 15–21 de diciembre de 2025",
+   "datos_recientes": true,
+   "hallazgo_preliminar": "Con datos cargados hasta el 17 dic.: 6.665 contratos firmados del 14 al 20 de diciembre de 2026 por 4,7 billones de pesos, frente a 9.770 (4,7 billones) del 15 al 21 de diciembre de 2025. Lunes a jueves: 6.664 frente a 7.927 (−16 %). Por departamento de la entidad: Bogotá 1.447 (2.812 en 2025), Antioquia 751, Valle del Cauca 523, Santander 484. Modalidad: contratación directa 2.967 (45 %), mínima cuantía 1.423. En 2025, el 29, 30 y 31 de diciembre sumaron 6.786 contratos.",
+   "estado_datos": "preliminar: la base se carga con rezago (17 dic. con 1.146 contratos y 18 dic. con 1). Recalcular al producir con la semana completa. Por verificar: 6 contratos del Instituto para el Desarrollo de Antioquia suman 1,73 billones (revisar valores atípicos antes de usar montos)",
+   "gancho": {
+    "tipo": "contraste",
+    "texto": "En la semana antes de Navidad, el Estado firmó 6.665 contratos; en la misma semana de 2025 fueron 9.770."
+   },
+   "giro": {
+    "tipo": 5,
+    "texto": "En 2025, solo el 29, el 30 y el 31 de diciembre sumaron 6.786 contratos, casi lo de toda una semana de diciembre."
+   },
+   "limite": {
+    "tipo": 1,
+    "texto": "La base se carga con rezago: la semana todavía puede sumar contratos y acercarse a la de 2025."
+   },
+   "pregunta_publico": "¿Usted ha revisado qué contrató la alcaldía de su municipio este año?",
+   "ab": null,
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "comparar",
+     "contenido": "Antes y ahora: 9.770 contratos (15–21 dic. 2025) frente a 6.665 (14–20 dic. 2026, preliminar); delta −32 %"
+    },
+    {
+     "escena": 2,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: contratos firmados por semana, julio a diciembre de 2026, con marca en la semana del 14 al 20 de diciembre"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "6.786 contratos en los tres últimos días de 2025"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Bogotá, Antioquia y Valle encabezan; la semana puede sumar contratos"
+    }
+   ],
+   "sonido": "pulso",
+   "duracion": "media",
+   "fondo": "marfil",
+   "transicion": "barrido",
+   "apertura": "portada",
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#ContrataciónPública",
+    "#SECOP"
+   ],
+   "riesgos": "No sugerir irregularidad por la contratación de fin de año: la base no lo dice. Contar contratos firmados (fecha_de_firma), no procesos. Valores en pesos corrientes; revisar atípicos. DC-022 (18 dic.) usó este conjunto con enfoque contratacion (Bogotá): aquí ranking nacional por departamento; 7 días de separación.",
+   "alternativa": "Contratómetro: contratos de la Gobernación de Boyacá en diciembre (jbjy-vk9h filtrado por entidad, territorio_serie) o procesos publicados en la semana (p6dx-8zbt, ultima_semana).",
+   "foto": {
+    "opcional": true,
+    "minimo": 1,
+    "lista": [
+     "Portada: fachada de una alcaldía o gobernación con la bandera, vertical, sin personas identificables"
+    ],
+    "plazo": "2026-12-24 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-26",
+   "dia": "sábado",
+   "hora": "10:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "investiga",
+   "codigo_seccion": "CIE",
+   "serie": "dato-de-hoy",
+   "bolsillo": true,
+   "tema": "Carrusel: conexiones a las zonas WiFi gratuitas de Risaralda en 2026",
+   "enfoque": "territorio_ranking",
+   "territorio": "Risaralda",
+   "fuentes": [
+    {
+     "entidad": "Gobernación de Risaralda",
+     "dataset": "y8sd-5gra",
+     "consulta": "datos/w52_wifi_risaralda.json"
+    }
+   ],
+   "pregunta": "¿Cuánto se usan las zonas WiFi gratuitas de Risaralda y en qué municipios?",
+   "periodo": "Febrero a noviembre de 2026 (noviembre, último mes publicado)",
+   "datos_recientes": true,
+   "hallazgo_preliminar": "3.228.514 conexiones registradas de febrero a noviembre de 2026 en 81 zonas WiFi gratuitas de 14 municipios. Santa Rosa de Cabal 573.605 (11 zonas) supera a Dosquebradas 511.399 (14) y a Pereira 324.138 (10). Por zona, Pueblo Rico 65.243 conexiones por zona (4 zonas). Por mes: julio 477.565 (máximo), noviembre 304.758 (−25 % frente a octubre, 404.151); septiembre 151.603 y febrero 13.063 (inicio del registro).",
+   "estado_datos": "verificado 20 dic. con datos consultados (tema del descubrimiento). Por verificar: la caída de septiembre (151.603) y el arranque de febrero; confirmar en la descripción del conjunto si una conexión es una sesión del portal cautivo",
+   "gancho": {
+    "tipo": "contraste",
+    "texto": "Santa Rosa de Cabal registra más conexiones al WiFi gratuito que Pereira: 573.605 frente a 324.138 en 2026."
+   },
+   "giro": {
+    "tipo": 3,
+    "texto": "Santa Rosa de Cabal, y no la capital, encabeza la lista; por zona, la primera es Pueblo Rico, con más de 65.000 conexiones en cada una."
+   },
+   "limite": {
+    "tipo": 2,
+    "texto": "Son conexiones registradas en el portal, no personas: una misma persona puede conectarse muchas veces."
+   },
+   "pregunta_publico": "¿Usted usa las zonas WiFi gratuitas de su municipio?",
+   "ab": null,
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Portada con foto: 3,2 millones de conexiones gratuitas"
+    },
+    {
+     "escena": 2,
+     "tipo": "texto",
+     "contenido": "Qué se mide: conexiones al portal de las zonas WiFi gratuitas de la Gobernación, febrero a noviembre de 2026"
+    },
+    {
+     "escena": 3,
+     "tipo": "histograma3d",
+     "contenido": "Histograma 3D: conexiones por mes (columnas: marzo a noviembre) en los 6 municipios con más conexiones (filas), foco en Santa Rosa de Cabal en julio"
+    },
+    {
+     "escena": 4,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 5,
+     "tipo": "barras",
+     "contenido": "Barras 3D: conexiones por zona en cada municipio (Pueblo Rico 65.243, Santuario 56.293, Quinchía 52.671, Santa Rosa 52.146, Belén de Umbría 39.838), resaltar 0"
+    },
+    {
+     "escena": 6,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 7,
+     "tipo": "cifra",
+     "contenido": "Giro: Santa Rosa 573.605 frente a Pereira 324.138"
+    },
+    {
+     "escena": 8,
+     "tipo": "metodo",
+     "contenido": "Conexiones, no personas; 81 zonas en 14 municipios; febrero con registro parcial"
+    },
+    {
+     "escena": 9,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 10,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#CTeI",
+    "#Risaralda"
+   ],
+   "riesgos": "No comparar con otros departamentos (la base es solo de Risaralda). No inferir calidad del servicio. Fotos genéricas si el usuario no está en Risaralda: decir «Imagen de referencia» sin lugar.",
+   "alternativa": "Carrusel: grupos de investigación de la Institución Universitaria de Barranquilla por tipología (cse2-r5ue, base anual, modalidad).",
+   "foto": {
+    "opcional": false,
+    "minimo": 3,
+    "lista": [
+     "Portada: parque o plaza con aviso de zona WiFi gratuita, vertical (en Risaralda si puede estar allí; si no, cualquier municipio, sin decir el lugar)",
+     "Detalle: manos con un celular conectándose a una red, sin datos personales en pantalla",
+     "Persona de espaldas usando el celular en una banca de parque"
+    ],
+    "plazo": "2026-12-25 22:00"
+   }
+  },
+  {
+   "fecha": "2026-12-27",
+   "dia": "domingo",
+   "hora": "10:40",
+   "pieza": "carrusel",
+   "formato": "carrusel",
+   "seccion": "cifras",
+   "codigo_seccion": "ECO",
+   "serie": "dato-de-hoy",
+   "bolsillo": true,
+   "tema": "Carrusel: el dólar en la semana de Navidad frente a la de 2025",
+   "enfoque": "ultima_semana",
+   "territorio": "Colombia",
+   "fuentes": [
+    {
+     "entidad": "Superintendencia Financiera de Colombia",
+     "dataset": "32sa-8pi3",
+     "consulta": "datos/trm_diaria.json"
+    }
+   ],
+   "pregunta": "¿Cuánto vale el dólar en la semana de Navidad frente a la misma semana de 2025?",
+   "periodo": "Semana del 21 al 27 de diciembre de 2026 (TRM vigente, conocida desde el jueves 24) frente al 22–28 de diciembre de 2025",
+   "datos_recientes": true,
+   "hallazgo_preliminar": "TRM promedio de la semana del 14 al 20 de diciembre de 2026: 3.477,38 pesos, frente a 3.832,94 del 15 al 21 de diciembre de 2025 (−9,3 %, unos 356 pesos menos). Semana de Navidad de 2025 (22–28 dic.): 3.745,14. TRM vigente del 19 al 21 de diciembre de 2026: 3.445,69. En 2026, máximo de 3.797,64 (4 de marzo) y mínimo de 3.048,12 (22 de agosto). Promedio semanal: de 3.165,7 (26 oct.) a 3.545,5 (23 nov.). Ejemplo (cálculo propio): 500 dólares equivalen a unos 178.000 pesos menos que hace un año.",
+   "estado_datos": "verificado 20 dic. con datos consultados; la semana del 21 al 27 se completa con la consulta recurrente trm_diaria (datos.yml) antes de producir",
+   "gancho": {
+    "tipo": "contraste",
+    "texto": "El dólar de esta Navidad cuesta unos 350 pesos menos que el de la Navidad de 2025."
+   },
+   "giro": {
+    "tipo": 4,
+    "texto": "Para quien recibe 500 dólares, equivale a unos 178.000 pesos menos que hace un año (cálculo propio con la TRM)."
+   },
+   "limite": {
+    "tipo": 2,
+    "texto": "La TRM es el promedio de las operaciones del mercado; el precio de una casa de cambio es otro."
+   },
+   "pregunta_publico": "¿Usted recibe o envía dinero desde el exterior en estas fiestas?",
+   "ab": null,
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "portada",
+     "contenido": "Portada con foto: unos 350 pesos menos que en la Navidad de 2025"
+    },
+    {
+     "escena": 2,
+     "tipo": "texto",
+     "contenido": "Qué se mide: TRM vigente cada día, semana del 21 al 27 de diciembre de 2026 y de 2025"
+    },
+    {
+     "escena": 3,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: TRM promedio por semana, julio a diciembre de 2026, marcas en el mínimo de agosto y la semana de Navidad"
+    },
+    {
+     "escena": 4,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 5,
+     "tipo": "barras",
+     "contenido": "Barras 3D: TRM promedio de las semanas de Navidad de 2025 y 2026 y de las tres semanas previas de 2026"
+    },
+    {
+     "escena": 6,
+     "tipo": "foto",
+     "contenido": "Foto"
+    },
+    {
+     "escena": 7,
+     "tipo": "cifra",
+     "contenido": "Giro: 500 dólares, unos 178.000 pesos menos (cálculo propio)"
+    },
+    {
+     "escena": 8,
+     "tipo": "metodo",
+     "contenido": "La TRM del fin de semana y los festivos repite la del último día hábil; promedio de operaciones, no precio de casa de cambio"
+    },
+    {
+     "escena": 9,
+     "tipo": "fuente",
+     "contenido": "Fuente"
+    },
+    {
+     "escena": 10,
+     "tipo": "cierre",
+     "contenido": "Cierre"
+    }
+   ],
+   "sensible": false,
+   "hashtags": [
+    "#DataColombia",
+    "#Economía",
+    "#DatosAbiertos"
+   ],
+   "riesgos": "No dar consejos de compra o venta de divisas. No explicar el movimiento del dólar: la base no lo documenta. CR (10 dic.) cruzó la TRM con el carbón y DC-013 (28 nov.) hizo la serie histórica: aquí la última semana.",
+   "alternativa": "Ampliación del reel del lunes (temperatura, sbwg-7ju4) con las máximas por municipio y 2–3 cifras nuevas (\"amplia\": código del reel del lunes).",
+   "foto": {
+    "opcional": false,
+    "minimo": 3,
+    "lista": [
+     "Portada: fachada o vitrina de una casa de cambio con el tablero de precios, vertical, sin rostros",
+     "Detalle: billetes de pesos colombianos y de dólares sobre una mesa",
+     "Calle comercial en temporada navideña, sin rostros reconocibles"
+    ],
+    "plazo": "2026-12-26 22:00"
+   }
+  }
+ ]
+}
