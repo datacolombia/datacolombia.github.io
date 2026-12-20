@@ -7,7 +7,7 @@
  "busqueda": "accidentes de tránsito",
  "url": "https://www.datos.gov.co/d/uav5-b85g",
  "descripcion": "homicidio no intencional como resultado de un comportamiento negligente, temerario o descuidado durante la utilización de un vehículo que no esté dirigido intencionalmente\na la víctima. Se mide en víctimas",
- "dias_desde_actualizacion": 3,
+ "dias_desde_actualizacion": 4,
  "vistas_mes": 163,
  "categoria": "Seguridad y Defensa",
  "fechas": [
@@ -16,11 +16,11 @@
  "_anios": [],
  "familia": "accidentes de tránsito",
  "columnas": {
-  "departamento": "Text",
-  "cod_muni": "Text",
   "fecha_hecho": "Calendar date",
-  "cod_depto": "Text",
+  "cod_muni": "Text",
   "municipio": "Text",
+  "cod_depto": "Text",
+  "departamento": "Text",
   "cantidad": "Number"
  },
  "perfil": {
@@ -97,5 +97,5 @@
   ],
   "filas_total": 129696
  },
- "extraido": "2026-12-20T07:54:03.530030+00:00"
+ "extraido": "2026-12-20T15:43:24.601900+00:00"
 }

@@ -2,13 +2,13 @@
  "id": "gepp-dxcs",
  "nombre": "VIOLENCIA INTRAFAMILIAR",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.757,
+ "puntaje": 3.758,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/gepp-dxcs",
  "descripcion": "Se define toda acción en la que se maltrate física o psicológicamente a cualquier miembro del núcleo familiar o, cuando la persona que realice el maltrato esté encargada del cuidado de uno o varios miembros de una familia en su domicilio o residencia. Se mide en víctimas.",
- "dias_desde_actualizacion": 3,
- "vistas_mes": 296,
+ "dias_desde_actualizacion": 4,
+ "vistas_mes": 297,
  "categoria": "Seguridad y Defensa",
  "fechas": [
   "fecha_hecho"
@@ -16,13 +16,13 @@
  "_anios": [],
  "familia": "Seguridad y Defensa",
  "columnas": {
-  "municipio": "Text",
+  "cod_muni": "Text",
+  "cod_depto": "Text",
   "cantidad": "Number",
   "zona": "Text",
-  "cod_depto": "Text",
-  "fecha_hecho": "Calendar date",
+  "municipio": "Text",
   "departamento": "Text",
-  "cod_muni": "Text"
+  "fecha_hecho": "Calendar date"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
@@ -98,5 +98,5 @@
   ],
   "filas_total": 683832
  },
- "extraido": "2026-12-20T07:54:03.530030+00:00"
+ "extraido": "2026-12-20T15:43:24.601900+00:00"
 }

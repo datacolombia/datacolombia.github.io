@@ -2,13 +2,13 @@
  "id": "sgfv-3yp8",
  "nombre": "Velocidad del Viento",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.20785,
+ "puntaje": 4.209,
  "en_catalogo": false,
  "busqueda": "calidad del aire",
  "url": "https://www.datos.gov.co/d/sgfv-3yp8",
  "descripcion": "Contiene datos de humedad del aire registrada a 2 metros y cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM).",
- "dias_desde_actualizacion": 0,
- "vistas_mes": 803,
+ "dias_desde_actualizacion": 1,
+ "vistas_mes": 805,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
@@ -16,18 +16,18 @@
  "_anios": [],
  "familia": "calidad del aire",
  "columnas": {
+  "longitud": "Number",
+  "fechaobservacion": "Calendar date",
+  "departamento": "Text",
+  "valorobservado": "Number",
+  "municipio": "Text",
+  "nombreestacion": "Text",
   "latitud": "Number",
   "zonahidrografica": "Text",
-  "codigoestacion": "Text",
-  "unidadmedida": "Text",
-  "nombreestacion": "Text",
-  "valorobservado": "Number",
-  "fechaobservacion": "Calendar date",
-  "municipio": "Text",
-  "departamento": "Text",
   "codigosensor": "Text",
-  "longitud": "Number",
-  "descripcionsensor": "Text"
+  "unidadmedida": "Text",
+  "descripcionsensor": "Text",
+  "codigoestacion": "Text"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -104,5 +104,5 @@
   ],
   "filas_total": 180418587
  },
- "extraido": "2026-12-20T07:54:03.530030+00:00"
+ "extraido": "2026-12-20T15:43:24.601900+00:00"
 }

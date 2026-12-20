@@ -8,7 +8,7 @@
  "url": "https://www.datos.gov.co/d/qzsc-9esp",
  "descripcion": "Este conjunto de datos contiene la información correspondiente a los últimos dos meses previos a la fecha de corte actual. Para consultar la información histórica ir al vínculo: https://www.datos.gov.co/Econom-a-y-Finanzas/Tasas-de-inter-s-activas-por-tipo-de-cr-dito/w9zh-vetq/about_data \n\nA partir ",
  "dias_desde_actualizacion": 1,
- "vistas_mes": 3815,
+ "vistas_mes": 3813,
  "categoria": "Economía y Finanzas",
  "fechas": [
   "fecha_corte"
@@ -16,29 +16,29 @@
  "_anios": [],
  "familia": "Economía y Finanzas",
  "columnas": {
-  "fecha_corte": "Calendar date",
-  "sexo": "Text",
-  "codigo_municipio": "Text",
-  "tipo_de_cr_dito": "Text",
-  "tipo_entidad": "Number",
-  "montos_desembolsados": "Number",
-  "tasa_efectiva_promedio": "Number",
-  "numero_de_creditos": "Number",
-  "tipo_de_tasa": "Text",
-  "codigo_ciiu": "Text",
-  "tipo_de_garant_a": "Text",
-  "clase_deudor": "Text",
-  "nombre_tipo_entidad": "Text",
-  "margen_adicional_a_la": "Number",
-  "codigo_entidad": "Number",
-  "grupo_etnico": "Text",
-  "tipo_de_persona": "Text",
-  "rango_monto_desembolsado": "Text",
-  "nombre_entidad": "Text",
   "tama_o_de_empresa": "Text",
+  "clase_deudor": "Text",
+  "grupo_etnico": "Text",
+  "tipo_de_cr_dito": "Text",
   "antiguedad_de_la_empresa": "Text",
+  "tipo_de_persona": "Text",
+  "codigo_ciiu": "Text",
   "producto_de_cr_dito": "Text",
-  "plazo_de_cr_dito": "Text"
+  "nombre_tipo_entidad": "Text",
+  "tipo_entidad": "Number",
+  "margen_adicional_a_la": "Number",
+  "tipo_de_garant_a": "Text",
+  "sexo": "Text",
+  "numero_de_creditos": "Number",
+  "plazo_de_cr_dito": "Text",
+  "fecha_corte": "Calendar date",
+  "tasa_efectiva_promedio": "Number",
+  "montos_desembolsados": "Number",
+  "tipo_de_tasa": "Text",
+  "rango_monto_desembolsado": "Text",
+  "codigo_municipio": "Text",
+  "codigo_entidad": "Number",
+  "nombre_entidad": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_corte",
@@ -72,5 +72,5 @@
   ],
   "filas_total": 10511869
  },
- "extraido": "2026-12-20T07:54:03.530030+00:00"
+ "extraido": "2026-12-20T15:43:24.601900+00:00"
 }

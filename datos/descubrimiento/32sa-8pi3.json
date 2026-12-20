@@ -8,7 +8,7 @@
  "url": "https://www.datos.gov.co/d/32sa-8pi3",
  "descripcion": "La Tasa de Cambio Representativa del Mercado–TRM corresponde al promedio ponderado de las operaciones de compra y venta de contado de dólares de los Estados Unidos de América a cambio de moneda legal colombiana.\nSe adjunta archivo con explicación detallada.",
  "dias_desde_actualizacion": 1,
- "vistas_mes": 13933,
+ "vistas_mes": 13897,
  "categoria": "Economía y Finanzas",
  "fechas": [
   "vigenciadesde",
@@ -62,5 +62,5 @@
   "ultimo_mes_posible_preliminar": false,
   "filas_total": 8409
  },
- "extraido": "2026-12-20T07:54:03.530030+00:00"
+ "extraido": "2026-12-20T15:43:24.601900+00:00"
 }

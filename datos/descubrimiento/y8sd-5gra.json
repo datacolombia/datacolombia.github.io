@@ -7,7 +7,7 @@
  "busqueda": "conectividad internet",
  "url": "https://www.datos.gov.co/d/y8sd-5gra",
  "descripcion": "Información estadística mensual sobre la cantidad de conexiones registradas en el portal cautivo en las zonas WiFi gratuitas del departamento de Risaralda, desagregada por municipio, ubicación y mes.",
- "dias_desde_actualizacion": 5,
+ "dias_desde_actualizacion": 6,
  "vistas_mes": 35,
  "categoria": "Ciencia, Tecnología e Innovación",
  "fechas": [],
@@ -66,5 +66,5 @@
   ],
   "filas_total": 791
  },
- "extraido": "2026-12-20T07:54:03.530030+00:00"
+ "extraido": "2026-12-20T15:43:24.601900+00:00"
 }

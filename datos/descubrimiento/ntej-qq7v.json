@@ -2,13 +2,13 @@
  "id": "ntej-qq7v",
  "nombre": "LESIONES ACCIDENTES DE TRÁNSITO",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.8927499999999995,
+ "puntaje": 3.8915999999999995,
  "en_catalogo": false,
  "busqueda": "accidentes de tránsito",
  "url": "https://www.datos.gov.co/d/ntej-qq7v",
  "descripcion": "es toda acción donde una persona causa algún tipo de daño o lesión corporal a otra mediante la participación de cualquier vehículo (accidente de tránsito), se mide en víctimas.",
  "dias_desde_actualizacion": 32,
- "vistas_mes": 239,
+ "vistas_mes": 238,
  "categoria": "Seguridad y Defensa",
  "fechas": [
   "fecha_hecho"
@@ -17,11 +17,11 @@
  "familia": "accidentes de tránsito",
  "columnas": {
   "cod_depto": "Text",
-  "cod_muni": "Text",
-  "fecha_hecho": "Calendar date",
-  "cantidad": "Number",
   "departamento": "Text",
-  "municipio": "Text"
+  "fecha_hecho": "Calendar date",
+  "municipio": "Text",
+  "cantidad": "Number",
+  "cod_muni": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
@@ -96,5 +96,5 @@
   ],
   "filas_total": 647958
  },
- "extraido": "2026-12-20T07:54:03.530030+00:00"
+ "extraido": "2026-12-20T15:43:24.601900+00:00"
 }

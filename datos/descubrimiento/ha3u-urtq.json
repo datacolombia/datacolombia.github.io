@@ -7,7 +7,7 @@
  "busqueda": "accidentes de tránsito",
  "url": "https://www.datos.gov.co/d/ha3u-urtq",
  "descripcion": "Conjunto de datos que contiene información estadística sobre las muertes ocasionadas por eventos relacionados con accidentes de tránsito en el municipio de Armenia, Quindío, durante el periodo comprendido entrediferentes periodos\n\nLa información permite caracterizar los casos registrados a partir de",
- "dias_desde_actualizacion": 3,
+ "dias_desde_actualizacion": 4,
  "vistas_mes": 8,
  "categoria": "Salud y Protección Social",
  "fechas": [
@@ -87,5 +87,5 @@
   ],
   "filas_total": 428
  },
- "extraido": "2026-12-20T07:54:03.530030+00:00"
+ "extraido": "2026-12-20T15:43:24.601900+00:00"
 }
