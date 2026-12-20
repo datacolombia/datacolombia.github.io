@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-20T12:21:24.490052+00:00",
+ "revisado": "2026-12-20T20:58:57.774007+00:00",
  "conjuntos": [
   {
    "n": 1,
@@ -69,35 +69,35 @@
    "id": "s54a-sgyg",
    "conjunto": "Precipitación",
    "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
-   "actualizado": "2026-12-19T14:57:50+00:00"
+   "actualizado": "2026-12-20T16:17:26+00:00"
   },
   {
    "n": 11,
    "id": "sbwg-7ju4",
    "conjunto": "Temperatura ambiente del aire",
    "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
-   "actualizado": "2026-12-19T14:58:00+00:00"
+   "actualizado": "2026-12-20T16:17:35+00:00"
   },
   {
    "n": 12,
    "id": "p6dx-8zbt",
    "conjunto": "SECOP II - Procesos de Contratación",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "actualizado": "2026-12-19T17:15:35+00:00"
+   "actualizado": "2026-12-20T17:03:25+00:00"
   },
   {
    "n": 13,
    "id": "jbjy-vk9h",
    "conjunto": "SECOP II - Contratos Electrónicos",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "actualizado": "2026-12-19T18:22:39+00:00"
+   "actualizado": "2026-12-20T18:21:00+00:00"
   },
   {
    "n": 14,
    "id": "esjx-krut",
    "conjunto": "Contratación Municipio de Cúcuta (SECOP II)",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "actualizado": "2026-12-19T17:15:35+00:00"
+   "actualizado": "2026-12-20T17:03:25+00:00"
   }
  ]
 }
