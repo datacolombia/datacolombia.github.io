@@ -1,0 +1,61 @@
+{
+ "tema": "Temperatura del 14 al 19 de diciembre de 2026 frente a 2025",
+ "transicion": "corte",
+ "tarjetas": [
+  {
+   "ov": "Temperatura media · 14 al 19 dic.",
+   "big": 2.0,
+   "dec": 1,
+   "pre": "+",
+   "suf": " °C",
+   "desc": "frente a 2025: 22,5 °C, antes 20,5 °C",
+   "fondo": "marfil",
+   "mapa3d": {
+    "CHOCO": 3.9,
+    "QUINDIO": 2.9,
+    "CAUCA": 2.8,
+    "ATLANTICO": 2.5,
+    "SANTANDER": 2.4,
+    "ANTIOQUIA": 2.4,
+    "VALLE DEL CAUCA": 2.3,
+    "NARINO": 2.3,
+    "CALDAS": 2.3,
+    "NORTE DE SANTANDER": 2.2,
+    "HUILA": 2.2,
+    "SUCRE": 2.1,
+    "CESAR": 2.1,
+    "TOLIMA": 1.9,
+    "BOGOTA": 1.9,
+    "CUNDINAMARCA": 1.8,
+    "CORDOBA": 1.8,
+    "MAGDALENA": 1.7,
+    "BOYACA": 1.6,
+    "BOLIVAR": 1.6,
+    "CAQUETA": 1.3,
+    "META": 1.1,
+    "CASANARE": 1.1,
+    "LA GUAJIRA": 0.8
+   },
+   "mapa3d_top": 3
+  },
+  {
+   "ov": "Cambio por departamento · °C",
+   "big": null,
+   "frase": "Subió en los [24 departamentos] con datos comparables. Chocó: +3,9 °C.",
+   "fondo": "marfil"
+  },
+  {
+   "ov": "265 estaciones con datos en los dos años",
+   "big": 261,
+   "dec": 0,
+   "desc": "midieron más calor que hace un año",
+   "fondo": "marfil"
+  },
+  {
+   "ov": "Cómo leer este dato",
+   "big": null,
+   "frase": "Falta el [domingo 20]: el promedio puede moverse unas décimas.",
+   "fondo": "marfil"
+  }
+ ]
+}

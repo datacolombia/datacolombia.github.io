@@ -1,0 +1,142 @@
+{
+ "codigo": "DC-023",
+ "estado": "listo",
+ "publicar_en": "2026-12-21T12:40:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Temperatura de la semana del 14 al 19 de diciembre de 2026 frente a los mismos días de 2025",
+ "enfoque": "ultima_semana",
+ "territorio": "Colombia",
+ "seccion": "ambiente",
+ "codigo_seccion": "AMB",
+ "serie": "dato-de-hoy",
+ "bolsillo": false,
+ "formato": "A",
+ "apertura": "portada",
+ "sonido": "piano",
+ "duracion": "corta",
+ "fondo": "marfil",
+ "transicion": "corte",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-12-19",
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "La semana antes de Navidad fue 2 grados más cálida que los mismos días de 2025: 261 de 265 estaciones midieron más calor."
+ },
+ "giro": {
+  "tipo": 2,
+  "texto": "Lo inesperado está dentro de la cifra: no lo arrastran unas pocas estaciones; de 265 que midieron ambos años, 261 registraron más calor (98 de cada 100)."
+ },
+ "limite": {
+  "tipo": 1,
+  "texto": "La base aún no publica el domingo 20: cuando llegue, el promedio puede moverse unas décimas."
+ },
+ "pregunta_publico": "¿Cómo ha sentido usted el calor en su ciudad esta semana?",
+ "ab": null,
+ "cambio": "Semana del 14 al 19 de diciembre (lunes a sábado): al producir, la base (actualizada el 20 dic. 16:17 UTC) aún no trae el domingo 20. Control de estaciones atípicas: se excluyen El Carmen de Bolívar (máxima de 43,5 °C y mínimas nocturnas de 29–30 °C, ya señalada en el plan) y tres estaciones cuya diferencia frente a 2025 se aleja más de 4 °C de la mediana (Armenia +10,2, Circasia +6,5 y Albania −4,4 °C): 265 estaciones comparables y 261 más cálidas (no 269 y 264). Gráfica principal: el mapa 3D muestra el cambio frente a 2025 por departamento (24 departamentos, todos en aumento) y va con la cifra en la escena 1 para que la huella no repita la cifra como principal del video anterior (DC-022); las temperaturas más altas (Atlántico y Córdoba, 29,7 °C) pasan a los textos. Control del titular con la serie diaria de diciembre (consulta w52_temp_serie_dic): del 14 al 19 de diciembre de 2023, 2024 y 2025 el promedio simple de lecturas fue 21,0, 22,2 y 21,0 °C; en 2026, 24,2 °C. Sin foto: no llegó y el banco no tiene una del tema.",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "mapa3d",
+   "contenido": "Cifra +2,0 °C (265 estaciones comunes: 22,5 frente a 20,5 °C) con mapa 3D del cambio frente a 2025 por departamento con al menos 3 estaciones comparables (leyenda: Chocó, Quindío, Cauca)"
+  },
+  {
+   "escena": 2,
+   "tipo": "frase",
+   "contenido": "Subió en los 24 departamentos con datos comparables; Chocó +3,9 °C"
+  },
+  {
+   "escena": 3,
+   "tipo": "cifra",
+   "contenido": "261 de 265 estaciones más cálidas que hace un año"
+  },
+  {
+   "escena": 4,
+   "tipo": "frase",
+   "contenido": "Límite: falta el domingo 20"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+   "dataset": "sbwg-7ju4",
+   "nombre": "Temperatura Ambiente del Aire (7 al 19 de diciembre de 2026)",
+   "consulta": "datos/w52_temp_dic2026_estacion_dia.json"
+  },
+  {
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+   "dataset": "sbwg-7ju4",
+   "nombre": "Temperatura Ambiente del Aire (14 al 21 de diciembre de 2025)",
+   "consulta": "datos/w52_temp_dic2025_estacion_dia.json"
+  },
+  {
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+   "dataset": "sbwg-7ju4",
+   "nombre": "Temperatura Ambiente del Aire (serie diaria de diciembre, control)",
+   "consulta": "datos/w52_temp_serie_dic.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "Dos grados más",
+   "que hace un año"
+  ],
+  "tema": "El dato de hoy · Temperatura",
+  "hallazgo_num": "+2,0 °C",
+  "hallazgo_txt": "frente a los mismos días de 2025",
+  "periodo": "14 al 19 dic. 2026",
+  "fecha": "21 dic. 2026",
+  "lectura": "265 estaciones comparables; falta el domingo 20.",
+  "entidades": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+  "grafica": 0
+ },
+ "escenas": [
+  {
+   "narracion": "En Colombia, la semana antes de Navidad fue dos grados más cálida que hace un año.",
+   "min": 4.6
+  },
+  {
+   "narracion": "Subió en los 24 departamentos con datos; en Chocó, casi cuatro grados.",
+   "min": 4.0
+  },
+  {
+   "narracion": "No son unas pocas estaciones: 98 de cada 100 midieron más calor.",
+   "min": 4.0
+  },
+  {
+   "narracion": "Aún falta el domingo 20, que puede mover el promedio unas décimas.",
+   "min": 3.6
+  }
+ ],
+ "cierre": 2.0,
+ "expediente": {
+  "pregunta": "¿Qué tan cálida fue la semana antes de Navidad frente a los mismos días de 2025?",
+  "metodo": "Temperatura media diaria por estación del conjunto Temperatura Ambiente del Aire del IDEAM (sbwg-7ju4), calculada en la consulta como promedio de las lecturas de cada día. Control de calidad: se usan solo los días con al menos 12 lecturas y se descartan los días con alguna lectura de 0,0 °C o menos o mayor de 45 °C (posible falla del sensor); cada estación necesita al menos 5 de los 6 días. Se excluyen por valores atípicos la estación de El Carmen de Bolívar (2901500072: mínimas nocturnas de 29–30 °C y máxima de 43,5 °C) y las estaciones cuya diferencia frente a 2025 se aleja más de 4 °C de la mediana (Circasia 2612500038, +6,5 °C; Armenia 0026125061, +10,2 °C; Albania 0015065501, −4,4 °C). Semana: 14 al 19 de diciembre de 2026 (lunes a sábado; la base aún no trae el domingo 20), 320 estaciones. Comparación con 2025: 265 estaciones con datos válidos del 14 al 19 de diciembre en los dos años; se compara la media de cada estación. Departamentos: promedio de las estaciones, solo con al menos 3 estaciones (temperatura media: 27 departamentos y 313 estaciones; cambio frente a 2025: 24 departamentos y 253 estaciones comparables). Control del titular: serie diaria con el promedio simple de todas las lecturas entre 0 y 45 °C del 1 al 19 de diciembre de 2023, 2024, 2025 y 2026, y de noviembre de 2025 y 2026. Cálculo con código sobre las consultas del 21 de diciembre de 2026.",
+  "hallazgos": [
+   "265 estaciones comparables: 22,5 °C de media del 14 al 19 de diciembre de 2026 frente a 20,5 °C en los mismos días de 2025 (+2,0 °C; mediana de la diferencia por estación, +2,0 °C).",
+   "261 de las 265 estaciones (98 %) registraron más calor que hace un año; 231 subieron al menos 1 °C.",
+   "Por departamento (al menos 3 estaciones comparables), la temperatura subió en los 24: más en Chocó (+3,9 °C), Quindío (+2,9 °C) y Cauca (+2,8 °C); menos en La Guajira (+0,8 °C), Casanare y Meta (+1,1 °C).",
+   "Frente a la semana anterior (7 al 12 de diciembre), +0,8 °C en 307 estaciones comparables; 268 fueron más cálidas.",
+   "Temperatura media más alta: Atlántico y Córdoba 29,7 °C, Vichada 29,5 °C; más baja: Caldas 15,7 °C, Bogotá 16,0 °C, Cundinamarca y Boyacá 17,2 °C.",
+   "Máximas diarias más altas: Chiriguaná (Cesar) 41,2 °C, Curumaní (Cesar) 40,6 °C y Puerto Libertador (Córdoba) 40,4 °C.",
+   "Serie de control (promedio simple de lecturas): del 14 al 19 de diciembre, 21,0 °C en 2023, 22,2 °C en 2024, 21,0 °C en 2025 y 24,2 °C en 2026; noviembre de 2026 promedió 23,4 °C frente a 21,2 °C en noviembre de 2025."
+  ],
+  "limitaciones": [
+   "La base aún no publica el domingo 20 de diciembre; cuando llegue, los promedios pueden moverse unas décimas.",
+   "Es la temperatura medida por estaciones automáticas, no la normal climatológica ni una medición de todo el territorio: las estaciones no están repartidas por igual.",
+   "La media de cada departamento depende de la altitud de sus estaciones; no es comparable como clima del departamento entero.",
+   "La base no dice por qué hizo más calor; este análisis no atribuye el aumento a ningún fenómeno.",
+   "El 14 al 19 de diciembre de 2025 fue de domingo a viernes; la temperatura no depende del día de la semana, pero los días no coinciden en el calendario semanal."
+  ]
+ },
+ "hashtags": [
+  "#DataColombia",
+  "#Temperatura",
+  "#DatosAbiertos"
+ ],
+ "texto_publicacion": "Del 14 al 19 de diciembre de 2026, 265 estaciones automáticas registraron una temperatura media de 22,5 °C, 2,0 grados más que en los mismos días de 2025 (20,5 °C). En 261 de ellas hizo más calor que hace un año, y la media subió en los 24 departamentos con datos comparables. Atlántico y Córdoba promediaron 29,7 °C. Es temperatura medida por estación, no la normal climatológica, y la base aún no publica el domingo 20.\nFuente: Instituto de Hidrología, Meteorología y Estudios Ambientales, datos abiertos en www.datos.gov.co. Consulta: 21 dic. 2026.\n#DataColombia #Temperatura #DatosAbiertos",
+ "texto_tiktok": "¿Qué tan caliente fue la semana antes de Navidad en Colombia? Temperatura, calor en Colombia, clima. ¿Cómo ha sentido usted el calor en su ciudad esta semana?",
+ "texto_instagram": "La semana antes de Navidad fue 2 grados más cálida que hace un año.\nDel 14 al 19 de diciembre, las 265 estaciones automáticas del IDEAM con datos en los dos años promediaron 22,5 °C, frente a 20,5 °C en los mismos días de 2025. En 261 de ellas, 98 de cada 100, hizo más calor.\nEl mapa muestra cuánto cambió la temperatura en cada departamento: subió en los 24 con datos comparables, más en Chocó (+3,9 °C) y menos en La Guajira (+0,8 °C).\nEs temperatura medida, no la normal climatológica, y la base aún no publica el domingo 20.",
+ "texto_threads": "Temperatura media del 14 al 19 de diciembre, 265 estaciones:\n2025: 20,5 °C\n2026: 22,5 °C\n261 de 265 estaciones midieron más calor que hace un año. Subió en los 24 departamentos con datos; más en Chocó (+3,9 °C).\n¿Cómo ha sentido usted el calor en su ciudad esta semana?",
+ "texto_facebook": "Atlántico y Córdoba promediaron 29,7 °C la semana antes de Navidad. ¿Hizo más calor que hace un año? Sí: en casi todo el país, 2 grados más.\nDel 14 al 19 de diciembre de 2026, 261 de 265 estaciones automáticas comparables midieron más calor que en los mismos días de 2025 (22,5 °C frente a 20,5 °C de media). La base aún no publica el domingo 20."
+}
