@@ -689,6 +689,55 @@
     "camara": "cortes",
     "sonido": "pulso"
    }
+  },
+  {
+   "codigo": "DC-023",
+   "fecha": "2026-12-21",
+   "tema": "Temperatura de la semana del 14 al 19 de diciembre de 2026 frente a los mismos días de 2025",
+   "datasets": [
+    "sbwg-7ju4"
+   ],
+   "enfoque": "ultima_semana",
+   "territorio": "Colombia",
+   "periodo": "14 al 19 dic. 2026",
+   "hallazgo": "+2,0 °C frente a los mismos días de 2025",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "mapa3d",
+     "contenido": "Cifra +2,0 °C (265 estaciones comunes: 22,5 frente a 20,5 °C) con mapa 3D del cambio frente a 2025 por departamento con al menos 3 estaciones comparables (leyenda: Chocó, Quindío, Cauca)"
+    },
+    {
+     "escena": 2,
+     "tipo": "frase",
+     "contenido": "Subió en los 24 departamentos con datos comparables; Chocó +3,9 °C"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "261 de 265 estaciones más cálidas que hace un año"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Límite: falta el domingo 20"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "ambiente",
+   "huella": {
+    "formato": "A",
+    "grafica": "mapa3d",
+    "apertura": "portada",
+    "duracion": "media",
+    "escenas": "cortes",
+    "fondo": "marfil",
+    "camara": "cortes",
+    "sonido": "piano"
+   }
   }
  ]
 }

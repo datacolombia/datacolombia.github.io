@@ -1,0 +1,98 @@
+{
+ "codigo": "DC-023",
+ "duracion": 24.22,
+ "T": [
+  0.0,
+  5.72,
+  11.61,
+  17.15,
+  21.67
+ ],
+ "caps": [
+  [
+   0.25,
+   2.34,
+   "La semana antes de Navidad"
+  ],
+  [
+   2.34,
+   4.0,
+   "fue dos grados más cálida"
+  ],
+  [
+   4.0,
+   5.55,
+   "que hace un año en Colombia."
+  ],
+  [
+   6.02,
+   7.47,
+   "Subió en los 24"
+  ],
+  [
+   7.47,
+   9.2,
+   "departamentos con datos;"
+  ],
+  [
+   9.2,
+   11.43,
+   "en Chocó, casi cuatro grados."
+  ],
+  [
+   11.95,
+   13.44,
+   "No son unas pocas:"
+  ],
+  [
+   13.44,
+   15.54,
+   "98 de cada 100 estaciones"
+  ],
+  [
+   15.54,
+   16.96,
+   "midieron más calor."
+  ],
+  [
+   17.57,
+   19.23,
+   "Aún falta el domingo, que"
+  ],
+  [
+   19.23,
+   21.5,
+   "puede mover unas décimas."
+  ]
+ ],
+ "variante_musical": "Do# mayor · I-IV-vi-V · 83 BPM · arpegio lento · vidrio",
+ "texto_hablado": [
+  "La semana antes de Navidad fue dos grados más cálida que hace un año en Colombia.",
+  "Subió en los veinticuatro departamentos con datos; en Chocó, casi cuatro grados.",
+  "No son unas pocas: noventa y ocho de cada cien estaciones midieron más calor.",
+  "Aún falta el domingo, que puede mover unas décimas."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-AMB-023",
+ "huella": {
+  "formato": "A",
+  "grafica": "mapa3d",
+  "apertura": "portada",
+  "duracion": "media",
+  "escenas": "cortes",
+  "fondo": "marfil",
+  "camara": "cortes",
+  "sonido": "piano"
+ },
+ "miniatura_ms": 275,
+ "caracteres_voz": 292,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 24.22,
+  "lufs": -16.0,
+  "pico_dbfs": -3.2
+ },
+ "firma_video": 22.520000000000003
+}

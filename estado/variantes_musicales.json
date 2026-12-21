@@ -205,5 +205,14 @@
   "textura": "arpegio_lento",
   "timbre": "cristal",
   "nombre": "Do# mayor · I-vi-ii-V · 78 BPM · arpegio lento · cristal"
+ },
+ "DC-023": {
+  "tonica": 1,
+  "modo": "mayor",
+  "prog": "I-IV-vi-V",
+  "bpm": 83,
+  "textura": "arpegio_lento",
+  "timbre": "vidrio",
+  "nombre": "Do# mayor · I-IV-vi-V · 83 BPM · arpegio lento · vidrio"
  }
 }
