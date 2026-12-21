@@ -92,7 +92,7 @@
  },
  "escenas": [
   {
-   "narracion": "En Colombia, la semana antes de Navidad fue dos grados más cálida que hace un año.",
+   "narracion": "La semana antes de Navidad fue dos grados más cálida que hace un año en Colombia.",
    "min": 4.6
   },
   {
@@ -100,11 +100,11 @@
    "min": 4.0
   },
   {
-   "narracion": "No son unas pocas estaciones: 98 de cada 100 midieron más calor.",
+   "narracion": "No son unas pocas: 98 de cada 100 estaciones midieron más calor.",
    "min": 4.0
   },
   {
-   "narracion": "Aún falta el domingo 20, que puede mover el promedio unas décimas.",
+   "narracion": "Aún falta el domingo, que puede mover unas décimas.",
    "min": 3.6
   }
  ],
