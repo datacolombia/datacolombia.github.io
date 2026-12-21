@@ -92,7 +92,9 @@
      "Portada: cielo despejado al mediodía sobre la ciudad o una calle con sombra marcada, vertical, sin rostros"
     ],
     "plazo": "2026-12-20 22:00"
-   }
+   },
+   "cambio": "Producido como DC-023 con la semana del 14 al 19 (la base no trae el domingo 20). Se excluyen 4 estaciones atípicas (El Carmen de Bolívar, Armenia, Circasia, Albania): 265 comparables y 261 más cálidas. El mapa 3D muestra el cambio por departamento frente a 2025 y va con la cifra en la escena 1 (la huella no permite la cifra como principal tras DC-022). Duración final 24,2 s (media, no corta).",
+   "codigo": "DC-023"
   },
   {
    "fecha": "2026-12-22",
