@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/sbwg-7ju4.json?%24select=codigoestacion%2C+departamento%2C+municipio%2C+date_trunc_ymd%28fechaobservacion%29+as+dia%2C+avg%28valorobservado%29+as+prom%2C+max%28valorobservado%29+as+maxima%2C+min%28valorobservado%29+as+minima%2C+count%28%2A%29+as+lecturas&%24where=fechaobservacion+%3E%3D+%272026-12-07T00%3A00%3A00%27+and+fechaobservacion+%3C+%272026-12-21T00%3A00%3A00%27+and+valorobservado+%3E+-10+and+valorobservado+%3C+50&%24group=codigoestacion%2C+departamento%2C+municipio%2C+dia&%24order=dia%2C+codigoestacion&%24limit=20000",
- "extraido": "2026-12-20T20:59:35.557667+00:00",
+ "extraido": "2026-12-21T07:54:26.932031+00:00",
  "meta": {
   "id": "sbwg-7ju4",
   "nombre": "Temperatura Ambiente del Aire",
