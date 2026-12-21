@@ -18,5 +18,15 @@
   }
  },
  "video_url": "https://datacolombia.github.io/videos/DC-023.mp4",
- "buffer_firma": "faa16f896c112d7f"
+ "buffer_firma": "faa16f896c112d7f",
+ "facebook": {
+  "id": "1203841088752276",
+  "tipo": "reel",
+  "url": "https://www.facebook.com/reel/1203841088752276/",
+  "estado_video": "ready",
+  "publicado": "2026-12-21T17:42:21+00:00"
+ },
+ "enlaces_publicados": {
+  "facebook": "https://www.facebook.com/reel/1203841088752276/"
+ }
 }
