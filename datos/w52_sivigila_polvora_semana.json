@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/wns8-p38i.json?%24select=ano%2C+semana%2C+sum%28conteo%29+as+casos&%24where=upper%28nombre_evento%29+like+%27%25POLVORA%25%27+or+upper%28nombre_evento%29+like+%27%25P%C3%93LVORA%25%27&%24group=ano%2C+semana&%24order=ano%2C+semana&%24limit=2000",
- "extraido": "2026-12-22T07:55:39.600037+00:00",
+ "extraido": "2026-12-22T14:06:24.516775+00:00",
  "meta": {
   "id": "wns8-p38i",
   "nombre": "SIVIGILA",

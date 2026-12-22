@@ -10,7 +10,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/y8sd-5gra.json?%24select=municipio%2C+zona_wifi%2C+mes%2C+ano%2C+sum%28conexiones%29+as+conexiones%2C+count%28%2A%29+as+filas&%24group=municipio%2C+zona_wifi%2C+mes%2C+ano&%24order=ano%2C+mes&%24limit=5000",
- "extraido": "2026-12-22T07:55:48.080770+00:00",
+ "extraido": "2026-12-22T14:08:14.255372+00:00",
  "meta": {
   "id": "y8sd-5gra",
   "nombre": "Estadísticas de conexiones a las Zonas WiFi Gratuitas por municipio y ubicación departamento de Risaralda",
