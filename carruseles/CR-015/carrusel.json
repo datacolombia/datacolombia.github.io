@@ -1,0 +1,353 @@
+{
+ "codigo": "CR-015",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-22T07:40:00-05:00",
+ "seccion": "sociedad",
+ "codigo_seccion": "SEG",
+ "tema": "Hurto a personas por día de la semana y en Nochebuena y Navidad",
+ "enfoque": "dia_semana",
+ "territorio": "Colombia",
+ "sensible": false,
+ "periodo": "Octubre de 2026 (último mes completo en la base); julio a octubre de 2026; diciembre de 2024 y 2025",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-11-30",
+ "serie": "dato-de-hoy",
+ "bolsillo": true,
+ "gancho": {
+  "tipo": "pregunta",
+  "texto": "¿Qué día le pueden robar más? En octubre, el viernes: 746 hurtos por día, frente a 541 el lunes."
+ },
+ "giro": {
+  "tipo": 5,
+  "texto": "En 2024 y 2025, el 25 de diciembre estuvo entre los dos días con menos hurtos registrados del mes (353 y 372); el 24, con 458 y 539, también quedó por debajo del promedio diario."
+ },
+ "limite": {
+  "tipo": 1,
+  "texto": "Noviembre todavía está incompleto: las denuncias se suman por fecha del hecho y llegan con rezago, por eso se usa octubre."
+ },
+ "pregunta_publico": "¿Usted toma precauciones distintas en diciembre?",
+ "ab": null,
+ "cambio": "Histograma 3D con filas = meses (julio a octubre de 2026) y columnas = días de la semana, en vez de las semanas de octubre (octubre empieza en jueves y deja semanas incompletas); así se comprueba que el patrón se repite: el viernes o el sábado encabeza los cuatro meses. Se suma una gráfica de barras 3D con el promedio por día de octubre. Giro precisado: el 25 de diciembre fue el día con menos hurtos de diciembre de 2025 y el segundo en 2024 (el primero fue el 31, con 300).",
+ "excepcion_fotos": "No llegaron fotos para el 22 de diciembre (plazo: 21 dic., 22:00; la última entrega es del 6 dic.) y el banco solo tiene una foto de un datáfono, que no corresponde al tema. Carrusel sin fotos.",
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4rxi-8m8d",
+   "nombre": "Hurto a personas",
+   "consulta": "datos/w52_hurto_dia.json"
+  }
+ ],
+ "texto_publicacion": "En octubre de 2026, el último mes completo en la base, se registraron 20.254 hurtos a personas en Colombia: los viernes promediaron 746 por día y los lunes, 541. De julio a octubre, el viernes o el sábado encabezó cada mes. En diciembre de 2025, el 25 fue el día con menos hurtos registrados (372, frente a un promedio diario de 647); en 2024 fue el segundo (353). Son casos denunciados, contados por fecha del hecho; noviembre aún está incompleto.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 22 dic. 2026.\n#DataColombia #Hurto #DatosAbiertos",
+ "texto_tiktok": "¿Qué día de la semana se registran más hurtos en Colombia? En octubre, el viernes: 746 por día. Hurto, seguridad, Navidad. ¿Usted toma precauciones distintas en diciembre?",
+ "texto_instagram": "En octubre de 2026, el viernes fue el día con más hurtos a personas registrados en Colombia: 746 por día.\nEs casi uno cada dos minutos, frente a 541 por día los lunes (38 % menos).\nLas barras muestran el promedio por día de la semana en octubre; el histograma, los meses de julio a octubre: el viernes o el sábado encabeza los cuatro meses y el domingo o el lunes queda abajo. La línea sigue diciembre de 2025: el 25 fue el día con menos hurtos registrados del mes (372).\nSon casos denunciados por fecha del hecho; noviembre aún está incompleto y los festivos pueden tener menos denuncias.",
+ "texto_threads": "Hurtos a personas por día en Colombia, octubre de 2026 (promedio diario):\n1. Viernes: 746\n2. Sábado: 737\n3. Jueves: 680\n4. Miércoles: 638\n5. Martes: 610\nDomingo, 570; lunes, 541.\nEn diciembre de 2025, el 25 fue el día con menos hurtos registrados: 372, frente a un promedio de 647.\n¿Usted toma precauciones distintas en diciembre?",
+ "texto_facebook": "Colombia: ¿qué día se registran más hurtos a personas? El viernes: 746 por día en octubre de 2026, frente a 541 los lunes.\nSegún los datos abiertos del Ministerio de Defensa Nacional, en octubre se registraron 20.254 hurtos a personas, y de julio a octubre el viernes o el sábado encabezó cada mes. En diciembre de 2025, el día de Navidad tuvo 372, el menor del mes.",
+ "hashtags": [
+  "#DataColombia",
+  "#Hurto",
+  "#DatosAbiertos"
+ ],
+ "expediente": {
+  "pregunta": "¿Qué día de la semana se registran más hurtos a personas y cómo se comportan el 24 y el 25 de diciembre?",
+  "metodo": "Conjunto Hurto a personas (4rxi-8m8d) del Ministerio de Defensa Nacional, con los casos registrados por la Policía Nacional. Cada fila agrupa casos con la columna cantidad: sumamos cantidad (no contamos filas) por fecha del hecho, desde el 1 de septiembre de 2024 (consulta w52_hurto_dia). El promedio por día de la semana divide los casos de cada día de la semana entre el número de esos días en el mes. Octubre de 2026 es el último mes completo: la base llega al 30 de noviembre, pero noviembre suma 11.534 casos frente a 20.254 en octubre, señal de rezago. Cifras recalculadas con código el 22 de diciembre de 2026.",
+  "hallazgos": [
+   "Octubre de 2026: 20.254 hurtos a personas. Promedio por día: lunes 541, martes 610, miércoles 638, jueves 680, viernes 746, sábado 737, domingo 570. El viernes registra 38 % más que el lunes.",
+   "El patrón se repite de julio a octubre de 2026: el día con más hurtos fue el viernes en julio (823) y octubre (746) y el sábado en agosto (862) y septiembre (803); el más bajo, el domingo en julio, agosto y septiembre y el lunes en octubre (el 12 de octubre, lunes festivo, tuvo 483).",
+   "Diciembre de 2025: 20.065 hurtos, 647 por día. El 24 de diciembre, 539; el 25, 372 (el menor del mes); el 31, 393. El día con más casos fue el sábado 20 de diciembre, con 898.",
+   "Diciembre de 2024: 22.506 hurtos, 726 por día. El 24, 458; el 25, 353 (el segundo menor); el 31, 300 (el menor).",
+   "Diciembre tuvo menos casos que noviembre en 2024 (22.506 frente a 27.079) y en 2025 (20.065 frente a 20.682)."
+  ],
+  "limitaciones": [
+   "Son casos denunciados y registrados, no todos los hurtos que ocurren: un festivo puede tener menos denuncias sin que haya menos hurtos.",
+   "Los casos se cuentan por fecha del hecho y llegan con rezago: noviembre de 2026 todavía está incompleto y octubre puede crecer.",
+   "Octubre de 2026 tiene 20.254 casos frente a 28.592 en octubre de 2025 (−29 %); la diferencia puede reflejar rezago o cambios de registro, por eso no se usa como hallazgo.",
+   "La base no permite saber a qué hora ni en qué lugar exacto ocurre cada hurto dentro del día."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "¿Qué día de la semana se registran [más hurtos]?",
+   "subtitulo": "El dato de hoy · hurtos por día los viernes de octubre de 2026",
+   "cifra": "746"
+  },
+  {
+   "tipo": "texto",
+   "ov": "Qué se mide",
+   "texto": "Los [hurtos a personas] que registra la Policía Nacional en todo el país, contados por la fecha en que ocurrieron. Octubre de 2026 es el último mes completo en la base."
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Hurtos por día · octubre de 2026",
+   "big": 746,
+   "desc": "hurtos por día los [viernes]; los lunes, 541",
+   "barras": [
+    [
+     "Lun.",
+     541
+    ],
+    [
+     "Mar.",
+     610
+    ],
+    [
+     "Mié.",
+     638
+    ],
+    [
+     "Jue.",
+     680
+    ],
+    [
+     "Vie.",
+     746
+    ],
+    [
+     "Sáb.",
+     737
+    ],
+    [
+     "Dom.",
+     570
+    ]
+   ],
+   "resaltar": 4
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Hurtos por día de la semana · julio a octubre de 2026",
+   "texto": "En los cuatro meses, [el viernes o el sábado] encabeza; el pico: 862 por día los sábados de agosto",
+   "histograma3d": {
+    "filas": [
+     "Jul.",
+     "Ago.",
+     "Sep.",
+     "Oct."
+    ],
+    "columnas": [
+     "Lun.",
+     "Mar.",
+     "Mié.",
+     "Jue.",
+     "Vie.",
+     "Sáb.",
+     "Dom."
+    ],
+    "valores": [
+     [
+      588,
+      736,
+      778,
+      730,
+      823,
+      784,
+      564
+     ],
+     [
+      685,
+      733,
+      719,
+      757,
+      781,
+      862,
+      637
+     ],
+     [
+      625,
+      698,
+      719,
+      734,
+      758,
+      803,
+      602
+     ],
+     [
+      541,
+      610,
+      638,
+      680,
+      746,
+      737,
+      570
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Hurtos por día · 1 dic. 2025 a 6 ene. 2026",
+   "texto": "El [25 de diciembre] fue el día con menos hurtos registrados del mes: 372, frente a 647 de promedio. En 2024, 353",
+   "linea3d": [
+    [
+     "1 dic.",
+     829
+    ],
+    [
+     "2 dic.",
+     730
+    ],
+    [
+     "3 dic.",
+     811
+    ],
+    [
+     "4 dic.",
+     737
+    ],
+    [
+     "5 dic.",
+     816
+    ],
+    [
+     "6 dic.",
+     819
+    ],
+    [
+     "7 dic.",
+     600
+    ],
+    [
+     "8 dic.",
+     467
+    ],
+    [
+     "9 dic.",
+     559
+    ],
+    [
+     "10 dic.",
+     598
+    ],
+    [
+     "11 dic.",
+     665
+    ],
+    [
+     "12 dic.",
+     671
+    ],
+    [
+     "13 dic.",
+     709
+    ],
+    [
+     "14 dic.",
+     555
+    ],
+    [
+     "15 dic.",
+     614
+    ],
+    [
+     "16 dic.",
+     561
+    ],
+    [
+     "17 dic.",
+     801
+    ],
+    [
+     "18 dic.",
+     739
+    ],
+    [
+     "19 dic.",
+     838
+    ],
+    [
+     "20 dic.",
+     898
+    ],
+    [
+     "21 dic.",
+     624
+    ],
+    [
+     "22 dic.",
+     740
+    ],
+    [
+     "23 dic.",
+     772
+    ],
+    [
+     "24 dic.",
+     539
+    ],
+    [
+     "25 dic.",
+     372
+    ],
+    [
+     "26 dic.",
+     524
+    ],
+    [
+     "27 dic.",
+     586
+    ],
+    [
+     "28 dic.",
+     472
+    ],
+    [
+     "29 dic.",
+     536
+    ],
+    [
+     "30 dic.",
+     490
+    ],
+    [
+     "31 dic.",
+     393
+    ],
+    [
+     "1 ene.",
+     596
+    ],
+    [
+     "2 ene.",
+     625
+    ],
+    [
+     "3 ene.",
+     722
+    ],
+    [
+     "4 ene.",
+     671
+    ],
+    [
+     "5 ene.",
+     866
+    ],
+    [
+     "6 ene.",
+     949
+    ]
+   ],
+   "linea3d_marcas": [
+    0,
+    19,
+    24,
+    30,
+    36
+   ]
+  },
+  {
+   "tipo": "metodo",
+   "texto": "Son [casos denunciados], no todos los hurtos: un festivo puede tener menos denuncias. Se cuentan por fecha del hecho y llegan con rezago; por eso noviembre, aún incompleto, no se usa. Sumamos la columna de casos, no las filas."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Ministerio de Defensa Nacional",
+   "conjunto": "Hurto a personas (4rxi-8m8d)",
+   "consulta": "22 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

@@ -204,7 +204,9 @@
      "Cámara de vigilancia en un poste o fachada, con el cielo de fondo"
     ],
     "plazo": "2026-12-21 22:00"
-   }
+   },
+   "codigo": "CR-015",
+   "cambio": "Histograma 3D por meses (julio a octubre) × día de la semana, en vez de las semanas de octubre (semanas incompletas); se suma barras 3D del promedio de octubre. Giro precisado: el 25 de diciembre fue el día con menos hurtos de diciembre de 2025 y el segundo en 2024. Sin fotos (no llegaron)."
   },
   {
    "fecha": "2026-12-23",
