@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-22T14:05:08.310285+00:00",
+ "revisado": "2026-12-23T13:52:29.725476+00:00",
  "conjuntos": [
   {
    "n": 1,
@@ -62,7 +62,7 @@
    "id": "e97j-vuf7",
    "conjunto": "Colombianos detenidos en el exterior",
    "entidad": "Ministerio de Relaciones Exteriores - MinExterior, Bogotá D.C.",
-   "actualizado": "2026-12-22T00:31:28+00:00"
+   "actualizado": "2026-12-22T19:24:44+00:00"
   },
   {
    "n": 10,
@@ -83,21 +83,21 @@
    "id": "p6dx-8zbt",
    "conjunto": "SECOP II - Procesos de Contratación",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "actualizado": "2026-12-22T08:41:51+00:00"
+   "actualizado": "2026-12-23T09:30:37+00:00"
   },
   {
    "n": 13,
    "id": "jbjy-vk9h",
    "conjunto": "SECOP II - Contratos Electrónicos",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "actualizado": "2026-12-22T09:26:38+00:00"
+   "actualizado": "2026-12-23T13:48:30+00:00"
   },
   {
    "n": 14,
    "id": "esjx-krut",
    "conjunto": "Contratación Municipio de Cúcuta (SECOP II)",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "actualizado": "2026-12-22T08:41:51+00:00"
+   "actualizado": "2026-12-23T09:30:37+00:00"
   }
  ]
 }

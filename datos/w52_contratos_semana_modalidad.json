@@ -11,79 +11,79 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=modalidad_de_contratacion%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272026-12-14T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-21T00%3A00%3A00%27&%24group=modalidad_de_contratacion&%24order=contratos+desc&%24limit=50",
- "extraido": "2026-12-22T14:08:05.390734+00:00",
+ "extraido": "2026-12-23T13:54:24.599163+00:00",
  "meta": {
   "id": "jbjy-vk9h",
   "nombre": "SECOP II - Contratos Electrónicos",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-12-22T09:26:38+00:00",
+  "actualizado": "2026-12-23T13:48:30+00:00",
   "url": "https://www.datos.gov.co/d/jbjy-vk9h"
  },
  "filas": [
   {
    "modalidad_de_contratacion": "Contratación directa",
-   "contratos": "2967",
-   "valor": "700837371098.42"
+   "contratos": "4260",
+   "valor": "1039820635647.50"
   },
   {
    "modalidad_de_contratacion": "Mínima cuantía",
-   "contratos": "1423",
-   "valor": "54728699705.34"
+   "contratos": "1864",
+   "valor": "71422709787.18"
   },
   {
    "modalidad_de_contratacion": "Contratación régimen especial",
-   "contratos": "994",
-   "valor": "471393703015.75"
-  },
-  {
-   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
-   "contratos": "260",
-   "valor": "696565025815.14"
+   "contratos": "1557",
+   "valor": "529551075001.87"
   },
   {
    "modalidad_de_contratacion": "Selección abreviada subasta inversa",
-   "contratos": "257",
-   "valor": "214161160296.43"
+   "contratos": "330",
+   "valor": "271136458511.87"
   },
   {
    "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
-   "contratos": "246",
-   "valor": "166141790000.51"
+   "contratos": "326",
+   "valor": "236239263623.31"
+  },
+  {
+   "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
+   "contratos": "313",
+   "valor": "837976679491.46"
   },
   {
    "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
-   "contratos": "223",
-   "valor": "2033688369695.63"
+   "contratos": "300",
+   "valor": "2125872608225.66"
   },
   {
    "modalidad_de_contratacion": "No Definido",
-   "contratos": "162",
-   "valor": "55524531127.14"
+   "contratos": "87",
+   "valor": "28131333245.67"
   },
   {
    "modalidad_de_contratacion": "Licitación pública",
-   "contratos": "52",
-   "valor": "149380158389.45"
+   "contratos": "60",
+   "valor": "161891442043.45"
   },
   {
    "modalidad_de_contratacion": "Concurso de méritos abierto",
-   "contratos": "46",
-   "valor": "23529420927.40"
+   "contratos": "58",
+   "valor": "27179707305.20"
   },
   {
    "modalidad_de_contratacion": "Licitación pública Obra Publica",
-   "contratos": "26",
-   "valor": "144307346203.01"
+   "contratos": "34",
+   "valor": "214070205903.02"
   },
   {
    "modalidad_de_contratacion": "Enajenación de bienes con subasta",
-   "contratos": "5",
-   "valor": "120622523"
+   "contratos": "6",
+   "valor": "226100587"
   },
   {
    "modalidad_de_contratacion": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
-   "contratos": "2",
-   "valor": "3494859505.4"
+   "contratos": "4",
+   "valor": "7643935969.83"
   },
   {
    "modalidad_de_contratacion": "Enajenación de bienes con sobre cerrado",

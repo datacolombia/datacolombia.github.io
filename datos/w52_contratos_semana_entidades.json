@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=nombre_entidad%2C+departamento%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272026-12-14T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-21T00%3A00%3A00%27&%24group=nombre_entidad%2C+departamento&%24order=valor+desc&%24limit=25",
- "extraido": "2026-12-22T14:08:06.118359+00:00",
+ "extraido": "2026-12-23T13:54:25.733112+00:00",
  "meta": {
   "id": "jbjy-vk9h",
   "nombre": "SECOP II - Contratos Electrónicos",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-12-22T09:26:38+00:00",
+  "actualizado": "2026-12-23T13:48:30+00:00",
   "url": "https://www.datos.gov.co/d/jbjy-vk9h"
  },
  "filas": [
@@ -29,14 +29,14 @@
   {
    "nombre_entidad": "Empresa Distrital de Desarrollo y Renovación Urbano Sostenible de Santa Marta- EDUS",
    "departamento": "Magdalena",
-   "contratos": "1",
-   "valor": "410758596204"
+   "contratos": "4",
+   "valor": "435415841184"
   },
   {
    "nombre_entidad": "ENTerritorio S.A",
    "departamento": "Distrito Capital de Bogotá",
-   "contratos": "9",
-   "valor": "225681447884.16"
+   "contratos": "12",
+   "valor": "225723927884.16"
   },
   {
    "nombre_entidad": "MUNICIPIO DE MANIZALES",
@@ -57,28 +57,64 @@
    "valor": "128705289439"
   },
   {
+   "nombre_entidad": "FONDO DE VIVIENDA DE INTERES SOCIAL Y REFORMA URBANA DE VALLEDUPAR",
+   "departamento": "Cesar",
+   "contratos": "1",
+   "valor": "89821426500"
+  },
+  {
    "nombre_entidad": "GOBERNACIÓN DE BOYACÁ",
    "departamento": "Boyacá",
-   "contratos": "115",
-   "valor": "80200121260.35"
+   "contratos": "127",
+   "valor": "83164943107.35"
   },
   {
    "nombre_entidad": "DEPARTAMENTO DE CORDOBA",
    "departamento": "Córdoba",
-   "contratos": "10",
-   "valor": "62201044645.36"
+   "contratos": "15",
+   "valor": "75117031669.59"
   },
   {
    "nombre_entidad": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
    "departamento": "Antioquia",
-   "contratos": "14",
-   "valor": "53129953059"
+   "contratos": "16",
+   "valor": "72797397832"
+  },
+  {
+   "nombre_entidad": "MINISTERIO DE EDUCACION NACIONAL (MEN)",
+   "departamento": "Distrito Capital de Bogotá",
+   "contratos": "19",
+   "valor": "72444473252.40"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARIA DE HACIENDA",
+   "departamento": "Cundinamarca",
+   "contratos": "1",
+   "valor": "63200000000"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DEL ATLANTICO**",
+   "departamento": "Atlántico",
+   "contratos": "5",
+   "valor": "56559007822.62"
   },
   {
    "nombre_entidad": "DEPARTAMENTO DE ANTIOQUIA//",
    "departamento": "Antioquia",
-   "contratos": "32",
-   "valor": "49557355814.76"
+   "contratos": "39",
+   "valor": "53379067352.76"
+  },
+  {
+   "nombre_entidad": "UNP",
+   "departamento": "Distrito Capital de Bogotá",
+   "contratos": "27",
+   "valor": "49980307704"
+  },
+  {
+   "nombre_entidad": "HOSPITAL MILITAR CENTRAL",
+   "departamento": "Distrito Capital de Bogotá",
+   "contratos": "41",
+   "valor": "45860072905.36"
   },
   {
    "nombre_entidad": "SECRETARIA DE EDUCACION DE CALI",
@@ -89,20 +125,32 @@
   {
    "nombre_entidad": "GOBERNACION DEL MAGDALENA",
    "departamento": "Magdalena",
-   "contratos": "17",
-   "valor": "42152872948"
+   "contratos": "20",
+   "valor": "42359522948"
   },
   {
    "nombre_entidad": "DESAJ CUNDINAMARCA - AMAZONAS",
    "departamento": "Distrito Capital de Bogotá",
-   "contratos": "85",
-   "valor": "41457716484"
+   "contratos": "87",
+   "valor": "42008093359"
   },
   {
    "nombre_entidad": "HOSPITAL CENTRAL DE LA POLICIA",
    "departamento": "Distrito Capital de Bogotá",
-   "contratos": "36",
-   "valor": "38848843789.92"
+   "contratos": "44",
+   "valor": "39600291848.21"
+  },
+  {
+   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA- SECRETARIA DE SALUD",
+   "departamento": "Distrito Capital de Bogotá",
+   "contratos": "25",
+   "valor": "39581950538"
+  },
+  {
+   "nombre_entidad": "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN RAFAEL DE TUNJA",
+   "departamento": "Boyacá",
+   "contratos": "6",
+   "valor": "36372845111"
   },
   {
    "nombre_entidad": "MUNICIPIO DE RIONEGRO",
@@ -113,62 +161,14 @@
   {
    "nombre_entidad": "GOBERNACION DE SUCRE",
    "departamento": "Sucre",
-   "contratos": "9",
-   "valor": "35293187090"
-  },
-  {
-   "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA- SECRETARIA DE SALUD",
-   "departamento": "Distrito Capital de Bogotá",
-   "contratos": "18",
-   "valor": "35141186000"
-  },
-  {
-   "nombre_entidad": "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN RAFAEL DE TUNJA",
-   "departamento": "Boyacá",
-   "contratos": "2",
-   "valor": "35119053755"
-  },
-  {
-   "nombre_entidad": "MINISTERIO DE EDUCACION NACIONAL (MEN)",
-   "departamento": "Distrito Capital de Bogotá",
-   "contratos": "6",
-   "valor": "34411075159"
-  },
-  {
-   "nombre_entidad": "GOBERNACIÓN DE RISARALDA**",
-   "departamento": "Risaralda",
-   "contratos": "18",
-   "valor": "29395477919"
-  },
-  {
-   "nombre_entidad": "SECRETARÍA DISTRITAL DE CULTURA; RECREACIÓN Y DEPORTE",
-   "departamento": "Distrito Capital de Bogotá",
-   "contratos": "4",
-   "valor": "24538296235"
-  },
-  {
-   "nombre_entidad": "FISCALÍA GENERAL DE LA NACIÓN REGIONAL PACÍFICO",
-   "departamento": "Valle del Cauca",
-   "contratos": "3",
-   "valor": "23302460363"
+   "contratos": "12",
+   "valor": "35321880423"
   },
   {
    "nombre_entidad": "INSTITUTO DE CAMINOS Y CONSTRUCCIONES DE CUNDINAMARCA - ICCU",
    "departamento": "Distrito Capital de Bogotá",
-   "contratos": "62",
-   "valor": "23253750741"
-  },
-  {
-   "nombre_entidad": "FISCALÍA GENERAL DE LA NACIÓN REGIONAL CARIBE",
-   "departamento": "Atlántico",
-   "contratos": "4",
-   "valor": "22931641974"
-  },
-  {
-   "nombre_entidad": "FONDO NACIONAL DEL AHORRO S.A.",
-   "departamento": "Distrito Capital de Bogotá",
-   "contratos": "2",
-   "valor": "21911635923"
+   "contratos": "90",
+   "valor": "34705801741"
   }
  ]
 }
