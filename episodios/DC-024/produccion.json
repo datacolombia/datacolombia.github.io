@@ -1,0 +1,148 @@
+{
+ "codigo": "DC-024",
+ "duracion": 39.01,
+ "T": [
+  0.0,
+  8.64,
+  19.49,
+  27.96,
+  35.96
+ ],
+ "caps": [
+  [
+   0.25,
+   2.13,
+   "Entre enero y octubre, la base"
+  ],
+  [
+   2.13,
+   3.85,
+   "de delitos informáticos suma"
+  ],
+  [
+   3.85,
+   6.49,
+   "más de 85.000 casos en Colombia."
+  ],
+  [
+   6.49,
+   8.46,
+   "Ninguno aparece como estafa."
+  ],
+  [
+   8.97,
+   9.59,
+   "Uno:"
+  ],
+  [
+   9.59,
+   10.91,
+   "la base solo incluye"
+  ],
+  [
+   10.91,
+   12.3,
+   "diez conductas de la ley de"
+  ],
+  [
+   12.3,
+   15.09,
+   "delitos informáticos de 2009."
+  ],
+  [
+   15.09,
+   17.38,
+   "Casi seis de cada diez casos son"
+  ],
+  [
+   17.38,
+   19.33,
+   "hurto por medios informáticos."
+  ],
+  [
+   19.77,
+   20.38,
+   "Dos:"
+  ],
+  [
+   20.38,
+   22.68,
+   "lo que no está es la estafa."
+  ],
+  [
+   22.68,
+   24.31,
+   "Aunque ocurra por internet, es"
+  ],
+  [
+   24.31,
+   26.01,
+   "otro delito del Código Penal"
+  ],
+  [
+   26.01,
+   27.81,
+   "y no se cuenta en esta base."
+  ],
+  [
+   28.23,
+   28.81,
+   "Tres:"
+  ],
+  [
+   28.81,
+   30.07,
+   "esta cifra no mide"
+  ],
+  [
+   30.07,
+   31.47,
+   "todo el fraude digital."
+  ],
+  [
+   31.47,
+   32.91,
+   "Y octubre todavía puede"
+  ],
+  [
+   32.91,
+   34.32,
+   "subir, porque las denuncias"
+  ],
+  [
+   34.32,
+   35.69,
+   "llegan con rezago."
+  ]
+ ],
+ "variante_musical": "Do# mayor · I-bVII-IV-I · 58 BPM · arpegio lento · seno",
+ "texto_hablado": [
+  "Entre enero y octubre, la base de delitos informáticos suma más de ochenta y cinco mil casos en Colombia. Ninguno aparece como estafa.",
+  "Uno: la base solo incluye diez conductas de la ley de delitos informáticos de dos mil nueve. Casi seis de cada diez casos son hurto por medios informáticos.",
+  "Dos: lo que no está es la estafa. Aunque ocurra por internet, es otro delito del Código Penal y no se cuenta en esta base.",
+  "Tres: esta cifra no mide todo el fraude digital. Y octubre todavía puede subir, porque las denuncias llegan con rezago."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-MET-024",
+ "huella": {
+  "formato": "G",
+  "grafica": "barras3d",
+  "apertura": "portada",
+  "duracion": "larga",
+  "escenas": "cortes",
+  "fondo": "navy",
+  "camara": "cortes",
+  "sonido": "pad"
+ },
+ "miniatura_ms": 275,
+ "caracteres_voz": 534,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 39.01,
+  "lufs": -16.0,
+  "pico_dbfs": -3.2
+ },
+ "firma_video": 36.809999999999995
+}

@@ -738,6 +738,55 @@
     "camara": "cortes",
     "sonido": "piano"
    }
+  },
+  {
+   "codigo": "DC-024",
+   "fecha": "2026-12-23",
+   "tema": "Lo que los datos no cuentan: la estafa no está en la base de delitos informáticos",
+   "datasets": [
+    "4v6r-wu98"
+   ],
+   "enfoque": "proporcion",
+   "territorio": "Colombia",
+   "periodo": "Enero a octubre de 2026",
+   "hallazgo": "85.373 delitos informáticos, enero a octubre",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "barras3d",
+     "contenido": "Barras 3D: casos por conducta, enero a octubre de 2026 (hurto por medios informáticos 49.516; acceso abusivo 15.740; violación de datos personales 9.663; transferencia no consentida 5.716; suplantación de sitios web 3.151)"
+    },
+    {
+     "escena": 2,
+     "tipo": "item",
+     "contenido": "1 · Solo 10 conductas de la Ley 1273 de 2009; 58 % hurto por medios informáticos"
+    },
+    {
+     "escena": 3,
+     "tipo": "item",
+     "contenido": "2 · La estafa (artículo 246) no está: es otro delito"
+    },
+    {
+     "escena": 4,
+     "tipo": "item",
+     "contenido": "3 · No es todo el fraude digital; octubre y noviembre aún pueden subir"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "detras",
+   "huella": {
+    "formato": "G",
+    "grafica": "barras3d",
+    "apertura": "portada",
+    "duracion": "larga",
+    "escenas": "cortes",
+    "fondo": "navy",
+    "camara": "cortes",
+    "sonido": "pad"
+   }
   }
  ]
 }
