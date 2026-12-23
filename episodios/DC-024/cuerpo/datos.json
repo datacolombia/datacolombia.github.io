@@ -1,0 +1,26 @@
+{
+ "tema": "Lo que los datos no cuentan: la estafa no está en la base de delitos informáticos",
+ "transicion": "corte",
+ "tarjetas": [
+  {
+   "ov": "Delitos informáticos · enero a octubre de 2026",
+   "big": 85373,
+   "desc": "casos registrados; ninguno como estafa",
+   "fondo": "navy",
+   "barras3d": [["Hurto", 49516], ["Acceso abusivo", 15740], ["Datos personales", 9663], ["Transferencias", 5716], ["Sitios falsos", 3151]],
+   "resaltar": 0
+  },
+  {
+   "item": {"n": 1, "titulo": "Solo 10 conductas", "texto": "Las de la Ley 1273 de 2009. El 58 % es hurto por medios informáticos."},
+   "fondo": "navy"
+  },
+  {
+   "item": {"n": 2, "titulo": "La estafa no está", "texto": "Es otro delito del Código Penal (artículo 246) y no se cuenta en esta base."},
+   "fondo": "navy"
+  },
+  {
+   "item": {"n": 3, "titulo": "No es todo el fraude digital", "texto": "Octubre y noviembre aún pueden subir: las denuncias llegan con rezago."},
+   "fondo": "navy"
+  }
+ ]
+}

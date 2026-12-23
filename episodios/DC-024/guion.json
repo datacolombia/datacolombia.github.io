@@ -1,0 +1,128 @@
+{
+ "codigo": "DC-024",
+ "estado": "listo",
+ "publicar_en": "2026-12-23T12:40:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Lo que los datos no cuentan: la estafa no está en la base de delitos informáticos",
+ "enfoque": "proporcion",
+ "territorio": "Colombia",
+ "seccion": "detras",
+ "codigo_seccion": "MET",
+ "serie": "no-cuentan",
+ "formato": "G",
+ "apertura": "portada",
+ "sonido": "pad",
+ "duracion": "larga",
+ "fondo": "navy",
+ "transicion": "corte",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-10-31",
+ "bolsillo": true,
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "85.373 delitos informáticos en 2026 y ninguno es una estafa: la base no la incluye."
+ },
+ "giro": {
+  "tipo": 7,
+  "texto": "El dato inesperado es la base: cuenta artículos del Código Penal, no tipos de fraude; la estafa por internet se registra como estafa, en otro delito."
+ },
+ "limite": {
+  "tipo": 1,
+  "texto": "Octubre y noviembre todavía pueden subir: los casos se registran por fecha del hecho y llegan con rezago."
+ },
+ "pregunta_publico": "¿Usted sabe ante qué delito denunciar un fraude por internet?",
+ "ab": null,
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "barras3d",
+   "contenido": "Barras 3D: casos por conducta, enero a octubre de 2026 (hurto por medios informáticos 49.516; acceso abusivo 15.740; violación de datos personales 9.663; transferencia no consentida 5.716; suplantación de sitios web 3.151)"
+  },
+  {
+   "escena": 2,
+   "tipo": "item",
+   "contenido": "1 · Solo 10 conductas de la Ley 1273 de 2009; 58 % hurto por medios informáticos"
+  },
+  {
+   "escena": 3,
+   "tipo": "item",
+   "contenido": "2 · La estafa (artículo 246) no está: es otro delito"
+  },
+  {
+   "escena": 4,
+   "tipo": "item",
+   "contenido": "3 · No es todo el fraude digital; octubre y noviembre aún pueden subir"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "4v6r-wu98",
+   "nombre": "Delitos informáticos: casos por conducta y mes de la fecha del hecho, 2025–2026",
+   "consulta": "datos/w52_informaticos_conducta_mes.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "85.373 delitos,",
+   "ninguna estafa"
+  ],
+  "tema": "Lo que no cuentan · Fraude",
+  "hallazgo_num": "85.373",
+  "hallazgo_txt": "delitos informáticos, enero a octubre",
+  "periodo": "Enero a octubre de 2026",
+  "fecha": "23 dic. 2026",
+  "lectura": "La base no incluye la estafa por internet.",
+  "entidades": "Ministerio de Defensa Nacional",
+  "grafica": 0
+ },
+ "escenas": [
+  {
+   "narracion": "Entre enero y octubre, la base de delitos informáticos suma más de 85.000 casos en Colombia. Ninguno aparece como estafa.",
+   "min": 8.0
+  },
+  {
+   "narracion": "Uno: la base solo incluye diez conductas de la ley de delitos informáticos de 2009. Casi seis de cada diez casos son hurto por medios informáticos.",
+   "min": 9.0
+  },
+  {
+   "narracion": "Dos: lo que no está es la estafa. Aunque ocurra por internet, es otro delito del Código Penal y no se cuenta en esta base.",
+   "min": 8.0
+  },
+  {
+   "narracion": "Tres: esta cifra no mide todo el fraude digital. Y octubre todavía puede subir, porque las denuncias llegan con rezago.",
+   "min": 8.0
+  }
+ ],
+ "cierre": 2.5,
+ "hashtags": [
+  "#DataColombia",
+  "#FraudeDigital",
+  "#DatosAbiertos"
+ ],
+ "texto_publicacion": "Entre enero y octubre de 2026, la base de delitos informáticos del Ministerio de Defensa Nacional registra 85.373 casos en Colombia, y ninguno es una estafa. La base solo incluye las conductas de la Ley 1273 de 2009 (artículos 269A a 269J del Código Penal): el hurto por medios informáticos suma 49.516 casos, el 58 %. La estafa es otro delito (artículo 246), aunque ocurra por internet, y no se cuenta aquí. Se suma la cantidad por fecha del hecho; octubre y noviembre pueden subir con denuncias tardías.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 23 dic. 2026.\n#DataColombia #FraudeDigital #DatosAbiertos",
+ "texto_tiktok": "¿Dónde aparece la estafa por internet en las cifras de delitos informáticos? Fraude digital, delitos informáticos, estafa por internet. ¿Usted sabe ante qué delito denunciar un fraude por internet?",
+ "texto_instagram": "85.373 delitos informáticos registrados en 2026, y ninguno es una estafa.\nDe enero a octubre, la base del Ministerio de Defensa Nacional suma 85.373 casos: casi 6 de cada 10 (49.516) son hurto por medios informáticos, seguidos de acceso abusivo (15.740) y violación de datos personales (9.663).\nLa gráfica muestra las cinco conductas con más casos. Todas son de la Ley 1273 de 2009; la estafa (artículo 246 del Código Penal) es otro delito y no entra en esta base, aunque ocurra por internet.\nPor eso esta cifra no mide todo el fraude digital. Octubre y noviembre todavía pueden subir con denuncias tardías.",
+ "texto_threads": "Delitos informáticos registrados en Colombia, enero a octubre de 2026: 85.373.\n1. Hurto por medios informáticos: 49.516 (58 %)\n2. Acceso abusivo: 15.740\n3. Violación de datos personales: 9.663\nEstafas: 0. No es que no ocurran: la estafa es otro delito del Código Penal y esta base no la incluye.\n¿Usted sabe ante qué delito denunciar un fraude por internet?",
+ "texto_facebook": "Colombia: ¿cuántas estafas por internet hay en la base de delitos informáticos? Ninguna, porque la base no las incluye.\nDe enero a octubre de 2026 registra 85.373 casos, todos de las diez conductas de la Ley 1273 de 2009; el 58 % es hurto por medios informáticos. La estafa (artículo 246 del Código Penal) es otro delito y se cuenta por fuera, aunque ocurra en internet.",
+ "expediente": {
+  "pregunta": "¿Qué cuenta, y qué no, la base de delitos informáticos en plena temporada de compras?",
+  "metodo": "Suma de la columna cantidad de la base Delitos informáticos (4v6r-wu98, Ministerio de Defensa Nacional, actualizada el 16 de diciembre de 2026), por conducta (descripcion_conducta) y mes de la fecha del hecho, de enero de 2025 a noviembre de 2026 (consulta del 22 de diciembre). Se revisó la lista completa de conductas: todas corresponden a los artículos 269A a 269J que la Ley 1273 de 2009 agregó al Código Penal (Título VII bis, «De la protección de la información y de los datos»). El texto de la ley se verificó el 23 de diciembre de 2026 en el Gestor Normativo de Función Pública. Octubre es el último mes completo; noviembre se toma como preliminar. Cálculos con código.",
+  "hallazgos": [
+   "Enero a octubre de 2026: 85.373 casos registrados (60.318 en el mismo periodo de 2025).",
+   "Hurto por medios informáticos (269I): 49.516 (58,0 %); acceso abusivo a un sistema informático (269A): 15.740 (18,4 %); violación de datos personales (269F): 9.663 (11,3 %); transferencia no consentida de activos (269J): 5.716 (6,7 %; 2.534 en enero a octubre de 2025); suplantación de sitios web para capturar datos personales (269G): 3.151 (3,7 %).",
+   "Las demás conductas suman 1.587: interceptación de datos 787, daño informático 332, obstaculización ilegítima 257, software malicioso 210 y una fila con el 269H (circunstancias de agravación, que no es un delito propio).",
+   "La base no tiene ninguna fila de estafa (artículo 246 del Código Penal, delitos contra el patrimonio económico): una estafa cometida por internet no aparece en este conteo.",
+   "Noviembre de 2026, preliminar: 6.084 casos, frente a 7.780 en octubre."
+  ],
+  "limitaciones": [
+   "Son casos denunciados y registrados por fecha del hecho; octubre y noviembre pueden subir con denuncias tardías (ver DC-018).",
+   "La base no permite saber cuántas estafas se cometen por internet.",
+   "La serie tiene un salto desde marzo de 2026 que puede corresponder a un cambio de registro; la comparación con 2025 se da solo como referencia.",
+   "Cada conducta se cuenta según cómo se tipificó la denuncia; un mismo hecho podría registrarse en una conducta distinta según el caso.",
+   "No es asesoría legal: describe qué cuenta la base."
+  ]
+ },
+ "cambio": "Formato G con la gráfica principal (barras 3D) en la escena 1, junto a la cifra del gancho, porque la tarjeta «item» no admite gráfica; los tres datos van en las escenas 2 a 4. Sin foto: no llegó y la del banco (un datáfono) muestra un pago presencial, no un fraude por internet."
+}
