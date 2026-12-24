@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/wns8-p38i.json?%24select=departamento_ocurrencia%2C+ano%2C+sum%28conteo%29+as+casos%2C+count%28%2A%29+as+filas&%24where=upper%28nombre_evento%29+like+%27%25POLVORA%25%27+or+upper%28nombre_evento%29+like+%27%25P%C3%93LVORA%25%27&%24group=departamento_ocurrencia%2C+ano&%24order=ano&%24limit=2000",
- "extraido": "2026-12-23T13:54:12.615306+00:00",
+ "extraido": "2026-12-24T07:55:24.438022+00:00",
  "meta": {
   "id": "wns8-p38i",
   "nombre": "SIVIGILA",

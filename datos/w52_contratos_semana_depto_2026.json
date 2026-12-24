@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=departamento%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272026-12-14T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-21T00%3A00%3A00%27&%24group=departamento&%24order=contratos+desc&%24limit=100",
- "extraido": "2026-12-23T13:54:16.222311+00:00",
+ "extraido": "2026-12-24T07:55:26.636742+00:00",
  "meta": {
   "id": "jbjy-vk9h",
   "nombre": "SECOP II - Contratos Electrónicos",
@@ -22,13 +22,13 @@
  "filas": [
   {
    "departamento": "Distrito Capital de Bogotá",
-   "contratos": "1970",
-   "valor": "1227883299121.33"
+   "contratos": "1972",
+   "valor": "1227897229381.33"
   },
   {
    "departamento": "Antioquia",
    "contratos": "970",
-   "valor": "2071235537717.99"
+   "valor": "2071273799166.99"
   },
   {
    "departamento": "Valle del Cauca",
@@ -38,7 +38,7 @@
   {
    "departamento": "Santander",
    "contratos": "665",
-   "valor": "70659640490.65"
+   "valor": "70676097913.65"
   },
   {
    "departamento": "Magdalena",
@@ -48,12 +48,12 @@
   {
    "departamento": "Cundinamarca",
    "contratos": "582",
-   "valor": "118752253835.88"
+   "valor": "118779173157.88"
   },
   {
    "departamento": "Boyacá",
    "contratos": "506",
-   "valor": "342999004133.35"
+   "valor": "343031458961.35"
   },
   {
    "departamento": "No Definido",
@@ -68,12 +68,12 @@
   {
    "departamento": "Tolima",
    "contratos": "231",
-   "valor": "56775114317.40"
+   "valor": "56816154317.40"
   },
   {
    "departamento": "Caldas",
    "contratos": "228",
-   "valor": "216449494462.8"
+   "valor": "216464294462.8"
   },
   {
    "departamento": "Cauca",
@@ -103,7 +103,7 @@
   {
    "departamento": "Norte de Santander",
    "contratos": "173",
-   "valor": "34236345484.68"
+   "valor": "34239098484.68"
   },
   {
    "departamento": "Nariño",
@@ -143,7 +143,7 @@
   {
    "departamento": "La Guajira",
    "contratos": "72",
-   "valor": "16804410897.63"
+   "valor": "16790998552.63"
   },
   {
    "departamento": "Córdoba",
