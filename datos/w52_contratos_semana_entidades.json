@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=nombre_entidad%2C+departamento%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272026-12-14T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-21T00%3A00%3A00%27&%24group=nombre_entidad%2C+departamento&%24order=valor+desc&%24limit=25",
- "extraido": "2026-12-24T07:55:32.162865+00:00",
+ "extraido": "2026-12-24T13:56:59.768148+00:00",
  "meta": {
   "id": "jbjy-vk9h",
   "nombre": "SECOP II - Contratos Electrónicos",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-12-23T13:48:30+00:00",
+  "actualizado": "2026-12-24T10:33:25+00:00",
   "url": "https://www.datos.gov.co/d/jbjy-vk9h"
  },
  "filas": [
