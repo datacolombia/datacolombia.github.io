@@ -1,0 +1,213 @@
+{
+ "codigo": "CR-016",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-24T07:40:00-05:00",
+ "seccion": "sociedad",
+ "codigo_seccion": "SOC",
+ "tema": "Lesiones por pólvora y artefactos explosivos: la temporada de diciembre y enero (SIVIGILA)",
+ "enfoque": "territorio_ranking",
+ "territorio": "Colombia (departamentos)",
+ "sensible": false,
+ "periodo": "2022 a 2024 por año completo; 2024 es el último año publicado",
+ "datos_recientes": false,
+ "ultimo_dato": "2024-12-31",
+ "serie": "perspectiva",
+ "bolsillo": false,
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "En 2024, 65 % de las lesiones por pólvora y explosivos del año se notificaron en cinco semanas de diciembre y enero."
+ },
+ "giro": {
+  "tipo": 2,
+  "texto": "Lo inesperado está dentro de la cifra: el evento suma pólvora y minas antipersonal; la concentración en diciembre y enero coincide con la temporada de pólvora, pero la base no las separa."
+ },
+ "limite": {
+  "tipo": 2,
+  "texto": "Son casos notificados al sistema de vigilancia en salud, y el evento junta pólvora y minas: no es solo pólvora."
+ },
+ "pregunta_publico": "¿En su municipio se permite la venta de pólvora en estas fiestas?",
+ "ab": null,
+ "cambio": "Se precisa el gancho: las cinco semanas son la primera semana epidemiológica de 2024 (31 dic. 2023 a 6 ene. 2024, que incluye la noche de fin de año anterior) y las semanas 49 a 52 (1 a 28 dic. 2024); la cifra junta parte de dos temporadas. Contexto oficial agregado: boletín epidemiológico de la semana 52 de 2025 del Instituto Nacional de Salud (temporada 2025-2026, pólvora pirotécnica sola). El giro dice «coincide con» en vez de «apunta a».",
+ "excepcion_fotos": "No llegaron fotos para el 24 de diciembre (plazo: 23 dic., 22:00; la última entrega es del 6 dic.) y el banco solo tiene una foto de un datáfono, que no corresponde al tema. Carrusel sin fotos.",
+ "fuentes": [
+  {
+   "entidad": "Instituto Nacional de Salud",
+   "dataset": "wns8-p38i",
+   "nombre": "SIVIGILA",
+   "consulta": "datos/w52_sivigila_polvora_semana.json"
+  },
+  {
+   "entidad": "Instituto Nacional de Salud",
+   "dataset": "wns8-p38i",
+   "nombre": "SIVIGILA",
+   "consulta": "datos/w52_sivigila_polvora_depto.json"
+  },
+  {
+   "entidad": "Instituto Nacional de Salud",
+   "dataset": "wns8-p38i",
+   "nombre": "SIVIGILA",
+   "consulta": "datos/w52_sivigila_eventos_anio.json"
+  }
+ ],
+ "texto_publicacion": "En 2024 se notificaron 2.212 casos de lesiones por artefactos explosivos, pólvora y minas antipersonal, al sistema de vigilancia en salud; 1.428, el 65 %, en cinco semanas: la primera del año y las cuatro de diciembre. En 2022 fueron 1.515. Antioquia (231), Nariño (200) y Bogotá (181) encabezan. Según el boletín epidemiológico de la semana 52 de 2025 del Instituto Nacional de Salud, la temporada 2025-2026 sumaba 986 lesionados por pólvora pirotécnica al 29 de diciembre (preliminar). Son casos notificados; la base abierta no separa pólvora de minas.\nFuente: Instituto Nacional de Salud, datos abiertos en www.datos.gov.co. Consulta: 24 dic. 2026.\n#DataColombia #SaludPública #DatosAbiertos",
+ "texto_tiktok": "¿Cuándo se notifican más lesiones por pólvora en Colombia? En 2024, el 65 % del año cayó en cinco semanas de diciembre y enero. Pólvora, quemados, Navidad. ¿En su municipio se permite la venta de pólvora en estas fiestas?",
+ "texto_instagram": "Casi dos de cada tres lesiones por pólvora y explosivos notificadas en 2024 en Colombia ocurrieron en cinco semanas de diciembre y enero.\nFueron 1.428 de 2.212 casos: en promedio, unos 40 por día en esas semanas, frente a poco más de 2 por día el resto del año.\nEl histograma muestra los casos por semana epidemiológica de 2022 a 2024: la primera semana del año, que incluye la noche de fin de año, pasó de 62 a 596. El mapa ubica los casos de 2024 por departamento: Antioquia, Nariño y Bogotá encabezan.\nSon casos notificados al sistema de vigilancia en salud, y el evento junta pólvora y minas antipersonal: no es solo pólvora. Datos hasta 2024.",
+ "texto_threads": "Lesiones por pólvora y artefactos explosivos notificadas en 2024, por departamento:\n1. Antioquia: 231\n2. Nariño: 200\n3. Bogotá: 181\n4. Cauca: 153\n5. Bolívar: 146\nEn todo el país, 2.212 casos; 1.428 (65 %) en la primera semana del año y las cuatro de diciembre. En 2022 fueron 1.515.\n¿En su municipio se permite la venta de pólvora en estas fiestas?",
+ "texto_facebook": "Antioquia, Nariño y Bogotá: ¿dónde se notifican más lesiones por pólvora y explosivos? Antioquia encabeza, con 231 casos en 2024.\nSegún los datos abiertos del Instituto Nacional de Salud, en 2024 se notificaron 2.212 casos en Colombia, y el 65 % llegó en la primera semana del año y las cuatro de diciembre. El evento incluye pólvora y minas antipersonal.",
+ "hashtags": [
+  "#DataColombia",
+  "#SaludPública",
+  "#DatosAbiertos"
+ ],
+ "expediente": {
+  "pregunta": "¿Qué parte de las lesiones por pólvora y artefactos explosivos del año se notifica en la temporada de diciembre y enero, y en qué departamentos?",
+  "metodo": "Conjunto SIVIGILA (wns8-p38i) del Instituto Nacional de Salud, evento 452, «lesiones por artefactos explosivos (pólvora y minas antipersonal)». La base ya viene agregada: cada fila suma casos por año, semana epidemiológica y municipio en la columna conteo, así que sumamos conteo (no contamos filas). Consultas por año (w52_sivigila_eventos_anio), por año y semana (w52_sivigila_polvora_semana) y por año y departamento de ocurrencia (w52_sivigila_polvora_depto). La temporada se mide como la semana epidemiológica 1 (31 dic. 2023 a 6 ene. 2024) más las semanas 49 a 52 (1 a 28 dic. 2024). 2024 es el último año en la base (actualizada el 4 nov. 2026). Contexto: boletín epidemiológico de la semana 52 de 2025 del Instituto Nacional de Salud (https://www.ins.gov.co/buscador-eventos/BoletinEpidemiologico/2025_Boletin_epidemiologico_semana_52.pdf). Cifras recalculadas con código el 24 de diciembre de 2026.",
+  "hallazgos": [
+   "Casos notificados del evento 452: 1.515 en 2022, 1.790 en 2023 y 2.212 en 2024 (+46 % de 2022 a 2024).",
+   "En 2024, la semana 1 y las semanas 49 a 52 sumaron 1.428 casos, el 64,6 % del año (57,0 % en 2022 y 57,5 % en 2023). En esas cinco semanas hubo unos 40 casos por día; en las otras 47, unos 2,4.",
+   "Semana 1: 62 casos en 2022, 336 en 2023 y 596 en 2024. Semana 52: 328, 261 y 291. Semana 49, la del 7 de diciembre: 236, 280 y 248.",
+   "Departamentos de ocurrencia en 2024: Antioquia 231, Nariño 200, Bogotá 181, Cauca 153, Bolívar 146, Cundinamarca 140, Norte de Santander 135, Valle del Cauca 122.",
+   "Según el boletín epidemiológico de la semana 52 de 2025 del Instituto Nacional de Salud, la temporada 2025-2026 de vigilancia intensificada sumaba 986 lesionados por pólvora pirotécnica al 29 de diciembre de 2025 (preliminar), 18,7 % más que la temporada anterior; 312 (31,6 %) eran menores de 18 años."
+  ],
+  "limitaciones": [
+   "La base abierta junta en un mismo evento las lesiones por pólvora pirotécnica y por minas antipersonal; no permite separarlas. La concentración en diciembre y enero coincide con la temporada de pólvora, pero no prueba que todos esos casos sean de pólvora.",
+   "Son casos notificados al sistema de vigilancia en salud, no todas las lesiones: dependen de que alguien consulte y de que se notifique.",
+   "La semana 1 de cada año incluye los últimos días de diciembre anterior; la cifra de 2024 junta el final de la temporada 2023-2024 y el inicio de la 2024-2025.",
+   "La base llega hasta 2024; las cifras de la temporada actual solo están en los boletines del Instituto Nacional de Salud, que cuentan pólvora pirotécnica por separado y con corte preliminar.",
+   "El departamento es el de ocurrencia; hay casos en San Andrés y en el exterior que no aparecen en el mapa."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "Casi dos de cada tres, en [cinco semanas]",
+   "subtitulo": "Perspectiva · lesiones por pólvora y explosivos, 2024",
+   "cifra": "65 %"
+  },
+  {
+   "tipo": "texto",
+   "ov": "Qué se mide",
+   "texto": "Las [lesiones por artefactos explosivos], pólvora y minas antipersonal, notificadas al sistema de vigilancia en salud en todo el país. Años completos de 2022 a 2024: datos hasta 2024."
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Casos por semana epidemiológica · 2022 a 2024",
+   "texto": "La [primera semana del año], con la noche de fin de año, pasó de 62 casos en 2022 a 596 en 2024",
+   "histograma3d": {
+    "filas": [
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "columnas": [
+     "S1",
+     "S2",
+     "S48",
+     "S49",
+     "S50",
+     "S51",
+     "S52"
+    ],
+    "valores": [
+     [
+      62,
+      20,
+      60,
+      236,
+      78,
+      160,
+      328
+     ],
+     [
+      336,
+      20,
+      65,
+      280,
+      85,
+      67,
+      261
+     ],
+     [
+      596,
+      32,
+      40,
+      248,
+      213,
+      80,
+      291
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Casos por departamento · 2024",
+   "texto": "[Antioquia] (231), Nariño (200) y Bogotá (181) encabezan; los cinco primeros suman 911 de 2.212",
+   "mapa3d": {
+    "ANTIOQUIA": 231,
+    "NARIÑO": 200,
+    "BOGOTA": 181,
+    "CAUCA": 153,
+    "BOLIVAR": 146,
+    "CUNDINAMARCA": 140,
+    "NORTE DE SANTANDER": 135,
+    "VALLE DEL CAUCA": 122,
+    "TOLIMA": 104,
+    "ATLANTICO": 95,
+    "SANTANDER": 88,
+    "CORDOBA": 86,
+    "MAGDALENA": 63,
+    "HUILA": 59,
+    "CESAR": 58,
+    "CALDAS": 51,
+    "BOYACA": 50,
+    "LA GUAJIRA": 47,
+    "PUTUMAYO": 32,
+    "RISARALDA": 29,
+    "META": 28,
+    "SUCRE": 28,
+    "CHOCO": 25,
+    "QUINDIO": 19,
+    "CASANARE": 10,
+    "CAQUETA": 9,
+    "GUAVIARE": 9,
+    "ARAUCA": 6
+   },
+   "dec": 0
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Casos notificados por año",
+   "big": 2212,
+   "desc": "casos en 2024, frente a 1.515 en 2022; el evento [suma pólvora y minas antipersonal]",
+   "barras": [
+    [
+     "2022",
+     1515
+    ],
+    [
+     "2023",
+     1790
+    ],
+    [
+     "2024",
+     2212
+    ]
+   ]
+  },
+  {
+   "tipo": "metodo",
+   "texto": "Son [casos notificados], no todas las lesiones. El evento junta pólvora y minas antipersonal y la base no los separa. La semana 1 incluye el final de diciembre anterior. Sumamos la columna de casos, no las filas."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Instituto Nacional de Salud",
+   "conjunto": "SIVIGILA (wns8-p38i)",
+   "consulta": "24 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
