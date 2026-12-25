@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=departamento%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272026-12-14T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-21T00%3A00%3A00%27&%24group=departamento&%24order=contratos+desc&%24limit=100",
- "extraido": "2026-12-24T13:56:54.205868+00:00",
+ "extraido": "2026-12-25T07:54:48.318465+00:00",
  "meta": {
   "id": "jbjy-vk9h",
   "nombre": "SECOP II - Contratos Electrónicos",
@@ -23,17 +23,17 @@
   {
    "departamento": "Distrito Capital de Bogotá",
    "contratos": "1972",
-   "valor": "1227897229381.33"
+   "valor": "1227894220092.33"
   },
   {
    "departamento": "Antioquia",
-   "contratos": "970",
-   "valor": "2071273799166.99"
+   "contratos": "971",
+   "valor": "2071374296804.99"
   },
   {
    "departamento": "Valle del Cauca",
    "contratos": "701",
-   "valor": "161063159042.07"
+   "valor": "161126748202.07"
   },
   {
    "departamento": "Santander",
@@ -48,12 +48,12 @@
   {
    "departamento": "Cundinamarca",
    "contratos": "582",
-   "valor": "118779173157.88"
+   "valor": "118835952757.88"
   },
   {
    "departamento": "Boyacá",
    "contratos": "506",
-   "valor": "343031458961.35"
+   "valor": "343051458961.35"
   },
   {
    "departamento": "No Definido",
@@ -62,8 +62,8 @@
   },
   {
    "departamento": "Huila",
-   "contratos": "289",
-   "valor": "36747835002.39"
+   "contratos": "290",
+   "valor": "36794290582.39"
   },
   {
    "departamento": "Tolima",
@@ -73,27 +73,27 @@
   {
    "departamento": "Caldas",
    "contratos": "228",
-   "valor": "216464294462.8"
+   "valor": "216466840962.8"
   },
   {
    "departamento": "Cauca",
-   "contratos": "227",
-   "valor": "32790918251.60"
+   "contratos": "228",
+   "valor": "32861818251.60"
   },
   {
    "departamento": "Casanare",
    "contratos": "213",
-   "valor": "27826820039.83"
+   "valor": "27905102229.83"
   },
   {
    "departamento": "Meta",
    "contratos": "195",
-   "valor": "44098828921.89"
+   "valor": "44110366921.89"
   },
   {
    "departamento": "Bolívar",
    "contratos": "190",
-   "valor": "45715321384.34"
+   "valor": "45839731366.34"
   },
   {
    "departamento": "Atlántico",
@@ -103,7 +103,7 @@
   {
    "departamento": "Norte de Santander",
    "contratos": "173",
-   "valor": "34239098484.68"
+   "valor": "34055542606.68"
   },
   {
    "departamento": "Nariño",
@@ -118,7 +118,7 @@
   {
    "departamento": "Quindío",
    "contratos": "95",
-   "valor": "19614538493.10"
+   "valor": "19615514493.10"
   },
   {
    "departamento": "Putumayo",
@@ -138,7 +138,7 @@
   {
    "departamento": "Cesar",
    "contratos": "80",
-   "valor": "113436894659.63"
+   "valor": "113460260259.63"
   },
   {
    "departamento": "La Guajira",
