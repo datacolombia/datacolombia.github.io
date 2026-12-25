@@ -33,7 +33,7 @@
  },
  "pregunta_publico": "¿Usted ha revisado qué contrató la alcaldía de su municipio este año?",
  "ab": null,
- "cambio": "Cifras recalculadas con la base refrescada el 25 dic. (07:54 UTC): la semana del 14 al 20 de diciembre ya suma 9.206 contratos (el plan tenía 6.665 con datos hasta el 17 dic.), así que el contraste pasa de −32 % a −5,8 % y el gancho se actualiza. La línea 3D va del 7 de septiembre al 14 de diciembre (la consulta diaria empieza en noviembre de 2025; no alcanza para julio). El giro suma la comparación con la semana de Navidad de 2025 (6.171). No se usan montos por valores atípicos. Sin foto: no llegó y el banco no tiene una del tema.",
+ "cambio": "Cifras recalculadas con la base refrescada el 25 dic. (07:54 UTC): la semana del 14 al 20 de diciembre ya suma 9.206 contratos (el plan tenía 6.665 con datos hasta el 17 dic.), así que el contraste pasa de −32 % a −5,8 % y el gancho se actualiza. La línea 3D va del 7 de septiembre al 14 de diciembre (la consulta diaria empieza en noviembre de 2025; no alcanza para julio). El giro suma la comparación con la semana de Navidad de 2025 (6.171). No se usan montos por valores atípicos. Sin foto: no llegó y el banco no tiene una del tema. Duración final 26,5 s (franja larga; el plan decía media).",
  "graficas": [
   {
    "escena": 1,
