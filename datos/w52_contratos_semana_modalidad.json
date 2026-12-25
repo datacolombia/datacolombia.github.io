@@ -11,49 +11,49 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=modalidad_de_contratacion%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272026-12-14T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-21T00%3A00%3A00%27&%24group=modalidad_de_contratacion&%24order=contratos+desc&%24limit=50",
- "extraido": "2026-12-25T07:54:51.855893+00:00",
+ "extraido": "2026-12-25T13:51:04.967862+00:00",
  "meta": {
   "id": "jbjy-vk9h",
   "nombre": "SECOP II - Contratos Electrónicos",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-12-24T10:33:25+00:00",
+  "actualizado": "2026-12-25T09:56:12+00:00",
   "url": "https://www.datos.gov.co/d/jbjy-vk9h"
  },
  "filas": [
   {
    "modalidad_de_contratacion": "Contratación directa",
-   "contratos": "4288",
-   "valor": "1044271887349.60"
+   "contratos": "4292",
+   "valor": "1044260909660.60"
   },
   {
    "modalidad_de_contratacion": "Mínima cuantía",
-   "contratos": "1866",
-   "valor": "71658197310.18"
+   "contratos": "1869",
+   "valor": "71773232614.18"
   },
   {
    "modalidad_de_contratacion": "Contratación régimen especial",
-   "contratos": "1558",
-   "valor": "529756519992.87"
+   "contratos": "1560",
+   "valor": "529812140964.95"
   },
   {
    "modalidad_de_contratacion": "Selección abreviada subasta inversa",
    "contratos": "330",
-   "valor": "271214740701.87"
+   "valor": "271239834700.87"
   },
   {
    "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
    "contratos": "326",
-   "valor": "236277162078.31"
+   "valor": "236310276677.31"
   },
   {
    "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
    "contratos": "313",
-   "valor": "838076968651.46"
+   "valor": "838178784921.46"
   },
   {
    "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
-   "contratos": "301",
-   "valor": "2126027018225.66"
+   "contratos": "302",
+   "valor": "2126366918225.66"
   },
   {
    "modalidad_de_contratacion": "Licitación pública",
@@ -61,14 +61,14 @@
    "valor": "161708100832.45"
   },
   {
-   "modalidad_de_contratacion": "No Definido",
-   "contratos": "60",
-   "valor": "23637589455.57"
-  },
-  {
    "modalidad_de_contratacion": "Concurso de méritos abierto",
    "contratos": "58",
    "valor": "27179707305.20"
+  },
+  {
+   "modalidad_de_contratacion": "No Definido",
+   "contratos": "52",
+   "valor": "23241382497.57"
   },
   {
    "modalidad_de_contratacion": "Licitación pública Obra Publica",

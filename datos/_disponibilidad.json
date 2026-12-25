@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-25T07:54:28.224064+00:00",
+ "revisado": "2026-12-25T13:50:40.866343+00:00",
  "conjuntos": [
   {
    "n": 1,
@@ -83,21 +83,21 @@
    "id": "p6dx-8zbt",
    "conjunto": "SECOP II - Procesos de Contratación",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "actualizado": "2026-12-23T09:30:37+00:00"
+   "actualizado": "2026-12-25T09:34:25+00:00"
   },
   {
    "n": 13,
    "id": "jbjy-vk9h",
    "conjunto": "SECOP II - Contratos Electrónicos",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "actualizado": "2026-12-24T10:33:25+00:00"
+   "actualizado": "2026-12-25T09:56:12+00:00"
   },
   {
    "n": 14,
    "id": "esjx-krut",
    "conjunto": "Contratación Municipio de Cúcuta (SECOP II)",
    "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-   "actualizado": "2026-12-23T09:30:37+00:00"
+   "actualizado": "2026-12-25T09:34:25+00:00"
   }
  ]
 }
