@@ -223,5 +223,14 @@
   "textura": "arpegio_lento",
   "timbre": "seno",
   "nombre": "Do# mayor · I-bVII-IV-I · 58 BPM · arpegio lento · seno"
+ },
+ "DC-025": {
+  "tonica": 1,
+  "modo": "menor",
+  "prog": "i-VI-III-VII",
+  "bpm": 63,
+  "textura": "arpegio_lento",
+  "timbre": "cristal",
+  "nombre": "Do# menor · i-VI-III-VII · 63 BPM · arpegio lento · cristal"
  }
 }

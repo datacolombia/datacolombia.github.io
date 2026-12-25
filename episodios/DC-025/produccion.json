@@ -1,0 +1,88 @@
+{
+ "codigo": "DC-025",
+ "duracion": 26.46,
+ "T": [
+  0.0,
+  7.82,
+  12.82,
+  20.21,
+  23.91
+ ],
+ "caps": [
+  [
+   0.25,
+   2.36,
+   "La semana antes de Navidad, el"
+  ],
+  [
+   2.36,
+   5.35,
+   "Estado firmó unos 9.200 contratos,"
+  ],
+  [
+   5.35,
+   7.67,
+   "6 % menos que hace un año."
+  ],
+  [
+   8.09,
+   9.27,
+   "En septiembre, más"
+  ],
+  [
+   9.27,
+   10.58,
+   "del doble por semana."
+  ],
+  [
+   13.1,
+   14.55,
+   "El cierre pesa más:"
+  ],
+  [
+   14.55,
+   17.26,
+   "en 2025, los tres últimos"
+  ],
+  [
+   17.26,
+   20.05,
+   "días sumaron casi 6.800."
+  ],
+  [
+   20.49,
+   23.74,
+   "La semana aún puede sumar contratos."
+  ]
+ ],
+ "variante_musical": "Do# menor · i-VI-III-VII · 63 BPM · arpegio lento · cristal",
+ "texto_hablado": [
+  "La semana antes de Navidad, el Estado firmó unos nueve mil doscientos contratos, seis por ciento menos que hace un año.",
+  "En septiembre, más del doble por semana.",
+  "El cierre pesa más: en dos mil veinticinco, los tres últimos días sumaron casi seis mil ochocientos.",
+  "La semana aún puede sumar contratos."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-TER-025",
+ "huella": {
+  "formato": "E",
+  "grafica": "comparar",
+  "apertura": "portada",
+  "duracion": "larga",
+  "escenas": "cortes",
+  "fondo": "marfil",
+  "camara": "cortes",
+  "sonido": "pulso"
+ },
+ "miniatura_ms": 275,
+ "caracteres_voz": 298,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 26.46,
+  "lufs": -16.0,
+  "pico_dbfs": -3.4
+ },
+ "firma_video": 24.76
+}

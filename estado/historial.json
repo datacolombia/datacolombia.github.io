@@ -787,6 +787,55 @@
     "camara": "cortes",
     "sonido": "pad"
    }
+  },
+  {
+   "codigo": "DC-025",
+   "fecha": "2026-12-25",
+   "tema": "Contratómetro: contratos firmados por el Estado en la semana antes de Navidad",
+   "datasets": [
+    "jbjy-vk9h"
+   ],
+   "enfoque": "territorio_ranking",
+   "territorio": "Colombia (departamentos)",
+   "periodo": "Semana del 14 al 20 de dic. de 2026",
+   "hallazgo": "9.206 contratos del 14 al 20 dic.; 9.770 en 2025",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "comparar",
+     "contenido": "9.770 contratos (15–21 dic. 2025) frente a 9.206 (14–20 dic. 2026, preliminar); −5,8 %"
+    },
+    {
+     "escena": 2,
+     "tipo": "linea3d",
+     "contenido": "Contratos firmados por semana, del 7 de septiembre al 20 de diciembre de 2026"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "6.786 contratos el 29, 30 y 31 de diciembre de 2025"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "La semana puede sumar contratos cargados tarde"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "por_dentro",
+   "huella": {
+    "formato": "E",
+    "grafica": "comparar",
+    "apertura": "portada",
+    "duracion": "larga",
+    "escenas": "cortes",
+    "fondo": "marfil",
+    "camara": "cortes",
+    "sonido": "pulso"
+   }
   }
  ]
 }
