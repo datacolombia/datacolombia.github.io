@@ -1,0 +1,109 @@
+{
+ "tema": "Contratómetro · semana antes de Navidad",
+ "transicion": "barrido",
+ "tarjetas": [
+  {
+   "ov": "Contratos firmados · semana antes de Navidad",
+   "comparar": {
+    "a": {
+     "etiqueta": "15–21 dic. 2025",
+     "valor": 9770,
+     "sub": "contratos"
+    },
+    "b": {
+     "etiqueta": "14–20 dic. 2026",
+     "valor": 9206,
+     "sub": "contratos, preliminar"
+    },
+    "delta": "−5,8 %"
+   },
+   "fondo": "marfil"
+  },
+  {
+   "ov": "Contratos firmados por semana · 2026",
+   "frase": "Septiembre: unos [20.000] por semana",
+   "fondo": "marfil",
+   "dec": 0,
+   "linea3d": [
+    [
+     "7 sep.",
+     20016
+    ],
+    [
+     "14 sep.",
+     19580
+    ],
+    [
+     "21 sep.",
+     18433
+    ],
+    [
+     "28 sep.",
+     23227
+    ],
+    [
+     "5 oct.",
+     19025
+    ],
+    [
+     "12 oct.",
+     15518
+    ],
+    [
+     "19 oct.",
+     17400
+    ],
+    [
+     "26 oct.",
+     17762
+    ],
+    [
+     "2 nov.",
+     15293
+    ],
+    [
+     "9 nov.",
+     17202
+    ],
+    [
+     "16 nov.",
+     12816
+    ],
+    [
+     "23 nov.",
+     14294
+    ],
+    [
+     "30 nov.",
+     15514
+    ],
+    [
+     "7 dic.",
+     8623
+    ],
+    [
+     "14 dic.",
+     9206
+    ]
+   ],
+   "linea3d_marcas": [
+    0,
+    14
+   ],
+   "linea3d_desde_cero": true
+  },
+  {
+   "ov": "29, 30 y 31 de diciembre de 2025",
+   "big": 6786,
+   "dec": 0,
+   "suf": "",
+   "desc": "contratos en tres días; la semana de Navidad de 2025 sumó 6.171",
+   "fondo": "marfil"
+  },
+  {
+   "ov": "Cómo leer este dato",
+   "frase": "La semana [puede sumar] contratos que se cargan después de firmarlos.",
+   "fondo": "marfil"
+  }
+ ]
+}

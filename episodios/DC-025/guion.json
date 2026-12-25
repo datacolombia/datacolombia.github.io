@@ -1,0 +1,145 @@
+{
+ "codigo": "DC-025",
+ "estado": "listo",
+ "publicar_en": "2026-12-25T12:40:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Contratómetro: contratos firmados por el Estado en la semana antes de Navidad",
+ "enfoque": "territorio_ranking",
+ "territorio": "Colombia (departamentos)",
+ "seccion": "por_dentro",
+ "codigo_seccion": "TER",
+ "serie": "contratometro",
+ "bolsillo": false,
+ "formato": "E",
+ "apertura": "portada",
+ "sonido": "pulso",
+ "duracion": "media",
+ "fondo": "marfil",
+ "transicion": "barrido",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-12-20",
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "En la semana antes de Navidad, el Estado firmó 9.206 contratos; en la misma semana de 2025 fueron 9.770."
+ },
+ "giro": {
+  "tipo": 5,
+  "texto": "En 2025, solo el 29, el 30 y el 31 de diciembre sumaron 6.786 contratos, más que toda la semana de Navidad (6.171)."
+ },
+ "limite": {
+  "tipo": 1,
+  "texto": "La base se carga con rezago: la semana todavía puede sumar contratos y acercarse a la de 2025."
+ },
+ "pregunta_publico": "¿Usted ha revisado qué contrató la alcaldía de su municipio este año?",
+ "ab": null,
+ "cambio": "Cifras recalculadas con la base refrescada el 25 dic. (07:54 UTC): la semana del 14 al 20 de diciembre ya suma 9.206 contratos (el plan tenía 6.665 con datos hasta el 17 dic.), así que el contraste pasa de −32 % a −5,8 % y el gancho se actualiza. La línea 3D va del 7 de septiembre al 14 de diciembre (la consulta diaria empieza en noviembre de 2025; no alcanza para julio). El giro suma la comparación con la semana de Navidad de 2025 (6.171). No se usan montos por valores atípicos. Sin foto: no llegó y el banco no tiene una del tema.",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "comparar",
+   "contenido": "9.770 contratos (15–21 dic. 2025) frente a 9.206 (14–20 dic. 2026, preliminar); −5,8 %"
+  },
+  {
+   "escena": 2,
+   "tipo": "linea3d",
+   "contenido": "Contratos firmados por semana, del 7 de septiembre al 20 de diciembre de 2026"
+  },
+  {
+   "escena": 3,
+   "tipo": "cifra",
+   "contenido": "6.786 contratos el 29, 30 y 31 de diciembre de 2025"
+  },
+  {
+   "escena": 4,
+   "tipo": "frase",
+   "contenido": "La semana puede sumar contratos cargados tarde"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "jbjy-vk9h",
+   "nombre": "SECOP II - Contratos Electrónicos (por día de firma)",
+   "consulta": "datos/w52_contratos_dia.json"
+  },
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "jbjy-vk9h",
+   "nombre": "SECOP II - Contratos Electrónicos (por departamento, 14 a 20 dic. 2026)",
+   "consulta": "datos/w52_contratos_semana_depto_2026.json"
+  },
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "jbjy-vk9h",
+   "nombre": "SECOP II - Contratos Electrónicos (por departamento, 15 a 21 dic. 2025)",
+   "consulta": "datos/w52_contratos_semana_depto_2025.json"
+  },
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "jbjy-vk9h",
+   "nombre": "SECOP II - Contratos Electrónicos (por modalidad, 14 a 20 dic. 2026)",
+   "consulta": "datos/w52_contratos_semana_modalidad.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "Navidad: 6 %",
+   "menos contratos"
+  ],
+  "tema": "Contratómetro · Colombia",
+  "hallazgo_num": "9.206",
+  "hallazgo_txt": "contratos del 14 al 20 dic.; 9.770 en 2025",
+  "periodo": "Semana del 14 al 20 de dic. de 2026",
+  "fecha": "25 dic. 2026",
+  "lectura": "Dato preliminar: la semana puede subir.",
+  "entidades": "Colombia Compra Eficiente",
+  "grafica": 1
+ },
+ "escenas": [
+  {
+   "narracion": "La semana antes de Navidad, el Estado firmó unos 9.200 contratos, 6 % menos que hace un año.",
+   "min": 5.0
+  },
+  {
+   "narracion": "En septiembre, más del doble por semana.",
+   "min": 5.0
+  },
+  {
+   "narracion": "El cierre pesa más: en 2025, los tres últimos días sumaron casi 6.800.",
+   "min": 5.0
+  },
+  {
+   "narracion": "La semana aún puede sumar contratos.",
+   "min": 3.5
+  }
+ ],
+ "cierre": 2.0,
+ "expediente": {
+  "pregunta": "¿Cuántos contratos firmaron las entidades públicas en la semana del 14 al 20 de diciembre de 2026, frente a la misma semana de 2025, y dónde?",
+  "metodo": "Conteo de contratos del conjunto SECOP II - Contratos Electrónicos (jbjy-vk9h) por fecha de firma (fecha_de_firma), sumados por semana de lunes a domingo. La semana del 14 al 20 de diciembre de 2026 se compara con la del 15 al 21 de diciembre de 2025 (mismos días de la semana, antes de Navidad). El departamento es el de la entidad contratante. Cifras calculadas con código a partir de las consultas, extraídas el 25 dic. 2026 (base actualizada el 24 dic.).",
+  "hallazgos": [
+   "Del 14 al 20 de diciembre de 2026 se firmaron 9.206 contratos; del 15 al 21 de diciembre de 2025, 9.770 (−5,8 %).",
+   "En septiembre de 2026 se firmaban unos 20.700 contratos por semana (88.818 en el mes); en noviembre, unos 14.700 (63.011).",
+   "En 2025, el 29, el 30 y el 31 de diciembre sumaron 6.786 contratos (13,8 % de los 49.247 de diciembre), más que la semana del 22 al 28 de diciembre (6.171).",
+   "Por departamento de la entidad, semana de 2026: Bogotá 1.972 (2.812 en 2025), Antioquia 971 (838), Valle del Cauca 701 (533), Santander 665 (370), Magdalena 615 (971).",
+   "Contratación directa: 4.288 de los 9.206 contratos de la semana (46,6 %); mínima cuantía, 1.866."
+  ],
+  "limitaciones": [
+   "La semana es preliminar: hay entidades que cargan sus contratos en el SECOP II días después de firmarlos; en el plan del 20 dic. la misma semana sumaba 6.665.",
+   "Cuenta contratos, no su valor ni su ejecución: no dice si se cumplieron ni cuánto se pagó. No se usan montos porque hay valores atípicos (por ejemplo, 6 contratos de una sola entidad de Antioquia superan 1,7 billones de pesos).",
+   "Solo incluye los contratos electrónicos del SECOP II; no los del SECOP I ni los de otras plataformas.",
+   "La concentración de contratos al cierre del año aparece en 2025; los datos no dicen por qué ni si se repetirá en 2026."
+  ]
+ },
+ "hashtags": [
+  "#DataColombia",
+  "#ContrataciónPública",
+  "#SECOP"
+ ],
+ "texto_publicacion": "Las entidades públicas firmaron 9.206 contratos en el SECOP II entre el 14 y el 20 de diciembre de 2026, frente a 9.770 en la misma semana de 2025 (−5,8 %). En septiembre se firmaban unos 20.700 por semana. En 2025, el 29, el 30 y el 31 de diciembre sumaron 6.786 contratos, más que la semana de Navidad (6.171). Bogotá registró 1.972 (2.812 un año antes). Son contratos electrónicos por fecha de firma; la última semana es preliminar porque hay entidades que cargan sus contratos después.\nFuente: Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, datos abiertos en www.datos.gov.co. Consulta: 25 dic. 2026.\n#DataColombia #ContrataciónPública #SECOP",
+ "texto_tiktok": "¿Cuántos contratos firmó el Estado la semana antes de Navidad? Contratación pública, SECOP, contratos de fin de año. ¿Usted ha revisado qué contrató la alcaldía de su municipio este año?",
+ "texto_instagram": "El Estado firmó 6 % menos contratos la semana antes de Navidad que hace un año.\nDel 14 al 20 de diciembre de 2026, las entidades públicas registraron 9.206 contratos en el SECOP II; en la misma semana de 2025, 9.770. Es menos de la mitad del ritmo de septiembre, cuando se firmaban unos 20.700 por semana.\nLa línea muestra los contratos firmados cada semana desde septiembre: diciembre cae a unos 9.000. En 2025, los tres últimos días del año sumaron 6.786, más que toda la semana de Navidad.\nLa semana es preliminar: puede sumar contratos que se cargan después de firmarlos.",
+ "texto_threads": "Contratos firmados por el Estado en el SECOP II:\nSemana antes de Navidad de 2025: 9.770\nSemana antes de Navidad de 2026: 9.206 (preliminar)\nPromedio semanal de septiembre de 2026: unos 20.700\n29, 30 y 31 de diciembre de 2025: 6.786\n¿Usted ha revisado qué contrató la alcaldía de su municipio este año?",
+ "texto_facebook": "Bogotá: ¿firmaron menos contratos las entidades públicas antes de Navidad? Sí: 1.972 del 14 al 20 de diciembre, frente a 2.812 en la misma semana de 2025.\nEn todo el país fueron 9.206 (9.770 hace un año). Antioquia registró 971, Valle del Cauca 701 y Santander 665 (370 en 2025). En 2025, los tres últimos días del año sumaron 6.786 contratos. La semana es preliminar: puede sumar contratos cargados después."
+}
