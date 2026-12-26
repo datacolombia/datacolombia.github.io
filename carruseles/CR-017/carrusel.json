@@ -1,0 +1,243 @@
+{
+ "codigo": "CR-017",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-26T10:40:00-05:00",
+ "seccion": "investiga",
+ "codigo_seccion": "CIE",
+ "tema": "Zonas WiFi gratuitas de Risaralda, 2026",
+ "enfoque": "territorio_ranking",
+ "territorio": "Risaralda",
+ "sensible": false,
+ "periodo": "Febrero a noviembre de 2026 (noviembre, último mes publicado)",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-11-30",
+ "serie": "dato-de-hoy",
+ "bolsillo": true,
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "Santa Rosa de Cabal registra más conexiones al WiFi gratuito que Pereira: 573.605 frente a 324.138 en 2026."
+ },
+ "giro": {
+  "tipo": 3,
+  "texto": "Santa Rosa de Cabal, y no la capital, encabeza la lista; por zona, la primera es Pueblo Rico, con más de 65.000 conexiones en cada una."
+ },
+ "limite": {
+  "tipo": 2,
+  "texto": "Son conexiones registradas en el portal, no personas: una misma persona puede conectarse muchas veces."
+ },
+ "pregunta_publico": "¿Usted usa las zonas WiFi gratuitas de su municipio?",
+ "ab": null,
+ "cambio": "Ranking por zona corregido con la base del 25 dic.: el quinto es Apía (42.160 por zona), no Belén de Umbría (39.838, séptimo). Sin diapositivas de foto (no llegaron) y sin foco en el histograma (las etiquetas del foco tapaban barras en carruseles anteriores); la evidencia 2 es el ranking total por municipio y el giro, el ranking por zona.",
+ "excepcion_fotos": "No llegaron fotos para el 26 de diciembre (plazo: 25 dic., 22:00; la última entrega es del 6 dic.) y el banco solo tiene una foto de un datáfono, que no corresponde al tema. Carrusel sin fotos.",
+ "fuentes": [
+  {
+   "entidad": "Gobernación de Risaralda",
+   "dataset": "y8sd-5gra",
+   "nombre": "Estadísticas de conexiones a las Zonas WiFi Gratuitas por municipio y ubicación departamento de Risaralda",
+   "consulta": "datos/w52_wifi_risaralda.json"
+  }
+ ],
+ "texto_publicacion": "De febrero a noviembre de 2026 se registraron 3.228.514 conexiones en las 81 zonas WiFi gratuitas de 14 municipios de Risaralda. Santa Rosa de Cabal sumó 573.605, más que Dosquebradas (511.399) y Pereira (324.138). Por zona, Pueblo Rico encabeza, con 65.243 conexiones en cada una de sus 4 zonas. En noviembre, último mes publicado, hubo 304.758, 25 % menos que en octubre. Son conexiones registradas en el portal de acceso, no personas; febrero tiene registro parcial.\nFuente: Gobernación de Risaralda, datos abiertos en www.datos.gov.co. Consulta: 26 dic. 2026.\n#DataColombia #CTeI #Risaralda",
+ "texto_tiktok": "¿Dónde se usa más el WiFi gratuito en Risaralda? Santa Rosa de Cabal suma más conexiones que Pereira en 2026. WiFi gratis, Risaralda, conectividad. ¿Usted usa las zonas WiFi gratuitas de su municipio?",
+ "texto_instagram": "Santa Rosa de Cabal registró más conexiones a las zonas WiFi gratuitas que Pereira en 2026: 573.605 frente a 324.138.\nEn noviembre, el último mes publicado, hubo unas 10.000 conexiones por día en las 81 zonas de 14 municipios de Risaralda.\nEl histograma muestra las conexiones por mes en los seis municipios con más uso: Santa Rosa de Cabal encabeza siete de los nueve meses. Las barras ordenan los municipios por total y por zona: en Pueblo Rico, cada una de sus 4 zonas suma más de 65.000.\nSon conexiones registradas en el portal de acceso, no personas: una misma persona puede conectarse muchas veces. Datos de la Gobernación de Risaralda.",
+ "texto_threads": "Conexiones al WiFi gratuito en Risaralda, febrero a noviembre de 2026:\n1. Santa Rosa de Cabal: 573.605\n2. Dosquebradas: 511.399\n3. Pereira: 324.138\n4. La Virginia: 272.616\n5. Pueblo Rico: 260.972\nEn total, 3.228.514 en 81 zonas de 14 municipios. Son conexiones, no personas.\n¿Usted usa las zonas WiFi gratuitas de su municipio?",
+ "texto_facebook": "Risaralda: ¿qué municipio usa más el WiFi gratuito? Santa Rosa de Cabal, con 573.605 conexiones en 2026, por encima de Pereira (324.138).\nSegún los datos abiertos de la Gobernación de Risaralda, de febrero a noviembre se registraron 3.228.514 conexiones en 81 zonas WiFi gratuitas de 14 municipios. Por zona, Pueblo Rico encabeza: más de 65.000 conexiones en cada una de sus 4 zonas.",
+ "hashtags": [
+  "#DataColombia",
+  "#CTeI",
+  "#Risaralda"
+ ],
+ "expediente": {
+  "pregunta": "¿Cuánto se usan las zonas WiFi gratuitas de Risaralda y en qué municipios?",
+  "metodo": "Conjunto «Estadísticas de conexiones a las Zonas WiFi Gratuitas por municipio y ubicación departamento de Risaralda» (y8sd-5gra) de la Gobernación de Risaralda: según su descripción, cantidad mensual de conexiones registradas en el portal cautivo de cada zona WiFi gratuita, por municipio, ubicación y mes. Cada fila es una zona en un mes; sumamos la columna conexiones (no contamos filas). Consulta agregada por municipio, zona, mes y año (w52_wifi_risaralda), extraída el 25 dic. 2026; la base se actualizó el 14 dic. 2026 y solo trae 2026 (febrero a noviembre). Conexiones por zona = total del municipio ÷ número de zonas distintas con registro en el año. Cifras recalculadas con código el 26 de diciembre de 2026.",
+  "hallazgos": [
+   "3.228.514 conexiones de febrero a noviembre de 2026 en 81 zonas WiFi gratuitas de 14 municipios.",
+   "Por municipio: Santa Rosa de Cabal 573.605 (11 zonas), Dosquebradas 511.399 (14), Pereira 324.138 (10), La Virginia 272.616 (7), Pueblo Rico 260.972 (4).",
+   "Por zona: Pueblo Rico 65.243, Santuario 56.293, Quinchía 52.671, Santa Rosa de Cabal 52.146, Apía 42.160; Pereira, 32.414.",
+   "Santa Rosa de Cabal encabeza siete de los nueve meses de marzo a noviembre; Dosquebradas, agosto y septiembre.",
+   "Por mes: julio 477.565 (máximo), octubre 404.151, noviembre 304.758 (−24,6 % frente a octubre). Febrero, 13.063 (inicio del registro); septiembre, 151.603."
+  ],
+  "limitaciones": [
+   "Son conexiones registradas en el portal de acceso, no personas: una misma persona puede conectarse muchas veces, y la base no dice cuánto dura cada conexión.",
+   "El municipio con más zonas tiene más oportunidades de sumar conexiones; por eso se muestra también el promedio por zona.",
+   "Febrero tiene registro parcial (13.063 conexiones). Septiembre registra menos de la mitad que agosto en casi todos los municipios; la base no explica esa caída y no la interpretamos.",
+   "La base solo cubre Risaralda y solo 2026: no permite comparar con otros departamentos ni con años anteriores, ni medir la calidad del servicio.",
+   "En la base, el municipio figura como «Santa Rosa»; corresponde a Santa Rosa de Cabal."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "Santa Rosa de Cabal, por encima de [Pereira]",
+   "subtitulo": "El dato de hoy · WiFi gratuito en Risaralda, 2026",
+   "cifra": "573.605"
+  },
+  {
+   "tipo": "texto",
+   "ov": "Qué se mide",
+   "texto": "Las [conexiones registradas] en el portal de las 81 zonas WiFi gratuitas de la Gobernación de Risaralda, en 14 municipios. De febrero a noviembre de 2026: noviembre es el último mes publicado."
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Conexiones por mes · seis municipios",
+   "texto": "Santa Rosa de Cabal encabeza [siete de nueve meses]; Dosquebradas, agosto y septiembre",
+   "histograma3d": {
+    "filas": [
+     "Santa Rosa",
+     "Dosquebradas",
+     "Pereira",
+     "La Virginia",
+     "Pueblo Rico",
+     "Belén"
+    ],
+    "columnas": [
+     "Mar",
+     "Abr",
+     "May",
+     "Jun",
+     "Jul",
+     "Ago",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "valores": [
+     [
+      56464,
+      59296,
+      83547,
+      79435,
+      83147,
+      52400,
+      24037,
+      76548,
+      56439
+     ],
+     [
+      48062,
+      49937,
+      68634,
+      75895,
+      77307,
+      53656,
+      25401,
+      63910,
+      46869
+     ],
+     [
+      23571,
+      28256,
+      45120,
+      46420,
+      44554,
+      42093,
+      16840,
+      43596,
+      32997
+     ],
+     [
+      17530,
+      24440,
+      32090,
+      44145,
+      51424,
+      29879,
+      13504,
+      33362,
+      25245
+     ],
+     [
+      16956,
+      24887,
+      41512,
+      42392,
+      40874,
+      30251,
+      13492,
+      36460,
+      13231
+     ],
+     [
+      22815,
+      27223,
+      37137,
+      36493,
+      21076,
+      13064,
+      5469,
+      16331,
+      18762
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Conexiones por municipio · feb. a nov. 2026",
+   "big": 3228514,
+   "desc": "conexiones en 14 municipios; [Santa Rosa de Cabal] suma 573.605 y Pereira, 324.138",
+   "barras": [
+    [
+     "Santa Rosa",
+     573605
+    ],
+    [
+     "Dosquebradas",
+     511399
+    ],
+    [
+     "Pereira",
+     324138
+    ],
+    [
+     "La Virginia",
+     272616
+    ]
+   ],
+   "resaltar": 0
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Conexiones por zona WiFi",
+   "big": 65243,
+   "desc": "en cada una de las 4 zonas de [Pueblo Rico]; en Pereira, 32.414 por zona",
+   "barras": [
+    [
+     "Pueblo Rico",
+     65243
+    ],
+    [
+     "Santuario",
+     56293
+    ],
+    [
+     "Quinchía",
+     52671
+    ],
+    [
+     "Santa Rosa",
+     52146
+    ],
+    [
+     "Apía",
+     42160
+    ]
+   ],
+   "resaltar": 0
+  },
+  {
+   "tipo": "metodo",
+   "texto": "Son [conexiones, no personas]: una misma persona puede conectarse muchas veces. Febrero tiene registro parcial. Septiembre registra menos de la mitad que agosto y la base no explica por qué. Sumamos la columna de conexiones."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Gobernación de Risaralda",
+   "conjunto": "Zonas WiFi gratuitas (y8sd-5gra)",
+   "consulta": "26 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
