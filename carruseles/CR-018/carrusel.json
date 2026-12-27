@@ -1,0 +1,244 @@
+{
+ "codigo": "CR-018",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-27T10:40:00-05:00",
+ "seccion": "cifras",
+ "codigo_seccion": "ECO",
+ "tema": "El dólar en la semana de Navidad, 2026 frente a 2025",
+ "enfoque": "ultima_semana",
+ "territorio": "Colombia",
+ "sensible": false,
+ "periodo": "Semana del 21 al 27 de diciembre de 2026 frente al 22 al 28 de diciembre de 2025",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-12-28",
+ "serie": "dato-de-hoy",
+ "bolsillo": true,
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "El dólar de esta Navidad costó en promedio unos 326 pesos menos que el de la Navidad de 2025: 3.419,27 frente a 3.745,14."
+ },
+ "giro": {
+  "tipo": 4,
+  "texto": "Para quien recibe 500 dólares, equivale a unos 163.000 pesos menos que hace un año (cálculo propio con la TRM promedio de cada semana)."
+ },
+ "limite": {
+  "tipo": 2,
+  "texto": "La TRM es el promedio de las operaciones del mercado; el precio de una casa de cambio es otro."
+ },
+ "pregunta_publico": "¿Usted recibe o envía dinero desde el exterior en estas fiestas?",
+ "ab": null,
+ "cambio": "Cifras recalculadas con la semana completa (TRM conocida hasta el 28 dic.): la diferencia es de unos 326 pesos (−8,7 %), no 350, y el ejemplo de 500 dólares da unos 163.000 pesos menos, no 178.000 (el plan usaba la semana del 14 al 20). Gancho y giro ajustados a esas cifras. Sin diapositivas de foto (no llegaron).",
+ "excepcion_fotos": "No llegaron fotos para el 27 de diciembre (plazo: 26 dic., 22:00; la última entrega es del 6 dic.) y el banco solo tiene una foto de un datáfono, que no muestra una casa de cambio ni dólares. Carrusel sin fotos.",
+ "fuentes": [
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "32sa-8pi3",
+   "nombre": "Tasa de Cambio Representativa del Mercado (TRM)",
+   "consulta": "datos/trm_diaria.json"
+  }
+ ],
+ "texto_publicacion": "La tasa de cambio representativa del mercado promedió 3.419,27 pesos por dólar en la semana del 21 al 27 de diciembre de 2026, 326 pesos menos que en la semana de Navidad de 2025 (3.745,14), una baja de 8,7 %. Frente a la semana anterior bajó 1,7 %. La TRM vigente desde el 25 de diciembre, 3.386,60, rige hasta el 28. La TRM es el promedio de las operaciones del mercado; los fines de semana y festivos repiten la del último día hábil.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 27 dic. 2026.\n#DataColombia #Economía #DatosAbiertos",
+ "texto_tiktok": "¿Cuánto vale el dólar en esta Navidad frente a la de 2025? Unos 326 pesos menos en promedio. Dólar hoy, TRM, remesas. ¿Usted recibe o envía dinero desde el exterior en estas fiestas?",
+ "texto_instagram": "El dólar de esta Navidad costó en promedio 3.419,27 pesos, unos 326 menos que en la Navidad de 2025.\nPara una familia que recibe 500 dólares, son unos 163.000 pesos menos al convertirlos que hace un año (cálculo propio).\nLa línea muestra la TRM promedio de cada semana desde julio: bajó hasta 3.081 a mediados de agosto, subió hasta 3.546 a finales de noviembre y desde entonces baja. Las barras comparan las semanas de Navidad de 2025 y 2026.\nLa TRM es el promedio de las operaciones del mercado; el precio de una casa de cambio es otro. Datos de la Superintendencia Financiera de Colombia.",
+ "texto_threads": "El dólar en la semana de Navidad (TRM promedio):\n2025: 3.745,14 pesos\n2026: 3.419,27 pesos\nSon 326 pesos menos (−8,7 %). Para quien recibe 500 dólares, unos 163.000 pesos menos que hace un año.\n¿Usted recibe o envía dinero desde el exterior en estas fiestas?",
+ "texto_facebook": "Colombia: ¿cuánto vale el dólar en esta Navidad? En promedio, 3.419,27 pesos, unos 326 menos que en la Navidad de 2025.\nSegún la Superintendencia Financiera de Colombia, la TRM promedio de la semana del 21 al 27 de diciembre bajó 8,7 % frente a la misma semana de 2025. Para quien recibe 500 dólares, son unos 163.000 pesos menos al cambiarlos.",
+ "hashtags": [
+  "#DataColombia",
+  "#Economía",
+  "#DatosAbiertos"
+ ],
+ "expediente": {
+  "pregunta": "¿Cuánto vale el dólar en la semana de Navidad de 2026 frente a la misma semana de 2025?",
+  "metodo": "Conjunto «Tasa de Cambio Representativa del Mercado (TRM)» (32sa-8pi3) de la Superintendencia Financiera de Colombia: cada fila es un valor de la TRM con su periodo de vigencia (vigenciadesde a vigenciahasta). Expandimos cada valor a los días calendario de su vigencia (los fines de semana y festivos repiten la TRM del último día hábil) y promediamos los siete días de cada semana de lunes a domingo. Semana de Navidad de 2026: 21 al 27 de diciembre; de 2025: 22 al 28 de diciembre. Consulta recurrente trm_diaria (desde el 1 nov. 2025), refrescada el 27 dic. 2026. Ejemplo de 500 dólares: 500 × diferencia de los promedios semanales (cálculo propio). Cifras recalculadas con código el 27 de diciembre de 2026.",
+  "hallazgos": [
+   "TRM promedio del 21 al 27 de diciembre de 2026: 3.419,27 pesos; del 22 al 28 de diciembre de 2025: 3.745,14 (−325,87 pesos, −8,7 %).",
+   "Semanas previas de 2026: 3.502,41 (30 nov.–6 dic.), 3.505,09 (7–13 dic.) y 3.477,38 (14–20 dic.); la semana de Navidad bajó 1,7 % frente a la anterior.",
+   "TRM vigente del 25 al 28 de diciembre de 2026: 3.386,60; el 25 de diciembre de 2025 era 3.706,94.",
+   "Promedio semanal desde julio: mínimo de 3.081,25 (17–23 ago.) y máximo de 3.545,51 (23–29 nov.). En el año, máximo diario de 3.797,64 (4 mar.) y mínimo de 3.048,12 (22 ago.).",
+   "Para quien recibe 500 dólares, unos 162.935 pesos menos que en la misma semana de 2025 (cálculo propio)."
+  ],
+  "limitaciones": [
+   "La TRM es el promedio ponderado de las operaciones de compra y venta del mercado cambiario; el precio de una casa de cambio o de una plataforma de giros incluye su margen y es otro.",
+   "Los fines de semana y festivos repiten la TRM del último día hábil, por eso la semana de Navidad tiene cuatro días con el mismo valor (25 a 28 de diciembre).",
+   "La base no explica por qué sube o baja el dólar; no atribuimos el movimiento a ninguna causa.",
+   "No es una recomendación de compra o venta de divisas."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "El dólar de esta Navidad, [326 pesos] más barato",
+   "subtitulo": "El dato de hoy · TRM, semana de Navidad",
+   "cifra": "−8,7 %"
+  },
+  {
+   "tipo": "texto",
+   "ov": "Qué se mide",
+   "texto": "La [tasa de cambio representativa del mercado] (TRM) vigente cada día, promediada en la semana del 21 al 27 de diciembre de 2026 y en la misma semana de 2025, del 22 al 28 de diciembre."
+  },
+  {
+   "tipo": "grafica",
+   "ov": "TRM promedio por semana · jul. a dic. 2026",
+   "texto": "De [3.081] a mediados de agosto a 3.546 a finales de noviembre; en la semana de Navidad, 3.419",
+   "linea3d": [
+    [
+     "29 jun.",
+     3394
+    ],
+    [
+     "6 jul.",
+     3309
+    ],
+    [
+     "13 jul.",
+     3247
+    ],
+    [
+     "20 jul.",
+     3230
+    ],
+    [
+     "27 jul.",
+     3178
+    ],
+    [
+     "3 ago.",
+     3176
+    ],
+    [
+     "10 ago.",
+     3130
+    ],
+    [
+     "17 ago.",
+     3081
+    ],
+    [
+     "24 ago.",
+     3122
+    ],
+    [
+     "31 ago.",
+     3162
+    ],
+    [
+     "7 sep.",
+     3102
+    ],
+    [
+     "14 sep.",
+     3135
+    ],
+    [
+     "21 sep.",
+     3257
+    ],
+    [
+     "28 sep.",
+     3309
+    ],
+    [
+     "5 oct.",
+     3221
+    ],
+    [
+     "12 oct.",
+     3184
+    ],
+    [
+     "19 oct.",
+     3170
+    ],
+    [
+     "26 oct.",
+     3166
+    ],
+    [
+     "2 nov.",
+     3218
+    ],
+    [
+     "9 nov.",
+     3291
+    ],
+    [
+     "16 nov.",
+     3373
+    ],
+    [
+     "23 nov.",
+     3546
+    ],
+    [
+     "30 nov.",
+     3502
+    ],
+    [
+     "7 dic.",
+     3505
+    ],
+    [
+     "14 dic.",
+     3477
+    ],
+    [
+     "21 dic.",
+     3419
+    ]
+   ],
+   "linea3d_marcas": [
+    7,
+    21
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "ov": "TRM promedio · semana de Navidad",
+   "big": 3419.27,
+   "desc": "pesos por dólar en 2026; en la Navidad de 2025, [3.745,14]",
+   "barras": [
+    [
+     "Nav. 2025",
+     3745
+    ],
+    [
+     "30 nov.",
+     3502
+    ],
+    [
+     "7 dic.",
+     3505
+    ],
+    [
+     "14 dic.",
+     3477
+    ],
+    [
+     "Nav. 2026",
+     3419
+    ]
+   ],
+   "dec": 2
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Qué significa · 500 dólares",
+   "big": 163000,
+   "desc": "pesos menos que hace un año para quien recibe [500 dólares] en la semana de Navidad (cálculo propio)"
+  },
+  {
+   "tipo": "metodo",
+   "texto": "La TRM es el [promedio de las operaciones] del mercado; el precio de una casa de cambio es otro. Los fines de semana y festivos repiten la TRM del último día hábil. No es una recomendación de compra o venta."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Superintendencia Financiera de Colombia",
+   "conjunto": "TRM (32sa-8pi3)",
+   "consulta": "27 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
