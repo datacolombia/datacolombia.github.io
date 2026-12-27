@@ -23,5 +23,15 @@
   "https://datacolombia.github.io/carruseles/CR-018/slide_06.jpg?v=947c40adfd",
   "https://datacolombia.github.io/carruseles/CR-018/slide_07.jpg?v=947c40adfd",
   "https://datacolombia.github.io/carruseles/CR-018/slide_08.jpg?v=947c40adfd"
- ]
+ ],
+ "facebook": {
+  "id": "1394221123782327_122112631317574620",
+  "tipo": "carrusel",
+  "url": "https://www.facebook.com/122093721111574620/posts/122112631317574620",
+  "fotos": 8,
+  "publicado": "2026-12-27T15:41:42+00:00"
+ },
+ "enlaces_publicados": {
+  "facebook": "https://www.facebook.com/122093721111574620/posts/122112631317574620"
+ }
 }
