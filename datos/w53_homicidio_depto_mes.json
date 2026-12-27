@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/m8fd-ahd9.json?%24select=departamento%2C+date_trunc_ym%28fecha_hecho%29+as+mes%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272025-01-01T00%3A00%3A00%27&%24group=departamento%2C+mes&%24order=mes&%24limit=5000",
- "extraido": "2026-12-27T20:54:09.187816+00:00",
+ "extraido": "2026-12-27T20:59:29.671170+00:00",
  "meta": {
   "id": "m8fd-ahd9",
   "nombre": "HOMICIDIO",

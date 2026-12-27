@@ -1,0 +1,324 @@
+{
+ "consulta": {
+  "nombre": "w53_tvec_agregacion_dic",
+  "dataset": "rgxm-mmea",
+  "params": {
+   "$select": "date_trunc_y(fecha) as anio, agregacion, count(*) as ordenes, sum(total) as valor",
+   "$where": "(fecha >= '2025-12-01T00:00:00' and fecha < '2025-12-29T00:00:00') or (fecha >= '2026-12-01T00:00:00' and fecha < '2026-12-29T00:00:00')",
+   "$group": "anio, agregacion",
+   "$order": "ordenes desc",
+   "$limit": 2000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=date_trunc_y%28fecha%29+as+anio%2C+agregacion%2C+count%28%2A%29+as+ordenes%2C+sum%28total%29+as+valor&%24where=%28fecha+%3E%3D+%272025-12-01T00%3A00%3A00%27+and+fecha+%3C+%272025-12-29T00%3A00%3A00%27%29+or+%28fecha+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha+%3C+%272026-12-29T00%3A00%3A00%27%29&%24group=anio%2C+agregacion&%24order=ordenes+desc&%24limit=2000",
+ "extraido": "2026-12-27T21:02:18.508837+00:00",
+ "meta": {
+  "id": "rgxm-mmea",
+  "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-27T07:24:11+00:00",
+  "url": "https://www.datos.gov.co/d/rgxm-mmea"
+ },
+ "filas": [
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "No Definido",
+   "ordenes": "1597",
+   "valor": "180909840230"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Grandes Superficies",
+   "ordenes": "982",
+   "valor": "28200595326"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Aseo y Cafetería V",
+   "ordenes": "290",
+   "valor": "306142577930"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Aseo y Cafetería V",
+   "ordenes": "258",
+   "valor": "110328902049"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "IAD Software por Catalogo II",
+   "ordenes": "153",
+   "valor": "164267589797"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "IAD Software por Catalogo II",
+   "ordenes": "151",
+   "valor": "102596987337"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Materiales de construcción y ferretería",
+   "ordenes": "55",
+   "valor": "27269373704"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Vehículos III",
+   "ordenes": "51",
+   "valor": "32950003755"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Combustible (Nacional) III",
+   "ordenes": "47",
+   "valor": "11059530539"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Dotaciones Escolares III",
+   "ordenes": "37",
+   "valor": "4575757038"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Grandes Superficies",
+   "ordenes": "36",
+   "valor": "1350573131"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Confecciones y Calzado I",
+   "ordenes": "32",
+   "valor": "5961690586"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Nube pública V",
+   "ordenes": "30",
+   "valor": "99562722180"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Conectividad IV",
+   "ordenes": "26",
+   "valor": "13822830017"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Combustible (Bogotá) II",
+   "ordenes": "22",
+   "valor": "7308456063"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Atención a Emergencias",
+   "ordenes": "18",
+   "valor": "1127437347"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Dotación Escolar III",
+   "ordenes": "18",
+   "valor": "2925661033"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Maquinaria Amarilla",
+   "ordenes": "18",
+   "valor": "8451658802"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "N/A",
+   "ordenes": "15",
+   "valor": "497556458"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Confecciones y Calzado",
+   "ordenes": "15",
+   "valor": "1311770521"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Conectividad IV",
+   "ordenes": "15",
+   "valor": "3714922846"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "ETP III",
+   "ordenes": "13",
+   "valor": "4734049782"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Identidad Digital II",
+   "ordenes": "11",
+   "valor": "118983976"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Enfermedad Renal Crónica III",
+   "ordenes": "11",
+   "valor": "49671464844"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Materiales de construcción y ferretería",
+   "ordenes": "9",
+   "valor": "41549760180"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "APM Riesgo y Emergencias",
+   "ordenes": "8",
+   "valor": "116669140"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "IAD Medicamentos de Control Especial III",
+   "ordenes": "8",
+   "valor": "613377224"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Servicios BPO III",
+   "ordenes": "8",
+   "valor": "83787835571"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Combustible (Bogotá) II",
+   "ordenes": "7",
+   "valor": "404783800"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Material de Intendencia III",
+   "ordenes": "7",
+   "valor": "2770110370"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Medicamentos de Control Especial de Monopolio del Estado III",
+   "ordenes": "6",
+   "valor": "994776448"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Combustible (Nacional) III",
+   "ordenes": "6",
+   "valor": "1527219855"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Vehículos III",
+   "ordenes": "5",
+   "valor": "2085191382"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Transporte Terrestres Especial de Pasajeros II",
+   "ordenes": "5",
+   "valor": "3663672465"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Identidad Digital-PSEDC",
+   "ordenes": "4",
+   "valor": "8143678"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Material de Intendencia III",
+   "ordenes": "3",
+   "valor": "47888554"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Nube Privada IV",
+   "ordenes": "3",
+   "valor": "781341774"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Transporte Terrestres Especial de Pasajeros II",
+   "ordenes": "3",
+   "valor": "528000527"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "IAD Servicios Postales Nacionales I",
+   "ordenes": "2",
+   "valor": "54431436"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Atención a Emergencias",
+   "ordenes": "2",
+   "valor": "275076168"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Nube Privada IV",
+   "ordenes": "2",
+   "valor": "196918395"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Maquinaria Amarilla",
+   "ordenes": "2",
+   "valor": "1797593284"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "IAD Servicios Postales Nacionales I",
+   "ordenes": "2",
+   "valor": "91878800"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Servicios de BPO III",
+   "ordenes": "1",
+   "valor": "4688794491"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Servicios BPO III",
+   "ordenes": "1",
+   "valor": "30488024990"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Confecciones y Calzado I",
+   "ordenes": "1",
+   "valor": "326637928"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Dotación Escolar III",
+   "ordenes": "1",
+   "valor": "76189429"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "0",
+   "ordenes": "1",
+   "valor": "11936637"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Materia Prima Para Intendencia",
+   "ordenes": "1",
+   "valor": "48541306573"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Mantenimiento y Autopartes",
+   "ordenes": "1",
+   "valor": "727249604"
+  }
+ ]
+}

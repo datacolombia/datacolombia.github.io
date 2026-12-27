@@ -1,0 +1,234 @@
+{
+ "consulta": {
+  "nombre": "w53_tvec_depto_dic",
+  "dataset": "rgxm-mmea",
+  "params": {
+   "$select": "date_trunc_y(fecha) as anio, departamento, count(*) as ordenes, sum(total) as valor",
+   "$where": "(fecha >= '2025-12-01T00:00:00' and fecha < '2025-12-29T00:00:00') or (fecha >= '2026-12-01T00:00:00' and fecha < '2026-12-29T00:00:00')",
+   "$group": "anio, departamento",
+   "$order": "ordenes desc",
+   "$limit": 2000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=date_trunc_y%28fecha%29+as+anio%2C+departamento%2C+count%28%2A%29+as+ordenes%2C+sum%28total%29+as+valor&%24where=%28fecha+%3E%3D+%272025-12-01T00%3A00%3A00%27+and+fecha+%3C+%272025-12-29T00%3A00%3A00%27%29+or+%28fecha+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha+%3C+%272026-12-29T00%3A00%3A00%27%29&%24group=anio%2C+departamento&%24order=ordenes+desc&%24limit=2000",
+ "extraido": "2026-12-27T21:02:19.404172+00:00",
+ "meta": {
+  "id": "rgxm-mmea",
+  "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-27T07:24:11+00:00",
+  "url": "https://www.datos.gov.co/d/rgxm-mmea"
+ },
+ "filas": [
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "departamento": "No definido",
+   "ordenes": "1762",
+   "valor": "804309904224"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Bogotá, D.C.",
+   "ordenes": "845",
+   "valor": "373293181472"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "No definido",
+   "ordenes": "293",
+   "valor": "44510580641"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Cundinamarca",
+   "ordenes": "183",
+   "valor": "15306111199"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Valle del Cauca",
+   "ordenes": "109",
+   "valor": "24178906924"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Antioquia",
+   "ordenes": "88",
+   "valor": "7196732535"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Quindío",
+   "ordenes": "76",
+   "valor": "5505395309"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Bolívar",
+   "ordenes": "75",
+   "valor": "13042580706"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Boyacá",
+   "ordenes": "57",
+   "valor": "6182003085"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Santander",
+   "ordenes": "54",
+   "valor": "9202018557"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Risaralda",
+   "ordenes": "50",
+   "valor": "20248161161"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Cauca",
+   "ordenes": "48",
+   "valor": "10617814900"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Tolima",
+   "ordenes": "42",
+   "valor": "3798381422"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Meta",
+   "ordenes": "41",
+   "valor": "13243853961"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Cesar",
+   "ordenes": "36",
+   "valor": "1609436324"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Atlántico",
+   "ordenes": "35",
+   "valor": "5168986242"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Caldas",
+   "ordenes": "30",
+   "valor": "1374365423"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Nariño",
+   "ordenes": "26",
+   "valor": "5831287326"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Sucre",
+   "ordenes": "26",
+   "valor": "1242774991"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Huila",
+   "ordenes": "20",
+   "valor": "4075417831"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Casanare",
+   "ordenes": "17",
+   "valor": "3833269988"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Arauca",
+   "ordenes": "13",
+   "valor": "751301845"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Caquetá",
+   "ordenes": "11",
+   "valor": "1991421820"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Vichada",
+   "ordenes": "10",
+   "valor": "567355058"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Córdoba",
+   "ordenes": "9",
+   "valor": "8074277188"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Magdalena",
+   "ordenes": "9",
+   "valor": "2180219745"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "San Andres",
+   "ordenes": "7",
+   "valor": "1206644244"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Norte de Santander",
+   "ordenes": "7",
+   "valor": "3207516670"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Putumayo",
+   "ordenes": "6",
+   "valor": "526501185"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Chocó",
+   "ordenes": "4",
+   "valor": "473958762"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Guainía",
+   "ordenes": "3",
+   "valor": "224001775"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "La Guajira",
+   "ordenes": "3",
+   "valor": "1070646903"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Amazonas",
+   "ordenes": "2",
+   "valor": "298442096"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "SANTANDER",
+   "ordenes": "2",
+   "valor": "27455000"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "departamento": "Cordoba",
+   "ordenes": "1",
+   "valor": "644837482"
+  }
+ ]
+}

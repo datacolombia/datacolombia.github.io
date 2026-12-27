@@ -1,0 +1,65 @@
+{
+ "consulta": {
+  "nombre": "w53_tvec_estado_dic",
+  "dataset": "rgxm-mmea",
+  "params": {
+   "$select": "date_trunc_y(fecha) as anio, estado, count(*) as ordenes, sum(total) as valor",
+   "$where": "(fecha >= '2025-12-01T00:00:00' and fecha < '2025-12-29T00:00:00') or (fecha >= '2026-12-01T00:00:00' and fecha < '2026-12-29T00:00:00')",
+   "$group": "anio, estado",
+   "$limit": 200
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=date_trunc_y%28fecha%29+as+anio%2C+estado%2C+count%28%2A%29+as+ordenes%2C+sum%28total%29+as+valor&%24where=%28fecha+%3E%3D+%272025-12-01T00%3A00%3A00%27+and+fecha+%3C+%272025-12-29T00%3A00%3A00%27%29+or+%28fecha+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha+%3C+%272026-12-29T00%3A00%3A00%27%29&%24group=anio%2C+estado&%24limit=200",
+ "extraido": "2026-12-27T21:02:21.051634+00:00",
+ "meta": {
+  "id": "rgxm-mmea",
+  "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-27T07:24:11+00:00",
+  "url": "https://www.datos.gov.co/d/rgxm-mmea"
+ },
+ "filas": [
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "estado": "Cerrada",
+   "ordenes": "75",
+   "valor": "23710604307"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "estado": "Emitida",
+   "ordenes": "1729",
+   "valor": "803410073141"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "estado": "Cerrado",
+   "ordenes": "323",
+   "valor": "39569073878"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "estado": "Cerrada",
+   "ordenes": "33",
+   "valor": "899831083"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "estado": "Se ha emitido",
+   "ordenes": "1660",
+   "valor": "374862078844"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "estado": "Emitida",
+   "ordenes": "167",
+   "valor": "152361349190"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "estado": "Cancelado",
+   "ordenes": "13",
+   "valor": "202733551"
+  }
+ ]
+}
