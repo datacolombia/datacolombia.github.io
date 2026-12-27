@@ -1,73 +1,319 @@
 [
- {"nombre": "w53_tmax_estacion_dia_2026", "dataset": "ccvq-rp9s",
-  "params": {"$select": "codigoestacion, departamento, municipio, date_trunc_ymd(fechaobservacion) as dia, max(valorobservado) as maxima, avg(valorobservado) as prom, count(*) as lecturas",
-             "$where": "fechaobservacion >= '2026-12-14T00:00:00' and fechaobservacion < '2026-12-29T00:00:00' and valorobservado > -10 and valorobservado < 50",
-             "$group": "codigoestacion, departamento, municipio, dia", "$order": "dia, codigoestacion", "$limit": 30000}},
- {"nombre": "w53_tmax_estacion_dia_2025", "dataset": "ccvq-rp9s",
-  "params": {"$select": "codigoestacion, departamento, municipio, date_trunc_ymd(fechaobservacion) as dia, max(valorobservado) as maxima, avg(valorobservado) as prom, count(*) as lecturas",
-             "$where": "fechaobservacion >= '2025-12-21T00:00:00' and fechaobservacion < '2025-12-29T00:00:00' and valorobservado > -10 and valorobservado < 50",
-             "$group": "codigoestacion, departamento, municipio, dia", "$order": "dia, codigoestacion", "$limit": 30000}},
- {"nombre": "w53_homicidio_mes", "dataset": "m8fd-ahd9",
-  "params": {"$select": "date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos, count(*) as filas",
-             "$where": "fecha_hecho >= '2023-01-01T00:00:00'", "$group": "mes", "$order": "mes", "$limit": 200}},
- {"nombre": "w53_homicidio_depto_mes", "dataset": "m8fd-ahd9",
-  "params": {"$select": "departamento, date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos",
-             "$where": "fecha_hecho >= '2025-01-01T00:00:00'", "$group": "departamento, mes", "$order": "mes", "$limit": 5000}},
- {"nombre": "w53_homicidio_dia", "dataset": "m8fd-ahd9",
-  "params": {"$select": "date_trunc_ymd(fecha_hecho) as dia, sum(cantidad) as casos",
-             "$where": "fecha_hecho >= '2024-11-01T00:00:00'", "$group": "dia", "$order": "dia", "$limit": 1000}},
- {"nombre": "w53_homicidio_arma_mes", "dataset": "m8fd-ahd9",
-  "params": {"$select": "arma_medio, date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos",
-             "$where": "fecha_hecho >= '2025-09-01T00:00:00'", "$group": "arma_medio, mes", "$order": "mes", "$limit": 2000}},
- {"nombre": "w53_tasas_semana_producto", "dataset": "qzsc-9esp",
-  "params": {"$select": "fecha_corte, tipo_de_cr_dito, producto_de_cr_dito, sum(montos_desembolsados) as monto, sum(numero_de_creditos) as creditos, sum(tasa_efectiva_promedio * montos_desembolsados) as tasa_x_monto",
-             "$where": "fecha_corte >= '2026-10-01T00:00:00'", "$group": "fecha_corte, tipo_de_cr_dito, producto_de_cr_dito", "$order": "fecha_corte", "$limit": 20000}},
- {"nombre": "w53_tasas_hist_producto_dic2025", "dataset": "w9zh-vetq",
-  "params": {"$select": "fecha_corte, tipo_de_cr_dito, producto_de_cr_dito, sum(montos_desembolsados) as monto, sum(numero_de_creditos) as creditos, sum(tasa_efectiva_promedio * montos_desembolsados) as tasa_x_monto",
-             "$where": "tipo_de_cr_dito = 'Consumo' AND fecha_corte >= '2025-10-01T00:00:00' AND fecha_corte <= '2026-01-31T00:00:00'", "$group": "fecha_corte, tipo_de_cr_dito, producto_de_cr_dito", "$order": "fecha_corte", "$limit": 5000}},
- {"nombre": "w53_medvit_mes", "dataset": "sdmr-tfmf",
-  "params": {"$select": "date_trunc_ym(fecha_de_autorizaci_n) as mes, tipo_de_solicitud, count(*) as autorizaciones, sum(cantidad_solicitada) as cantidad",
-             "$where": "fecha_de_autorizaci_n >= '2022-01-01T00:00:00'", "$group": "mes, tipo_de_solicitud", "$order": "mes", "$limit": 5000}},
- {"nombre": "w53_medvit_principio_anio", "dataset": "sdmr-tfmf",
-  "params": {"$select": "principio_activo1, date_trunc_y(fecha_de_autorizaci_n) as anio, count(*) as autorizaciones",
-             "$where": "fecha_de_autorizaci_n >= '2025-01-01T00:00:00'", "$group": "principio_activo1, anio", "$order": "autorizaciones desc", "$limit": 3000}},
- {"nombre": "w53_medvit_diagnostico_anio", "dataset": "sdmr-tfmf",
-  "params": {"$select": "diagnostico_cie_1no_reporta, date_trunc_y(fecha_de_autorizaci_n) as anio, count(*) as autorizaciones",
-             "$where": "fecha_de_autorizaci_n >= '2025-01-01T00:00:00'", "$group": "diagnostico_cie_1no_reporta, anio", "$order": "autorizaciones desc", "$limit": 3000}},
- {"nombre": "w53_medvit_importador_anio", "dataset": "sdmr-tfmf",
-  "params": {"$select": "solicitante_importador, date_trunc_y(fecha_de_autorizaci_n) as anio, count(*) as autorizaciones",
-             "$where": "fecha_de_autorizaci_n >= '2025-01-01T00:00:00'", "$group": "solicitante_importador, anio", "$order": "autorizaciones desc", "$limit": 2000}},
- {"nombre": "w53_secop_mes", "dataset": "p6dx-8zbt",
-  "params": {"$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, count(*) as procesos, sum(precio_base) as valor",
-             "$where": "fecha_de_publicacion_del >= '2023-01-01T00:00:00' AND fecha_de_publicacion_del < '2027-01-01T00:00:00'", "$group": "mes", "$order": "mes", "$limit": 100}},
- {"nombre": "w53_secop_modalidad_mes", "dataset": "p6dx-8zbt",
-  "params": {"$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, modalidad_de_contratacion, count(*) as procesos, sum(precio_base) as valor",
-             "$where": "fecha_de_publicacion_del >= '2025-01-01T00:00:00' AND fecha_de_publicacion_del < '2027-01-01T00:00:00'", "$group": "mes, modalidad_de_contratacion", "$order": "mes", "$limit": 5000}},
- {"nombre": "w53_secop_depto_mes", "dataset": "p6dx-8zbt",
-  "params": {"$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, departamento_entidad, count(*) as procesos, sum(precio_base) as valor",
-             "$where": "fecha_de_publicacion_del >= '2025-01-01T00:00:00' AND fecha_de_publicacion_del < '2027-01-01T00:00:00'", "$group": "mes, departamento_entidad", "$order": "mes", "$limit": 5000}},
- {"nombre": "w53_secop_dia_dic", "dataset": "p6dx-8zbt",
-  "params": {"$select": "date_trunc_ymd(fecha_de_publicacion_del) as dia, count(*) as procesos, sum(precio_base) as valor",
-             "$where": "fecha_de_publicacion_del >= '2025-11-15T00:00:00' AND fecha_de_publicacion_del < '2027-01-01T00:00:00'", "$group": "dia", "$order": "dia", "$limit": 1000}},
- {"nombre": "w53_capacit_mes", "dataset": "g4ch-dnpp",
-  "params": {"$select": "date_trunc_ym(fecha_evento) as mes, count(*) as eventos, sum(numero_de_asistentes) as asistentes",
-             "$group": "mes", "$order": "mes", "$limit": 500}},
- {"nombre": "w53_capacit_depto_anio", "dataset": "g4ch-dnpp",
-  "params": {"$select": "departamento, date_trunc_y(fecha_evento) as anio, count(*) as eventos, sum(numero_de_asistentes) as asistentes",
-             "$where": "fecha_evento >= '2024-01-01T00:00:00'", "$group": "departamento, anio", "$order": "anio", "$limit": 2000}},
- {"nombre": "w53_capacit_detalle_anio", "dataset": "g4ch-dnpp",
-  "params": {"$select": "tipo_de_evento, tipo_de_publico, tematica, date_trunc_y(fecha_evento) as anio, count(*) as eventos, sum(numero_de_asistentes) as asistentes",
-             "$where": "fecha_evento >= '2025-01-01T00:00:00'", "$group": "tipo_de_evento, tipo_de_publico, tematica, anio", "$order": "eventos desc", "$limit": 3000}},
- {"nombre": "w53_capacit_oct2026", "dataset": "g4ch-dnpp",
-  "params": {"$select": "entidad_solicitante, departamento, municipio, tipo_de_evento, tematica, date_trunc_ymd(fecha_evento) as dia, count(*) as eventos, sum(numero_de_asistentes) as asistentes",
-             "$where": "fecha_evento >= '2026-10-01T00:00:00' AND fecha_evento < '2026-11-01T00:00:00'", "$group": "entidad_solicitante, departamento, municipio, tipo_de_evento, tematica, dia", "$order": "eventos desc", "$limit": 500}},
- {"nombre": "w53_informaticos_depto_mes", "dataset": "4v6r-wu98",
-  "params": {"$select": "departamento, date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos",
-             "$where": "fecha_hecho >= '2025-01-01T00:00:00'", "$group": "departamento, mes", "$order": "mes", "$limit": 5000}},
- {"nombre": "w53_informaticos_conducta_mes", "dataset": "4v6r-wu98",
-  "params": {"$select": "descripcion_conducta, date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos, count(*) as filas",
-             "$where": "fecha_hecho >= '2023-01-01T00:00:00'", "$group": "descripcion_conducta, mes", "$order": "mes", "$limit": 5000}},
- {"nombre": "w53_informaticos_municipio_anio", "dataset": "4v6r-wu98",
-  "params": {"$select": "municipio, departamento, date_trunc_y(fecha_hecho) as anio, sum(cantidad) as casos",
-             "$where": "fecha_hecho >= '2025-01-01T00:00:00'", "$group": "municipio, departamento, anio", "$order": "casos desc", "$limit": 400}}
+ {
+  "nombre": "w53_tmax_estacion_dia_2026",
+  "dataset": "ccvq-rp9s",
+  "params": {
+   "$select": "codigoestacion, departamento, municipio, date_trunc_ymd(fechaobservacion) as dia, max(valorobservado) as maxima, avg(valorobservado) as prom, count(*) as lecturas",
+   "$where": "fechaobservacion >= '2026-12-14T00:00:00' and fechaobservacion < '2026-12-29T00:00:00' and valorobservado > -10 and valorobservado < 50",
+   "$group": "codigoestacion, departamento, municipio, dia",
+   "$order": "dia, codigoestacion",
+   "$limit": 30000
+  }
+ },
+ {
+  "nombre": "w53_tmax_estacion_dia_2025",
+  "dataset": "ccvq-rp9s",
+  "params": {
+   "$select": "codigoestacion, departamento, municipio, date_trunc_ymd(fechaobservacion) as dia, max(valorobservado) as maxima, avg(valorobservado) as prom, count(*) as lecturas",
+   "$where": "fechaobservacion >= '2025-12-21T00:00:00' and fechaobservacion < '2025-12-29T00:00:00' and valorobservado > -10 and valorobservado < 50",
+   "$group": "codigoestacion, departamento, municipio, dia",
+   "$order": "dia, codigoestacion",
+   "$limit": 30000
+  }
+ },
+ {
+  "nombre": "w53_homicidio_mes",
+  "dataset": "m8fd-ahd9",
+  "params": {
+   "$select": "date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos, count(*) as filas",
+   "$where": "fecha_hecho >= '2023-01-01T00:00:00'",
+   "$group": "mes",
+   "$order": "mes",
+   "$limit": 200
+  }
+ },
+ {
+  "nombre": "w53_homicidio_depto_mes",
+  "dataset": "m8fd-ahd9",
+  "params": {
+   "$select": "departamento, date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2025-01-01T00:00:00'",
+   "$group": "departamento, mes",
+   "$order": "mes",
+   "$limit": 5000
+  }
+ },
+ {
+  "nombre": "w53_homicidio_dia",
+  "dataset": "m8fd-ahd9",
+  "params": {
+   "$select": "date_trunc_ymd(fecha_hecho) as dia, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2024-11-01T00:00:00'",
+   "$group": "dia",
+   "$order": "dia",
+   "$limit": 1000
+  }
+ },
+ {
+  "nombre": "w53_homicidio_arma_mes",
+  "dataset": "m8fd-ahd9",
+  "params": {
+   "$select": "arma_medio, date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2025-09-01T00:00:00'",
+   "$group": "arma_medio, mes",
+   "$order": "mes",
+   "$limit": 2000
+  }
+ },
+ {
+  "nombre": "w53_tasas_semana_producto",
+  "dataset": "qzsc-9esp",
+  "params": {
+   "$select": "fecha_corte, tipo_de_cr_dito, producto_de_cr_dito, sum(montos_desembolsados) as monto, sum(numero_de_creditos) as creditos, sum(tasa_efectiva_promedio * montos_desembolsados) as tasa_x_monto",
+   "$where": "fecha_corte >= '2026-10-01T00:00:00'",
+   "$group": "fecha_corte, tipo_de_cr_dito, producto_de_cr_dito",
+   "$order": "fecha_corte",
+   "$limit": 20000
+  }
+ },
+ {
+  "nombre": "w53_tasas_hist_producto_dic2025",
+  "dataset": "w9zh-vetq",
+  "params": {
+   "$select": "fecha_corte, tipo_de_cr_dito, producto_de_cr_dito, sum(montos_desembolsados) as monto, sum(numero_de_creditos) as creditos, sum(tasa_efectiva_promedio * montos_desembolsados) as tasa_x_monto",
+   "$where": "tipo_de_cr_dito = 'Consumo' AND fecha_corte >= '2025-10-01T00:00:00' AND fecha_corte <= '2026-01-31T00:00:00'",
+   "$group": "fecha_corte, tipo_de_cr_dito, producto_de_cr_dito",
+   "$order": "fecha_corte",
+   "$limit": 5000
+  }
+ },
+ {
+  "nombre": "w53_medvit_mes",
+  "dataset": "sdmr-tfmf",
+  "params": {
+   "$select": "date_trunc_ym(fecha_de_autorizaci_n) as mes, tipo_de_solicitud, count(*) as autorizaciones, sum(cantidad_solicitada) as cantidad",
+   "$where": "fecha_de_autorizaci_n >= '2022-01-01T00:00:00'",
+   "$group": "mes, tipo_de_solicitud",
+   "$order": "mes",
+   "$limit": 5000
+  }
+ },
+ {
+  "nombre": "w53_medvit_principio_anio",
+  "dataset": "sdmr-tfmf",
+  "params": {
+   "$select": "principio_activo1, date_trunc_y(fecha_de_autorizaci_n) as anio, count(*) as autorizaciones",
+   "$where": "fecha_de_autorizaci_n >= '2025-01-01T00:00:00'",
+   "$group": "principio_activo1, anio",
+   "$order": "autorizaciones desc",
+   "$limit": 3000
+  }
+ },
+ {
+  "nombre": "w53_medvit_diagnostico_anio",
+  "dataset": "sdmr-tfmf",
+  "params": {
+   "$select": "diagnostico_cie_1no_reporta, date_trunc_y(fecha_de_autorizaci_n) as anio, count(*) as autorizaciones",
+   "$where": "fecha_de_autorizaci_n >= '2025-01-01T00:00:00'",
+   "$group": "diagnostico_cie_1no_reporta, anio",
+   "$order": "autorizaciones desc",
+   "$limit": 3000
+  }
+ },
+ {
+  "nombre": "w53_medvit_importador_anio",
+  "dataset": "sdmr-tfmf",
+  "params": {
+   "$select": "solicitante_importador, date_trunc_y(fecha_de_autorizaci_n) as anio, count(*) as autorizaciones",
+   "$where": "fecha_de_autorizaci_n >= '2025-01-01T00:00:00'",
+   "$group": "solicitante_importador, anio",
+   "$order": "autorizaciones desc",
+   "$limit": 2000
+  }
+ },
+ {
+  "nombre": "w53_secop_mes",
+  "dataset": "p6dx-8zbt",
+  "params": {
+   "$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, count(*) as procesos, sum(precio_base) as valor",
+   "$where": "fecha_de_publicacion_del >= '2023-01-01T00:00:00' AND fecha_de_publicacion_del < '2027-01-01T00:00:00'",
+   "$group": "mes",
+   "$order": "mes",
+   "$limit": 100
+  }
+ },
+ {
+  "nombre": "w53_secop_modalidad_mes",
+  "dataset": "p6dx-8zbt",
+  "params": {
+   "$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, modalidad_de_contratacion, count(*) as procesos, sum(precio_base) as valor",
+   "$where": "fecha_de_publicacion_del >= '2025-01-01T00:00:00' AND fecha_de_publicacion_del < '2027-01-01T00:00:00'",
+   "$group": "mes, modalidad_de_contratacion",
+   "$order": "mes",
+   "$limit": 5000
+  }
+ },
+ {
+  "nombre": "w53_secop_depto_mes",
+  "dataset": "p6dx-8zbt",
+  "params": {
+   "$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, departamento_entidad, count(*) as procesos, sum(precio_base) as valor",
+   "$where": "fecha_de_publicacion_del >= '2025-01-01T00:00:00' AND fecha_de_publicacion_del < '2027-01-01T00:00:00'",
+   "$group": "mes, departamento_entidad",
+   "$order": "mes",
+   "$limit": 5000
+  }
+ },
+ {
+  "nombre": "w53_secop_dia_dic",
+  "dataset": "p6dx-8zbt",
+  "params": {
+   "$select": "date_trunc_ymd(fecha_de_publicacion_del) as dia, count(*) as procesos, sum(precio_base) as valor",
+   "$where": "fecha_de_publicacion_del >= '2025-11-15T00:00:00' AND fecha_de_publicacion_del < '2027-01-01T00:00:00'",
+   "$group": "dia",
+   "$order": "dia",
+   "$limit": 1000
+  }
+ },
+ {
+  "nombre": "w53_capacit_mes",
+  "dataset": "g4ch-dnpp",
+  "params": {
+   "$select": "date_trunc_ym(fecha_evento) as mes, count(*) as eventos, sum(numero_de_asistentes) as asistentes",
+   "$group": "mes",
+   "$order": "mes",
+   "$limit": 500
+  }
+ },
+ {
+  "nombre": "w53_capacit_depto_anio",
+  "dataset": "g4ch-dnpp",
+  "params": {
+   "$select": "departamento, date_trunc_y(fecha_evento) as anio, count(*) as eventos, sum(numero_de_asistentes) as asistentes",
+   "$where": "fecha_evento >= '2024-01-01T00:00:00'",
+   "$group": "departamento, anio",
+   "$order": "anio",
+   "$limit": 2000
+  }
+ },
+ {
+  "nombre": "w53_capacit_detalle_anio",
+  "dataset": "g4ch-dnpp",
+  "params": {
+   "$select": "tipo_de_evento, tipo_de_publico, tematica, date_trunc_y(fecha_evento) as anio, count(*) as eventos, sum(numero_de_asistentes) as asistentes",
+   "$where": "fecha_evento >= '2025-01-01T00:00:00'",
+   "$group": "tipo_de_evento, tipo_de_publico, tematica, anio",
+   "$order": "eventos desc",
+   "$limit": 3000
+  }
+ },
+ {
+  "nombre": "w53_capacit_oct2026",
+  "dataset": "g4ch-dnpp",
+  "params": {
+   "$select": "entidad_solicitante, departamento, municipio, tipo_de_evento, tematica, date_trunc_ymd(fecha_evento) as dia, count(*) as eventos, sum(numero_de_asistentes) as asistentes",
+   "$where": "fecha_evento >= '2026-10-01T00:00:00' AND fecha_evento < '2026-11-01T00:00:00'",
+   "$group": "entidad_solicitante, departamento, municipio, tipo_de_evento, tematica, dia",
+   "$order": "eventos desc",
+   "$limit": 500
+  }
+ },
+ {
+  "nombre": "w53_informaticos_depto_mes",
+  "dataset": "4v6r-wu98",
+  "params": {
+   "$select": "departamento, date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2025-01-01T00:00:00'",
+   "$group": "departamento, mes",
+   "$order": "mes",
+   "$limit": 5000
+  }
+ },
+ {
+  "nombre": "w53_informaticos_conducta_mes",
+  "dataset": "4v6r-wu98",
+  "params": {
+   "$select": "descripcion_conducta, date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos, count(*) as filas",
+   "$where": "fecha_hecho >= '2023-01-01T00:00:00'",
+   "$group": "descripcion_conducta, mes",
+   "$order": "mes",
+   "$limit": 5000
+  }
+ },
+ {
+  "nombre": "w53_informaticos_municipio_anio",
+  "dataset": "4v6r-wu98",
+  "params": {
+   "$select": "municipio, departamento, date_trunc_y(fecha_hecho) as anio, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2025-01-01T00:00:00'",
+   "$group": "municipio, departamento, anio",
+   "$order": "casos desc",
+   "$limit": 400
+  }
+ },
+ {
+  "nombre": "w53_tvec_dia",
+  "dataset": "rgxm-mmea",
+  "params": {
+   "$select": "date_trunc_ymd(fecha) as dia, count(*) as ordenes, sum(total) as valor",
+   "$where": "fecha >= '2024-11-01T00:00:00'",
+   "$group": "dia",
+   "$order": "dia",
+   "$limit": 2000
+  }
+ },
+ {
+  "nombre": "w53_tvec_agregacion_dic",
+  "dataset": "rgxm-mmea",
+  "params": {
+   "$select": "date_trunc_y(fecha) as anio, agregacion, count(*) as ordenes, sum(total) as valor",
+   "$where": "(fecha >= '2025-12-01T00:00:00' and fecha < '2025-12-29T00:00:00') or (fecha >= '2026-12-01T00:00:00' and fecha < '2026-12-29T00:00:00')",
+   "$group": "anio, agregacion",
+   "$order": "ordenes desc",
+   "$limit": 2000
+  }
+ },
+ {
+  "nombre": "w53_tvec_depto_dic",
+  "dataset": "rgxm-mmea",
+  "params": {
+   "$select": "date_trunc_y(fecha) as anio, departamento, count(*) as ordenes, sum(total) as valor",
+   "$where": "(fecha >= '2025-12-01T00:00:00' and fecha < '2025-12-29T00:00:00') or (fecha >= '2026-12-01T00:00:00' and fecha < '2026-12-29T00:00:00')",
+   "$group": "anio, departamento",
+   "$order": "ordenes desc",
+   "$limit": 2000
+  }
+ },
+ {
+  "nombre": "w53_tvec_entidad_dic2026",
+  "dataset": "rgxm-mmea",
+  "params": {
+   "$select": "entidad, departamento, orden_de_la_entidad, count(*) as ordenes, sum(total) as valor",
+   "$where": "fecha >= '2026-12-01T00:00:00' and fecha < '2026-12-29T00:00:00'",
+   "$group": "entidad, departamento, orden_de_la_entidad",
+   "$order": "valor desc",
+   "$limit": 60
+  }
+ },
+ {
+  "nombre": "w53_tvec_estado_dic",
+  "dataset": "rgxm-mmea",
+  "params": {
+   "$select": "date_trunc_y(fecha) as anio, estado, count(*) as ordenes, sum(total) as valor",
+   "$where": "(fecha >= '2025-12-01T00:00:00' and fecha < '2025-12-29T00:00:00') or (fecha >= '2026-12-01T00:00:00' and fecha < '2026-12-29T00:00:00')",
+   "$group": "anio, estado",
+   "$limit": 200
+  }
+ },
+ {
+  "nombre": "w53_contratos_dia_dic",
+  "dataset": "jbjy-vk9h",
+  "params": {
+   "$select": "date_trunc_ymd(fecha_de_firma) as dia, count(*) as contratos, sum(valor_del_contrato) as valor",
+   "$where": "(fecha_de_firma >= '2025-12-01T00:00:00' and fecha_de_firma < '2026-01-08T00:00:00') or (fecha_de_firma >= '2026-12-01T00:00:00' and fecha_de_firma < '2026-12-29T00:00:00')",
+   "$group": "dia",
+   "$order": "dia",
+   "$limit": 200
+  }
+ }
 ]
