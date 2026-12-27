@@ -1,0 +1,85 @@
+{
+ "id": "g4ch-dnpp",
+ "nombre": "Capacitaciones Iniciativa Datos Abiertos de Colombia",
+ "entidad": "Ministerio de Tecnologías de la Información y las Comunicaciones - MinTIC, Bogotá D.C.",
+ "puntaje": 3.542,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/g4ch-dnpp",
+ "descripcion": "Listado de Capacitaciones Nacionales y Territoriales realizadas por la iniciativa de Datos Abiertos para diferentes Entidades, Sociedad Civil, Desarrolladores y otros Actores.",
+ "dias_desde_actualizacion": 3,
+ "vistas_mes": 202,
+ "categoria": "Ciencia, Tecnología e Innovación",
+ "fechas": [
+  "fecha_evento"
+ ],
+ "_anios": [],
+ "familia": "Ciencia, Tecnología e Innovación",
+ "columnas": {
+  "municipio": "Text",
+  "cod_municipio": "Text",
+  "fecha_evento": "Calendar date",
+  "numero_de_asistentes": "Number",
+  "datos_adjuntos": "Text",
+  "tipo_de_publico": "Text",
+  "observaciones": "Text",
+  "tipo_de_evento": "Text",
+  "cod_depto": "Text",
+  "responsable_gobierno_digital": "Text",
+  "entidad_solicitante": "Text",
+  "linea_accion": "Text",
+  "tematica": "Text",
+  "satisfacci_n": "Text",
+  "orden_entidad": "Text",
+  "mes": "Text",
+  "departamento": "Text",
+  "a_o": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_evento",
+  "serie_mensual": {
+   "2024-11": 28,
+   "2024-12": 5,
+   "2025-01": 1,
+   "2025-02": 9,
+   "2025-03": 40,
+   "2025-04": 35,
+   "2025-05": 48,
+   "2025-06": 45,
+   "2025-07": 42,
+   "2025-08": 49,
+   "2025-09": 46,
+   "2025-10": 48,
+   "2025-11": 45,
+   "2025-12": 28,
+   "2026-02": 5,
+   "2026-03": 60,
+   "2026-04": 28,
+   "2026-05": 24,
+   "2026-06": 22,
+   "2026-07": 18,
+   "2026-08": 68,
+   "2026-09": 29,
+   "2026-10": 326,
+   "2026-11": 89,
+   "2026-12": 11
+  },
+  "variacion_interanual_3m": 219.4,
+  "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
+  "mes_atipico": {
+   "mes": "2026-10",
+   "z": 4.53
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -60.7,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "departamento",
+  "top_12_meses": [
+   [
+    "Bogotá D.C.",
+    680
+   ]
+  ],
+  "filas_total": 1514
+ },
+ "extraido": "2026-12-27T07:54:26.715588+00:00"
+}

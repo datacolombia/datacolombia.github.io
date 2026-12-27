@@ -1,0 +1,94 @@
+{
+ "id": "p72f-qcvk",
+ "nombre": "ERRADICACIÓN",
+ "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+ "puntaje": 3.713,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/p72f-qcvk",
+ "descripcion": "Es la eliminación física o afectación directa de los cultivos ilícitos. Se ejecuta a través del empleo de diferentes modalidades que buscan la disminución de este tipo de plantaciones. La unidad de medida corresponde a hectáreas (ha).",
+ "dias_desde_actualizacion": 10,
+ "vistas_mes": 256,
+ "categoria": "Seguridad y Defensa",
+ "fechas": [
+  "fecha_hecho"
+ ],
+ "_anios": [],
+ "familia": "Seguridad y Defensa",
+ "columnas": {
+  "cod_depto": "Text",
+  "departamento": "Text",
+  "tipo_de_cultivo": "Text",
+  "cantidad": "Number",
+  "municipio": "Text",
+  "fecha_hecho": "Calendar date",
+  "cod_muni": "Text",
+  "unidad": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_hecho",
+  "serie_mensual": {
+   "2024-11": 208,
+   "2024-12": 108,
+   "2025-02": 39,
+   "2025-03": 102,
+   "2025-04": 34,
+   "2025-05": 99,
+   "2025-06": 132,
+   "2025-07": 94,
+   "2025-08": 177,
+   "2025-09": 79,
+   "2025-10": 108,
+   "2025-11": 187,
+   "2025-12": 89,
+   "2026-01": 9,
+   "2026-02": 53,
+   "2026-03": 133,
+   "2026-04": 62,
+   "2026-05": 119,
+   "2026-06": 171,
+   "2026-07": 75,
+   "2026-08": 125,
+   "2026-09": 60,
+   "2026-10": 89,
+   "2026-11": 110
+  },
+  "variacion_interanual_3m": -30.7,
+  "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
+  "mes_atipico": {
+   "mes": "2024-11",
+   "z": 2.14
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -41.2,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "departamento",
+  "top_12_meses": [
+   [
+    "PUTUMAYO",
+    534
+   ],
+   [
+    "BOLIVAR",
+    306
+   ],
+   [
+    "NARIÑO",
+    148
+   ],
+   [
+    "ANTIOQUIA",
+    13
+   ],
+   [
+    "SANTANDER",
+    4
+   ],
+   [
+    "VALLE DEL CAUCA",
+    1
+   ]
+  ],
+  "filas_total": 146342
+ },
+ "extraido": "2026-12-27T07:54:26.715588+00:00"
+}

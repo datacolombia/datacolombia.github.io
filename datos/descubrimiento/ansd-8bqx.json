@@ -1,0 +1,38 @@
+{
+ "id": "ansd-8bqx",
+ "nombre": "Establecimientos certificados de la Dirección de cosméticos, aseo,  plaguicidas y productos de higiene domestica",
+ "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+ "puntaje": 4.419,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/ansd-8bqx",
+ "descripcion": "Establecimientos nacionales fabricantes, envasadores y/o acondicionadores de productos cosméticos con certificación de capacidad de producción VIGENTE bajo la normatividad supranacional de la CAN: resolución 2206 de 2021 y su correspondiente lista de verificación y criterios de evaluación la resoluc",
+ "dias_desde_actualizacion": 3,
+ "vistas_mes": 121,
+ "categoria": "Salud y Protección Social",
+ "fechas": [
+  "fechaconcepto"
+ ],
+ "_anios": [],
+ "familia": "Salud y Protección Social",
+ "columnas": {
+  "direccion": "Text",
+  "municipio": "Text",
+  "tipo_producto": "Text",
+  "consecutivo": "Number",
+  "conceptocapacidaddeproduccion": "Text",
+  "departamento": "Text",
+  "telefonofax": "Text",
+  "fechaconcepto": "Calendar date",
+  "nombre_establecimiento": "Text",
+  "nit": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fechaconcepto",
+  "serie_mensual": {},
+  "categoria": "departamento",
+  "top_12_meses": [],
+  "filas_total": 0
+ },
+ "extraido": "2026-12-27T07:54:26.715588+00:00"
+}

@@ -2,13 +2,13 @@
  "id": "sgfv-3yp8",
  "nombre": "Velocidad del Viento",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.209,
+ "puntaje": 4.179099999999999,
  "en_catalogo": false,
  "busqueda": "calidad del aire",
  "url": "https://www.datos.gov.co/d/sgfv-3yp8",
  "descripcion": "Contiene datos de humedad del aire registrada a 2 metros y cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM).",
- "dias_desde_actualizacion": 1,
- "vistas_mes": 805,
+ "dias_desde_actualizacion": 0,
+ "vistas_mes": 730,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
@@ -16,18 +16,18 @@
  "_anios": [],
  "familia": "calidad del aire",
  "columnas": {
-  "longitud": "Number",
-  "fechaobservacion": "Calendar date",
-  "departamento": "Text",
-  "valorobservado": "Number",
-  "municipio": "Text",
-  "nombreestacion": "Text",
-  "latitud": "Number",
-  "zonahidrografica": "Text",
+  "codigoestacion": "Text",
   "codigosensor": "Text",
+  "longitud": "Number",
+  "latitud": "Number",
+  "valorobservado": "Number",
+  "nombreestacion": "Text",
+  "zonahidrografica": "Text",
   "unidadmedida": "Text",
+  "municipio": "Text",
+  "departamento": "Text",
   "descripcionsensor": "Text",
-  "codigoestacion": "Text"
+  "fechaobservacion": "Calendar date"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -57,7 +57,7 @@
    "2026-09": 1577496,
    "2026-10": 1750512,
    "2026-11": 1520218,
-   "2026-12": 1099921
+   "2026-12": 1528142
   },
   "variacion_interanual_3m": 0.5,
   "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
@@ -65,44 +65,44 @@
    "mes": "2024-12",
    "z": 2.05
   },
-  "ultimo_mes_vs_anio_anterior_pct": -40.3,
-  "ultimo_mes_posible_preliminar": true,
+  "ultimo_mes_vs_anio_anterior_pct": -17.1,
+  "ultimo_mes_posible_preliminar": false,
   "categoria": "departamento",
   "top_12_meses": [
    [
     "ANTIOQUIA",
-    1446851
-   ],
-   [
-    "CUNDINAMARCA",
-    1051387
+    1401129
    ],
    [
     "BOYACÁ",
-    1048268
+    1012752
    ],
    [
-    "SANTANDER",
-    847294
+    "CUNDINAMARCA",
+    1012429
    ],
    [
     "Antioquia",
-    779321
+    824861
+   ],
+   [
+    "SANTANDER",
+    820365
    ],
    [
     "NARIÑO",
-    703157
-   ],
-   [
-    "TOLIMA",
-    587734
+    680300
    ],
    [
     "Boyacá",
-    587309
+    622181
+   ],
+   [
+    "TOLIMA",
+    567179
    ]
   ],
-  "filas_total": 180418587
+  "filas_total": 180846808
  },
- "extraido": "2026-12-20T15:43:24.601900+00:00"
+ "extraido": "2026-12-27T07:54:26.715588+00:00"
 }

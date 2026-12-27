@@ -1,0 +1,92 @@
+{
+ "id": "sdmr-tfmf",
+ "nombre": "MEDICAMENTOS VITALES NO DISPONIBLES",
+ "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+ "puntaje": 4.346,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/sdmr-tfmf",
+ "descripcion": "Medicamentos como aquellos indispensables e irremplazables para salvaguardar la vida o aliviar el sufrimiento de un paciente o un grupo de pacientes y que por condiciones de baja rentabilidad en su comercialización, no se encuentran disponibles en el país, o las cantidades no son suficientes.",
+ "dias_desde_actualizacion": 10,
+ "vistas_mes": 1377,
+ "categoria": "Salud y Protección Social",
+ "fechas": [
+  "fecha_de_autorizaci_n"
+ ],
+ "_anios": [],
+ "familia": "Salud y Protección Social",
+ "columnas": {
+  "diagnostico_cie_1no_reporta": "Text",
+  "cantidad_solicitada": "Number",
+  "unidad_medida2": "Text",
+  "solicitante_importador": "Text",
+  "ium": "Text",
+  "presentaci_n_comercial": "Text",
+  "unidad_medida1": "Text",
+  "principio_activo1": "Text",
+  "concentraci_n_del_medicamento2": "Text",
+  "tipo_de_solicitud": "Text",
+  "forma_farmac_utica": "Text",
+  "c_digo_diagnostico_cie_10": "Text",
+  "principio_activo2": "Text",
+  "fecha_de_autorizaci_n": "Calendar date",
+  "nombre_comercial_": "Text",
+  "concentraci_n_delmedicamento1": "Text"
+ },
+ "perfil": {
+  "columna_fecha": "fecha_de_autorizaci_n",
+  "serie_mensual": {
+   "2024-11": 164,
+   "2024-12": 171,
+   "2025-01": 136,
+   "2025-02": 126,
+   "2025-03": 90,
+   "2025-04": 146,
+   "2025-05": 152,
+   "2025-06": 156,
+   "2025-07": 159,
+   "2025-08": 113,
+   "2025-09": 144,
+   "2025-10": 141,
+   "2025-11": 173,
+   "2025-12": 153,
+   "2026-01": 153,
+   "2026-02": 121,
+   "2026-03": 157,
+   "2026-04": 204,
+   "2026-05": 235,
+   "2026-06": 138,
+   "2026-07": 210,
+   "2026-08": 123,
+   "2026-09": 175,
+   "2026-10": 146,
+   "2026-11": 163,
+   "2026-12": 62
+  },
+  "variacion_interanual_3m": 5.7,
+  "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
+  "mes_atipico": {
+   "mes": "2026-05",
+   "z": 2.67
+  },
+  "ultimo_mes_vs_anio_anterior_pct": -59.5,
+  "ultimo_mes_posible_preliminar": true,
+  "categoria": "tipo_de_solicitud",
+  "top_12_meses": [
+   [
+    "PACIENTE ESPECIFICO",
+    1125
+   ],
+   [
+    "MÁS DE UN PACIENTE",
+    597
+   ],
+   [
+    "URGENCIA CLÍNICA",
+    194
+   ]
+  ],
+  "filas_total": 11522
+ },
+ "extraido": "2026-12-27T07:54:26.715588+00:00"
+}

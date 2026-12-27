@@ -1,0 +1,47 @@
+{
+ "id": "gfiy-ks7m",
+ "nombre": "Inscritos a programas Colegio Mayor de Antioquia",
+ "entidad": "Colegio Mayor de Antioquia Institución Universitaria, Antioquia",
+ "puntaje": 3.915,
+ "en_catalogo": false,
+ "busqueda": null,
+ "url": "https://www.datos.gov.co/d/gfiy-ks7m",
+ "descripcion": "2841 personas se inscribieron en la Institución Universitaria Colegio Mayor de Antioquia con el objetivo de acceder a los programas académicos ofrecidos. Contar con esta información en una plataforma de datos abiertos es crucial, ya que promueve la transparencia institucional, permite un análisis má",
+ "dias_desde_actualizacion": 31,
+ "vistas_mes": 39,
+ "categoria": "Educación",
+ "fechas": [],
+ "anual": true,
+ "_anios": [
+  "a_o"
+ ],
+ "familia": "Educación",
+ "columnas": {
+  "a_o": "Number",
+  "semestre": "Number",
+  "sexo": "Text",
+  "nombre_ies": "Text",
+  "c_digo_ies": "Number",
+  "cantidad_de_inscritos": "Number"
+ },
+ "perfil": {
+  "columna_anio": "a_o",
+  "serie_anual": {
+   "2026": 2841
+  },
+  "ultimo_anio": 2026,
+  "categoria": "sexo",
+  "top_ultimo_anio": [
+   [
+    "Femenino",
+    1755
+   ],
+   [
+    "Masculino",
+    1086
+   ]
+  ],
+  "filas_total": 2841
+ },
+ "extraido": "2026-12-27T07:54:26.715588+00:00"
+}
