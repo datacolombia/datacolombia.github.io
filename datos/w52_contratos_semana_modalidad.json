@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=modalidad_de_contratacion%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272026-12-14T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-21T00%3A00%3A00%27&%24group=modalidad_de_contratacion&%24order=contratos+desc&%24limit=50",
- "extraido": "2026-12-26T13:09:02.148348+00:00",
+ "extraido": "2026-12-27T07:55:10.464906+00:00",
  "meta": {
   "id": "jbjy-vk9h",
   "nombre": "SECOP II - Contratos Electrónicos",
@@ -23,22 +23,22 @@
   {
    "modalidad_de_contratacion": "Contratación directa",
    "contratos": "4292",
-   "valor": "1044260909660.60"
+   "valor": "1044471204835.60"
   },
   {
    "modalidad_de_contratacion": "Mínima cuantía",
    "contratos": "1869",
-   "valor": "71773232614.18"
+   "valor": "71869820626.57"
   },
   {
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "1560",
-   "valor": "529812140964.95"
+   "valor": "529808307744.95"
   },
   {
    "modalidad_de_contratacion": "Selección abreviada subasta inversa",
    "contratos": "330",
-   "valor": "271239834700.87"
+   "valor": "271240551542.87"
   },
   {
    "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
@@ -48,7 +48,7 @@
   {
    "modalidad_de_contratacion": "Contratación régimen especial (con ofertas)",
    "contratos": "313",
-   "valor": "838178784921.46"
+   "valor": "838254025075.66"
   },
   {
    "modalidad_de_contratacion": "Contratación Directa (con ofertas)",
@@ -63,7 +63,7 @@
   {
    "modalidad_de_contratacion": "Concurso de méritos abierto",
    "contratos": "58",
-   "valor": "27179707305.20"
+   "valor": "27179521821.85"
   },
   {
    "modalidad_de_contratacion": "No Definido",
