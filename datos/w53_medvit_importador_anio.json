@@ -1,0 +1,1039 @@
+{
+ "consulta": {
+  "nombre": "w53_medvit_importador_anio",
+  "dataset": "sdmr-tfmf",
+  "params": {
+   "$select": "solicitante_importador, date_trunc_y(fecha_de_autorizaci_n) as anio, count(*) as autorizaciones",
+   "$where": "fecha_de_autorizaci_n >= '2025-01-01T00:00:00'",
+   "$group": "solicitante_importador, anio",
+   "$order": "autorizaciones desc",
+   "$limit": 2000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/sdmr-tfmf.json?%24select=solicitante_importador%2C+date_trunc_y%28fecha_de_autorizaci_n%29+as+anio%2C+count%28%2A%29+as+autorizaciones&%24where=fecha_de_autorizaci_n+%3E%3D+%272025-01-01T00%3A00%3A00%27&%24group=solicitante_importador%2C+anio&%24order=autorizaciones+desc&%24limit=2000",
+ "extraido": "2026-12-27T20:55:06.445703+00:00",
+ "meta": {
+  "id": "sdmr-tfmf",
+  "nombre": "MEDICAMENTOS VITALES NO DISPONIBLES",
+  "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+  "actualizado": "2026-12-16T16:02:30+00:00",
+  "url": "https://www.datos.gov.co/d/sdmr-tfmf"
+ },
+ "filas": [
+  {
+   "solicitante_importador": "VALENTECH PHARMA COLOMBIA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "335"
+  },
+  {
+   "solicitante_importador": "VALENTECH PHARMA COLOMBIA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "238"
+  },
+  {
+   "solicitante_importador": "AUDIFARMA S.A.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "129"
+  },
+  {
+   "solicitante_importador": "SICMAFARMA S.A.S.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "110"
+  },
+  {
+   "solicitante_importador": "GLOBAL THERAPEUTICS S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "107"
+  },
+  {
+   "solicitante_importador": "GLOBAL SERVICE PHARMACEUTICAL S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "105"
+  },
+  {
+   "solicitante_importador": "GLOBAL THERAPEUTICS S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "105"
+  },
+  {
+   "solicitante_importador": "PISA FARMACÉUTICA DE COLOMBIA S.A.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "96"
+  },
+  {
+   "solicitante_importador": "INTERNATIONAL PHARMACEUTICAL PRODUCTS SAS (INPHAPRO SAS)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "94"
+  },
+  {
+   "solicitante_importador": "UNO HEALTHCARE S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "91"
+  },
+  {
+   "solicitante_importador": "AUDIFARMA S.A.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "91"
+  },
+  {
+   "solicitante_importador": "ONE LATAM PHARMA S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "88"
+  },
+  {
+   "solicitante_importador": "SICMAFARMA S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "76"
+  },
+  {
+   "solicitante_importador": "INMUNOTEK COLOMBIA S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "75"
+  },
+  {
+   "solicitante_importador": "GLOBAL SERVICE PHARMACEUTICAL S.A.S. - VALENTECH",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "70"
+  },
+  {
+   "solicitante_importador": "INTERNATIONAL PHARMACEUTICAL PRODUCTS SAS (INPHAPRO SAS)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "69"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - VALENTECH PHARMA COLOMBIA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "68"
+  },
+  {
+   "solicitante_importador": "GLOBAL SERVICE PHARMACEUTICAL S.A.S.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "66"
+  },
+  {
+   "solicitante_importador": "GLOBAL SERVICE PHARMACEUTICAL S.A.S. - VALENTECH",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "58"
+  },
+  {
+   "solicitante_importador": "NEXT PHARMA SOURCING S.A.S.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "57"
+  },
+  {
+   "solicitante_importador": "MULTICARE PHARMACEUTICALS COLOMBIA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "51"
+  },
+  {
+   "solicitante_importador": "UNO HEALTHCARE S.A.S.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "50"
+  },
+  {
+   "solicitante_importador": "MULTICARE PHARMACEUTICALS COLOMBIA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "50"
+  },
+  {
+   "solicitante_importador": "REPREFARCO SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "48"
+  },
+  {
+   "solicitante_importador": "IMPROVIT MEDICAL SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "44"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - VALENTECH PHARMA COLOMBIA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "42"
+  },
+  {
+   "solicitante_importador": "ALERGOLOGOS CLÍNICOS ASOCIADOS S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "39"
+  },
+  {
+   "solicitante_importador": "IMPROVIT MEDICAL SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "33"
+  },
+  {
+   "solicitante_importador": "LABORATORIOS BIOPAS S.A.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "31"
+  },
+  {
+   "solicitante_importador": "AL PHARMA S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "31"
+  },
+  {
+   "solicitante_importador": "ROCKA INTERNATIONAL SOLUTIONS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "30"
+  },
+  {
+   "solicitante_importador": "GENBIE SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "29"
+  },
+  {
+   "solicitante_importador": "REPREFARCO SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "27"
+  },
+  {
+   "solicitante_importador": "LABORATORIOS BIOPAS S.A.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "27"
+  },
+  {
+   "solicitante_importador": "JAASIEL SAS - ORPHANDC G COL S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "25"
+  },
+  {
+   "solicitante_importador": "GLOBAL SERVICE PHARMACEUTICAL S.A.S. - ASTRAZENECA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "25"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - AUDIFARMA SA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "24"
+  },
+  {
+   "solicitante_importador": "ROCKA INTERNATIONAL SOLUTIONS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "24"
+  },
+  {
+   "solicitante_importador": "GLOBAL SERVICE PHARMACEUTICAL S.A.S. - ASTRAZENECA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "23"
+  },
+  {
+   "solicitante_importador": "BLAU FARMACÉUTICA COLOMBIA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "23"
+  },
+  {
+   "solicitante_importador": "PRODUCTORA Y COMERCIALIZADORA ODONTOLOGICA NEW STETIC S.A.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "22"
+  },
+  {
+   "solicitante_importador": "NEXT PHARMA SOURCING S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "22"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "22"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - AUDIFARMA SA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "22"
+  },
+  {
+   "solicitante_importador": "GESTIFARMA S.A.S. - PFIZER SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "20"
+  },
+  {
+   "solicitante_importador": "INPHAPRO SAS - ORPHANDC G COL S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "19"
+  },
+  {
+   "solicitante_importador": "HOLLAND GROUP SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "17"
+  },
+  {
+   "solicitante_importador": "GENBIE SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "16"
+  },
+  {
+   "solicitante_importador": "GESTIFARMA S.A.S. - PFIZER SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "16"
+  },
+  {
+   "solicitante_importador": "HOLLAND GROUP SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "16"
+  },
+  {
+   "solicitante_importador": "GESTIFARMA S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "16"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "16"
+  },
+  {
+   "solicitante_importador": "INMUNOTEK COLOMBIA S.A.S.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "16"
+  },
+  {
+   "solicitante_importador": "SOLUCOL GROUP S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "15"
+  },
+  {
+   "solicitante_importador": "PISA FARMACÉUTICA DE COLOMBIA S.A.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "15"
+  },
+  {
+   "solicitante_importador": "SOLUCOL GROUP S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "14"
+  },
+  {
+   "solicitante_importador": "ASOCIACIÓN PROFAMILIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "14"
+  },
+  {
+   "solicitante_importador": "GLOBAL SERVICE PHARMACEUTICAL S.A.S.- MULTICARE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "13"
+  },
+  {
+   "solicitante_importador": "ALERGOLOGOS CLÍNICOS ASOCIADOS S.A.S.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "12"
+  },
+  {
+   "solicitante_importador": "NOVARTIS DE COLOMBIA S.A.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "11"
+  },
+  {
+   "solicitante_importador": "PHARMARKET AI S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "11"
+  },
+  {
+   "solicitante_importador": "SISTEMAS MEDICOS SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "solicitante_importador": "AVALON PHARMACEUTICAL SA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "solicitante_importador": "GESTIFARMA S.A.S.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "solicitante_importador": "RECORDATI RARE DISEASES COLOMBIA S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "solicitante_importador": "RECORDATI RARE DISEASES COLOMBIA S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "solicitante_importador": "JAASIEL SAS - PINT PHARMA COLOMBIA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "solicitante_importador": "BIOMEDICAL PHARMA S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "solicitante_importador": "ADVANCE SCIENTIFIC DE COLOMBIA S.A.S.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "solicitante_importador": "ALERTENS COLOMBIA S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "solicitante_importador": "GLOBAL SERVICE PHARMACEUTICAL S.A.S. - AUDIFARMA S.A.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "solicitante_importador": "SUMA ACTIVA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "solicitante_importador": "SANOFI AVENTIS DE COLOMBIA S.A.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "solicitante_importador": "MEGALABS COLOMBIA S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "solicitante_importador": "BLAU FARMACÉUTICA COLOMBIA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "solicitante_importador": "SUMA ACTIVA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "solicitante_importador": "FAST PHARMA S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "solicitante_importador": "PHARMARKET AI S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - SUMA ACTIVA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "solicitante_importador": "IMED ORPHAN S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "solicitante_importador": "AL PHARMA S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "solicitante_importador": "LA CASA DE LA SALUD BARRANQUILLA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "solicitante_importador": "SISTEMAS MEDICOS SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "solicitante_importador": "AULEN PHARMA S.A",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "solicitante_importador": "IMED ORPHAN S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "solicitante_importador": "BIOMEDICAL PHARMA S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "solicitante_importador": "AMAREY NOVA MEDICAL S.A.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "solicitante_importador": "HB HUMAN BIOSCIENCE S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "solicitante_importador": "EVOLUCIA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "solicitante_importador": "QUIRUX MEDICAL SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - SUMA ACTIVA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "solicitante_importador": "FMK FARMAKO S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "solicitante_importador": "CREATIVE MEDICAL HEALTH SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "solicitante_importador": "SUMIVITALES S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "solicitante_importador": "GADALPHARMA INTERNACIONAL SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "solicitante_importador": "CAPLIN POINT LABORATORIES COLOMBIA S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "solicitante_importador": "MEDICAL KIT LTDA.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "solicitante_importador": "HEALTH NET SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "solicitante_importador": "RB PHARMACEUTICALS S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "solicitante_importador": "AVALON PHARMACEUTICAL SA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "solicitante_importador": "GPC PHARMA S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "solicitante_importador": "HOSPITAL UNIVERSITARIO FUNDACIÓN SANTA FE DE BOGOTA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - LABORATORIOS BIOPAS S.A.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "solicitante_importador": "VESALIUS PHARMA S.A.S.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "solicitante_importador": "CSL BEHRING COLOMBIA S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "solicitante_importador": "AGAFARMA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - LABORATORIOS BIOPAS S.A.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "solicitante_importador": "MEDICAL KIT LTDA.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "solicitante_importador": "LABORATORIOS MEDIFARMA S.A.S.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "solicitante_importador": "INPHAPRO SAS - IMED ORPHAN S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "solicitante_importador": "INNOVEX INTERNATIONAL SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "solicitante_importador": "HB HUMAN BIOSCIENCE S.A.S.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "solicitante_importador": "WILLOW PHARMA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "solicitante_importador": "FAST PHARMA S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "solicitante_importador": "CSL BEHRING COLOMBIA S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "solicitante_importador": "INNOVEX INTERNATIONAL SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - UNO HEALTHCARE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "solicitante_importador": "CAPLIN POINT LABORATORIES COLOMBIA S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "solicitante_importador": "MARTHA PATRICIA PEÑUELA DAZA-AMGEN BIOTECNOLOGICA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "NATALIA SANCHEZ RAMOS - AUDIFARMA SA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "HEALTH NET SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "I.D.PHARMA-L.A.B. S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "VITALCHEM LABORATORIOS SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "GPC PHARMA S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "AURELIS MARIA SARABIA LOPEZ - AUDIFARMA S.A.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "FMK FARMAKO S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "STRENUUS MARKETING S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "GLOBAL SERVICE PHARMACEUTICAL S.A.S. - AUDIFARMA S.A.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "GENFAR S.A.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - PHARMAXIS COLOMBIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "MARTHA MILENA TORO MORA - AUDIFARMA S.A.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "PHARMAXIS COLOMBIA S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "TATIANA GARCIA DMITRIYEVA - AMGEN BIOTECNOLOGICA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "GLOBAL THERAPEUTICS S.A.S - GLOBAL MARKET ALLIANCE S.A.S.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - UNO HEALTHCARE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "PHARMALAB PHL LABORATORIOS SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "CURAR-C S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - GENBIE SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "AGAFARMA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "LABORATORIOS DELTA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "PENTAPHARMA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "DISTRIMEIN S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "SANOFI AVENTIS DE COLOMBIA S.A.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "QUIRUX MEDICAL SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "I.D.PHARMA-L.A.B. S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "EVOLUCIA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "ADVANCE SCIENTIFIC DE COLOMBIA S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "FRESENIUS KABI COLOMBIA S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "STRENUUS MARKETING S.A.S.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "INPHAPRO SAS - SALUTIS S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "INPHAPRO SAS - ORPHANDC G COL S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "solicitante_importador": "VESALIUS PHARMA S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "PHARMANUCLEAR S.A.S.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - GLOBAL SERVICE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "CEFERA IPS SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "SELIG DE COLOMBIA S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - IMED ORPHAN SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "TATIANA GARCIA DMITRIYEVA - AMGEN BIOTECNOLOGICA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "GENERICS & BRANDS SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "PHARMANUCLEAR S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "EL RINCON EUROPEO SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "FEPARVI SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "PANAKÉIA INDUSTRIES S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "VETMED COLOMBIA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "GENERICS & BRANDS SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "PENTAPHARMA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "BIOSIDUS COLOMBIA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "ASP PHARMA S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - MULTICARE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "DEISY CONSTANZA GARZON - AMGEN BIOTECNOLOGICA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "INPHAPRO SAS - ASTRAZENECA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "BIOSPIFAR S.A.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "ALERTENS COLOMBIA S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "LABORATORIOS DELTA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "AMAREY NOVA MEDICAL S.A.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "ASTRAZENECA COLOMBIA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "GRUPHAR INTERNATIONAL SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "FEPARVI SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "ZONEPHARMA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "VITPHARMA SAS - IMPROVIT MEDICAL SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "MARIA ALICIA MEBARAK DE YUNIS - AMGEN BIOTECNOLOGICA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "CALIER FARMACÉUTICA DE COLOMBIA S.A.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "FELIRNI LABS S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "FMK FARMAKO COLOMBIA S.A.S.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "PLUS PHARMA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "LA CASA DE LA SALUD BARRANQUILLA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "MEIBY  DANIELA JAIMES JAIMES - ABBVIE SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - IMED ORPHAN SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - MULTICARE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "PRONUCLEAR S.A.S",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "WILLOW PHARMA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "CVS SAS CENTRO DE VACUNAS SPEICES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "MARTHA PATRICIA PEÑUELA DAZA-AMGEN BIOTECNOLOGICA SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "CO - ENLACE SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "RUBBY ARISTIZABAL - ABBVIE S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "ELI LILLY INTERAMERICA INC",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "JENNER PHARMA S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "SALUTIS SAS - GLOBAL SERVICE PHARMACEUTICALS SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "ELIZABETH AMAYA ARBOLEDA - AMGEN BIOTECNOLOGICA SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "COMERCIAL LIFEFACTORS S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "BIOCARE LATAM S.A.S",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "LEBEN ZU RETTEN SAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "solicitante_importador": "INPHAPRO SAS - UNO HEALTHCARE SAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  }
+ ]
+}

@@ -1,0 +1,1368 @@
+{
+ "consulta": {
+  "nombre": "w53_capacit_detalle_anio",
+  "dataset": "g4ch-dnpp",
+  "params": {
+   "$select": "tipo_de_evento, tipo_de_publico, tematica, date_trunc_y(fecha_evento) as anio, count(*) as eventos, sum(numero_de_asistentes) as asistentes",
+   "$where": "fecha_evento >= '2025-01-01T00:00:00'",
+   "$group": "tipo_de_evento, tipo_de_publico, tematica, anio",
+   "$order": "eventos desc",
+   "$limit": 3000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/g4ch-dnpp.json?%24select=tipo_de_evento%2C+tipo_de_publico%2C+tematica%2C+date_trunc_y%28fecha_evento%29+as+anio%2C+count%28%2A%29+as+eventos%2C+sum%28numero_de_asistentes%29+as+asistentes&%24where=fecha_evento+%3E%3D+%272025-01-01T00%3A00%3A00%27&%24group=tipo_de_evento%2C+tipo_de_publico%2C+tematica%2C+anio&%24order=eventos+desc&%24limit=3000",
+ "extraido": "2026-12-27T20:55:49.716145+00:00",
+ "meta": {
+  "id": "g4ch-dnpp",
+  "nombre": "Capacitaciones Iniciativa Datos Abiertos de Colombia",
+  "entidad": "Ministerio de Tecnologías de la Información y las Comunicaciones - MinTIC, Bogotá D.C.",
+  "actualizado": "2026-12-23T19:31:10+00:00",
+  "url": "https://www.datos.gov.co/d/g4ch-dnpp"
+ },
+ "filas": [
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios / Lideres IT",
+   "tematica": "Conjunto de datos obligatorios",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "334",
+   "asistentes": "594"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios TIC / Lideres IT",
+   "tematica": "Conjunto de datos obligatorios",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "120",
+   "asistentes": "662"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios / Lideres IT",
+   "tematica": "Errores de Calidad",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "104",
+   "asistentes": "136"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios / Lideres IT",
+   "tematica": "Analitica de datos abiertos",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "69",
+   "asistentes": "210"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Conjuntos de Datos Obligatorios",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "41",
+   "asistentes": "145"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Conjuntos de Datos Obligatorios",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "31",
+   "asistentes": "120"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Organización de Conjuntos de Datos Estratégicos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "31",
+   "asistentes": "168"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Conjuntos de Datos Obligatorios",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "30",
+   "asistentes": "114"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Presentación Iniciativa Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "24",
+   "asistentes": "138"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Organización de Conjuntos de Datos Estratégicos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "18",
+   "asistentes": "66"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Organización de Conjuntos de Datos Estratégicos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "17",
+   "asistentes": "70"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Explicación de la Iniciativa de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "9",
+   "asistentes": "42"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Capacitación Nivel Básico",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "9",
+   "asistentes": "687"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Conjuntos de Datos Estratégicos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "9",
+   "asistentes": "43"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios TIC / Lideres IT",
+   "tematica": "Calidad de datos y visualización",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "9",
+   "asistentes": "46"
+  },
+  {
+   "tipo_de_evento": "Presencial",
+   "tipo_de_publico": "Funcionarios / Lideres IT",
+   "tematica": "Inteligencia artificial",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "8",
+   "asistentes": "24"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Conjuntos de Datos Estratégicos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "8",
+   "asistentes": "34"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Articulación y Estandarización de los Conjuntos de Datos Federados",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "7",
+   "asistentes": "111"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Seguimiento hoja de ruta sectorial",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "7",
+   "asistentes": "54"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios TIC / Lideres IT",
+   "tematica": "Guía básica de datos abiertos",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "6",
+   "asistentes": "12"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Presentación Iniciativa Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "6",
+   "asistentes": "32"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Todos",
+   "tematica": "Datos al Ecosistema",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "6",
+   "asistentes": "973"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Capacitación Nivel Intermedio",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "6",
+   "asistentes": "393"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Plan de Apertura de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "6",
+   "asistentes": "36"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Capacitación Nivel Avanzado",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "6",
+   "asistentes": "297"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Presentación Iniciativa Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "5",
+   "asistentes": "19"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Vista Conjuntos de Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "5",
+   "asistentes": "14"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Plan de Apertura de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "5",
+   "asistentes": "12"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Explicación de la Iniciativa y Portal Nacional",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "4",
+   "asistentes": "19"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Asesoria Portal Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "30"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios / Lideres IT",
+   "tematica": "Federación",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "13"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación - Hoja de Ruta Sectorial Presidencia",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "21"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Organización de los Conjuntos de Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "7"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios y Contratistas",
+   "tematica": "Generalidades en datos abiertos",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "256"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios TIC / Lideres IT",
+   "tematica": "Capacitación Nivel Avanzada Territorial - Avanzada CCD",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "81"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Explicación de las Funcionalidades de la Plataforma",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "5"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Uso de PowerBI con el Portal de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "10"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación - Hoja de Ruta Sectorial Cultura",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "10"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación sobre el Uso de la Plataforma",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "12"
+  },
+  {
+   "tipo_de_evento": "Presencial",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Datos acción climatica y Hoja de ruta sectorial",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "10"
+  },
+  {
+   "tipo_de_evento": "Presencial",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación Nivel Básico",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "60"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Conjuntos de Datos Estratégicos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "5"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Organización de los Conjuntos de Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "5"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios TIC / Lideres IT",
+   "tematica": "Capacitación Nivel Intermedia Territorial CCD",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "103"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Articulación y Estandarización de los Conjuntos de Datos Federados",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "9"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Historia con Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Explicación de la Plataforma sobre las Vistas y Filtros",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "9"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Creación de Usuario y Organización",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "5"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios TIC / Lideres IT",
+   "tematica": "Capacitación Nivel Básico Territorial CCD",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "68"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Capacitación sobre el Uso de la Plataforma",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "7"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación - Hoja de Ruta Sectorial Transporte",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "10"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Organización de los Conjuntos de Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Vista Conjuntos de Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "7"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios TIC / Lideres IT",
+   "tematica": "Capacitación Nivel Básico Nacional CCD",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "81"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Creación - Vista Conjuntos de Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "16"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Verificación de Conjuntos de Datos Habeas Data",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Asesoria Portal Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "8"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios TIC / Lideres IT",
+   "tematica": "Capacitación Nivel Intermedia Nacional CCD",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "67"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Federación Colcert - MinTIC",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "7"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Creación - Vista Conjuntos de Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "8"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios TIC / Lideres IT",
+   "tematica": "Capacitación Nivel Avanzada Territorial - Inteligencia Artificial CCD",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "96"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Portal Bogotá",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Conjuntos de Datos Estratégicos - Sensores",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "5"
+  },
+  {
+   "tipo_de_evento": "Presencial",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Organización de Conjuntos de Datos Estratégicos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "6"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Organización de Conjuntos de Datos Estratégicos Federados",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios de la alcaldía",
+   "tematica": "Asesoria  Calidad de datos Alcaldía de Sogamoso-Boyaca, conjuntos de datos obligatorios, vistas, explicación de errores frecuentes y API's",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Organización de los Conjuntos de Datos - Federacción",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Conjuntos de Datos Obligatorios - Datos Estratégicos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "5"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Sensibilización Historia con Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "99"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Federación Prueba MinEducación",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Articulación Datos Abiertos Ambientales",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "13"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Uso y aprovechamiento de la plataforma de datos abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Automatización Datasync",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Federación Conjuntos de Datos Plataforma Alcaldía de Cali",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "6"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios / Estudiantes",
+   "tematica": "Datos Abiertos nivel basico",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "20"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Sensibilización Hoja de Ruta Salud",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Federación Portal ANDA - DANE",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Evaluación Sello de Calidad",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Desarrollo de una Historia con Datos para la Entidad",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "30"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios de la alcaldía",
+   "tematica": "Cargue de datos obligatorios, creación de vistas filtradas y revisión de errores en los dataset's",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Asesoria Datos Federados Geograficos ESRI",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Datos Geográficos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Historia con Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios",
+   "tematica": "Analitica de datos - IA Generativa",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "106"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Federación Portal Alcaldía de Cali",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "6"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Explicación de la Plataforma sobre las Vistas y Federaciones",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Explicación de la Iniciativa de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Taller de Priorización Colombia - Iniciativa de Datos Abiertos para la Acción Climática",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "60"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Plan de Apertura de Datos Abiertos, Conjuntos de Datos Obligatorios",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "17"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Federación Portal MinTransporte",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "18"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Federación Portal MinEnergía - Integrame",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Empresas",
+   "tematica": "Revisión de API - Conjunto de Datos Hidrocarburos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Reunión Acompañamiento Técnico Especializado",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "5"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Historia con Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios",
+   "tematica": "Sesión técnica de acompañamiento – Datos Abiertos",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "9"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Explicación de la Plataforma sobre las Vistas y Federaciones",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Organización de Conjuntos de Datos Obligatorios",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios / Lideres IT",
+   "tematica": "Analitica de datos - IA Generativa",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "120"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Federación Portal Medata",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "7"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Plan de Apertura de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Actualización Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Ajuste de Conjuntos de Datos y Visualización Georeferenciada",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Federar URL Conjuntos de Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "6"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Datos Abiertos Acción Climática\nFederación",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "14"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Federación Alcaldía de Medellín",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Capacitación Nivel Programación",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Presencial",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación - Hoja de Ruta Sectorial PNID: Hoja de Ruta Sectorial TIC de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "10"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Diccionario de Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Asesoria Calidad de datos JEP",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Asesoria Datos Abiertos Funcion Pública",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Explicación de la Iniciativa y Portal Nacional",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación - Hoja de Ruta Sectorial PNID: Hoja de Ruta Sectorial INTERIOR de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "10"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Uso de PowerBI con el Portal de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Hoja de Ruta Sectorial Defensa",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "6"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Empresas",
+   "tematica": "Revisión de API - Conjunto de Datos para Notaria",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación - Hoja de Ruta Sectorial PNID: Hoja de Ruta Sectorial SALUD de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "10"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Federacción de Conjuntos de Datos Obligatorios",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Concatenación de Conjunto de Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Federación Portal Argix",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "9"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Estructura Feed Json",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Revisión de Usuarios y Conjuntos de Datos Obligatorios",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "5"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación - Hoja de Ruta Sectorial PNID: Hoja de Ruta Sectorial MINAS Y ENERGIA de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "10"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Asesoria Hoja de Ruta Sectorial",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "5"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Acompañamiento del compromiso MinTIC",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "11"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación - Hoja de Ruta Sectorial PNID: Hoja de Ruta Sectorial COMERIO INDUSTRIA Y TURISMO de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "10"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Capacitación Nivel Intermedio",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "20"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Odata Power BI",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Federación Datos Abiertos Valle",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Revisión Federación Portal",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Sistema Público de Información Alimentaría",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "6"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Sensibilización Ruta IA desde los Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "40"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios / Lideres IT",
+   "tematica": "Actualización Datos Abiertos",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Revisar Conjuntos de Datos Rechazados",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Power BI Básico",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "30"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Federación Portal EPM",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "8"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Vista Conjuntos de Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "7"
+  },
+  {
+   "tipo_de_evento": "Presencial",
+   "tipo_de_publico": "Funcionarios y Contratistas",
+   "tematica": "Calidad de los datos abiertos",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "40"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Plantilla ITA",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "7"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Power BI",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "100"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Federación Portal CRC",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "5"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios",
+   "tematica": "Cargue de datos obligatorios",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Presentación Plantilla Python Socrata - py",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación - Hoja de Ruta Sectorial PNID: Hoja de Ruta Sectorial RELACIONES EXTERIORES de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "10"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Vista Conjuntos de Datos - Organización Data",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "tipo_de_evento": "Presencial",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Seguimiento hoja de ruta sectorial",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "12"
+  },
+  {
+   "tipo_de_evento": "Presencial",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Organización del Feed de Json de la Entidad",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "12"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Explicación de las Líbrerias de Python",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación Nivel Básico",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "113"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Asesoria Portal Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "5"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios de la JEP",
+   "tematica": "Explicación para datos obligatorios",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Federación Plataforma Integrame",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "10"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación - Hoja de Ruta Sectorial PNID: Hoja de Ruta Sectorial ESTADISTICAS de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "10"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Profesionales TI",
+   "tematica": "Presentación Historia con Datos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Usuario Entidad",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación - Hoja de Ruta Sectorial PNID: Hoja de Ruta Sectorial AMBIENTE Y DESARROLLO SOSTENIBLE de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "10"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación - Hoja de Ruta Sectorial PNID: Hoja de Ruta Sectorial HACIENDA de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "6"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación - Hoja de Ruta Sectorial PNID: Hoja de Ruta Sectorial INTELIGENGIA ESTRATEGICA Y CONTRAINTELIGENCIA de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Explicación de la Iniciativa de Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "9"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Verificación de Conjuntos de Datos Rechazados",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Presencial",
+   "tipo_de_publico": "Funcionarios / Lideres IT",
+   "tematica": "Capacitación Inteligencia Artificial - Enfoque territorial",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "65"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Capacitación sobre el Uso de la Plataforma",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Explicación de los procesos de Automatización",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Federación Recursos Catastro Bogotá",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "5"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Federación Portal MinDeporte",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "7"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Líderes de TI / Secretarios TIC",
+   "tematica": "Visualizaciones del Portal Nacional",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "11"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Servidores Público",
+   "tematica": "Capacitación - Hoja de Ruta Sectorial - Oficina Planeación",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "9"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Funcionarios / Lideres IT",
+   "tematica": "Capacitación publicación de mapas en el portal",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "tipo_de_evento": "Virtual",
+   "tipo_de_publico": "Empresas",
+   "tematica": "Presentación Iniciativa Datos Abiertos",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "5"
+  }
+ ]
+}

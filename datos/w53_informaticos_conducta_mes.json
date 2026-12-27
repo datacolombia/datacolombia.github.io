@@ -1,0 +1,2568 @@
+{
+ "consulta": {
+  "nombre": "w53_informaticos_conducta_mes",
+  "dataset": "4v6r-wu98",
+  "params": {
+   "$select": "descripcion_conducta, date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos, count(*) as filas",
+   "$where": "fecha_hecho >= '2023-01-01T00:00:00'",
+   "$group": "descripcion_conducta, mes",
+   "$order": "mes",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/4v6r-wu98.json?%24select=descripcion_conducta%2C+date_trunc_ym%28fecha_hecho%29+as+mes%2C+sum%28cantidad%29+as+casos%2C+count%28%2A%29+as+filas&%24where=fecha_hecho+%3E%3D+%272023-01-01T00%3A00%3A00%27&%24group=descripcion_conducta%2C+mes&%24order=mes&%24limit=5000",
+ "extraido": "2026-12-27T20:55:54.078781+00:00",
+ "meta": {
+  "id": "4v6r-wu98",
+  "nombre": "DELITOS INFORMÁTICOS",
+  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "actualizado": "2026-12-16T15:09:58+00:00",
+  "url": "https://www.datos.gov.co/d/4v6r-wu98"
+ },
+ "filas": [
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2023-01-01T00:00:00.000",
+   "casos": "748",
+   "filas": "748"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2023-01-01T00:00:00.000",
+   "casos": "32",
+   "filas": "32"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2023-01-01T00:00:00.000",
+   "casos": "109",
+   "filas": "109"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2023-01-01T00:00:00.000",
+   "casos": "31",
+   "filas": "31"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2023-01-01T00:00:00.000",
+   "casos": "26",
+   "filas": "26"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2023-01-01T00:00:00.000",
+   "casos": "750",
+   "filas": "750"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2023-01-01T00:00:00.000",
+   "casos": "352",
+   "filas": "352"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2023-01-01T00:00:00.000",
+   "casos": "2204",
+   "filas": "2204"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2023-01-01T00:00:00.000",
+   "casos": "259",
+   "filas": "259"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2023-02-01T00:00:00.000",
+   "casos": "886",
+   "filas": "886"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2023-02-01T00:00:00.000",
+   "casos": "36",
+   "filas": "36"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2023-02-01T00:00:00.000",
+   "casos": "99",
+   "filas": "99"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2023-02-01T00:00:00.000",
+   "casos": "30",
+   "filas": "30"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2023-02-01T00:00:00.000",
+   "casos": "25",
+   "filas": "25"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2023-02-01T00:00:00.000",
+   "casos": "844",
+   "filas": "844"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2023-02-01T00:00:00.000",
+   "casos": "338",
+   "filas": "338"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2023-02-01T00:00:00.000",
+   "casos": "2263",
+   "filas": "2263"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2023-02-01T00:00:00.000",
+   "casos": "280",
+   "filas": "280"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2023-03-01T00:00:00.000",
+   "casos": "989",
+   "filas": "989"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2023-03-01T00:00:00.000",
+   "casos": "27",
+   "filas": "27"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2023-03-01T00:00:00.000",
+   "casos": "130",
+   "filas": "130"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2023-03-01T00:00:00.000",
+   "casos": "55",
+   "filas": "55"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2023-03-01T00:00:00.000",
+   "casos": "34",
+   "filas": "34"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2023-03-01T00:00:00.000",
+   "casos": "1032",
+   "filas": "1032"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2023-03-01T00:00:00.000",
+   "casos": "400",
+   "filas": "400"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2023-03-01T00:00:00.000",
+   "casos": "2379",
+   "filas": "2379"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2023-03-01T00:00:00.000",
+   "casos": "315",
+   "filas": "315"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2023-04-01T00:00:00.000",
+   "casos": "929",
+   "filas": "929"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2023-04-01T00:00:00.000",
+   "casos": "30",
+   "filas": "30"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2023-04-01T00:00:00.000",
+   "casos": "146",
+   "filas": "146"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2023-04-01T00:00:00.000",
+   "casos": "41",
+   "filas": "41"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2023-04-01T00:00:00.000",
+   "casos": "31",
+   "filas": "31"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2023-04-01T00:00:00.000",
+   "casos": "873",
+   "filas": "873"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2023-04-01T00:00:00.000",
+   "casos": "386",
+   "filas": "386"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2023-04-01T00:00:00.000",
+   "casos": "2173",
+   "filas": "2173"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2023-04-01T00:00:00.000",
+   "casos": "295",
+   "filas": "295"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2023-05-01T00:00:00.000",
+   "casos": "966",
+   "filas": "966"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2023-05-01T00:00:00.000",
+   "casos": "26",
+   "filas": "26"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2023-05-01T00:00:00.000",
+   "casos": "164",
+   "filas": "164"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2023-05-01T00:00:00.000",
+   "casos": "39",
+   "filas": "39"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2023-05-01T00:00:00.000",
+   "casos": "35",
+   "filas": "35"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2023-05-01T00:00:00.000",
+   "casos": "917",
+   "filas": "917"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2023-05-01T00:00:00.000",
+   "casos": "376",
+   "filas": "376"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2023-05-01T00:00:00.000",
+   "casos": "2456",
+   "filas": "2456"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2023-05-01T00:00:00.000",
+   "casos": "274",
+   "filas": "274"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2023-06-01T00:00:00.000",
+   "casos": "966",
+   "filas": "966"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2023-06-01T00:00:00.000",
+   "casos": "21",
+   "filas": "21"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2023-06-01T00:00:00.000",
+   "casos": "108",
+   "filas": "108"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2023-06-01T00:00:00.000",
+   "casos": "30",
+   "filas": "30"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2023-06-01T00:00:00.000",
+   "casos": "26",
+   "filas": "26"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2023-06-01T00:00:00.000",
+   "casos": "779",
+   "filas": "779"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2023-06-01T00:00:00.000",
+   "casos": "315",
+   "filas": "315"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2023-06-01T00:00:00.000",
+   "casos": "2359",
+   "filas": "2359"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2023-06-01T00:00:00.000",
+   "casos": "285",
+   "filas": "285"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2023-07-01T00:00:00.000",
+   "casos": "860",
+   "filas": "860"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2023-07-01T00:00:00.000",
+   "casos": "28",
+   "filas": "28"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2023-07-01T00:00:00.000",
+   "casos": "105",
+   "filas": "105"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2023-07-01T00:00:00.000",
+   "casos": "25",
+   "filas": "25"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2023-07-01T00:00:00.000",
+   "casos": "20",
+   "filas": "20"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2023-07-01T00:00:00.000",
+   "casos": "859",
+   "filas": "859"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2023-07-01T00:00:00.000",
+   "casos": "344",
+   "filas": "344"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2023-07-01T00:00:00.000",
+   "casos": "2418",
+   "filas": "2418"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2023-07-01T00:00:00.000",
+   "casos": "290",
+   "filas": "290"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2023-08-01T00:00:00.000",
+   "casos": "992",
+   "filas": "992"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2023-08-01T00:00:00.000",
+   "casos": "30",
+   "filas": "30"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2023-08-01T00:00:00.000",
+   "casos": "91",
+   "filas": "91"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2023-08-01T00:00:00.000",
+   "casos": "35",
+   "filas": "35"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2023-08-01T00:00:00.000",
+   "casos": "21",
+   "filas": "21"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2023-08-01T00:00:00.000",
+   "casos": "920",
+   "filas": "920"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2023-08-01T00:00:00.000",
+   "casos": "395",
+   "filas": "395"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2023-08-01T00:00:00.000",
+   "casos": "2617",
+   "filas": "2617"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2023-08-01T00:00:00.000",
+   "casos": "264",
+   "filas": "264"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2023-09-01T00:00:00.000",
+   "casos": "1096",
+   "filas": "1096"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2023-09-01T00:00:00.000",
+   "casos": "21",
+   "filas": "21"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2023-09-01T00:00:00.000",
+   "casos": "101",
+   "filas": "101"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2023-09-01T00:00:00.000",
+   "casos": "40",
+   "filas": "40"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2023-09-01T00:00:00.000",
+   "casos": "27",
+   "filas": "27"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2023-09-01T00:00:00.000",
+   "casos": "993",
+   "filas": "993"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2023-09-01T00:00:00.000",
+   "casos": "406",
+   "filas": "406"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2023-09-01T00:00:00.000",
+   "casos": "2743",
+   "filas": "2743"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2023-09-01T00:00:00.000",
+   "casos": "301",
+   "filas": "301"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2023-10-01T00:00:00.000",
+   "casos": "1169",
+   "filas": "1169"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2023-10-01T00:00:00.000",
+   "casos": "34",
+   "filas": "34"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2023-10-01T00:00:00.000",
+   "casos": "110",
+   "filas": "110"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2023-10-01T00:00:00.000",
+   "casos": "31",
+   "filas": "31"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2023-10-01T00:00:00.000",
+   "casos": "23",
+   "filas": "23"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2023-10-01T00:00:00.000",
+   "casos": "894",
+   "filas": "894"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2023-10-01T00:00:00.000",
+   "casos": "512",
+   "filas": "512"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2023-10-01T00:00:00.000",
+   "casos": "3019",
+   "filas": "3019"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2023-10-01T00:00:00.000",
+   "casos": "322",
+   "filas": "322"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2023-11-01T00:00:00.000",
+   "casos": "1018",
+   "filas": "1018"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2023-11-01T00:00:00.000",
+   "casos": "21",
+   "filas": "21"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2023-11-01T00:00:00.000",
+   "casos": "91",
+   "filas": "91"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2023-11-01T00:00:00.000",
+   "casos": "36",
+   "filas": "36"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2023-11-01T00:00:00.000",
+   "casos": "27",
+   "filas": "27"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2023-11-01T00:00:00.000",
+   "casos": "696",
+   "filas": "696"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2023-11-01T00:00:00.000",
+   "casos": "512",
+   "filas": "512"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2023-11-01T00:00:00.000",
+   "casos": "3243",
+   "filas": "3243"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2023-11-01T00:00:00.000",
+   "casos": "318",
+   "filas": "318"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2023-12-01T00:00:00.000",
+   "casos": "787",
+   "filas": "787"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2023-12-01T00:00:00.000",
+   "casos": "13",
+   "filas": "13"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2023-12-01T00:00:00.000",
+   "casos": "75",
+   "filas": "75"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2023-12-01T00:00:00.000",
+   "casos": "33",
+   "filas": "33"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2023-12-01T00:00:00.000",
+   "casos": "14",
+   "filas": "14"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2023-12-01T00:00:00.000",
+   "casos": "598",
+   "filas": "598"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2023-12-01T00:00:00.000",
+   "casos": "380",
+   "filas": "380"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2023-12-01T00:00:00.000",
+   "casos": "3221",
+   "filas": "3221"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2023-12-01T00:00:00.000",
+   "casos": "291",
+   "filas": "291"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "873",
+   "filas": "838"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "33",
+   "filas": "33"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "80",
+   "filas": "77"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "29",
+   "filas": "28"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "25",
+   "filas": "25"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "709",
+   "filas": "673"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "389",
+   "filas": "376"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "2740",
+   "filas": "2702"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2024-01-01T00:00:00.000",
+   "casos": "285",
+   "filas": "284"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "794",
+   "filas": "759"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "24",
+   "filas": "24"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "77",
+   "filas": "75"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "23",
+   "filas": "23"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "12",
+   "filas": "12"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "675",
+   "filas": "658"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "384",
+   "filas": "370"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "2950",
+   "filas": "2903"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2024-02-01T00:00:00.000",
+   "casos": "307",
+   "filas": "299"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "887",
+   "filas": "856"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "35",
+   "filas": "33"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "41",
+   "filas": "40"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "23",
+   "filas": "22"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "14",
+   "filas": "14"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "688",
+   "filas": "646"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "431",
+   "filas": "423"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "3179",
+   "filas": "3129"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2024-03-01T00:00:00.000",
+   "casos": "251",
+   "filas": "250"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "1150",
+   "filas": "1093"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "24",
+   "filas": "24"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "93",
+   "filas": "93"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "40",
+   "filas": "38"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "20",
+   "filas": "20"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "800",
+   "filas": "769"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "534",
+   "filas": "520"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "3641",
+   "filas": "3587"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2024-04-01T00:00:00.000",
+   "casos": "387",
+   "filas": "384"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "1316",
+   "filas": "1283"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "34",
+   "filas": "33"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "99",
+   "filas": "97"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "26",
+   "filas": "26"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "30",
+   "filas": "30"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "1013",
+   "filas": "976"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "519",
+   "filas": "505"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "3874",
+   "filas": "3827"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2024-05-01T00:00:00.000",
+   "casos": "323",
+   "filas": "319"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "1254",
+   "filas": "1206"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "36",
+   "filas": "35"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "46",
+   "filas": "46"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "23",
+   "filas": "23"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "13",
+   "filas": "13"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "982",
+   "filas": "946"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "413",
+   "filas": "394"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "3206",
+   "filas": "3166"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2024-06-01T00:00:00.000",
+   "casos": "266",
+   "filas": "255"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "1541",
+   "filas": "1482"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "36",
+   "filas": "34"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "60",
+   "filas": "59"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "21",
+   "filas": "21"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "11",
+   "filas": "11"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "1232",
+   "filas": "1198"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "549",
+   "filas": "537"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "3416",
+   "filas": "3362"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2024-07-01T00:00:00.000",
+   "casos": "290",
+   "filas": "285"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "1739",
+   "filas": "1670"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "40",
+   "filas": "39"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "60",
+   "filas": "59"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "15",
+   "filas": "15"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "10",
+   "filas": "10"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "1246",
+   "filas": "1202"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "580",
+   "filas": "556"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "3290",
+   "filas": "3253"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2024-08-01T00:00:00.000",
+   "casos": "350",
+   "filas": "345"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "1807",
+   "filas": "1749"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "28",
+   "filas": "27"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "55",
+   "filas": "55"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "20",
+   "filas": "19"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "14",
+   "filas": "14"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "951",
+   "filas": "920"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "505",
+   "filas": "491"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "3014",
+   "filas": "2978"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2024-09-01T00:00:00.000",
+   "casos": "263",
+   "filas": "260"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "1780",
+   "filas": "1710"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "29",
+   "filas": "29"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "86",
+   "filas": "84"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "23",
+   "filas": "20"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "17",
+   "filas": "17"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "1019",
+   "filas": "977"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "493",
+   "filas": "478"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "3011",
+   "filas": "2952"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2024-10-01T00:00:00.000",
+   "casos": "265",
+   "filas": "260"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "1756",
+   "filas": "1691"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "31",
+   "filas": "30"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "56",
+   "filas": "55"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "21",
+   "filas": "21"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "10",
+   "filas": "9"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "957",
+   "filas": "918"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "471",
+   "filas": "453"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "2814",
+   "filas": "2782"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2024-11-01T00:00:00.000",
+   "casos": "242",
+   "filas": "237"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "1295",
+   "filas": "1221"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "21",
+   "filas": "19"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "51",
+   "filas": "51"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "13",
+   "filas": "13"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "5",
+   "filas": "5"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "663",
+   "filas": "636"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "336",
+   "filas": "326"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "1910",
+   "filas": "1871"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2024-12-01T00:00:00.000",
+   "casos": "207",
+   "filas": "200"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "1551",
+   "filas": "1490"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "82",
+   "filas": "79"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "49",
+   "filas": "47"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "21",
+   "filas": "21"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "10",
+   "filas": "10"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "986",
+   "filas": "944"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "397",
+   "filas": "389"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "2802",
+   "filas": "2765"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "280",
+   "filas": "269"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "1273",
+   "filas": "1211"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "57",
+   "filas": "54"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "43",
+   "filas": "43"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "21",
+   "filas": "21"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "11",
+   "filas": "10"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "905",
+   "filas": "856"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "321",
+   "filas": "314"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "2776",
+   "filas": "2725"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "294",
+   "filas": "286"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "1181",
+   "filas": "1128"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "16",
+   "filas": "14"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "49",
+   "filas": "49"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "25",
+   "filas": "25"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "22",
+   "filas": "22"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "813",
+   "filas": "759"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "428",
+   "filas": "412"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "2539",
+   "filas": "2499"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "232",
+   "filas": "231"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "1120",
+   "filas": "1058"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "19",
+   "filas": "19"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "53",
+   "filas": "52"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "10",
+   "filas": "10"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "22",
+   "filas": "22"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "637",
+   "filas": "621"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "338",
+   "filas": "327"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "2690",
+   "filas": "2645"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "155",
+   "filas": "152"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "942",
+   "filas": "863"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "23",
+   "filas": "23"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "40",
+   "filas": "40"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "15",
+   "filas": "13"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "13",
+   "filas": "13"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "648",
+   "filas": "600"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "310",
+   "filas": "291"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "2820",
+   "filas": "2771"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "189",
+   "filas": "186"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "972",
+   "filas": "896"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "30",
+   "filas": "22"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "29",
+   "filas": "29"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "13",
+   "filas": "12"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "8",
+   "filas": "8"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "590",
+   "filas": "568"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "401",
+   "filas": "385"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "3505",
+   "filas": "3413"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "281",
+   "filas": "276"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "1151",
+   "filas": "1085"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "16",
+   "filas": "16"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "40",
+   "filas": "37"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "18",
+   "filas": "18"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "9",
+   "filas": "9"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "717",
+   "filas": "676"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "332",
+   "filas": "323"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "4949",
+   "filas": "4862"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "317",
+   "filas": "311"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "1125",
+   "filas": "1065"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "16",
+   "filas": "16"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "38",
+   "filas": "38"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "20",
+   "filas": "17"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "12",
+   "filas": "12"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "668",
+   "filas": "631"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "269",
+   "filas": "263"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "4038",
+   "filas": "3971"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "264",
+   "filas": "262"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "1278",
+   "filas": "1203"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "12",
+   "filas": "11"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "58",
+   "filas": "55"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "24",
+   "filas": "24"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "12",
+   "filas": "11"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "728",
+   "filas": "699"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "303",
+   "filas": "294"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "3887",
+   "filas": "3818"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "261",
+   "filas": "256"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "1472",
+   "filas": "1398"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "20",
+   "filas": "20"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "85",
+   "filas": "83"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "25",
+   "filas": "25"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "21",
+   "filas": "20"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "854",
+   "filas": "811"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "300",
+   "filas": "287"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "3661",
+   "filas": "3607"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "261",
+   "filas": "257"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "1356",
+   "filas": "1299"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "13",
+   "filas": "13"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "58",
+   "filas": "57"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "15",
+   "filas": "15"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "14",
+   "filas": "14"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "631",
+   "filas": "599"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "212",
+   "filas": "204"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "3156",
+   "filas": "3100"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "237",
+   "filas": "234"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "599",
+   "filas": "583"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "5",
+   "filas": "5"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "61",
+   "filas": "59"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "36",
+   "filas": "33"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "9",
+   "filas": "9"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "405",
+   "filas": "389"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "176",
+   "filas": "170"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "1836",
+   "filas": "1782"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "191",
+   "filas": "189"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "1156",
+   "filas": "1156"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "33",
+   "filas": "33"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "68",
+   "filas": "68"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "28",
+   "filas": "28"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "26",
+   "filas": "26"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "878",
+   "filas": "878"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "307",
+   "filas": "307"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "3627",
+   "filas": "3627"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "332",
+   "filas": "332"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "1384",
+   "filas": "1384"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "28",
+   "filas": "28"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "64",
+   "filas": "64"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "32",
+   "filas": "32"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "14",
+   "filas": "14"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "1012",
+   "filas": "1012"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "316",
+   "filas": "316"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "3957",
+   "filas": "3957"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "408",
+   "filas": "408"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "1649",
+   "filas": "1649"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "25",
+   "filas": "25"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "108",
+   "filas": "108"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "36",
+   "filas": "36"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "25",
+   "filas": "25"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "1215",
+   "filas": "1215"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "356",
+   "filas": "356"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "5515",
+   "filas": "5515"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "478",
+   "filas": "478"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "1691",
+   "filas": "1691"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "26",
+   "filas": "26"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "87",
+   "filas": "87"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "38",
+   "filas": "38"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "24",
+   "filas": "24"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "1116",
+   "filas": "1116"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "291",
+   "filas": "291"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269H. CIRCUNSTANCIAS DE AGRAVACION PUNITIVA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "1",
+   "filas": "1"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "5570",
+   "filas": "5570"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "647",
+   "filas": "647"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "1835",
+   "filas": "1835"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "36",
+   "filas": "36"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "78",
+   "filas": "78"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "31",
+   "filas": "31"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "21",
+   "filas": "21"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "1073",
+   "filas": "1073"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "333",
+   "filas": "333"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "5918",
+   "filas": "5918"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "677",
+   "filas": "677"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "1536",
+   "filas": "1536"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "26",
+   "filas": "26"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "87",
+   "filas": "87"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "41",
+   "filas": "41"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "16",
+   "filas": "16"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "876",
+   "filas": "876"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "331",
+   "filas": "331"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "5224",
+   "filas": "5224"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "595",
+   "filas": "595"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "1510",
+   "filas": "1510"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "21",
+   "filas": "21"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "80",
+   "filas": "80"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "36",
+   "filas": "36"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "21",
+   "filas": "21"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "882",
+   "filas": "882"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "347",
+   "filas": "347"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "5293",
+   "filas": "5293"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "611",
+   "filas": "611"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "1689",
+   "filas": "1689"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "23",
+   "filas": "23"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "84",
+   "filas": "84"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "32",
+   "filas": "32"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "29",
+   "filas": "29"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "954",
+   "filas": "954"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "349",
+   "filas": "349"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "5450",
+   "filas": "5450"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "830",
+   "filas": "830"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "1627",
+   "filas": "1627"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "21",
+   "filas": "21"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "70",
+   "filas": "70"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "31",
+   "filas": "31"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "19",
+   "filas": "19"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "910",
+   "filas": "910"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "315",
+   "filas": "315"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "4484",
+   "filas": "4484"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "573",
+   "filas": "573"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "1663",
+   "filas": "1663"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "18",
+   "filas": "18"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "61",
+   "filas": "61"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "27",
+   "filas": "27"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "15",
+   "filas": "15"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "747",
+   "filas": "747"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "206",
+   "filas": "206"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "4478",
+   "filas": "4478"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "565",
+   "filas": "565"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269A. ACCESO ABUSIVO A UN SISTEMA INFORMATICO",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "1346",
+   "filas": "1346"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269B. OBSTACULIZACION ILEGITIMA DE SISTEMA INFORMATICO O RED DE TELECOMUNICACION",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "4",
+   "filas": "4"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269C. INTERCEPTACION DE DATOS INFORMATICOS",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "14",
+   "filas": "14"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269D. DAÑO INFORMATICO",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "11",
+   "filas": "11"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269E. USO DE SOFTWARE MALICIOSO",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "7",
+   "filas": "7"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269F. VIOLACION DE DATOS PERSONALES",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "554",
+   "filas": "554"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269G. SUPLANTACION DE SITIOS WEB PARA CAPTURAR DATOS PERSONALES",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "124",
+   "filas": "124"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269I. HURTO POR MEDIOS INFORMATICOS Y SEMEJANTES",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "3566",
+   "filas": "3566"
+  },
+  {
+   "descripcion_conducta": "ARTICULO 269J. TRANSFERENCIA NO CONSENTIDA DE ACTIVOS",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "458",
+   "filas": "458"
+  }
+ ]
+}

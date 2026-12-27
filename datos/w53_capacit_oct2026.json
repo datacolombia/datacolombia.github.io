@@ -1,0 +1,3154 @@
+{
+ "consulta": {
+  "nombre": "w53_capacit_oct2026",
+  "dataset": "g4ch-dnpp",
+  "params": {
+   "$select": "entidad_solicitante, departamento, municipio, tipo_de_evento, tematica, date_trunc_ymd(fecha_evento) as dia, count(*) as eventos, sum(numero_de_asistentes) as asistentes",
+   "$where": "fecha_evento >= '2026-10-01T00:00:00' AND fecha_evento < '2026-11-01T00:00:00'",
+   "$group": "entidad_solicitante, departamento, municipio, tipo_de_evento, tematica, dia",
+   "$order": "eventos desc",
+   "$limit": 500
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/g4ch-dnpp.json?%24select=entidad_solicitante%2C+departamento%2C+municipio%2C+tipo_de_evento%2C+tematica%2C+date_trunc_ymd%28fecha_evento%29+as+dia%2C+count%28%2A%29+as+eventos%2C+sum%28numero_de_asistentes%29+as+asistentes&%24where=fecha_evento+%3E%3D+%272026-10-01T00%3A00%3A00%27+AND+fecha_evento+%3C+%272026-11-01T00%3A00%3A00%27&%24group=entidad_solicitante%2C+departamento%2C+municipio%2C+tipo_de_evento%2C+tematica%2C+dia&%24order=eventos+desc&%24limit=500",
+ "extraido": "2026-12-27T20:55:50.445203+00:00",
+ "meta": {
+  "id": "g4ch-dnpp",
+  "nombre": "Capacitaciones Iniciativa Datos Abiertos de Colombia",
+  "entidad": "Ministerio de Tecnologías de la Información y las Comunicaciones - MinTIC, Bogotá D.C.",
+  "actualizado": "2026-12-23T19:31:10+00:00",
+  "url": "https://www.datos.gov.co/d/g4ch-dnpp"
+ },
+ "filas": [
+  {
+   "entidad_solicitante": "Superintendencia de Industria y Comercio",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "6",
+   "asistentes": "6"
+  },
+  {
+   "entidad_solicitante": "MINTIC",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Empresa de Transporte del Tercer Milenio - TRANSMILENIO S.A.",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de Ibagué",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Alcaldía El Rosario",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "MinTIC - SEATI",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Transmilenio",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE IBAGUE",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "ESE CARMEN EMILIA OSPINA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Gobernación del Guaviare",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-19T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "entidad_solicitante": "Camara de Comercio del Piedemonte Araucano",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Itagüi",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "alcaldia municipal de anzoategui tolima",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia Giron",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Aguazul",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE RICAURTE CUNDINAMARCA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "TRANSMILENIO SA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ESE SALUD YOPAL",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Dirección TIC",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Camara de Representantes",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de Chaparral",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA SILVIA CAUCA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de Acacias",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Corporacion Autonoma Regional de los Valles del Sinu y San Jorge",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "San Jose del Guaviare",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía Argelia Cauca",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "MINTIC",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Municipio de Caldas, Antioquia",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "EMAB S.A. E.S.P.",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE VALLEDUPAR",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "NOTARIA TERCERA SOGAMOSO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE MELGAR",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de Tangua Nariño",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Hospital San José de Aguadas E.S.E.",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Gobernación Guaviare",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-23T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "ESE HOSPITAL LAUREANO PINO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "alcaldia de yumbo",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Municipio de Támesis",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía Municipal de Unguía",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-23T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "UniEspinal",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía del municipio de Tausa",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Hospital departamental de villavicencio",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Juan Felipe Reyes Arenas",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía el Carmen de Viboral",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "IU Escuela Nacional del Deporte",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Los Córdobas",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía Distrital de Barranquilla",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "E.S.E HOSPITAL UNIVERSITARIO DE SANTANDER",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "PERSONERIA MUNICIPAL DE CHÍA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE MADRID",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Personeria Municipal de Chia",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Municipio de Sucre Cauca",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de palestina caldas",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Tecnológico de Artes Débora Arango",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "DEPARTAMENTO ADMINISTRATIVO DE LA FUNCION PUBLICA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "10"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE GIRON",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "CONTRALORIA GENERAL DE SANTANDER",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "RAP GRAN SANTANDER",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Instituto Departamental de Deportes del Tolima - INDEPORTES TOLIMA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "HOSPITAL DEPARTAMENTAL MARIO CORREA RENGIFO ESE",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía municipio de Fusagasugá",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Sistema estratégico de transporte público",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía El Rosario",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "CAJA DE PREVISION SOCIAL MUNICIPAL DE BUCARAMANGA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Red De Salud Centro ESE",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "E.S.E Hospital San Rafael de Leticia",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA MUNICIPAL DE PLANETA RICA CÓRDOBA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "SEPT",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Instituto Municipal para el Turismo, la Cultura, la Recreacion y el Deporte",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "TransMilenio S.A",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE VALLEDUPAR",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía Municipal de López de Micay",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Agencia Nacional de Tierras",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Capacitación publicación de mapas en el portal",
+   "dia": "2026-10-07T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "entidad_solicitante": "UNIESPINAL",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "EMPRESA DE SERVICIO DE ALUMBRADO PÚBLICO DE YOPAL SAYOP S.A.S. E.S.P.",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE ROSAS CAUCA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Servicios Postales Nacionales SAS",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "DIMAR",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Actualización Datos Abiertos",
+   "dia": "2026-10-07T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "entidad_solicitante": "Universidad de Pamplona",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de San Jose del Guaviare",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Melgar",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-23T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Corporación Autónoma Regional de los valles de sinu y san Jorge -CVS",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Canal Capital",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-30T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA MUNICIPAL DE HONDA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Aguazul",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Cámara de Comercio del Oriente Antioqueño",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia municipal de Funza",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía San Calixto",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "La Región Administrativa y de Planeación Especial (RAP-E) Región Central",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia Mistrató",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Universidad Popular del Cesar",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Cabrera cundinamarca",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Región Administrativa y de Planeación Especial RAP-E - Región Central",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE SAN CRISTOBAL BOLIVAR",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Empresa de acueducto y alcantarillado de Mosquera",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Consejo Profesional de Administración de Empresas",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "DIMAR",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-16T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Ortega",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Instituto municipal para el deporte y la Recreación del yumbo",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "MINISTERIO DE LAS TECNOLOGIAS Y LAS TELECOMUNICACIONES",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA MUNICIPAL DE FUNZA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía Silvia Cauca",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-23T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Municipio de El Carmen de Viboral",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA MUNICIPAL DE TAUSA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA MUNICIPAL DE LÓPEZ",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-23T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Fábrica de Licores y Alcoholes de Antioquia",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia Municipal de Boyacá Boyacá",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "CORPORACION AUTONOMA REGIONAL DEL GUAVIO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "EMAB S.A. E.S.P.",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "FISCALIA GENERAL DE LA NACION",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de Yopal",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "alcaldia ginebra",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de Los Córdobas",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de El Tambo Cauca",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Municipio de Sucre Cauca",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de Melgar",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "CODECHOCO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "FUERZA AEREA COLOMBIANA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Empresa de acueducto alcantarillado y aseo del Tolima EDAT SA ESP",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Central de Inversiones S.A.",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Hospital San José de Aguadas E.S.E.",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia Municipal de San Cristobal - Bolivar",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Tecnológico de Artes Débora Arango",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Red de Salud Del Centro ESE",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Itagüi",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Institución Universitaria de El Espinal - UniEspinal",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Concejo Municipal Nilo Cundinamarca",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Chía",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "AREA METROPOLITANA DEL VALLE DE ABURRA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "entidad_solicitante": "Instituto Distrital de Santa Marta para la Recreación y el Deporte",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía Municipal de López de Micay - Cauca",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Sistema estratégico de transporte publico de Ibagué- SETP",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Corporación de la Industria Aeronáutica Colombiana - CIAC",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Mintic",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía  Municipal de López de Micay - Cauca",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Gobernación del Guaviare",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de Tibasosa",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Bucaramanga",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ESE HOSPITAL LAUREANO PINO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Gobernación de Santander",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Camara de Representantes",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "CONTRALORIA DEPARTAMENTAL DEL META",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia Municipal de San Vicente de Chucuri",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Hospital Departamental de Villavicencio",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Fuerza Aeroespacial Colombiana",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Dirección de Sanidad Policía Nacional",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Contraloría General de Caldas",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "5"
+  },
+  {
+   "entidad_solicitante": "Tecnológico de Artes Debora Arango",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Personería de Envigado",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Unicesar",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Instituto colombiano agropecuario",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "10"
+  },
+  {
+   "entidad_solicitante": "La Región Administrativa y de Planeación Especial (RAP-E) Región Central",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ESE HOSPITAL MUNICIPAL DE ALGECIRAS HUILA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Instituto Colombia Agropecuario ICA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de San Sebastian de Mariquita",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Atencion al ciudadano y transparecia unipamplona",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Direccion de Gobierno Digital - Gobernación del Quindio",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "5"
+  },
+  {
+   "entidad_solicitante": "Alcaldía Municipal de Melgar",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-26T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "CARLOS HUGO JAUREGUI GONZALEZ",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía El Rosal - Cundinamarca",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de Bucaramanga",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Institución Universitaria de El Espinal UniEspinal",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Fondo Nacional del Ganado - FNG",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Fondo Nacional del Ganado",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-19T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Universidad de Pamplona",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia Yondo - Antioquia",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Caja de Previsión Social Municipal de Bucaramanga",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Hospital Departamental de Villavicencio",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Notaría Única San Pablo Bolívar",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "CAMARA DE COMERCIO DE BARRANCABERMEJA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "CONTRALORIA GENERAL DE SANTANDER",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de Honda",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Unicesar",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDÍA DE FACATATIVÁ",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Contraloria Departamental del Meta",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Corporación de la Industria Aeronáutica Colombiana - CIAC",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Contraloría Municipal de Villavicencio",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "E.S.E Hospital Universiatrio de Santander",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-22T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Inder Envigado",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Personería Municipal de Chía",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Municipio de El Carmen de Viboral",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Agencia Nacional de Hidrocarburos",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "entidad_solicitante": "Servicios Postales Nacionales SAS",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "TECNOLOGICO DE ARTES DEBORA ARANGO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Central de Inversiones S.A.",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE NATAGAIMA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia yondo Antioquia",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Funza",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "6"
+  },
+  {
+   "entidad_solicitante": "Cámara de Comercio de Pereira",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "NOTARIA TERCERA SOGAMOSO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Red De Salud Centro ESE",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Cámara de Comercio De Cartagena",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "SECRETARIA DE PLANEACION -MISTRATO RISARALDA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "UniEspinal",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "REGION ADMINISTRATIVA Y DE PLANEACION ESPECIAL RAP-E",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ESE CARMEN EMILIA OSPINA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Madrid",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "3"
+  },
+  {
+   "entidad_solicitante": "UNIVERFSIDAD DE PAMPLONA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de los Córdobas",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Hospital Departamental de Villavicencio E.S.E",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "INSTITUTO MUNICIPAL DE DEPORTE Y RECREACIÓN DE YUMBO (IMDERTY)",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Región Central, RAP-E",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Municipio El Carmen de Viboral",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Instituto Municipal de Deporte y Recreacion de Yumbo-Valle",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "MUNICIPIO DE LA SALINA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA MUNICIPAL DE LOPEZ DE MICAY",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-26T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Salud sogamosl ESE",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "HOSPITAL DEL SARARE ESE",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE HONDA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "EMPRESA DE ACUEDUCTO Y ALCANTARILLADO DE MOSQUERA EAMOS E.S.P.",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Cámara de Comercio de Aguachica",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "alcaldia de ibague-secretaria de salud",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Escuela Nacional del Deporte",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "DEPARTAMENTO ADMINISTRATIVO DE LA FUNCION PUBLICA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Región Administrativa y de Planeación Especial RAP-E Región Central",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Municipio de Támesis",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia Municipal de Yopal",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "PERSONERÍA MUNICIPAL DE TULUÁ",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Transmilenio S.A.",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Instituto Departamental de Deportes del Tolima - INDEPORTES TOLIMA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Emserchia",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "NOTARIA UNICA SAN PABLO BOLIVAR",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Instituto Municipal del Deporte y la Recreacion de Yumbo IMDERTY",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Alcaldia Municipal de Boyacá Boyacá",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "RAP-E Región Central",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Empresas Varias de Caicedonia",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Personeria de Envigado",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "entidad_solicitante": "MUNICIPIO DE CAICEDONIA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "INSTITUTO PARA EL DEPORTE Y LA RECREACIÓN DE AGUAZUL",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA MUNICIPAL DE PLANETA RICA CÓRDOBA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "7"
+  },
+  {
+   "entidad_solicitante": "Secretaria de Movilidad Funza",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "REGION ADMINISTRATIVA DE PLANEACION ESPECIAL RAP-E REGION CENTRAL",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "empresa departamental de suerte y azar(EDUSUERTE)",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Institución Universitaria Escuela Nacional del Deporte",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia El Carmen De Viboral",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Renting de Antioquia RENTAN EICE",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "CONTRALORIA MUNICIPAL DE YUMBO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Institución Universitaria Escuela Nacional del Deporte",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Corporación de la Industria Aeronáutica Colomibiana",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de El Tambo",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Gobernación del Quindío - Secretaria TIC",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ESE ALEJANDRO PRÓSPERO REVEREND",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "EDUSUERTE",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ESE Hospital Venancio Diaz Diaz",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Instituto Municipal de Recreación y Deportes IMRD Chia",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "E.S.E ALEJANDRO PROSPERO REVEREND",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcadia de Ricaurte Cundinamarca",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Consejo Profesional de Administración de Empresas",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "sistema estrategico de transporte publico",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "NOTARIA TERCERA SOGAMOSO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "CAMARA DE COMERCIO DE BARRANCABERMEJA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE MELGAR",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Ministerio de las Culturas, las Artes y los Saberes",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Rosas Cauca",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Contraloría Departamental de Cundinamarca",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de venadillo",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Gobernación del Guaviare",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Fondo Nacional del Ganado - FNG",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE SOGAMOSO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía Municipal de Ibagué",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "HOSPITAL UNIVERSITARIO DE SANTANDER",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía Municipal de La Salina Casanare",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Empresa de acueducto y alcantarillado del Toma EDAT SA ESP",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "INSTITUTO MUNICIPAL DE DEPORTE Y RECREACIÓN DE YUMBO (IMDERTY)",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Corporación Autónoma Regional de Cundinamarca - CAR",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "10"
+  },
+  {
+   "entidad_solicitante": "Corporación Autónoma Regional de los Valles del Sinú y del San Jorge",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Región Central, RAP-E",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA  MUNICIPAL DE TANGUA NARIÑO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia Municipal De Planadas Tolima",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de Funza",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Escuela Nacional del Deporte",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "La Región Administrativa y de Planeación Especial (RAP-E) Región Central",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA MUNICIPAL DE AGUAZUL",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Municipio El Carmen de Viboral",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "TECNOLOGICO DE ARTES DEBORA ARANGO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Madrid",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Universidad Popular del Cesar",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Contraloría Municipal e Yumbo",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "INSTITUTO PARA EL DEPORTE Y LA RECREACIÓN DE AGUAZUL",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "CONTRALORIA MUNICIPAL DE VILLAVICENCIO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ESE SALUD YOPAL",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Inder Envigado",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE VALDIVIA ANTIOQUIA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Capresoca EPS",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "alcaldia de san cayetano",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía municipal de Honda Tolima",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Gobernación de Santander",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "EMCALIMA EICE ESP",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ESE SALUD YOPAL",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-19T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de Ibague",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía del municipio de Tausa",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-22T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "CONTRALORIA MUNICIPAL DE VILLAVICENCIO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA DE SAN JOSE DE CUCUTA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Área metropolitana Valle de Aburrá",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "Departamento Administrativo de la Función Pública",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "4"
+  },
+  {
+   "entidad_solicitante": "EMCALIMA EICE ESP",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Yondó Antioquia",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Institución universitaria de el espinal- UniEspinal",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "TRANSMILENIO",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Cámara de comercio de Tunja",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "2"
+  },
+  {
+   "entidad_solicitante": "E.S.E. Alejandro Próspero Reverend",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA MUNICIPAL DE TAUSA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldía de Cabrera Cundinamarca",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Universidad Francisco de Paula Santander",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-20T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Región Administrativa y de Planeación Especial RAP-E Región Central",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "MINISTERIO DE LAS CULTURAS, LAS ARTES Y LOS SABERES.",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Ministerio de las Tecnología de la Información y las Comunicaciones",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "ALCALDIA MUNICIPAL DE FUNZA",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Errores de Calidad",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Alcaldia de Puerto Gaitan Meta",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "Empresa de transporte del tercer milenio- Transmilenio S.A",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Analitica de datos abiertos",
+   "dia": "2026-10-21T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "entidad_solicitante": "EMSERCHIA ESP",
+   "departamento": "Bogotá D.C.",
+   "municipio": "Bogotá D.C.",
+   "tipo_de_evento": "Virtual",
+   "tematica": "Conjunto de datos obligatorios",
+   "dia": "2026-10-06T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  }
+ ]
+}

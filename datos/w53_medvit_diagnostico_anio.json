@@ -1,0 +1,2359 @@
+{
+ "consulta": {
+  "nombre": "w53_medvit_diagnostico_anio",
+  "dataset": "sdmr-tfmf",
+  "params": {
+   "$select": "diagnostico_cie_1no_reporta, date_trunc_y(fecha_de_autorizaci_n) as anio, count(*) as autorizaciones",
+   "$where": "fecha_de_autorizaci_n >= '2025-01-01T00:00:00'",
+   "$group": "diagnostico_cie_1no_reporta, anio",
+   "$order": "autorizaciones desc",
+   "$limit": 3000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/sdmr-tfmf.json?%24select=diagnostico_cie_1no_reporta%2C+date_trunc_y%28fecha_de_autorizaci_n%29+as+anio%2C+count%28%2A%29+as+autorizaciones&%24where=fecha_de_autorizaci_n+%3E%3D+%272025-01-01T00%3A00%3A00%27&%24group=diagnostico_cie_1no_reporta%2C+anio&%24order=autorizaciones+desc&%24limit=3000",
+ "extraido": "2026-12-27T20:55:05.898162+00:00",
+ "meta": {
+  "id": "sdmr-tfmf",
+  "nombre": "MEDICAMENTOS VITALES NO DISPONIBLES",
+  "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+  "actualizado": "2026-12-16T16:02:30+00:00",
+  "url": "https://www.datos.gov.co/d/sdmr-tfmf"
+ },
+ "filas": [
+  {
+   "diagnostico_cie_1no_reporta": "NO REPORTADO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "246"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "FIBROSIS QUISTICA CON MANIFESTACIONES PULMONARES",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "207"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "FIBROSIS QUISTICA CON MANIFESTACIONES PULMONARES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "184"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ACONDROPLASIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "139"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "FIBROSIS QUISTICA, SIN OTRA ESPECIFICACION",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "134"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "FIBROSIS QUISTICA, SIN OTRA ESPECIFICACION",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "125"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DISTROFIA MUSCULAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "125"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NO REPORTADO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "121"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "RIÑON POLIQUISTICO, TIPO ADULTO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "112"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DISTROFIA MUSCULAR",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "106"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ALERGIA NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "97"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "RIÑON POLIQUISTICO, TIPO ADULTO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "83"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ACONDROPLASIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "70"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ANESTÉSICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "48"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEUROFIBROMATOSIS (NO MALIGNA)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "46"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ANESTESIA DE LA PIEL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "40"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LEUCEMIA MONOCITICA CRONICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "39"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ACIDOSIS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "39"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPERQUILOMICRONEMIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "38"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPIDERMOLISIS BULLOSA DISTROFICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "38"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEUROFIBROMATOSIS (NO MALIGNA)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "34"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "FIBROSIS QUISTICA CON OTRAS MANIFESTACIONES",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "29"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS DE LA SANGRE Y DE LOS ORGANOS HEMATOPOYETICOS EN ENFERMEDADES CLASIFICADAS EN OTRA PARTE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "28"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPIDERMOLISIS BULLOSA DISTROFICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "27"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNO DEL METABOLISMO DE LOS MINERALES, NO ESPECIFICADO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "24"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "MIELOMA MULTIPLE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "23"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ANESTESIA DE LA PIEL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "22"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DIABETES INSIPIDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "22"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPERQUILOMICRONEMIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "21"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "FENILCETONURIA CLASICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "20"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ALERGIA NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "20"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HEMOGLOBINURIA PAROXISTICA NOCTURNA [MARCHIAFAVA-MICHELI]",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "19"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "FIBROSIS QUISTICA CON OTRAS MANIFESTACIONES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "19"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS ATENCIONES MEDICAS ESPECIFICADAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "18"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LEUCEMIA LINFOBLASTICA AGUDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "17"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "RIÑON POLIQUISTICO, TIPO NO ESPECIFICADO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "15"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INSUFICIENCIA RENAL CRONICA, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "15"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS DE LA SANGRE Y DE LOS ORGANOS HEMATOPOYETICOS EN ENFERMEDADES CLASIFICADAS EN OTRA PARTE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "15"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "RIÑON POLIQUISTICO, TIPO NO ESPECIFICADO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "14"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INSUFICIENCIA RENAL CRONICA, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "14"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS ENFERMEDADES RENALES TUBULOINTERSTICIALES ESPECIFICADAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "13"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROMES EPILEPTICOS ESPECIALES",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "13"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME DE GITELMAN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "13"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ANGINA INESTABLE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "13"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS ENFERMEDADES RENALES TUBULOINTERSTICIALES ESPECIFICADAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "13"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ANGINA INESTABLE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "13"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS EPILEPSIAS Y SINDROMES EPILEPTICOS GENERALIZADOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "13"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "MIELOMA MULTIPLE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "12"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LOS BRONQUIOS O DEL PULMON, PARTE NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "12"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ESCLEROSIS MULTIPLE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "11"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS MALFORMACIONES CONGENITAS DEL HIGADO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "11"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPOPOTASMIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "11"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "FIBROSIS QUISTICA CON MANIFESTACIONES INTESTINALES",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "11"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LEUCEMIA LINFOBLASTICA AGUDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LOS BRONQUIOS O DEL PULMON, PARTE NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMORES MALIGNO (PRIMARIOS) DE SITIOS MULTIPLES INDEPENDIENTES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ARTRITIS REUMATOIDE, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LEUCEMIA MIELOIDE CRONICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LA GLANDULA TIROIDES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LEUCEMIA MONOCITICA CRONICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ATAQUES DE GRAN MAL, NO ESPECIFICADOS (CON O SIN PEQUEÑO MAL)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LIPODISTROFIA, NO CLASIFICADA EN OTRA PARTE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "FIBROSIS QUISTICA CON MANIFESTACIONES INTESTINALES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LIPODISTROFIA, NO CLASIFICADA EN OTRA PARTE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "BLOQUEO AURICULOVENTRICULAR DE PRIMER GRADO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEFROPATIA POR IgA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "COMPLICACIONES NO ESPECIFICADAS CONSECUTIVAS A INFUSION, TRANSFUSION E INYECCION TERAPEUTICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPOTENSION IDIOPATICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPERCOLESTEROLEMIA PURA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ARTRITIS REUMATOIDE, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS MALFORMACIONES CONGENITAS DEL HIGADO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS DEL METABOLISMO DEL CALCIO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS DEL ALMACENAMIENTO DE LIPIDOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS EPILEPSIAS Y SINDROMES EPILEPTICOS GENERALIZADOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LEUCEMIA MIELOIDE CRONICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ATROFIA OPTICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LA GLANDULA TIROIDES",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "POLICITEMIA VERA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL ENDOMETRIO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPOPOTASMIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ASISTENCIA PARA LA ANTICONCEPCION, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LA CORTEZA DE LA GLANDULA SUPRARRENAL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS INFILTRATIVOS DE LA PIEL Y DEL TEJIDO SUBCUTÁNEO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DEFICIENCIA SELECTIVA DE SUBCLASES DE LA INMUNOGLOBULINA G [IgG]",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LEUCEMIA MIELOIDE AGUDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS DEL ALMACENAMIENTO DE LIPIDOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LINFOMA DE CELULAS T PERIFERICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPILEPSIA Y SINDROMES EPILEPTICOS IDIOPATICOS RELACIONADOS CON LOCALIZACIONES (FOCALES) (PARCIALES) Y CON ATAQUES DE INICIO LOCALIZADO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TAQUICARDIA VENTRICULAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME DE GITELMAN",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "METAHEMOGLOBINEMIA CONGENITA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL ENCEFALO, PARTE NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPOCALCEMIA AGUDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TAQUICARDIA VENTRICULAR",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ANESTESIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ATROFIA OPTICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR DE COMPORTAMIENTO INCIERTO O DESCONOCIDO DEL CONDUCTO CRANEOFARINGEO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LA MAMA, PARTE NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEFROPATIA POR IgA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "BLOQUEO AURICULOVENTRICULAR DE PRIMER GRADO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS DEL NERVIO OPTICO Y DE LAS VIAS OPTICAS EN ENFERMEDADES CLASIFICADAS EN OTRA PARTE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEUROPATIA HEREDITARIA E IDIOPATICA, SIN OTRA ESPECIFICACION",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DEFECTOS EN LA MODIFICACION POSTRASLACIONAL DE ENZIMAS LISOSOMALES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME DE ALAGILLE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ARRITMIA CARDIACA, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "RESTAURADOR ELECTROLÍTICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "CONTROL GLICEMICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "PSEUDOMONAS (AERUGINOSA) (MALLEI) (PSEUDOMALLEI) COMO CAUSA DE ENFERMEDADES CLASIFICADAS EN OTROS CAPITULOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL CEREBRO, EXCEPTO LOBULOS Y VENTRICULOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROMES DE MALFORMACIONES CONGENITAS ASOCIADAS PRINCIPALMENTE CON ESTATURA BAJA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL LOBULO SUPERIOR, BRONQUIO O PULMON",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LA GLANDULA SUPRARRENAL, PARTE NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPOGAMMAGLOBULINEMIA HEREDITARIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DEFICIENCIA DE MAGNESIO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "RECHAZO DE TRASPLANTE DE MEDULA OSEA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SEPTICEMIA, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPILEPSIA Y SINDROMES EPILEPTICOS SINTOMATICOS RELACIONADOS CON LOCALIZACIONES (FOCALES) (PARCIALES) Y CON ATAQUES PARCIALES COMPLEJOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DEFECTO DEL SISTEMA DEL COMPLEMENTO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ICTIOSIS CONGENITA, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPILEPSIA Y SINDROMES EPILEPTICOS IDIOPATICOS GENERALIZADOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "CHOQUE ANAFILACTICO, NO ESPECIFICADO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "MICOSIS FUNGOIDE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ALCALOSIS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS SINDROMES MIELODISPLASICOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME DE ALAGILLE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS PORFIRIAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROMES DE MALFORMACIONES CONGENITAS ASOCIADAS PRINCIPALMENTE CON ESTATURA BAJA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS ADRENOGENITALES CONGENITOS CON DEFICIENCIA ENZIMATICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASPLANTE DE RIÑON",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EFECTO TOXICO DE OTRAS SUSTANCIAS Y LAS NO ESPECIFICADAS: CIANURO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEUROPATIA OPTICA DE LEBER",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "FENILCETONURIA CLASICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPOPARATIROIDISMO CONSECUTIVO A PROCEDIMIENTOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS EPILEPSIAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LA CORTEZA DE LA GLANDULA SUPRARRENAL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "METAHEMOGLOBINEMIA CONGENITA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS INSUFICIENCIAS CORTICOSUPRARRENALES Y LAS NO ESPECIFICADAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROMES EPILEPTICOS ESPECIALES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL MEDIASTINO POSTERIOR",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "CONVULSIONES MIXTAS - EPILEPSIA REFRACTARIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL ESTOMAGO, PARTE NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "BRONQUIECTASIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "MUCOPOLISACARIDOSIS TIPO II",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ARRITMIA CARDIACA, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ANGINA DE PECHO, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LEUCEMIA MIELOIDE AGUDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ANGINA DE PECHO, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS ENFERMEDADES ESPECIFICAS DEL HIGADO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LEUCEMIA DE CELULAS VELLOSAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "PURPURA TROMBOCITOPENICA IDIOPATICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DEFICIT DE POTASIO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS RENALES TUBULOINTERSTICIALES EN OTRAS ENFERMEDADES CLASIFICADAS EN OTRA PARTE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EFECTO TOXICO DE OTRAS SUSTANCIAS Y LAS NO ESPECIFICADAS: NITROGLICERINA Y OTROS ACIDOS Y ESTERES NITRICOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME DE BARTTER",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ESTIMULANTE DEL SISTEMA NERVIOSO SIMPATICO (RECEPTORES ALFA Y BETA)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ESTADOS DE HIPOTENSION AGUDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME NEFROTICO: LESIONES GLOMERULARES FOCALES Y SEGMENTARIAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ATROFIA OPTICA EN ENFERMEDADES CLASIFICADAS EN OTRA PARTE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS MIOTONICOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "COADYUVANTE EN EL TRATAMIENTO DE TUMORES DE TROFOBLASTO, CORIOCARCINOMA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS ENFERMEDADES ESPECIFICAS DEL HIGADO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ALTERACIONES DE LA VISION EN ENFERMEDADES CLASIFICADAS EN OTRA PARTE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS RENALES TUBULOINTERSTICIALES EN OTRAS ENFERMEDADES CLASIFICADAS EN OTRA PARTE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LINFOMA DE CELULAS T PERIFERICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPOTENSION IDIOPATICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPILEPSIA, TIPO NO ESPECIFICADO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS ESPECIFICADOS DEL METABOLISMO DE LOS CARBOHIDRATOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS ESPECIFICADOS DEL METABOLISMO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS RESULTANTES DE LA FUNCION TUBULAR RENAL ALTERADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ASMA, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INSUFICIENCIA CARDIACA, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "PORFIRIA ERITROPOYETICA HEREDITARIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DISTONIA, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "POLIQUISTOSIS RENAL AUTOSOMICA DOMINANTE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LINFOMA FOLICULAR GRADO IIIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL TEJIDO CONJUNTIVO Y TEJIDO BLANDO DE LA CABEZA, CARA Y CUELLO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME DE WISKOTT-ALDRICH",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ANESTESIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EFECTO TOXICO DE OTRAS SUSTANCIAS Y LAS NO ESPECIFICADAS: NITROGLICERINA Y OTROS ACIDOS Y ESTERES NITRICOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LINFOMA DE CELULAS T ANGIOINMUNOBLASTICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL RETROPERITONEO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS POR TICS MOTORES Y VOCALES MULTIPLES COMBINADOS [DE LA TOURETTE]",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TUMORES ESPECIFICADOS DE COMPORTAMIENTO INCIERTO O DESCONOCIDO DEL TEJIDO LINFATICO, DE LOS ORGANOS HEMATOPOYETICOS Y DE TEJIDOS AFINES",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS DEL NERVIO OPTICO, NO CLASIFICADOS EN OTRA PARTE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS ESFINGOLIPIDOSIS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS RINITIS ALERGICAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LA MAMA, PARTE NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS PORFIRIAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ALTERACIONES DE LA VISION EN ENFERMEDADES CLASIFICADAS EN OTRA PARTE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HEPATITIS VIRAL TIPO B CRONICA, SIN AGENTE DELTA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DEFICIENCIA HEREDITARIA DE OTROS FACTORES DE LA COAGULACION",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL COLON ASCENDENTE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "CHOQUE CARDIOGENICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNO AFECTIVO BIPOLAR, ACTUALMENTE EN REMISION",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNO AFECTIVO BIPOLAR, EPISODIO HIPOMANIACO PRESENTE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "CAQUEXIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME NEFROTICO: GLOMERULONEFRITIS PROLIFERATIVA MESANGIAL DIFUSA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "POLICITEMIA VERA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS LEUCEMIAS ESPECIFICADAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HEMATURIA RECURRENTE Y PERSISTENTE: OTRAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DISTONIA IDIOPATICA FAMILIAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNO DEPRESIVO RECURRENTE, EPISODIO DEPRESIVO GRAVE PRESENTE SIN SINTOMAS PSICOTICOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS HIPERTENSIONES PULMONARES SECUNDARIAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DEFICIENCIA SELECTIVA DE SUBCLASES DE LA INMUNOGLOBULINA G [IgG]",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EFECTO TOXICO DE METALES: PLOMO Y SUS COMPUESTOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD DE NIEMANN-PICK TIPO B",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS PSICOTICOS AGUDOS Y TRANSITORIOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS ESPECIFICADOS DEL METABOLISMO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LA MEDULA DE LA GLANDULA SUPRARRENAL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS INSUFICIENCIAS CORTICOSUPRARRENALES Y LAS NO ESPECIFICADAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPIDERMOLISIS BULLOSA, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENVENENAMIENTO ACCIDENTAL POR, Y EXPOSICION A OTRAS DROGAS QUE ACTUAN SOBRE EL SISTEMA NERVIOSO AUTONOMO: VIVIENDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INMUNODEFICIENCIA VARIABLE COMUN, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPIDERMOLISIS BULLOSA ADQUIRIDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPOTIROIDISMO CONGENITO SIN BOCIO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "PERTURBACION DE LA ACTIVIDAD Y DE LA ATENCION",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "PLASMOCITOMA, EXTRAMEDULAR",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "MELANOMA IN SITU DE OTROS SITIOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR BENIGNO DE LA HIPOFISIS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DISTONIA, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR DE COMPORTAMIENTO INCIERTO O DESCONOCIDO DEL ENCEFALO, SUPRATENTORIAL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "MIOSITIS OSIFICANTE PROGRESIVA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENCEFALOPATIA NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "PURPURA ALERGICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS DISFUNCIONES NEUROMUSCULARES DE LA VEJIGA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LUPUS ERITEMATOSO SISTEMICO CON COMPROMISO DE ORGANOS O SISTEMAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INMUNODEFICIENCIA CON PREDOMINIO DE DEFECTOS DE LOS ANTICUERPOS, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASPLANTE DE RIÑON",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ARTRITIS REUMATOIDE JUVENIL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LEUCEMIA PROMIELOCITICA AGUDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "COLANGITIS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUBERCULOSIS DE PULMON, SIN MENCION DE CONFIRMACION BACTERIOLOGICA O HISTOLOGICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS ESPECIFICADOS QUE AFECTAN EL MECANISMO DE LA INMUNIDAD, NO CLASIFICADOS EN OTRA PARTE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME NEFRITICO CRONICO: GLOMERULONEFRITIS PROLIFERATIVA MESANGIAL DIFUSA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TIPOS DE HIPOTENSION",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DEFICIENCIA DE MAGNESIO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INSUFICIENCIA RENAL TERMINAL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DEFICIENCIA HEREDITARIA DE OTROS FACTORES DE LA COAGULACION",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL ENDOMETRIO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "METAHEMOGLOBINEMIA, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "PURPURA TROMBOCITOPENICA IDIOPATICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENVENENAMIENTO POR ANESTESICOS Y GASES TERAPEUTICOS: ANESTESICOS LOCALES",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "MIELOFIBROSIS AGUDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPILEPSIA Y SINDROMES EPILEPTICOS IDIOPATICOS GENERALIZADOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OBSERVACION POR SOSPECHA DE OTRAS ENFERMEDADES Y AFECCIONES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS DEL INICIO Y DEL MANTENIMIENTO DEL SUEÑO [INSOMNIOS]",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DISFUNCION NEUROMUSCULAR DE LA VEJIGA, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPIDERMOLISIS BULLOSA SIMPLE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS DEL TRANSPORTE DE LOS AMINOACIDOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS DISFUNCIONES NEUROMUSCULARES DE LA VEJIGA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL RECTO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LINFOMA NO HODGKIN, NO ESPECIFICADO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EFECTO TOXICO DEL CONTACTO CON ANIMALES VENENOSOS: VENENO DE SERPIENTE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD MIELOPROLIFERATIVA CRONICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EFECTO TOXICO DEL CONTACTO CON ANIMALES VENENOSOS: VENENO DE SERPIENTE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ARRITMIAS GRAVES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPOTIROIDISMO, NO ESPECIFICADO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR BENIGNO DEL CONDUCTO CRANEOFARINGEO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "XANTOMATOSIS CEREBROTENDINOSA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS DEL METABOLISMO DEL PIRUVATO Y DE LAS GLUCONEOGENESIS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "Anestésico local asociado   con un   vasoconstrictor",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DIABETES MELLITUS, NO ESPECIFICADA SIN MENCION DE COMPLICACION",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS DEL METABOLISMO DE LOS ACIDOS GRASOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LA PROSTATA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "PLASMOCITOMA, EXTRAMEDULAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "CONVULSIONES FEBRILES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HERPES ZOSTER CON OTRAS COMPLICACIONES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS DEL DISCO OPTICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS HEMORRAGIAS POSTPARTO INMEDIATAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNO DEL METABOLISMO DE LOS MINERALES, NO ESPECIFICADO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TIPOS DE HIPOPARATIROIDISMO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD POR VIRUS CITOMEGALICO, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INMUNODEFICIENCIA VARIABLE COMUN CON PREDOMINIO DE ANORMALIDADES EN EL NUMERO Y LA FUNCION DE LOS LINFOCITOS B",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "CARCINOMA DUCTAL INFILTRANTE DE MAMA IZQUIERDO GRADO 3 HER 2 POSITIVO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TIROSINEMIA TIPO 1",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SARCOMA DE KAPOSI DE LA PIEL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ATAXIA CEREBELOSA DE INICIACION TEMPRANA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SARCOMA DE KAPOSI DE LA PIEL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPILEPSIA REFRACTARIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS DEL METABOLISMO DEL CALCIO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS DEL DISCO OPTICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HEPATITIS AGUDA TIPO B, CON AGENTE DELTA (COINFECCION). CON COMA HEPATICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DISPLASIA POLIOSTOTICA FIBROSA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL RETROPERITONEO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ATROFIA MUSCULAR ESPINAL INFANTIL, TIPO I [WERDNIG-HOFFMAN]",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEFRITIS LUPICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ADENOCARCINOMA PULMONAR INVASIVO CON PATRON ACINAR (85%( Y LEPIDICO (15%)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ANTIBIOTICO DE AMPLIO ESPECTRO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPIDERMOLISIS BULLOSA, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "MUERTE CARDIACA SUBITA, ASI DESCRITA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNO DEL LENGUAJE EXPRESIVO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SARCOMA DE KAPOSI, DE SITIO NO ESPECIFICADO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPERTENSION PULMONAR PRIMARIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HEPATITIS AGUDA TIPO B, CON AGENTE DELTA (COINFECCION), SIN COMA HEPATICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS DEL METABOLISMO DE LA TIROSINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPERCOLESTEROLEMIA PURA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TIPOS ESPECIFICADOS DE LINFOMA NO HODGKIN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS DEL METABOLISMO DEL CICLO DE LA UREA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HEPATITIS VIRAL TIPO C CRONICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUBERCULOSIS DEL PULMON, CONFIRMADA POR HALLAZGO MICROSCOPICO DEL BACILO TUBERCULOSO EN ESPUTO, CON O SIN CULTIVO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "CIRROSIS BILIAR PRIMARIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TIPOS DE BLOQUEO AURICULOVENTRICULAR Y LOS NO ESPECIFICADOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR BENIGNO DE ENCEFALO, PARTE NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LINFOMA NO HODGKIN DE CELULAS GRANDES (DIFUSO)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPOTIROIDISMO, NO ESPECIFICADO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPERGLICERIDEMIA PURA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "XANTOMATOSIS CEREBROTENDINOSA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPOPITUITARISMO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPEROXALURIA PRIMARIA TIPO 1",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "AMILOIDOSIS HEREDOFAMILIAR NEUROPATICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS INSUFICIENCIAS RENALES CRONICAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS RESULTANTES DE LA FUNCION TUBULAR RENAL ALTERADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LA COROIDES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "CANCER COLORRECTAL CON MUTACION KRAS G12C",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DISPLASIA POLIOSTOTICA FIBROSA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNO METABOLICO, NO ESPECIFICADO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD RENAL CRÓNICA, ESTADIO 3",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS FALCIFORMES",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL LOBULO FRONTAL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS DEL EQUILIBRIO DE LOS ELECTROLITOS Y DE LOS LIQUIDOS, NO CLASIFICADOS EN OTRA PARTE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENVENENAMIENTO POR ANTIEPILEPTICOS, HIPNOTICOS-SEDANTES Y DROGAS ANTIPARKINSONIANAS: BENZODIAZEPINAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS EPILEPSIAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD MIELOPROLIFERATIVA CRONICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "METAHEMOGLOBINEMIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "MIELOFIBROSIS AGUDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INMUNODEFICIENCIA, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD POR VIH, RESULTANTE EN SARCOMA DE KAPOSI",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME NEFROTICO: ENFERMEDAD POR DEPOSITOS DENSOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TIPOS DE MALABSORCION INTESTINAL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD DE NIEMANN PICK TIPO A Y B",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ATROFIA OPTICA EN ENFERMEDADES CLASIFICADAS EN OTRA PARTE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEFROPATIA HEREDITARIA, NO CLASIFICADA EN OTRA PARTE: ENFERMEDAD POR DEPOSITOS DENSOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME DE RETT",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENVENENAMIENTO POR DIURETICOS Y OTRAS DROGAS, MEDICAMENTOS Y SUSTANCIAS BIOLOGICAS NO ESPECIFICADAS: MINERALOCORTICOIDES Y SUS ANTAGONISTAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEFRITIS LUPICA IV/IV",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME DE MANGUITO ROTATORIO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD RENAL CRÓNICA, ETAPA 1",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO SECUNDARIO DEL PERITONEO Y DEL RETROPERITONEO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INMUNODEFICIENCIA, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NARCOLEPSIA Y CATAPLEXIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPERTENSIÓN PULMONAR PEDIATRICA - ANOMALIAS CONGENITAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "MIOPATIA MITOCONDRICA, NO CLASIFICADA EN OTRA PARTE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS ADRENOGENITALES CONGENITOS CON DEFICIENCIA ENZIMATICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPERTERMIA MALIGNA DEBIDA A ANESTESIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LEUCEMIA LINFOCITICA CRONICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEFROPATIA HEREDITARIA, NO CLASIFICADA EN OTRA PARTE: LESIONES GLOMERULARES FOCALES Y SEGMENTARIAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPOTIROIDISMO CONSECUTIVO A PROCEDIMIENTOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL TEJIDO CONJUNTIVO Y TEJIDO BLANDO DE LA CABEZA, CARA Y CUELLO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "BLOQUEO CARDIACO Y ATAQUES DE ADAMS.SOTKES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EFECTO TOXICO DE OTRAS SUSTANCIAS Y LAS NO ESPECIFICADAS: CIANURO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "AUTISMO ATIPICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR DE COMPORTAMIENTO INCIERTO O DESCONOCIDO DE LAS MENINGES CEREBRALES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS ESPECIFICADOS DEL METABOLISMO DE LOS CARBOHIDRATOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "PITIRIASIS RUBRA PILARIS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ECTOPIA TESTICULAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ARTRITIS JUVENIL DE COMIENZO GENERALIZADO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS ENFERMEDADES ESPECIFICADAS DE LA SANGRE Y DE LOS ORGANOS HEMATOPOYETICOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUBERCULOSIS DEL PULMON, CONFIRMADA POR HALLAZGO MICROSCOPICO DEL BACILO TUBERCULOSO EN ESPUTO, CON O SIN CULTIVO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "MUERTE CARDIACA SUBITA, ASI DESCRITA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNO DEPRESIVO RECURRENTE, EPISODIO DEPRESIVO GRAVE PRESENTE SIN SINTOMAS PSICOTICOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DIAGNOSTICO Y TRATAMIENTO DE LA INSUFICIENCIA CORTICOSUPRARRENAL ENCEFALOPATIA INFANTIL MIOCLONICA CON HIPSARRITMIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "CARCINOMA IN SITU DE LA GLANDULA TIROIDES Y DE OTRAS GLANDULAS ENDOCRINAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR BENIGNO DE LA HIPOFISIS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEURITIS OPTICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL TEJIDO CONJUNTIVO Y TEJIDO BLANDO DE LA PELVIS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS ENFERMEDADES RENALES QUISTICAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL CUERPO DEL PANCREAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEURITIS OPTICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INMUNODEFICIENCIA VARIABLE COMUN, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPILEPSIA, TIPO NO ESPECIFICADO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPERPLASIA DE LA PROSTATA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD QUISTICA DEL RIÑON, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DEFICIENCIA DE VITAMINA D, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPIDERMOLISIS BULLOSA LETAL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LA PROSTATA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD QUISTICA DEL RIÑON, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "GOTA IDIOPATICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEFRITIS LUPICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ESQUIZOFRENIA PARANOIDE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS DEL METABOLISMO DEL PIRUVATO Y DE LAS GLUCONEOGENESIS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "COLESTASIS INTRAHEPATICA FAMILIAR PROGRESIVA TIPO 2",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS INSUFICIENCIAS RENALES CRONICAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "PITIRIASIS RUBRA PILARIS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPOGAMMAGLOBULINEMIA HEREDITARIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME NEFROTICO: GLOMERULONEFRITIS MESANGIOCAPILAR DIFUSA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ATAXIA, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEUROPATIA HEREDITARIA E IDIOPATICA, SIN OTRA ESPECIFICACION",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "MELANOMA IN SITU DE OTROS SITIOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD DE HUNTINGTON",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPIDERMOLISIS BULLOSA SIMPLE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LEUCEMIA MIELOMONOCITICA AGUDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS DEL METABOLISMO DE LOS AMINOACIDOS AROMATICOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO SECUNDARIO DE LOS HUESOS Y DE LA MEDULA OSEA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEUROFIBROMATOSIS TIPO 1. CON NEUROFIBROMA IRRESECABLE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "PORFIRIA INTERMITENTE AGUDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TIPOS DE HIPERALDOSTERONISMO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TIPOS DE HIPERALDOSTERONISMO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME DE DRAVET",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EDEMA ANGIONEUROTICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD RENAL POLIQUISTICA AUTOSOMICA DOMINANTE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INMUNODEFICIENCIA COMBINADA, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "AUTISMO ATIPICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD DE DARIER",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "CATARATA SENIL INCIPIENTE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEFROPATIA PRIMARIA POR INMUNOGLOBILINA A",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "CONVULSIONES FEBRILES",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INMUODEFICIENCIA PRIMARIA, PURPURA TROMBOCITOPENICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ICTERICIA NEONATAL, NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS DEFECTOS DE COAGULACIÓN",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TIROSINEMIA TRANSITORIA DEL RECIEN NACIDO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LINFOMA NO HODGKIN FOLICULAR, SIN OTRA ESPECIFICACION",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPOKALEMIA GRAVE RECURRENTE POR SINDROME DE GITELMAN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DIABETES INSIPIDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS MIOTONICOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LA GLANDULA SUPRARRENAL, PARTE NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LIPODISTROFIA CONGÉNITA PARCIAL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEFROPATIA HEREDITARIA, NO CLASIFICADA EN OTRA PARTE: NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ANESTÉSICO LOCAL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ANTIDOTO CONTRA CIANURO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INSUFICIENCIA RENAL AGUDA, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "(OSTEO)ARTROSIS EROSIVA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "MUCOPOLISACARIDOSIS TIPO II",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRASTORNOS DEL METABOLISMO DEL CICLO DE LA UREA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DISFUNCION NEUROMUSCULAR DE LA VEJIGA, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "EPIDERMOLISIS BULLOSA ADQUIRIDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INFECCION AGUDA NO ESPECIFICADA DE LAS VIAS RESPIRATORIAS INFERIORES",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TIPOS DE MALABSORCION INTESTINAL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS ENFERMEDADES DEGENERATIVAS ESPECIFICADAS DEL SISTEMA NERVIOSO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO SECUNDARIO DEL PERITONEO Y DEL RETROPERITONEO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ATEROSCLEROSIS DE LA AORTA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INSOMNIO NO ORGANICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TRATAMIENTO DE LA HIPOTENSIÓN REFRACTARIA A CATECOLAMINAS ASOCIADA A UN SHOCK SEPTICO EN PACIENES MAYORES DE 18 AÑOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL COLON, PARTE NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ATAXIA CEREBELOSA DE INICIACION TEMPRANA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TROMBOCITOPENIA NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "PARALISIS CEREBRAL DISCINETICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS ORGANOS Y TEJIDOS TRASPLANTADOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HEMOGLOBINURIA PAROXISTICA NOCTURNA [MARCHIAFAVA-MICHELI]",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HEPATITIS AGUDA TIPO B, SIN AGENTE DELTA Y SIN COMA HEPATICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "HIPERTENSIÓN PULMONAR PEDIATRICA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "BRONQUITIS, NO ESPECIFICADA COMO AGUDA O CRONICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "SINDROME AUTOINFLAMATORIO ASOCIADO A LA CRIOPIRINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "VEJIGA NEUROPATICA FLACIDA, NO CLASIFICADA EN OTRA PARTE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ARRITMIAS GRAVEZ",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS ENFERMEDADES ESPECIFICADAS DE LA SANGRE Y DE LOS ORGANOS HEMATOPOYETICOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ICTIOSIS LAMELAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "CARIOTIPO 45,X",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "Hepatitis aguda tipo B",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD INJERTO CONTRA HUÉSPED",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEUROPATIA OPTICA DE LEBER",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ADENOCARCINOMA MODERADO DIFERENCIADO DE PRIMARIO EN PULMÓN AVANZADO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS ENFERMEDADES DEGENERATIVAS ESPECIFICADAS DEL SISTEMA NERVIOSO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ARRITMIAS CARDIACAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "INMUNODEFICIENCIA COMBINADA, NO ESPECIFICADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS DEL NERVIO OPTICO Y DE LAS VIAS OPTICAS EN ENFERMEDADES CLASIFICADAS EN OTRA PARTE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTRAS NEUROPATIAS HEREDITARIAS E IDIOPATICAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "ENFERMEDAD DE CUSHING DEPENDIENTE DE LA HIPOFISIS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "NEFRITIS TUBULOINTERSTICIAL CRONICA, SIN OTRA ESPECIFICACION",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "DEFICIENCIA ADQUIRIDA DE FACTORES DE LA COAGULACION",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "GONARTROSIS PRIMARIA, BILATERAL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DEL LOBULO SUPERIOR, BRONQUIO O PULMON",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMORES MALIGNO (PRIMARIOS) DE SITIOS MULTIPLES INDEPENDIENTES",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "CARCINOMA DE VIAS BILIARES INTRAHEPATICAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "LEPRA INDETERMINADA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "TUMOR MALIGNO DE LAS VIAS BILIARES, PARTE NO ESPECIFICADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "diagnostico_cie_1no_reporta": "OTROS TRASTORNOS ESPECIFICADOS DE LA GLANDULA SUPRARRENAL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  }
+ ]
+}

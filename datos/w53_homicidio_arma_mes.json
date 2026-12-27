@@ -1,0 +1,389 @@
+{
+ "consulta": {
+  "nombre": "w53_homicidio_arma_mes",
+  "dataset": "m8fd-ahd9",
+  "params": {
+   "$select": "arma_medio, date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2025-09-01T00:00:00'",
+   "$group": "arma_medio, mes",
+   "$order": "mes",
+   "$limit": 2000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/m8fd-ahd9.json?%24select=arma_medio%2C+date_trunc_ym%28fecha_hecho%29+as+mes%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272025-09-01T00%3A00%3A00%27&%24group=arma_medio%2C+mes&%24order=mes&%24limit=2000",
+ "extraido": "2026-12-27T20:54:10.337566+00:00",
+ "meta": {
+  "id": "m8fd-ahd9",
+  "nombre": "HOMICIDIO",
+  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "actualizado": "2026-12-16T15:19:39+00:00",
+  "url": "https://www.datos.gov.co/d/m8fd-ahd9"
+ },
+ "filas": [
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "961"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "178"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "57"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "884"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "185"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "49"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "953"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "186"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "216"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "975"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "60"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "996"
+  },
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "158"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "847"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "193"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "49"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "43"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "220"
+  },
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "921"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "46"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "921"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "181"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "22"
+  },
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "185"
+  },
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "983"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "50"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "870"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "51"
+  },
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "7"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "219"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "48"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "1017"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "184"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "60"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "928"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "202"
+  },
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "13"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "768"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "41"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "173"
+  },
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "862"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "155"
+  },
+  {
+   "arma_medio": "ARTEFACTO EXPLOSIVO/CARGA DINAMITA",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "13"
+  },
+  {
+   "arma_medio": "CONTUNDENTES",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "38"
+  },
+  {
+   "arma_medio": "DRON / EXPLOSIVO",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "arma_medio": "ARMA DE FUEGO",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "946"
+  },
+  {
+   "arma_medio": "ARMA BLANCA / CORTOPUNZANTE",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "196"
+  }
+ ]
+}

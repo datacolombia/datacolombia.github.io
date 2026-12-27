@@ -1,0 +1,3559 @@
+{
+ "consulta": {
+  "nombre": "w53_homicidio_depto_mes",
+  "dataset": "m8fd-ahd9",
+  "params": {
+   "$select": "departamento, date_trunc_ym(fecha_hecho) as mes, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2025-01-01T00:00:00'",
+   "$group": "departamento, mes",
+   "$order": "mes",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/m8fd-ahd9.json?%24select=departamento%2C+date_trunc_ym%28fecha_hecho%29+as+mes%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272025-01-01T00%3A00%3A00%27&%24group=departamento%2C+mes&%24order=mes&%24limit=5000",
+ "extraido": "2026-12-27T20:54:09.187816+00:00",
+ "meta": {
+  "id": "m8fd-ahd9",
+  "nombre": "HOMICIDIO",
+  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "actualizado": "2026-12-16T15:19:39+00:00",
+  "url": "https://www.datos.gov.co/d/m8fd-ahd9"
+ },
+ "filas": [
+  {
+   "departamento": "HUILA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "20"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "19"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "49"
+  },
+  {
+   "departamento": "META",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "23"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "65"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "18"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "13"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "19"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "13"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "55"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "222"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "22"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "135"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "98"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "88"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "13"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "90"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "51"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2025-01-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "departamento": "META",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "21"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "55"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "17"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "57"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "24"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "21"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "17"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "80"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "7"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "56"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "10"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "56"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "7"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "44"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "111"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "13"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "173"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2025-02-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "7"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "23"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "9"
+  },
+  {
+   "departamento": "META",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "69"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "85"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "174"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "73"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "17"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "104"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "200"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "58"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "20"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2025-03-01T00:00:00.000",
+   "casos": "43"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "50"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "51"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "17"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "184"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "META",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "142"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "25"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "43"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "102"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "23"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "18"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "67"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "VAUPES",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "18"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "49"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "34"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2025-04-01T00:00:00.000",
+   "casos": "10"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "77"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "73"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "62"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "56"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "9"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "195"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "148"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "104"
+  },
+  {
+   "departamento": "META",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "departamento": "VAUPES",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "80"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "10"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "20"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "10"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "7"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2025-05-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "19"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "9"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "74"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "100"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "9"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "80"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "23"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "70"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "META",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "17"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "departamento": "GUAINIA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "20"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "64"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "38"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "71"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "197"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "144"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "10"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "41"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "VAUPES",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "34"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2025-06-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "20"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "171"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "9"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "10"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "21"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "64"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "24"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "44"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "departamento": "META",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "18"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "9"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "66"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "74"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "63"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "177"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "48"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "101"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "51"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "43"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2025-07-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "25"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "110"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "20"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "42"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "94"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "92"
+  },
+  {
+   "departamento": "META",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "149"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "38"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "82"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "187"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "19"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "49"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "18"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "71"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "24"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2025-08-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "71"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "46"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "209"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "10"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "19"
+  },
+  {
+   "departamento": "GUAINIA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "META",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "22"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "39"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "41"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "84"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "90"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "18"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "172"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "19"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "59"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2025-09-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "18"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "45"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "61"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "9"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "7"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "34"
+  },
+  {
+   "departamento": "META",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "25"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "10"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "42"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "143"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "58"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "25"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "13"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "34"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "42"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "22"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "51"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "GUAINIA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "52"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "99"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2025-10-01T00:00:00.000",
+   "casos": "199"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "17"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "35"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "62"
+  },
+  {
+   "departamento": "META",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "13"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "97"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "65"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "46"
+  },
+  {
+   "departamento": "GUAINIA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "41"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "69"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "22"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "240"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "10"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "111"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "73"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "25"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "48"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "43"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2025-11-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "10"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "41"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "18"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "20"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "38"
+  },
+  {
+   "departamento": "META",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "35"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "81"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "49"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "50"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "57"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "107"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "64"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "44"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "21"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "215"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "155"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "62"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2025-12-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "163"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "departamento": "META",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "21"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "39"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "210"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "105"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "46"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "43"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "44"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "91"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "49"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "73"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "9"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "10"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "35"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2026-01-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "55"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "40"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "21"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "39"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "63"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "43"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "20"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "21"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "17"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "18"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "102"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "86"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "173"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "137"
+  },
+  {
+   "departamento": "META",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "22"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2026-02-01T00:00:00.000",
+   "casos": "9"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "7"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "13"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "20"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "VAUPES",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "50"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "34"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "48"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "10"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "138"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "106"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "92"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "META",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "25"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "18"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "46"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "229"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "17"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "69"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2026-03-01T00:00:00.000",
+   "casos": "24"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "18"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "105"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "207"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "89"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "96"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "9"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "126"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "9"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "39"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "61"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "35"
+  },
+  {
+   "departamento": "VAUPES",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "META",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "18"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "63"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2026-04-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "45"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "142"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "23"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "99"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "192"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "70"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "56"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "META",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "19"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "124"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "73"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "42"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "24"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "20"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2026-05-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "39"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "13"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "40"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "57"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "137"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "209"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "21"
+  },
+  {
+   "departamento": "META",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "24"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "140"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "10"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "13"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "60"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "89"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "7"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2026-06-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "22"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "20"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "182"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "121"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "57"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "23"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "25"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "44"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "221"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "49"
+  },
+  {
+   "departamento": "VAUPES",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "21"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "96"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "60"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "META",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "35"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2026-07-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "62"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "12"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "212"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "21"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "102"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "9"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "17"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "162"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "49"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "38"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "17"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "23"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "40"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "121"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "17"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "17"
+  },
+  {
+   "departamento": "META",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "22"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "22"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2026-08-01T00:00:00.000",
+   "casos": "39"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "19"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "23"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "59"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "17"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "10"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "22"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "23"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "61"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "168"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "80"
+  },
+  {
+   "departamento": "META",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "52"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "18"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "130"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "39"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "38"
+  },
+  {
+   "departamento": "AMAZONAS",
+   "mes": "2026-09-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "19"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "13"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "16"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "51"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "39"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "185"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "5"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "54"
+  },
+  {
+   "departamento": "META",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "22"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "74"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "14"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "18"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "4"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "3"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "146"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "20"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "7"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "39"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "40"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "19"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "49"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "78"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "20"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "departamento": "VICHADA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2026-10-01T00:00:00.000",
+   "casos": "6"
+  },
+  {
+   "departamento": "BOGOTA D.C.",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "99"
+  },
+  {
+   "departamento": "VAUPES",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "1"
+  },
+  {
+   "departamento": "SANTANDER",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "40"
+  },
+  {
+   "departamento": "NARIÑO",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "25"
+  },
+  {
+   "departamento": "LA GUAJIRA",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "19"
+  },
+  {
+   "departamento": "RISARALDA",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "departamento": "SAN ANDRES ISLAS",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "HUILA",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "departamento": "ATLANTICO",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "106"
+  },
+  {
+   "departamento": "CUNDINAMARCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "departamento": "TOLIMA",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "35"
+  },
+  {
+   "departamento": "CALDAS",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "11"
+  },
+  {
+   "departamento": "BOLIVAR",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "73"
+  },
+  {
+   "departamento": "CAUCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "57"
+  },
+  {
+   "departamento": "SUCRE",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "13"
+  },
+  {
+   "departamento": "CHOCO",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "25"
+  },
+  {
+   "departamento": "ANTIOQUIA",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "179"
+  },
+  {
+   "departamento": "CASANARE",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "8"
+  },
+  {
+   "departamento": "META",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "15"
+  },
+  {
+   "departamento": "PUTUMAYO",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "17"
+  },
+  {
+   "departamento": "CESAR",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "departamento": "ARAUCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "2"
+  },
+  {
+   "departamento": "CORDOBA",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "24"
+  },
+  {
+   "departamento": "NORTE DE SANTANDER",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "67"
+  },
+  {
+   "departamento": "MAGDALENA",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "41"
+  },
+  {
+   "departamento": "VALLE DEL CAUCA",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "199"
+  },
+  {
+   "departamento": "QUINDIO",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "9"
+  },
+  {
+   "departamento": "BOYACA",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "7"
+  },
+  {
+   "departamento": "CAQUETA",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "13"
+  },
+  {
+   "departamento": "GUAVIARE",
+   "mes": "2026-11-01T00:00:00.000",
+   "casos": "4"
+  }
+ ]
+}

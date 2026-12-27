@@ -1,0 +1,2089 @@
+{
+ "consulta": {
+  "nombre": "w53_medvit_principio_anio",
+  "dataset": "sdmr-tfmf",
+  "params": {
+   "$select": "principio_activo1, date_trunc_y(fecha_de_autorizaci_n) as anio, count(*) as autorizaciones",
+   "$where": "fecha_de_autorizaci_n >= '2025-01-01T00:00:00'",
+   "$group": "principio_activo1, anio",
+   "$order": "autorizaciones desc",
+   "$limit": 3000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/sdmr-tfmf.json?%24select=principio_activo1%2C+date_trunc_y%28fecha_de_autorizaci_n%29+as+anio%2C+count%28%2A%29+as+autorizaciones&%24where=fecha_de_autorizaci_n+%3E%3D+%272025-01-01T00%3A00%3A00%27&%24group=principio_activo1%2C+anio&%24order=autorizaciones+desc&%24limit=3000",
+ "extraido": "2026-12-27T20:55:05.200781+00:00",
+ "meta": {
+  "id": "sdmr-tfmf",
+  "nombre": "MEDICAMENTOS VITALES NO DISPONIBLES",
+  "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+  "actualizado": "2026-12-16T16:02:30+00:00",
+  "url": "https://www.datos.gov.co/d/sdmr-tfmf"
+ },
+ "filas": [
+  {
+   "principio_activo1": "ELEXACAFTOR / TEZACAFTOR / IVACAFTOR",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "350"
+  },
+  {
+   "principio_activo1": "ELEXACAFTOR / TEZACAFTOR / IVACAFTOR",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "310"
+  },
+  {
+   "principio_activo1": "VOSORITIDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "140"
+  },
+  {
+   "principio_activo1": "TOLVAPTAN",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "139"
+  },
+  {
+   "principio_activo1": "TOLVAPTAN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "105"
+  },
+  {
+   "principio_activo1": "LIDOCAÍNA CLORHIDRATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "99"
+  },
+  {
+   "principio_activo1": "ATALUREN",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "85"
+  },
+  {
+   "principio_activo1": "ATALUREN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "84"
+  },
+  {
+   "principio_activo1": "VOSORITIDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "70"
+  },
+  {
+   "principio_activo1": "LIDOCAÍNA CLORHIDRATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "65"
+  },
+  {
+   "principio_activo1": "BICARBONATO DE SODIO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "63"
+  },
+  {
+   "principio_activo1": "HIDROXICARBAMIDA (HIDROXIUREA)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "60"
+  },
+  {
+   "principio_activo1": "SELUMETINIB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "57"
+  },
+  {
+   "principio_activo1": "CLORURO DE POTASIO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "55"
+  },
+  {
+   "principio_activo1": "INMUNOGLOBULINA HUMANA NORMAL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "51"
+  },
+  {
+   "principio_activo1": "CLORURO DE POTASIO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "44"
+  },
+  {
+   "principio_activo1": "EXTRACTO SECO DE LA CORTEZA DE ABEDUL-BETULINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "42"
+  },
+  {
+   "principio_activo1": "NOREPINEFRINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "40"
+  },
+  {
+   "principio_activo1": "SELUMETINIB",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "40"
+  },
+  {
+   "principio_activo1": "VOLANESORSEN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "39"
+  },
+  {
+   "principio_activo1": "EXTRACTO SECO DE LA CORTEZA DE ABEDUL-BETULINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "33"
+  },
+  {
+   "principio_activo1": "IDEBENONA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "32"
+  },
+  {
+   "principio_activo1": "NOREPINEFRINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "25"
+  },
+  {
+   "principio_activo1": "ESPARSENTAN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "23"
+  },
+  {
+   "principio_activo1": "INMUNOGLOBULINA HUMANA NORMAL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "22"
+  },
+  {
+   "principio_activo1": "BUPIVACAINA CLORHIDRATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "21"
+  },
+  {
+   "principio_activo1": "VOLANESORSEN",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "21"
+  },
+  {
+   "principio_activo1": "METOTREXATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "20"
+  },
+  {
+   "principio_activo1": "SEPIAPTERINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "20"
+  },
+  {
+   "principio_activo1": "HIDROXICARBAMIDA (HIDROXIUREA)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "20"
+  },
+  {
+   "principio_activo1": "ELRANATAMAB",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "20"
+  },
+  {
+   "principio_activo1": "ACETATO DE MEDROXIPROGESTERONA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "20"
+  },
+  {
+   "principio_activo1": "ETEPLIRSEN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "19"
+  },
+  {
+   "principio_activo1": "PEGCETACOPLAN",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "19"
+  },
+  {
+   "principio_activo1": "BUPIVACAINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "18"
+  },
+  {
+   "principio_activo1": "BUPIVACAINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "18"
+  },
+  {
+   "principio_activo1": "MARALIXIBAT",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "18"
+  },
+  {
+   "principio_activo1": "FENFLURAMINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "17"
+  },
+  {
+   "principio_activo1": "MARALIXIBAT",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "17"
+  },
+  {
+   "principio_activo1": "HIDROXICLOROQUINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "16"
+  },
+  {
+   "principio_activo1": "EXTRACTOS ALERGÉNICOS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "16"
+  },
+  {
+   "principio_activo1": "ELRANATAMAB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "16"
+  },
+  {
+   "principio_activo1": "BELUMOSUDIL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "15"
+  },
+  {
+   "principio_activo1": "IDEBENONA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "15"
+  },
+  {
+   "principio_activo1": "VASOPRESINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "15"
+  },
+  {
+   "principio_activo1": "INTERFERON ALFA 2 BETA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "15"
+  },
+  {
+   "principio_activo1": "DINUTUXIMAB BETA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "14"
+  },
+  {
+   "principio_activo1": "ESTIRIPENTOL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "14"
+  },
+  {
+   "principio_activo1": "GLUCONATO DE CALCIO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "14"
+  },
+  {
+   "principio_activo1": "AZTREONAM LISINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "13"
+  },
+  {
+   "principio_activo1": "EXTRACTOS ALERGÉNICOS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "13"
+  },
+  {
+   "principio_activo1": "AMILORIDE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "13"
+  },
+  {
+   "principio_activo1": "AZTREONAM",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "12"
+  },
+  {
+   "principio_activo1": "DINUTUXIMAB BETA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "12"
+  },
+  {
+   "principio_activo1": "CARBAMAZEPINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "11"
+  },
+  {
+   "principio_activo1": "HIDROXICLOROQUINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "11"
+  },
+  {
+   "principio_activo1": "FAMPRIDINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "11"
+  },
+  {
+   "principio_activo1": "GOLODIRSEN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "principio_activo1": "AZUL DE METILENO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "principio_activo1": "METRELEPTIN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "principio_activo1": "AZUL DE METILENO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "principio_activo1": "BUDESONIDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "principio_activo1": "GLUCONATO DE CALCIO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "principio_activo1": "CLOBAZAM",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "principio_activo1": "EPINEFRINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "AZTREONAM LISINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "OLIPUDASA ALFA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "AZTREONAM",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "ASPARAGINASA ERWINIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "AMIODARONA CLORHIDRATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "ESPARSENTAN",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "METRELEPTIN",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "SELPERCATINIB",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "EPINEFRINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "Epitelio de Gato 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "Epitelio de perro 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "CASIMERSEN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "EVINACUMAB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "FENFLURAMINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "principio_activo1": "CASIMERSEN",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "principio_activo1": "ACITRETINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "principio_activo1": "REMIFENTANILO CLORHIDRATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "principio_activo1": "AMILORIDE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "principio_activo1": "CITARABINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "principio_activo1": "SOTORASIB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "principio_activo1": "D. PTERONYSSINUS 33,3%, D. FARINAE 33,3%, B. TROPICALIS 33,3%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "principio_activo1": "BUDESONIDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "principio_activo1": "TOBRAMICINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "principio_activo1": "ACIDO QUENODEOXICOLICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "principio_activo1": "LIOTIRONINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "principio_activo1": "ACIDO 5-AMINOLEVULÍNICO HCl",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "principio_activo1": "BUPIVACAINA CLORHIDRATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "principio_activo1": "METOTREXATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "principio_activo1": "Blomia Tropicalis 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "principio_activo1": "DOSTARLIMAB",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "principio_activo1": "CREATINA MONOHIDRATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "principio_activo1": "ESTIRIPENTOL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "principio_activo1": "LIOTIRONINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "principio_activo1": "VOCLOSPORINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "principio_activo1": "TRASTUZUMAB DERUXTECÁN",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "principio_activo1": "CISTEAMINA BITARTRATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "principio_activo1": "ROPEGINTERFERON ALFA 2B",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "principio_activo1": "FELBAMATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "principio_activo1": "AMIODARONA CLORHIDRATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "principio_activo1": "AMIODARONA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "principio_activo1": "ETEPLIRSEN",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "principio_activo1": "NITROGLICERINA (TRINITRATO DE GLICEROL)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "HIDROCORTISONA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "ROMIDEPSINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "ANAKINRA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "BEROTRALSTAT",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "GIVOSIRAN",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "CLEMASTINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "CALCIO GLUCONATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "BETANECOL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "ASPARAGINASA ERWINIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "INSULINA HUMANA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "N-ACETILCISTEINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "ETOSUXIMIDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "Derm.pter. 50% + Derm.farinae. 50%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "GLUCOSA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "ACIDO QUENODESOXICOLICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "PALOPEGTERIPARATIDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "HEPATITIS B VACUNA, ANTIGENO PURIFICADO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "ACIDO QUENODEOXICOLICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "principio_activo1": "TOBRAMICINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "INMUNOGLOBULINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "PALOVAROTENO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "LUMASIRAN SÓDICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "GOLODIRSEN",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "PACRITINIB",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "MACITENTAN",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "NITROGLICERINA (TRINITRATO DE GLICEROL)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "SODIO BICARBONATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "TRIHEXIFENIDILO HCl",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "AMIVANTAMAB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "AMIVANTAMAB",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "MERCAPTOPURINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "PROBENECID",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "CIDOFOVIR",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "FELBAMATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "AZUL DE PRUSIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "TEPOTINIB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "PACRITINIB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "ATOMOXETINA CLORHIDRATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "INMUNOGLOBULINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "CITARABINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "VANDETANIB",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "4"
+  },
+  {
+   "principio_activo1": "CLADRIBINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "TRIHEPTANOINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "CICLOFOSFAMIDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "FLECAINIDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "TRIAMCINOLONA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "TETRACOSACTIDA ACETATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "BELINOSTAT",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "ROMIDEPSINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "MAGNESIO SULFATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "HIDROCORTISONA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "VASOPRESINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "BELINOSTAT",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "ETOSUXIMIDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "SOTORASIB",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "MERCAPTOPURINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "MACITENTAN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "MITOMICINA (MITOMICINA C)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "Depigoid Derm.pter.34% + Derm.farinae 33% + Blomia trop.33%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "ATALURENO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "INTERFERON ALFA 2B (Recombinante)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "IVACAFTOR",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "ELAFIBRANOR",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "CREATINA MONOHIDRATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "MIDAZOLAM",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "AVATROMBOPAG",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "QUETIAPINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "VACUNA HEPATITIS B –VIRUS INACTIVADO- ANTÍGENO DE SUPERFICIE DEL VIRUS DE LA HEPATITIS B (HBsAg)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "BRENSOCATIB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "AMIODARONA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "SEPIAPTERINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "DAUNORUBICINA LIPOSOMAL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "principio_activo1": "ZOLBETUXIMAB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "UBIDECARENONA (UBIQUINOL LIPOSOMAL)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "PBRONQ/NAS-Derm. Farinae",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "TRETINOINA (ÁCIDO TRANSRETINOICO)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "PROBENECID",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "BETANECOL HCl",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "Derm.pter.  50% + Blomia trop.  50%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "Blomia trop. 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "FACTOR XIII",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "FACTOR XIII",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "MAGNESIO SULFATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "BEDAQUILINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "AFAMELANOTIDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "L-ASPARAGINASA (E.COLI)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "TEPOTINIB",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "DILUYENTE DE CLORURO DE SODIO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "PBRONQ/NAS-Derm. pter.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "TRIHEXIFENIDILO HCl",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "PBRONQ/NAS-Derm. Farinae",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "TETRACOSACTIDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "CALCIO GLUCONATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "Mezcla gramineas 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "ANAKINRA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "FELIS DOMESTICUS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "ROPEGINTERFERON ALFA 2B",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "ISOPROTERENOL CLORHIDRATO (ISOPRENALINA CLORHIDRATO)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "DOSTARLIMAB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "BETANECOL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "BUPIVACAINA CLORHIDRATO MONOHIDRATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "UBIDECARENONA (COENZIMA Q-10)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "PBRONQ/NAS-Grupo GRAMÍNEAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "OLIPUDASA ALFA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "DERMATOPHAGOIDES PTERONYSSINUS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "CABALLO (EPITELIO) 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "NITISINONA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "IVOSIDENIB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "INSULINA HUMANA SOLUBLE NEUTRA (REGULAR)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "NELARABINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "ASPARAGINASA (E.COLI)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "ISONIAZIDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "NITISINONA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "BUPIVACAINA CLORHIDRATO MONOHIDRATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "DAUNORUBICINA LIPOSOMAL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "QUETIAPINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "SUERO ANTIALACRÁN (FABOTERÁPICO POLIVALENTE ANTIALACRÁN)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "METOPROLOL TARTRATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "FLUMAZENIL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "MERCAPTAMINA BITARTRATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "FLECAINIDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "GUANFACINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "PBRONQ/NAS-Epitelio de PERRO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "GENERADOR DE GERMANIO-GALIO 68GE/68GA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "IVACAFTOR",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "INTERFERON ALFA 2 BETA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "CLOFAZIMINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "UBIDECARENONA (UBIQUINOL LIPOSOMAL)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "FIBRINÓGENO HUMANO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "ARIPIPRAZOL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "VANDETANIB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "SILTUXIMAB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "EPCORITAMAB",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "METOPROLOL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "CISTEAMINA BITARTRATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "GATO (EPITELIO) 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "PABINAFUSP ALFA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "D. PTERONYSSINUS 50% / D. FARINAE 50%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "ALTERNARIA ALTERNATA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "Epitelio de Gato 100%",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "CLEMASTINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "POTASIO CLORURO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "CIDOFOVIR",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "MEXILETINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "ACETATO DE MEGESTROL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "TUCATINIB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "LIDOCAÍNA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "FENELZINA SULFATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "PBRONQ/NAS-Blomia trop.",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "TEZEPELUMAB",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "GIVOSIRAN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "PIRIDOXINA,TIAMINA,RIBOFLAVINA,CIANOCOBALAMINA,ACIDO FOLICO,ACIDO PANTOTENICO,BIOTINA,ACIDO ASCORBICO,NICOTINAMIDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "PERRO (EPITELIO) 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "LUMASIRAN SÓDICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "TRINITRATO DE GLICEROL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "principio_activo1": "PEMIGATINIB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ALIMENTO ESPECIAL AMINOACIDOS ESENCIALES, CARBOHIDRATOS, VITAMINAS Y MINERALES",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "LIOTIRONINA T3",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "SOTATERCEPT",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "AVAPRITINIB",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "FIBRINOGENO COAGULABLE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "AMILO NITRITO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ACEITE DE LORENZO( GLICEROL TRIOLEATO, GLICEROL TRIOROCETO)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "OMAVELOXOLONA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "SUERO ANTIESCORPIÓN (FABOTERÁPICO POLIVALENTE ANTIALACRÁN)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "PEGCETACOPLAN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "MECASERMINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "UBIDECARENONA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "APIS MELLIFERA 2",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "DANTROLENO SÓDICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "APIS MELLIFERA 0 (VIALES 1, 2, 3, 4 Y 5)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "MEZCLA 6 GRAMÍNEAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "INMUNOGLOBULINA HUMANA CONTRA LA VARICELA ZOSTER",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "VÉSPULA GERMÁNICA 0",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "TROFINETIDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ALERGENO PENICILLIUM NOTATUM",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "VORASIDENIB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "TETRACOSACTIDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "TETRACOSACTIDA ACETATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "PBRONQ/NAS-Grupo GRAMÍNEAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "PALOVAROTENO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "SEBELIPASA ALFA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ACETATO DE MEGESTROL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ISOPROTERENOL CLORHIDRATO (ISOPRENALINA CLORHIDRATO)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "SODIO NITRITO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "INTERFERON ALFA 2 BETA HUMANO RECOMBINANTE",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "DILUYENTE DE CLORURO DE SODIO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "DESMOPRESINA ACETATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "HEPATITIS B, ANTIGENO PURIFICADO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "VÉSPULA GERMÁNICA 0",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "MEGESTROL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "PBRONQ/NAS-Epitelio de GATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "SODIO TIOSULFATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "IDURSULFASA BETA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ZONGERTINIB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "MEXILETINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "BUPIVACAINA CLORHIDRATO ANHIDRA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "FENELZINA SULFATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "SOTALOL",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "VUTRISIRAN SÓDICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "SOTALOL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "UBIDECARENONA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "Alergenos Dermatophagoides Pteronyssinus 50% + Dermatophagoides Farinae 50%",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "PENICILLIUM NOTATUM",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "VOCLOSPORINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ALERGENO GRAMINEAS SALVAJES",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "CONTROL NEGATIVO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "NUSINERSEN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "BEDAQUILINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "UBIDECARENONA (COENZIMA Q-10)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ALERGENO YEMA HUEVO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "PBRONQ/NAS-Epitelio de PERRO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ASPARAGINASA (E.COLI)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "PEGLOTICASA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "OXIBATO DE SODIO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "METIRAPONA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "EPITELIO DE PERRO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "D. PTERONYSSINUS 33,3%, D. FARINAE 33,3%, B. TROPICALIS 33,3%",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "Derm. pter. 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "AMILO NITRITO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "PBRONQ/NAS-Epitelio de GATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "VALBENAZINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "(¹³¹I) IOBENGUANO SULFATO (MIBG-¹³¹I)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "SODIO TIOSULFATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "Cupressus ariz. 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "POTASIO CLORURO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "RIBAVIRINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "HORMIGA 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ASPERGILLUS FUMIGATUS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "Derm.pter.50% + Derm.farinae 50%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "PERIPLANETA AMERICANA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "INMUNOGLOBULINA HUMANA CONTRA LA VARICELA ZOSTER",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "APIS MELLIFERA 2",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ACITETRINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "BEXAROTENO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "Alérgenos Dermatophagoides Pteronyssinus 33,3% + Dermatophagoides Farinae 33,3% + Blomia Tropicalis 33,3%",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ALERGENO ALTERNARIA ALTERNATA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "NADOLOL",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "GRAMINEAS SALVAJES",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "FIBRINÓGENO HUMANO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "VÉSPULA GERMÁNICA 2",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "PBRONQ/NAS-Blomia trop.",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ALERGENO MEZCLA DE PESCADO BLANCO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "LIOTIRONINA SODICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "EXTRACTO ALERGENICO (ALERGENO HISTAMINA)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "REMIFENTANILO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "SUCCIMER",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "VÉSPULA GERMÁNICA 2",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "APIS MELLIFERA 0",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "EPITELIO DE GATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ALIMENTO ESPECIAL AMINOACIDOS ESENCIALES, CARBOHIDRATOS, VITAMINAS Y MINERALES",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "CANIS FAMILIARIS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "GONADOTROPINA CORIONICA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "HIALURONIDASA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "Grupo Gramineas 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "PABINAFUSP ALFA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ATALURENO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "MARIBAVIR",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ACITRETINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "MOSQUITO 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "MORFINA SULFATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "DANTROLENO SÓDICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "TEZACAFTOR/DEUTIVACAFTOR/VANZACAFTOR",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "MERCAPTAMINA BITARTRATO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "Lepidoglyphus d. 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "SOMATROPINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ACIDO DIMERCAPTOSUCCINICO (SUCCIMERO)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "MORFINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "EVINACUMAB",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "BLOMIA TROPICALIS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ELAPEGADEMASE-LVLR",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "TRIHEXIFENIDILO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "D. pteronyssinus 100%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ALERGENO PHLEUM PRATENSE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ELAPEGADEMASE-LVLR",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "AVAPRITINIB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "EPITELIO DE CABALLO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "FENITOINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "FOSFATO DE SODIO Y POTASIO EQUIVALENTES A FOSFORO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "PEGINTERFERON ALFA -2B",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "EXTRACTO ALERGENICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ASPARAGINASA ERWINIA  (CRISANTASPASA)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ASPARAGINASA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "CREATINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ERGOMETRINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "FENITOINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "D. FARINAE",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "IRINOTECAN LIPOSAMAL PEGILADO",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "CLADOSPORIUM HERBARUM",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "EXTRACTO ALERGENICO (ALERGENO HISTAMINA)",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "SUERO ANTIALACRAN",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ALERGENO CALAMAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "TEBENTAFUSP",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ACEITE DE LORENZO( GLICEROL TRIOLEATO, GLICEROL TRIOROCETO)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "DERMATOPHAGOIDES PTERONYSSINUS + BLOMIA TROPICALIS",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "SODIO NITRITO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "HEPATITIS B, ANTIGENO PURIFICADO (HBsAg)",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "CAPMATINIB",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "FRACCIÓN TÍMICA BOVINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ERGOMETRINA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "D. pteronyssinus 34% , D. Farinae 33,3%, B. Tropicalis 33%",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "MOGAMULIZUMAB",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "ALERGENO CARNE VACA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "GENERADOR DE GERMANIO-GALIO 68GE/68GA",
+   "anio": "2025-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "HISTAMINA",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "principio_activo1": "DIFENHIDRAMINA CLORHIDRATO",
+   "anio": "2026-01-01T00:00:00.000",
+   "autorizaciones": "1"
+  }
+ ]
+}

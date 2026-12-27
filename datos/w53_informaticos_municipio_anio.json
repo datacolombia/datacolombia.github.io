@@ -1,0 +1,2424 @@
+{
+ "consulta": {
+  "nombre": "w53_informaticos_municipio_anio",
+  "dataset": "4v6r-wu98",
+  "params": {
+   "$select": "municipio, departamento, date_trunc_y(fecha_hecho) as anio, sum(cantidad) as casos",
+   "$where": "fecha_hecho >= '2025-01-01T00:00:00'",
+   "$group": "municipio, departamento, anio",
+   "$order": "casos desc",
+   "$limit": 400
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/4v6r-wu98.json?%24select=municipio%2C+departamento%2C+date_trunc_y%28fecha_hecho%29+as+anio%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272025-01-01T00%3A00%3A00%27&%24group=municipio%2C+departamento%2C+anio&%24order=casos+desc&%24limit=400",
+ "extraido": "2026-12-27T20:55:54.767759+00:00",
+ "meta": {
+  "id": "4v6r-wu98",
+  "nombre": "DELITOS INFORMÁTICOS",
+  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
+  "actualizado": "2026-12-16T15:09:58+00:00",
+  "url": "https://www.datos.gov.co/d/4v6r-wu98"
+ },
+ "filas": [
+  {
+   "municipio": "BOGOTA D.C.",
+   "departamento": "BOGOTA D.C.",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "30242"
+  },
+  {
+   "municipio": "BOGOTA D.C.",
+   "departamento": "BOGOTA D.C.",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "20170"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "6071"
+  },
+  {
+   "municipio": "MEDELLIN",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "5711"
+  },
+  {
+   "municipio": "CALI",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "4284"
+  },
+  {
+   "municipio": "CALI",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "3910"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "departamento": "ATLANTICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "3245"
+  },
+  {
+   "municipio": "BARRANQUILLA",
+   "departamento": "ATLANTICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "2364"
+  },
+  {
+   "municipio": "IBAGUE",
+   "departamento": "TOLIMA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "1955"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "departamento": "BOLIVAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "1820"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "departamento": "SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "1751"
+  },
+  {
+   "municipio": "CARTAGENA DE INDIAS",
+   "departamento": "BOLIVAR",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "1449"
+  },
+  {
+   "municipio": "BUCARAMANGA",
+   "departamento": "SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "1353"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "departamento": "META",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "1319"
+  },
+  {
+   "municipio": "PASTO",
+   "departamento": "NARIÑO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "1305"
+  },
+  {
+   "municipio": "IBAGUE",
+   "departamento": "TOLIMA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "1268"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "departamento": "MAGDALENA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "1233"
+  },
+  {
+   "municipio": "SOACHA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "1196"
+  },
+  {
+   "municipio": "PASTO",
+   "departamento": "NARIÑO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "1165"
+  },
+  {
+   "municipio": "CUCUTA",
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "1151"
+  },
+  {
+   "municipio": "VILLAVICENCIO",
+   "departamento": "META",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "1139"
+  },
+  {
+   "municipio": "POPAYAN",
+   "departamento": "CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "1116"
+  },
+  {
+   "municipio": "PEREIRA",
+   "departamento": "RISARALDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "1116"
+  },
+  {
+   "municipio": "NEIVA",
+   "departamento": "HUILA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "999"
+  },
+  {
+   "municipio": "VALLEDUPAR",
+   "departamento": "CESAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "954"
+  },
+  {
+   "municipio": "SOACHA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "923"
+  },
+  {
+   "municipio": "SANTA MARTA",
+   "departamento": "MAGDALENA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "922"
+  },
+  {
+   "municipio": "POPAYAN",
+   "departamento": "CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "912"
+  },
+  {
+   "municipio": "PEREIRA",
+   "departamento": "RISARALDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "908"
+  },
+  {
+   "municipio": "MONTERIA",
+   "departamento": "CORDOBA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "879"
+  },
+  {
+   "municipio": "MONTERIA",
+   "departamento": "CORDOBA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "868"
+  },
+  {
+   "municipio": "BELLO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "860"
+  },
+  {
+   "municipio": "CUCUTA",
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "822"
+  },
+  {
+   "municipio": "BELLO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "750"
+  },
+  {
+   "municipio": "VALLEDUPAR",
+   "departamento": "CESAR",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "737"
+  },
+  {
+   "municipio": "TUNJA",
+   "departamento": "BOYACA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "697"
+  },
+  {
+   "municipio": "ENVIGADO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "655"
+  },
+  {
+   "municipio": "ARMENIA",
+   "departamento": "QUINDIO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "645"
+  },
+  {
+   "municipio": "FLORIDABLANCA",
+   "departamento": "SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "644"
+  },
+  {
+   "municipio": "NEIVA",
+   "departamento": "HUILA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "638"
+  },
+  {
+   "municipio": "ENVIGADO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "609"
+  },
+  {
+   "municipio": "SOLEDAD",
+   "departamento": "ATLANTICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "573"
+  },
+  {
+   "municipio": "PALMIRA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "562"
+  },
+  {
+   "municipio": "ITAGUI",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "554"
+  },
+  {
+   "municipio": "MANIZALES",
+   "departamento": "CALDAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "543"
+  },
+  {
+   "municipio": "PALMIRA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "519"
+  },
+  {
+   "municipio": "CHIA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "497"
+  },
+  {
+   "municipio": "ITAGUI",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "496"
+  },
+  {
+   "municipio": "ARMENIA",
+   "departamento": "QUINDIO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "476"
+  },
+  {
+   "municipio": "TUNJA",
+   "departamento": "BOYACA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "450"
+  },
+  {
+   "municipio": "FLORIDABLANCA",
+   "departamento": "SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "443"
+  },
+  {
+   "municipio": "ZIPAQUIRA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "429"
+  },
+  {
+   "municipio": "SOGAMOSO",
+   "departamento": "BOYACA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "407"
+  },
+  {
+   "municipio": "BARRANCABERMEJA",
+   "departamento": "SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "398"
+  },
+  {
+   "municipio": "DUITAMA",
+   "departamento": "BOYACA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "398"
+  },
+  {
+   "municipio": "SOLEDAD",
+   "departamento": "ATLANTICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "396"
+  },
+  {
+   "municipio": "FLORENCIA",
+   "departamento": "CAQUETA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "394"
+  },
+  {
+   "municipio": "FUSAGASUGA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "391"
+  },
+  {
+   "municipio": "MANIZALES",
+   "departamento": "CALDAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "388"
+  },
+  {
+   "municipio": "MADRID",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "380"
+  },
+  {
+   "municipio": "SINCELEJO",
+   "departamento": "SUCRE",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "358"
+  },
+  {
+   "municipio": "YOPAL",
+   "departamento": "CASANARE",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "355"
+  },
+  {
+   "municipio": "MOSQUERA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "351"
+  },
+  {
+   "municipio": "TULUA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "348"
+  },
+  {
+   "municipio": "DOSQUEBRADAS",
+   "departamento": "RISARALDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "344"
+  },
+  {
+   "municipio": "PIEDECUESTA",
+   "departamento": "SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "343"
+  },
+  {
+   "municipio": "RIONEGRO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "335"
+  },
+  {
+   "municipio": "RIONEGRO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "332"
+  },
+  {
+   "municipio": "GIRON",
+   "departamento": "SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "330"
+  },
+  {
+   "municipio": "CAJICA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "308"
+  },
+  {
+   "municipio": "BARRANCABERMEJA",
+   "departamento": "SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "303"
+  },
+  {
+   "municipio": "CHIA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "302"
+  },
+  {
+   "municipio": "FUSAGASUGA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "302"
+  },
+  {
+   "municipio": "TULUA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "300"
+  },
+  {
+   "municipio": "FACATATIVA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "290"
+  },
+  {
+   "municipio": "GUADALAJARA DE BUGA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "286"
+  },
+  {
+   "municipio": "ZIPAQUIRA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "279"
+  },
+  {
+   "municipio": "FLORENCIA",
+   "departamento": "CAQUETA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "274"
+  },
+  {
+   "municipio": "JAMUNDI",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "262"
+  },
+  {
+   "municipio": "PIEDECUESTA",
+   "departamento": "SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "257"
+  },
+  {
+   "municipio": "GIRARDOT",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "257"
+  },
+  {
+   "municipio": "SABANETA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "255"
+  },
+  {
+   "municipio": "RIOHACHA",
+   "departamento": "LA GUAJIRA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "254"
+  },
+  {
+   "municipio": "DUITAMA",
+   "departamento": "BOYACA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "251"
+  },
+  {
+   "municipio": "YOPAL",
+   "departamento": "CASANARE",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "246"
+  },
+  {
+   "municipio": "FACATATIVA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "246"
+  },
+  {
+   "municipio": "FUNZA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "244"
+  },
+  {
+   "municipio": "SABANETA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "242"
+  },
+  {
+   "municipio": "MOSQUERA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "239"
+  },
+  {
+   "municipio": "QUIBDO",
+   "departamento": "CHOCO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "233"
+  },
+  {
+   "municipio": "DOSQUEBRADAS",
+   "departamento": "RISARALDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "230"
+  },
+  {
+   "municipio": "SOGAMOSO",
+   "departamento": "BOYACA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "225"
+  },
+  {
+   "municipio": "MADRID",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "223"
+  },
+  {
+   "municipio": "CAJICA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "223"
+  },
+  {
+   "municipio": "GUADALAJARA DE BUGA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "222"
+  },
+  {
+   "municipio": "JAMUNDI",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "211"
+  },
+  {
+   "municipio": "SINCELEJO",
+   "departamento": "SUCRE",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "201"
+  },
+  {
+   "municipio": "RIOHACHA",
+   "departamento": "LA GUAJIRA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "200"
+  },
+  {
+   "municipio": "YUMBO",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "197"
+  },
+  {
+   "municipio": "FUNZA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "197"
+  },
+  {
+   "municipio": "GIRON",
+   "departamento": "SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "196"
+  },
+  {
+   "municipio": "QUIBDO",
+   "departamento": "CHOCO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "195"
+  },
+  {
+   "municipio": "CARTAGO",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "186"
+  },
+  {
+   "municipio": "BUENAVENTURA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "184"
+  },
+  {
+   "municipio": "TOCANCIPA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "182"
+  },
+  {
+   "municipio": "BUENAVENTURA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "180"
+  },
+  {
+   "municipio": "PITALITO",
+   "departamento": "HUILA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "178"
+  },
+  {
+   "municipio": "PITALITO",
+   "departamento": "HUILA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "175"
+  },
+  {
+   "municipio": "ACACIAS",
+   "departamento": "META",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "171"
+  },
+  {
+   "municipio": "GIRARDOT",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "167"
+  },
+  {
+   "municipio": "SANTANDER DE QUILICHAO",
+   "departamento": "CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "166"
+  },
+  {
+   "municipio": "APARTADO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "153"
+  },
+  {
+   "municipio": "SAN GIL",
+   "departamento": "SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "146"
+  },
+  {
+   "municipio": "CALDAS",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "146"
+  },
+  {
+   "municipio": "ACACIAS",
+   "departamento": "META",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "145"
+  },
+  {
+   "municipio": "LA ESTRELLA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "144"
+  },
+  {
+   "municipio": "SANTANDER DE QUILICHAO",
+   "departamento": "CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "144"
+  },
+  {
+   "municipio": "PAMPLONA",
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "141"
+  },
+  {
+   "municipio": "COPACABANA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "140"
+  },
+  {
+   "municipio": "CARTAGO",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "139"
+  },
+  {
+   "municipio": "IPIALES",
+   "departamento": "NARIÑO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "139"
+  },
+  {
+   "municipio": "AGUACHICA",
+   "departamento": "CESAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "136"
+  },
+  {
+   "municipio": "LA ESTRELLA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "136"
+  },
+  {
+   "municipio": "YUMBO",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "136"
+  },
+  {
+   "municipio": "CALDAS",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "136"
+  },
+  {
+   "municipio": "OCAÑA",
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "136"
+  },
+  {
+   "municipio": "IPIALES",
+   "departamento": "NARIÑO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "133"
+  },
+  {
+   "municipio": "APARTADO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "133"
+  },
+  {
+   "municipio": "ESPINAL",
+   "departamento": "TOLIMA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "131"
+  },
+  {
+   "municipio": "CAUCASIA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "128"
+  },
+  {
+   "municipio": "COTA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "126"
+  },
+  {
+   "municipio": "PAMPLONA",
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "120"
+  },
+  {
+   "municipio": "LOS PATIOS",
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "116"
+  },
+  {
+   "municipio": "COPACABANA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "116"
+  },
+  {
+   "municipio": "OCAÑA",
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "115"
+  },
+  {
+   "municipio": "SAN ANDRES DE TUMACO",
+   "departamento": "NARIÑO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "113"
+  },
+  {
+   "municipio": "CHIQUINQUIRA",
+   "departamento": "BOYACA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "113"
+  },
+  {
+   "municipio": "TURBACO",
+   "departamento": "BOLIVAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "113"
+  },
+  {
+   "municipio": "ARAUCA",
+   "departamento": "ARAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "113"
+  },
+  {
+   "municipio": "SAN JOSE DEL GUAVIARE",
+   "departamento": "GUAVIARE",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "111"
+  },
+  {
+   "municipio": "TOCANCIPA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "111"
+  },
+  {
+   "municipio": "CIENAGA",
+   "departamento": "MAGDALENA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "108"
+  },
+  {
+   "municipio": "CANDELARIA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "108"
+  },
+  {
+   "municipio": "SAN JOSE DEL GUAVIARE",
+   "departamento": "GUAVIARE",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "107"
+  },
+  {
+   "municipio": "GRANADA",
+   "departamento": "META",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "106"
+  },
+  {
+   "municipio": "SAN GIL",
+   "departamento": "SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "103"
+  },
+  {
+   "municipio": "SAN ANDRES DE TUMACO",
+   "departamento": "NARIÑO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "102"
+  },
+  {
+   "municipio": "GARZON",
+   "departamento": "HUILA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "97"
+  },
+  {
+   "municipio": "SANTA ROSA DE CABAL",
+   "departamento": "RISARALDA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "97"
+  },
+  {
+   "municipio": "LA CEJA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "97"
+  },
+  {
+   "municipio": "GRANADA",
+   "departamento": "META",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "96"
+  },
+  {
+   "municipio": "LA CEJA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "95"
+  },
+  {
+   "municipio": "GIRARDOTA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "94"
+  },
+  {
+   "municipio": "ARAUCA",
+   "departamento": "ARAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "93"
+  },
+  {
+   "municipio": "GUARNE",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "93"
+  },
+  {
+   "municipio": "CERETE",
+   "departamento": "CORDOBA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "93"
+  },
+  {
+   "municipio": "SAN ANDRES",
+   "departamento": "SAN ANDRES ISLAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "91"
+  },
+  {
+   "municipio": "GARZON",
+   "departamento": "HUILA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "90"
+  },
+  {
+   "municipio": "CHAPARRAL",
+   "departamento": "TOLIMA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "89"
+  },
+  {
+   "municipio": "AGUACHICA",
+   "departamento": "CESAR",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "89"
+  },
+  {
+   "municipio": "CAUCASIA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "89"
+  },
+  {
+   "municipio": "LA PLATA",
+   "departamento": "HUILA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "89"
+  },
+  {
+   "municipio": "MAGANGUE",
+   "departamento": "BOLIVAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "88"
+  },
+  {
+   "municipio": "PUERTO GAITAN",
+   "departamento": "META",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "88"
+  },
+  {
+   "municipio": "COROZAL",
+   "departamento": "SUCRE",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "88"
+  },
+  {
+   "municipio": "COTA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "86"
+  },
+  {
+   "municipio": "ESPINAL",
+   "departamento": "TOLIMA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "85"
+  },
+  {
+   "municipio": "CANDELARIA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "85"
+  },
+  {
+   "municipio": "CERETE",
+   "departamento": "CORDOBA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "85"
+  },
+  {
+   "municipio": "SOCORRO",
+   "departamento": "SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "84"
+  },
+  {
+   "municipio": "MOCOA",
+   "departamento": "PUTUMAYO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "84"
+  },
+  {
+   "municipio": "MAICAO",
+   "departamento": "LA GUAJIRA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "84"
+  },
+  {
+   "municipio": "GUARNE",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "83"
+  },
+  {
+   "municipio": "VILLA DE SAN DIEGO DE UBATE",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "83"
+  },
+  {
+   "municipio": "MAGANGUE",
+   "departamento": "BOLIVAR",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "82"
+  },
+  {
+   "municipio": "MAICAO",
+   "departamento": "LA GUAJIRA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "82"
+  },
+  {
+   "municipio": "LA CALERA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "81"
+  },
+  {
+   "municipio": "LIBANO",
+   "departamento": "TOLIMA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "81"
+  },
+  {
+   "municipio": "MALAMBO",
+   "departamento": "ATLANTICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "80"
+  },
+  {
+   "municipio": "TURBO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "80"
+  },
+  {
+   "municipio": "CALARCA",
+   "departamento": "QUINDIO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "79"
+  },
+  {
+   "municipio": "PUERTO COLOMBIA",
+   "departamento": "ATLANTICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "79"
+  },
+  {
+   "municipio": "LORICA",
+   "departamento": "CORDOBA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "79"
+  },
+  {
+   "municipio": "VILLA DEL ROSARIO",
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "79"
+  },
+  {
+   "municipio": "BARBOSA",
+   "departamento": "SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "78"
+  },
+  {
+   "municipio": "TURBACO",
+   "departamento": "BOLIVAR",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "78"
+  },
+  {
+   "municipio": "SIBATE",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "77"
+  },
+  {
+   "municipio": "GIRARDOTA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "75"
+  },
+  {
+   "municipio": "SABANALARGA",
+   "departamento": "ATLANTICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "74"
+  },
+  {
+   "municipio": "CHIQUINQUIRA",
+   "departamento": "BOYACA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "74"
+  },
+  {
+   "municipio": "SAHAGUN",
+   "departamento": "CORDOBA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "72"
+  },
+  {
+   "municipio": "SAN SEBASTIAN DE MARIQUITA",
+   "departamento": "TOLIMA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "72"
+  },
+  {
+   "municipio": "SAHAGUN",
+   "departamento": "CORDOBA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "69"
+  },
+  {
+   "municipio": "LORICA",
+   "departamento": "CORDOBA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "69"
+  },
+  {
+   "municipio": "VILLETA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "69"
+  },
+  {
+   "municipio": "TURBO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "68"
+  },
+  {
+   "municipio": "CALARCA",
+   "departamento": "QUINDIO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "68"
+  },
+  {
+   "municipio": "SANTA ROSA",
+   "departamento": "BOLIVAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "68"
+  },
+  {
+   "municipio": "LA CALERA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "68"
+  },
+  {
+   "municipio": "LA DORADA",
+   "departamento": "CALDAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "68"
+  },
+  {
+   "municipio": "LA PLATA",
+   "departamento": "HUILA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "67"
+  },
+  {
+   "municipio": "LA MESA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "67"
+  },
+  {
+   "municipio": "MOCOA",
+   "departamento": "PUTUMAYO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "66"
+  },
+  {
+   "municipio": "EL CARMEN DE VIBORAL",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "66"
+  },
+  {
+   "municipio": "PAIPA",
+   "departamento": "BOYACA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "66"
+  },
+  {
+   "municipio": "SAN ANDRES",
+   "departamento": "SAN ANDRES ISLAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "65"
+  },
+  {
+   "municipio": "GUACARI",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "65"
+  },
+  {
+   "municipio": "PUERTO TEJADA",
+   "departamento": "CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "64"
+  },
+  {
+   "municipio": "PUERTO TEJADA",
+   "departamento": "CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "63"
+  },
+  {
+   "municipio": "VILLA DE SAN DIEGO DE UBATE",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "63"
+  },
+  {
+   "municipio": "SOPO",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "61"
+  },
+  {
+   "municipio": "VILLA DEL ROSARIO",
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "60"
+  },
+  {
+   "municipio": "PLATO",
+   "departamento": "MAGDALENA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "60"
+  },
+  {
+   "municipio": "VILLAMARIA",
+   "departamento": "CALDAS",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "59"
+  },
+  {
+   "municipio": "SABANALARGA",
+   "departamento": "ATLANTICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "59"
+  },
+  {
+   "municipio": "HONDA",
+   "departamento": "TOLIMA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "58"
+  },
+  {
+   "municipio": "CIENAGA",
+   "departamento": "MAGDALENA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "58"
+  },
+  {
+   "municipio": "TENJO",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "57"
+  },
+  {
+   "municipio": "BARBOSA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "57"
+  },
+  {
+   "municipio": "AGUSTIN CODAZZI",
+   "departamento": "CESAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "57"
+  },
+  {
+   "municipio": "PLANETA RICA",
+   "departamento": "CORDOBA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "57"
+  },
+  {
+   "municipio": "LOS PATIOS",
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "56"
+  },
+  {
+   "municipio": "COROZAL",
+   "departamento": "SUCRE",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "55"
+  },
+  {
+   "municipio": "ZARZAL",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "54"
+  },
+  {
+   "municipio": "PUERTO COLOMBIA",
+   "departamento": "ATLANTICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "54"
+  },
+  {
+   "municipio": "MALAMBO",
+   "departamento": "ATLANTICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "54"
+  },
+  {
+   "municipio": "PUERTO GAITAN",
+   "departamento": "META",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "53"
+  },
+  {
+   "municipio": "VILLANUEVA",
+   "departamento": "CASANARE",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "53"
+  },
+  {
+   "municipio": "YARUMAL",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "53"
+  },
+  {
+   "municipio": "GUAMO",
+   "departamento": "TOLIMA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "53"
+  },
+  {
+   "municipio": "RICAURTE",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "52"
+  },
+  {
+   "municipio": "MONTELIBANO",
+   "departamento": "CORDOBA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "52"
+  },
+  {
+   "municipio": "EL CERRITO",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "52"
+  },
+  {
+   "municipio": "CUMARAL",
+   "departamento": "META",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "52"
+  },
+  {
+   "municipio": "PLANETA RICA",
+   "departamento": "CORDOBA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "51"
+  },
+  {
+   "municipio": "PAZ DE ARIPORO",
+   "departamento": "CASANARE",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "51"
+  },
+  {
+   "municipio": "BARBOSA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "51"
+  },
+  {
+   "municipio": "SANTA ROSA",
+   "departamento": "BOLIVAR",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "51"
+  },
+  {
+   "municipio": "MONIQUIRA",
+   "departamento": "BOYACA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "51"
+  },
+  {
+   "municipio": "PUERTO LOPEZ",
+   "departamento": "META",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "50"
+  },
+  {
+   "municipio": "SILVANIA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "50"
+  },
+  {
+   "municipio": "TAME",
+   "departamento": "ARAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "50"
+  },
+  {
+   "municipio": "PUERTO BOYACA",
+   "departamento": "BOYACA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "49"
+  },
+  {
+   "municipio": "BARBOSA",
+   "departamento": "SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "49"
+  },
+  {
+   "municipio": "TIERRALTA",
+   "departamento": "CORDOBA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "49"
+  },
+  {
+   "municipio": "CIENAGA DE ORO",
+   "departamento": "CORDOBA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "48"
+  },
+  {
+   "municipio": "BARANOA",
+   "departamento": "ATLANTICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "48"
+  },
+  {
+   "municipio": "SANTA ROSA DE CABAL",
+   "departamento": "RISARALDA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "48"
+  },
+  {
+   "municipio": "RETIRO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "48"
+  },
+  {
+   "municipio": "PAIPA",
+   "departamento": "BOYACA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "48"
+  },
+  {
+   "municipio": "LEBRIJA",
+   "departamento": "SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "municipio": "FLORIDA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "municipio": "SAN JUAN DEL CESAR",
+   "departamento": "LA GUAJIRA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "municipio": "LA MESA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "municipio": "AGUAZUL",
+   "departamento": "CASANARE",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "47"
+  },
+  {
+   "municipio": "TABIO",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "46"
+  },
+  {
+   "municipio": "CHAPARRAL",
+   "departamento": "TOLIMA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "46"
+  },
+  {
+   "municipio": "VILLETA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "46"
+  },
+  {
+   "municipio": "EL CERRITO",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "45"
+  },
+  {
+   "municipio": "EL CARMEN DE VIBORAL",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "45"
+  },
+  {
+   "municipio": "GUACARI",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "45"
+  },
+  {
+   "municipio": "TIMBIO",
+   "departamento": "CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "45"
+  },
+  {
+   "municipio": "TIERRALTA",
+   "departamento": "CORDOBA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "45"
+  },
+  {
+   "municipio": "PUERTO LOPEZ",
+   "departamento": "META",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "44"
+  },
+  {
+   "municipio": "RETIRO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "44"
+  },
+  {
+   "municipio": "CHINU",
+   "departamento": "CORDOBA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "44"
+  },
+  {
+   "municipio": "RESTREPO",
+   "departamento": "META",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "44"
+  },
+  {
+   "municipio": "GALAPA",
+   "departamento": "ATLANTICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "44"
+  },
+  {
+   "municipio": "TUQUERRES",
+   "departamento": "NARIÑO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "44"
+  },
+  {
+   "municipio": "EL CARMEN DE BOLIVAR",
+   "departamento": "BOLIVAR",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "43"
+  },
+  {
+   "municipio": "CHIGORODO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "43"
+  },
+  {
+   "municipio": "YARUMAL",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "43"
+  },
+  {
+   "municipio": "MONTELIBANO",
+   "departamento": "CORDOBA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "43"
+  },
+  {
+   "municipio": "EL COLEGIO",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "43"
+  },
+  {
+   "municipio": "SOCORRO",
+   "departamento": "SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "42"
+  },
+  {
+   "municipio": "TENJO",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "42"
+  },
+  {
+   "municipio": "BOSCONIA",
+   "departamento": "CESAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "42"
+  },
+  {
+   "municipio": "SAN SEBASTIAN DE MARIQUITA",
+   "departamento": "TOLIMA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "42"
+  },
+  {
+   "municipio": "SOPO",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "41"
+  },
+  {
+   "municipio": "EL PASO",
+   "departamento": "CESAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "41"
+  },
+  {
+   "municipio": "CIENAGA DE ORO",
+   "departamento": "CORDOBA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "41"
+  },
+  {
+   "municipio": "SANTA CRUZ DE MOMPOX",
+   "departamento": "BOLIVAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "41"
+  },
+  {
+   "municipio": "VILLA DE LEYVA",
+   "departamento": "BOYACA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "41"
+  },
+  {
+   "municipio": "LA JAGUA DE IBIRICO",
+   "departamento": "CESAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "41"
+  },
+  {
+   "municipio": "FUNDACION",
+   "departamento": "MAGDALENA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "41"
+  },
+  {
+   "municipio": "AGUAZUL",
+   "departamento": "CASANARE",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "40"
+  },
+  {
+   "municipio": "PRADERA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "40"
+  },
+  {
+   "municipio": "EL CARMEN DE BOLIVAR",
+   "departamento": "BOLIVAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "40"
+  },
+  {
+   "municipio": "SIBATE",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "40"
+  },
+  {
+   "municipio": "SEVILLA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "39"
+  },
+  {
+   "municipio": "CAREPA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "39"
+  },
+  {
+   "municipio": "LEBRIJA",
+   "departamento": "SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "39"
+  },
+  {
+   "municipio": "EL ROSAL",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "39"
+  },
+  {
+   "municipio": "VELEZ",
+   "departamento": "SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "39"
+  },
+  {
+   "municipio": "LA VEGA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "38"
+  },
+  {
+   "municipio": "SANTO TOMAS",
+   "departamento": "ATLANTICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "38"
+  },
+  {
+   "municipio": "LERIDA",
+   "departamento": "TOLIMA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "38"
+  },
+  {
+   "municipio": "VILLANUEVA",
+   "departamento": "CASANARE",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "38"
+  },
+  {
+   "municipio": "PIENDAMO - TUNIA",
+   "departamento": "CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "municipio": "CIRCASIA",
+   "departamento": "QUINDIO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "municipio": "ZARZAL",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "municipio": "PUERTO ASIS",
+   "departamento": "PUTUMAYO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "municipio": "VILLA DE LEYVA",
+   "departamento": "BOYACA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "37"
+  },
+  {
+   "municipio": "CHIGORODO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "municipio": "FLORIDA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "municipio": "SANTA FE DE ANTIOQUIA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "municipio": "BOSCONIA",
+   "departamento": "CESAR",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "municipio": "GALAPA",
+   "departamento": "ATLANTICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "36"
+  },
+  {
+   "municipio": "RICAURTE",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "35"
+  },
+  {
+   "municipio": "CAREPA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "35"
+  },
+  {
+   "municipio": "LA UNION",
+   "departamento": "NARIÑO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "35"
+  },
+  {
+   "municipio": "PAZ DE ARIPORO",
+   "departamento": "CASANARE",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "35"
+  },
+  {
+   "municipio": "RESTREPO",
+   "departamento": "META",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "35"
+  },
+  {
+   "municipio": "PIENDAMO - TUNIA",
+   "departamento": "CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "35"
+  },
+  {
+   "municipio": "QUIMBAYA",
+   "departamento": "QUINDIO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "34"
+  },
+  {
+   "municipio": "PACHO",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "34"
+  },
+  {
+   "municipio": "HONDA",
+   "departamento": "TOLIMA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "34"
+  },
+  {
+   "municipio": "GACHANCIPA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "34"
+  },
+  {
+   "municipio": "TOCAIMA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "34"
+  },
+  {
+   "municipio": "GUADUAS",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "34"
+  },
+  {
+   "municipio": "BUGALAGRANDE",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "34"
+  },
+  {
+   "municipio": "BECERRIL",
+   "departamento": "CESAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "34"
+  },
+  {
+   "municipio": "NILO",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "municipio": "EL BAGRE",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "municipio": "GUAMAL",
+   "departamento": "META",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "municipio": "VILLAMARIA",
+   "departamento": "CALDAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "municipio": "PUERTO CARREÑO",
+   "departamento": "VICHADA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "municipio": "PUERTO BOYACA",
+   "departamento": "BOYACA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "municipio": "SAN VICENTE DEL CAGUAN",
+   "departamento": "CAQUETA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "33"
+  },
+  {
+   "municipio": "LA TEBAIDA",
+   "departamento": "QUINDIO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "municipio": "PRADERA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "municipio": "TAME",
+   "departamento": "ARAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "municipio": "FONSECA",
+   "departamento": "LA GUAJIRA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "municipio": "ANAPOIMA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "municipio": "GUAMO",
+   "departamento": "TOLIMA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "municipio": "COVEÑAS",
+   "departamento": "SUCRE",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "32"
+  },
+  {
+   "municipio": "CAQUEZA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "municipio": "CUMARAL",
+   "departamento": "META",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "municipio": "ISTMINA",
+   "departamento": "CHOCO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "municipio": "GUADUAS",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "municipio": "SAN MARTIN",
+   "departamento": "META",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "municipio": "TAURAMENA",
+   "departamento": "CASANARE",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "municipio": "FLANDES",
+   "departamento": "TOLIMA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "municipio": "PUERTO BERRIO",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "municipio": "EL BANCO",
+   "departamento": "MAGDALENA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "municipio": "MALAGA",
+   "departamento": "SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "31"
+  },
+  {
+   "municipio": "EL ROSAL",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "municipio": "PACHO",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "municipio": "CHINU",
+   "departamento": "CORDOBA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "municipio": "ORTEGA",
+   "departamento": "TOLIMA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "municipio": "PUERTO ASIS",
+   "departamento": "PUTUMAYO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "municipio": "SANTA ROSA DE OSOS",
+   "departamento": "ANTIOQUIA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "municipio": "ARJONA",
+   "departamento": "BOLIVAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "municipio": "CAICEDONIA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "municipio": "CURUMANI",
+   "departamento": "CESAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "30"
+  },
+  {
+   "municipio": "SAN AGUSTIN",
+   "departamento": "HUILA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "municipio": "TUQUERRES",
+   "departamento": "NARIÑO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "municipio": "CIRCASIA",
+   "departamento": "QUINDIO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "municipio": "CALIMA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "municipio": "LIBANO",
+   "departamento": "TOLIMA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "municipio": "BARANOA",
+   "departamento": "ATLANTICO",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "municipio": "SARAVENA",
+   "departamento": "ARAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "municipio": "RIVERA",
+   "departamento": "HUILA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "29"
+  },
+  {
+   "municipio": "SABANAGRANDE",
+   "departamento": "ATLANTICO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "municipio": "EL TARRA",
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "municipio": "SAN ALBERTO",
+   "departamento": "CESAR",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "municipio": "SANTA FE DE ANTIOQUIA",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "municipio": "ARACATACA",
+   "departamento": "MAGDALENA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "municipio": "VIOTA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "municipio": "PIVIJAY",
+   "departamento": "MAGDALENA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "municipio": "CAQUEZA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "municipio": "CHIRIGUANA",
+   "departamento": "CESAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "municipio": "NILO",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "municipio": "RIVERA",
+   "departamento": "HUILA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "28"
+  },
+  {
+   "municipio": "SAN JUAN DEL CESAR",
+   "departamento": "LA GUAJIRA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "SANTA ROSA DE OSOS",
+   "departamento": "ANTIOQUIA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "ROLDANILLO",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "ANDALUCIA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "CARMEN DE APICALA",
+   "departamento": "TOLIMA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "SEVILLA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "DAGUA",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "MONTENEGRO",
+   "departamento": "QUINDIO",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "LA PAZ",
+   "departamento": "CESAR",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "ROLDANILLO",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "SILVANIA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "BUGALAGRANDE",
+   "departamento": "VALLE DEL CAUCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "TIBU",
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "ANOLAIMA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "BARRANCAS",
+   "departamento": "LA GUAJIRA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "27"
+  },
+  {
+   "municipio": "NOBSA",
+   "departamento": "BOYACA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "municipio": "MOÑITOS",
+   "departamento": "CORDOBA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "municipio": "SABANA DE TORRES",
+   "departamento": "SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "municipio": "EL ZULIA",
+   "departamento": "NORTE DE SANTANDER",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "municipio": "TABIO",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "municipio": "CHOCONTA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2026-01-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "municipio": "CHINCHINA",
+   "departamento": "CALDAS",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "municipio": "VELEZ",
+   "departamento": "SANTANDER",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "municipio": "COGUA",
+   "departamento": "CUNDINAMARCA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "municipio": "FUNDACION",
+   "departamento": "MAGDALENA",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "26"
+  },
+  {
+   "municipio": "ARJONA",
+   "departamento": "BOLIVAR",
+   "anio": "2025-01-01T00:00:00.000",
+   "casos": "26"
+  }
+ ]
+}

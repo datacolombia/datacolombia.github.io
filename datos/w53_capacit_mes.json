@@ -1,0 +1,548 @@
+{
+ "consulta": {
+  "nombre": "w53_capacit_mes",
+  "dataset": "g4ch-dnpp",
+  "params": {
+   "$select": "date_trunc_ym(fecha_evento) as mes, count(*) as eventos, sum(numero_de_asistentes) as asistentes",
+   "$group": "mes",
+   "$order": "mes",
+   "$limit": 500
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/g4ch-dnpp.json?%24select=date_trunc_ym%28fecha_evento%29+as+mes%2C+count%28%2A%29+as+eventos%2C+sum%28numero_de_asistentes%29+as+asistentes&%24group=mes&%24order=mes&%24limit=500",
+ "extraido": "2026-12-27T20:55:41.786831+00:00",
+ "meta": {
+  "id": "g4ch-dnpp",
+  "nombre": "Capacitaciones Iniciativa Datos Abiertos de Colombia",
+  "entidad": "Ministerio de Tecnologías de la Información y las Comunicaciones - MinTIC, Bogotá D.C.",
+  "actualizado": "2026-12-23T19:31:10+00:00",
+  "url": "https://www.datos.gov.co/d/g4ch-dnpp"
+ },
+ "filas": [
+  {
+   "mes": "2016-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "250"
+  },
+  {
+   "mes": "2016-03-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "76"
+  },
+  {
+   "mes": "2016-04-01T00:00:00.000",
+   "eventos": "23",
+   "asistentes": "655"
+  },
+  {
+   "mes": "2016-05-01T00:00:00.000",
+   "eventos": "9",
+   "asistentes": "219"
+  },
+  {
+   "mes": "2016-06-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "54"
+  },
+  {
+   "mes": "2016-07-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "144"
+  },
+  {
+   "mes": "2016-08-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "70"
+  },
+  {
+   "mes": "2016-09-01T00:00:00.000",
+   "eventos": "4",
+   "asistentes": "125"
+  },
+  {
+   "mes": "2016-10-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "293"
+  },
+  {
+   "mes": "2016-11-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "62"
+  },
+  {
+   "mes": "2016-12-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "30"
+  },
+  {
+   "mes": "2017-03-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "8"
+  },
+  {
+   "mes": "2017-05-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "239"
+  },
+  {
+   "mes": "2017-06-01T00:00:00.000",
+   "eventos": "5",
+   "asistentes": "145"
+  },
+  {
+   "mes": "2017-08-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "56"
+  },
+  {
+   "mes": "2017-09-01T00:00:00.000",
+   "eventos": "5",
+   "asistentes": "159"
+  },
+  {
+   "mes": "2017-10-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "128"
+  },
+  {
+   "mes": "2017-12-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "156"
+  },
+  {
+   "mes": "2018-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "42"
+  },
+  {
+   "mes": "2018-02-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "40"
+  },
+  {
+   "mes": "2018-03-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "40"
+  },
+  {
+   "mes": "2018-06-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "30"
+  },
+  {
+   "mes": "2018-08-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "30"
+  },
+  {
+   "mes": "2018-09-01T00:00:00.000",
+   "eventos": "7",
+   "asistentes": "410"
+  },
+  {
+   "mes": "2018-10-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "463"
+  },
+  {
+   "mes": "2018-11-01T00:00:00.000",
+   "eventos": "21",
+   "asistentes": "1116"
+  },
+  {
+   "mes": "2018-12-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "55"
+  },
+  {
+   "mes": "2019-01-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "45"
+  },
+  {
+   "mes": "2019-02-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "50"
+  },
+  {
+   "mes": "2019-03-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "50"
+  },
+  {
+   "mes": "2019-06-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "20"
+  },
+  {
+   "mes": "2019-11-01T00:00:00.000",
+   "eventos": "4",
+   "asistentes": "76"
+  },
+  {
+   "mes": "2019-12-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "8"
+  },
+  {
+   "mes": "2020-02-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "60"
+  },
+  {
+   "mes": "2020-03-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "198"
+  },
+  {
+   "mes": "2020-05-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "197"
+  },
+  {
+   "mes": "2020-06-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "285"
+  },
+  {
+   "mes": "2020-08-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "200"
+  },
+  {
+   "mes": "2020-10-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "185"
+  },
+  {
+   "mes": "2020-11-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "573"
+  },
+  {
+   "mes": "2021-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "8"
+  },
+  {
+   "mes": "2021-02-01T00:00:00.000",
+   "eventos": "4",
+   "asistentes": "24"
+  },
+  {
+   "mes": "2021-03-01T00:00:00.000",
+   "eventos": "5",
+   "asistentes": "25"
+  },
+  {
+   "mes": "2021-04-01T00:00:00.000",
+   "eventos": "4",
+   "asistentes": "33"
+  },
+  {
+   "mes": "2021-05-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "100"
+  },
+  {
+   "mes": "2021-06-01T00:00:00.000",
+   "eventos": "5",
+   "asistentes": "122"
+  },
+  {
+   "mes": "2021-07-01T00:00:00.000",
+   "eventos": "13",
+   "asistentes": "110"
+  },
+  {
+   "mes": "2021-08-01T00:00:00.000",
+   "eventos": "4",
+   "asistentes": "28"
+  },
+  {
+   "mes": "2021-09-01T00:00:00.000",
+   "eventos": "10",
+   "asistentes": "581"
+  },
+  {
+   "mes": "2021-10-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "276"
+  },
+  {
+   "mes": "2021-11-01T00:00:00.000",
+   "eventos": "4",
+   "asistentes": "36"
+  },
+  {
+   "mes": "2022-02-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "3"
+  },
+  {
+   "mes": "2022-03-01T00:00:00.000",
+   "eventos": "4",
+   "asistentes": "14"
+  },
+  {
+   "mes": "2022-04-01T00:00:00.000",
+   "eventos": "9",
+   "asistentes": "396"
+  },
+  {
+   "mes": "2022-05-01T00:00:00.000",
+   "eventos": "14",
+   "asistentes": "246"
+  },
+  {
+   "mes": "2022-06-01T00:00:00.000",
+   "eventos": "6",
+   "asistentes": "497"
+  },
+  {
+   "mes": "2022-07-01T00:00:00.000",
+   "eventos": "6",
+   "asistentes": "109"
+  },
+  {
+   "mes": "2022-08-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "20"
+  },
+  {
+   "mes": "2022-09-01T00:00:00.000",
+   "eventos": "10",
+   "asistentes": "269"
+  },
+  {
+   "mes": "2022-10-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "392"
+  },
+  {
+   "mes": "2022-11-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "63"
+  },
+  {
+   "mes": "2022-12-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "5"
+  },
+  {
+   "mes": "2023-03-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "7"
+  },
+  {
+   "mes": "2023-04-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "7"
+  },
+  {
+   "mes": "2023-05-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "100"
+  },
+  {
+   "mes": "2023-06-01T00:00:00.000",
+   "eventos": "9",
+   "asistentes": "78"
+  },
+  {
+   "mes": "2023-08-01T00:00:00.000",
+   "eventos": "3",
+   "asistentes": "32"
+  },
+  {
+   "mes": "2023-09-01T00:00:00.000",
+   "eventos": "15",
+   "asistentes": "353"
+  },
+  {
+   "mes": "2023-10-01T00:00:00.000",
+   "eventos": "8",
+   "asistentes": "109"
+  },
+  {
+   "mes": "2023-11-01T00:00:00.000",
+   "eventos": "8",
+   "asistentes": "88"
+  },
+  {
+   "mes": "2023-12-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "4"
+  },
+  {
+   "mes": "2024-02-01T00:00:00.000",
+   "eventos": "6",
+   "asistentes": "52"
+  },
+  {
+   "mes": "2024-03-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "mes": "2024-04-01T00:00:00.000",
+   "eventos": "11",
+   "asistentes": "33"
+  },
+  {
+   "mes": "2024-05-01T00:00:00.000",
+   "eventos": "11",
+   "asistentes": "210"
+  },
+  {
+   "mes": "2024-06-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "4"
+  },
+  {
+   "mes": "2024-07-01T00:00:00.000",
+   "eventos": "12",
+   "asistentes": "521"
+  },
+  {
+   "mes": "2024-08-01T00:00:00.000",
+   "eventos": "2",
+   "asistentes": "26"
+  },
+  {
+   "mes": "2024-09-01T00:00:00.000",
+   "eventos": "6",
+   "asistentes": "53"
+  },
+  {
+   "mes": "2024-10-01T00:00:00.000",
+   "eventos": "12",
+   "asistentes": "69"
+  },
+  {
+   "mes": "2024-11-01T00:00:00.000",
+   "eventos": "28",
+   "asistentes": "178"
+  },
+  {
+   "mes": "2024-12-01T00:00:00.000",
+   "eventos": "5",
+   "asistentes": "27"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "eventos": "1",
+   "asistentes": "1"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "eventos": "9",
+   "asistentes": "55"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "eventos": "40",
+   "asistentes": "177"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "eventos": "35",
+   "asistentes": "236"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "eventos": "48",
+   "asistentes": "422"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "eventos": "45",
+   "asistentes": "219"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "eventos": "42",
+   "asistentes": "468"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "eventos": "49",
+   "asistentes": "317"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "eventos": "46",
+   "asistentes": "535"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "eventos": "48",
+   "asistentes": "670"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "eventos": "45",
+   "asistentes": "1545"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "eventos": "28",
+   "asistentes": "185"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "eventos": "5",
+   "asistentes": "20"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "eventos": "60",
+   "asistentes": "462"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "eventos": "28",
+   "asistentes": "84"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "eventos": "24",
+   "asistentes": "225"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "eventos": "22",
+   "asistentes": "400"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "eventos": "18",
+   "asistentes": "406"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "eventos": "68",
+   "asistentes": "300"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "eventos": "29",
+   "asistentes": "208"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "eventos": "326",
+   "asistentes": "419"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "eventos": "89",
+   "asistentes": "272"
+  },
+  {
+   "mes": "2026-12-01T00:00:00.000",
+   "eventos": "11",
+   "asistentes": "32"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "consulta": {
+  "nombre": "w53_capacit_depto_anio",
+  "dataset": "g4ch-dnpp",
+  "params": {
+   "$select": "departamento, date_trunc_y(fecha_evento) as anio, count(*) as eventos, sum(numero_de_asistentes) as asistentes",
+   "$where": "fecha_evento >= '2024-01-01T00:00:00'",
+   "$group": "departamento, anio",
+   "$order": "anio",
+   "$limit": 2000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/g4ch-dnpp.json?%24select=departamento%2C+date_trunc_y%28fecha_evento%29+as+anio%2C+count%28%2A%29+as+eventos%2C+sum%28numero_de_asistentes%29+as+asistentes&%24where=fecha_evento+%3E%3D+%272024-01-01T00%3A00%3A00%27&%24group=departamento%2C+anio&%24order=anio&%24limit=2000",
+ "extraido": "2026-12-27T20:55:45.166013+00:00",
+ "meta": {
+  "id": "g4ch-dnpp",
+  "nombre": "Capacitaciones Iniciativa Datos Abiertos de Colombia",
+  "entidad": "Ministerio de Tecnologías de la Información y las Comunicaciones - MinTIC, Bogotá D.C.",
+  "actualizado": "2026-12-23T19:31:10+00:00",
+  "url": "https://www.datos.gov.co/d/g4ch-dnpp"
+ },
+ "filas": [
+  {
+   "departamento": "Bogotá D.C.",
+   "anio": "2024-01-01T00:00:00.000",
+   "eventos": "96",
+   "asistentes": "1174"
+  },
+  {
+   "departamento": "Bogotá D.C.",
+   "anio": "2025-01-01T00:00:00.000",
+   "eventos": "436",
+   "asistentes": "4830"
+  },
+  {
+   "departamento": "Bogotá D.C.",
+   "anio": "2026-01-01T00:00:00.000",
+   "eventos": "680",
+   "asistentes": "2828"
+  }
+ ]
+}

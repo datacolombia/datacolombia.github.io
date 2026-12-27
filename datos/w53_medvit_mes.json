@@ -1,0 +1,1098 @@
+{
+ "consulta": {
+  "nombre": "w53_medvit_mes",
+  "dataset": "sdmr-tfmf",
+  "params": {
+   "$select": "date_trunc_ym(fecha_de_autorizaci_n) as mes, tipo_de_solicitud, count(*) as autorizaciones, sum(cantidad_solicitada) as cantidad",
+   "$where": "fecha_de_autorizaci_n >= '2022-01-01T00:00:00'",
+   "$group": "mes, tipo_de_solicitud",
+   "$order": "mes",
+   "$limit": 5000
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/sdmr-tfmf.json?%24select=date_trunc_ym%28fecha_de_autorizaci_n%29+as+mes%2C+tipo_de_solicitud%2C+count%28%2A%29+as+autorizaciones%2C+sum%28cantidad_solicitada%29+as+cantidad&%24where=fecha_de_autorizaci_n+%3E%3D+%272022-01-01T00%3A00%3A00%27&%24group=mes%2C+tipo_de_solicitud&%24order=mes&%24limit=5000",
+ "extraido": "2026-12-27T20:55:04.550263+00:00",
+ "meta": {
+  "id": "sdmr-tfmf",
+  "nombre": "MEDICAMENTOS VITALES NO DISPONIBLES",
+  "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+  "actualizado": "2026-12-16T16:02:30+00:00",
+  "url": "https://www.datos.gov.co/d/sdmr-tfmf"
+ },
+ "filas": [
+  {
+   "mes": "2022-01-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "44",
+   "cantidad": "841"
+  },
+  {
+   "mes": "2022-01-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "23",
+   "cantidad": "83260"
+  },
+  {
+   "mes": "2022-01-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "6",
+   "cantidad": "199"
+  },
+  {
+   "mes": "2022-02-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "36",
+   "cantidad": "596"
+  },
+  {
+   "mes": "2022-02-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "23",
+   "cantidad": "131789"
+  },
+  {
+   "mes": "2022-02-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "3",
+   "cantidad": "312"
+  },
+  {
+   "mes": "2022-03-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "47",
+   "cantidad": "202235"
+  },
+  {
+   "mes": "2022-03-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "5",
+   "cantidad": "820"
+  },
+  {
+   "mes": "2022-03-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "73",
+   "cantidad": "1114"
+  },
+  {
+   "mes": "2022-04-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "7",
+   "cantidad": "279"
+  },
+  {
+   "mes": "2022-04-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "55",
+   "cantidad": "1047"
+  },
+  {
+   "mes": "2022-04-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "35",
+   "cantidad": "99948"
+  },
+  {
+   "mes": "2022-05-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "4",
+   "cantidad": "136"
+  },
+  {
+   "mes": "2022-05-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "63",
+   "cantidad": "411317"
+  },
+  {
+   "mes": "2022-05-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "47",
+   "cantidad": "767"
+  },
+  {
+   "mes": "2022-06-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "40",
+   "cantidad": "113505"
+  },
+  {
+   "mes": "2022-06-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "51",
+   "cantidad": "1943"
+  },
+  {
+   "mes": "2022-06-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "5",
+   "cantidad": "276"
+  },
+  {
+   "mes": "2022-07-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "78",
+   "cantidad": "1282765"
+  },
+  {
+   "mes": "2022-07-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "55",
+   "cantidad": "1580"
+  },
+  {
+   "mes": "2022-08-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "48",
+   "cantidad": "172366"
+  },
+  {
+   "mes": "2022-08-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "72",
+   "cantidad": "1012"
+  },
+  {
+   "mes": "2022-08-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "10",
+   "cantidad": "532"
+  },
+  {
+   "mes": "2022-09-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "6",
+   "cantidad": "390"
+  },
+  {
+   "mes": "2022-09-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "52",
+   "cantidad": "889825"
+  },
+  {
+   "mes": "2022-09-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "40",
+   "cantidad": "437"
+  },
+  {
+   "mes": "2022-10-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "43",
+   "cantidad": "744628"
+  },
+  {
+   "mes": "2022-10-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "57",
+   "cantidad": "1338"
+  },
+  {
+   "mes": "2022-10-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "7",
+   "cantidad": "294"
+  },
+  {
+   "mes": "2022-11-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "41",
+   "cantidad": "703199"
+  },
+  {
+   "mes": "2022-11-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "10",
+   "cantidad": "984"
+  },
+  {
+   "mes": "2022-11-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "53",
+   "cantidad": "1768"
+  },
+  {
+   "mes": "2022-12-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "79",
+   "cantidad": "140261"
+  },
+  {
+   "mes": "2022-12-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "75",
+   "cantidad": "2502"
+  },
+  {
+   "mes": "2022-12-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "9",
+   "cantidad": "348"
+  },
+  {
+   "mes": "2023-01-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "48",
+   "cantidad": "901"
+  },
+  {
+   "mes": "2023-01-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "36",
+   "cantidad": "439574"
+  },
+  {
+   "mes": "2023-01-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "7",
+   "cantidad": "305"
+  },
+  {
+   "mes": "2023-02-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "44",
+   "cantidad": "263301"
+  },
+  {
+   "mes": "2023-02-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "3",
+   "cantidad": "69"
+  },
+  {
+   "mes": "2023-02-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "29",
+   "cantidad": "316"
+  },
+  {
+   "mes": "2023-03-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "120",
+   "cantidad": "2396"
+  },
+  {
+   "mes": "2023-03-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "61",
+   "cantidad": "561061"
+  },
+  {
+   "mes": "2023-03-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "14",
+   "cantidad": "715"
+  },
+  {
+   "mes": "2023-04-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "68",
+   "cantidad": "1669"
+  },
+  {
+   "mes": "2023-04-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "4",
+   "cantidad": "210"
+  },
+  {
+   "mes": "2023-04-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "31",
+   "cantidad": "25814"
+  },
+  {
+   "mes": "2023-05-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "72",
+   "cantidad": "1380"
+  },
+  {
+   "mes": "2023-05-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "7",
+   "cantidad": "438"
+  },
+  {
+   "mes": "2023-05-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "37",
+   "cantidad": "64597"
+  },
+  {
+   "mes": "2023-06-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "27",
+   "cantidad": "147191"
+  },
+  {
+   "mes": "2023-06-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "7",
+   "cantidad": "552"
+  },
+  {
+   "mes": "2023-06-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "84",
+   "cantidad": "1940"
+  },
+  {
+   "mes": "2023-07-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "60",
+   "cantidad": "1436"
+  },
+  {
+   "mes": "2023-07-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "17",
+   "cantidad": "19884"
+  },
+  {
+   "mes": "2023-07-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "5",
+   "cantidad": "372"
+  },
+  {
+   "mes": "2023-08-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "13",
+   "cantidad": "293"
+  },
+  {
+   "mes": "2023-08-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "77",
+   "cantidad": "1319"
+  },
+  {
+   "mes": "2023-08-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "47",
+   "cantidad": "134718"
+  },
+  {
+   "mes": "2023-09-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "14",
+   "cantidad": "381"
+  },
+  {
+   "mes": "2023-09-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "32",
+   "cantidad": "47084"
+  },
+  {
+   "mes": "2023-09-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "90",
+   "cantidad": "1728"
+  },
+  {
+   "mes": "2023-10-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "18",
+   "cantidad": "34666"
+  },
+  {
+   "mes": "2023-10-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "45",
+   "cantidad": "497"
+  },
+  {
+   "mes": "2023-10-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "6",
+   "cantidad": "152"
+  },
+  {
+   "mes": "2023-11-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "97",
+   "cantidad": "1782"
+  },
+  {
+   "mes": "2023-11-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "38",
+   "cantidad": "308052"
+  },
+  {
+   "mes": "2023-11-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "19",
+   "cantidad": "584"
+  },
+  {
+   "mes": "2023-12-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "59",
+   "cantidad": "2222"
+  },
+  {
+   "mes": "2023-12-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "15",
+   "cantidad": "834"
+  },
+  {
+   "mes": "2023-12-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "27",
+   "cantidad": "85965"
+  },
+  {
+   "mes": "2024-01-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "64",
+   "cantidad": "1450"
+  },
+  {
+   "mes": "2024-01-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "33",
+   "cantidad": "212791"
+  },
+  {
+   "mes": "2024-01-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "7",
+   "cantidad": "262"
+  },
+  {
+   "mes": "2024-02-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "8",
+   "cantidad": "301"
+  },
+  {
+   "mes": "2024-02-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "90",
+   "cantidad": "2241"
+  },
+  {
+   "mes": "2024-02-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "49",
+   "cantidad": "277089"
+  },
+  {
+   "mes": "2024-03-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "7",
+   "cantidad": "108"
+  },
+  {
+   "mes": "2024-03-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "47",
+   "cantidad": "314108"
+  },
+  {
+   "mes": "2024-03-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "58",
+   "cantidad": "1694"
+  },
+  {
+   "mes": "2024-04-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "51",
+   "cantidad": "224233"
+  },
+  {
+   "mes": "2024-04-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "89",
+   "cantidad": "1598"
+  },
+  {
+   "mes": "2024-04-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "13",
+   "cantidad": "372"
+  },
+  {
+   "mes": "2024-05-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "9",
+   "cantidad": "116"
+  },
+  {
+   "mes": "2024-05-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "73",
+   "cantidad": "1470"
+  },
+  {
+   "mes": "2024-05-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "40",
+   "cantidad": "141129"
+  },
+  {
+   "mes": "2024-06-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "61",
+   "cantidad": "502161"
+  },
+  {
+   "mes": "2024-06-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "78",
+   "cantidad": "1923"
+  },
+  {
+   "mes": "2024-06-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "16",
+   "cantidad": "289"
+  },
+  {
+   "mes": "2024-07-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "112",
+   "cantidad": "2315"
+  },
+  {
+   "mes": "2024-07-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "9",
+   "cantidad": "102"
+  },
+  {
+   "mes": "2024-07-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "41",
+   "cantidad": "513610"
+  },
+  {
+   "mes": "2024-08-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "51",
+   "cantidad": "377366"
+  },
+  {
+   "mes": "2024-08-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "75",
+   "cantidad": "1442"
+  },
+  {
+   "mes": "2024-08-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "7",
+   "cantidad": "116"
+  },
+  {
+   "mes": "2024-09-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "16",
+   "cantidad": "446"
+  },
+  {
+   "mes": "2024-09-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "75",
+   "cantidad": "1623"
+  },
+  {
+   "mes": "2024-09-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "26",
+   "cantidad": "156780"
+  },
+  {
+   "mes": "2024-10-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "7",
+   "cantidad": "60"
+  },
+  {
+   "mes": "2024-10-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "70",
+   "cantidad": "183386"
+  },
+  {
+   "mes": "2024-10-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "72",
+   "cantidad": "1608"
+  },
+  {
+   "mes": "2024-11-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "116",
+   "cantidad": "2318"
+  },
+  {
+   "mes": "2024-11-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "25",
+   "cantidad": "429"
+  },
+  {
+   "mes": "2024-11-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "23",
+   "cantidad": "121902"
+  },
+  {
+   "mes": "2024-12-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "33",
+   "cantidad": "77350"
+  },
+  {
+   "mes": "2024-12-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "114",
+   "cantidad": "3555"
+  },
+  {
+   "mes": "2024-12-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "24",
+   "cantidad": "523"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "59",
+   "cantidad": "921"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "67",
+   "cantidad": "395455"
+  },
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "10",
+   "cantidad": "148"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "42",
+   "cantidad": "144701"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "14",
+   "cantidad": "146"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "70",
+   "cantidad": "1762"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "55",
+   "cantidad": "1197"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "23",
+   "cantidad": "119840"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "12",
+   "cantidad": "383"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "71",
+   "cantidad": "2023"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "59",
+   "cantidad": "497836"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "16",
+   "cantidad": "304"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "89",
+   "cantidad": "2220"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "44",
+   "cantidad": "199845"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "19",
+   "cantidad": "567"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "73",
+   "cantidad": "1587"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "11",
+   "cantidad": "144"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "72",
+   "cantidad": "459855"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "85",
+   "cantidad": "2627"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "66",
+   "cantidad": "529157"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "8",
+   "cantidad": "372"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "14",
+   "cantidad": "399"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "21",
+   "cantidad": "97883"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "78",
+   "cantidad": "1551"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "31",
+   "cantidad": "284703"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "93",
+   "cantidad": "3049"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "20",
+   "cantidad": "380"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "65",
+   "cantidad": "1322"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "9",
+   "cantidad": "208"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "67",
+   "cantidad": "720561"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "40",
+   "cantidad": "199061"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "14",
+   "cantidad": "353"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "119",
+   "cantidad": "2341"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "80",
+   "cantidad": "2018"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "17",
+   "cantidad": "294"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "56",
+   "cantidad": "206350"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "13",
+   "cantidad": "214"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "56",
+   "cantidad": "1221"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "84",
+   "cantidad": "308850"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "13",
+   "cantidad": "446"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "48",
+   "cantidad": "305173"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "60",
+   "cantidad": "1145"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "14",
+   "cantidad": "386"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "42",
+   "cantidad": "889902"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "101",
+   "cantidad": "2022"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "130",
+   "cantidad": "3577"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "19",
+   "cantidad": "254"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "55",
+   "cantidad": "483144"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "26",
+   "cantidad": "691"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "62",
+   "cantidad": "202309"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "147",
+   "cantidad": "3444"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "97",
+   "cantidad": "2441"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "25",
+   "cantidad": "287820"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "16",
+   "cantidad": "307"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "120",
+   "cantidad": "4090"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "26",
+   "cantidad": "524"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "64",
+   "cantidad": "1538176"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "39",
+   "cantidad": "131420"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "9",
+   "cantidad": "54"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "75",
+   "cantidad": "1894"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "12",
+   "cantidad": "443"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "54",
+   "cantidad": "917049"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "109",
+   "cantidad": "3102"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "15",
+   "cantidad": "517"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "54",
+   "cantidad": "766943"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "77",
+   "cantidad": "1700"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "104",
+   "cantidad": "2022"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "24",
+   "cantidad": "605"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "35",
+   "cantidad": "578496"
+  },
+  {
+   "mes": "2026-12-01T00:00:00.000",
+   "tipo_de_solicitud": "URGENCIA CLÍNICA",
+   "autorizaciones": "6",
+   "cantidad": "153"
+  },
+  {
+   "mes": "2026-12-01T00:00:00.000",
+   "tipo_de_solicitud": "MÁS DE UN PACIENTE",
+   "autorizaciones": "22",
+   "cantidad": "70085"
+  },
+  {
+   "mes": "2026-12-01T00:00:00.000",
+   "tipo_de_solicitud": "PACIENTE ESPECIFICO",
+   "autorizaciones": "34",
+   "cantidad": "423"
+  }
+ ]
+}
