@@ -2,13 +2,13 @@
  "id": "95c7-mm6s",
  "nombre": "TRATA DE PERSONAS",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.868,
+ "puntaje": 3.864,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/95c7-mm6s",
  "descripcion": "Trata de personas: se incluyen dos delitos (tráfico de migrantes, trata de personas), comprendidos en el Título III del Capitulo quinto del Código penal. Estos delitos se consideraron debido a su relación con la autonomía personal, especialmente en las zonas de frontera.\n\n•\tTráfico de migrantes (Art",
- "dias_desde_actualizacion": 10,
- "vistas_mes": 158,
+ "dias_desde_actualizacion": 11,
+ "vistas_mes": 156,
  "categoria": "Seguridad y Defensa",
  "fechas": [
   "fecha_hecho"
@@ -16,13 +16,13 @@
  "_anios": [],
  "familia": "Seguridad y Defensa",
  "columnas": {
-  "cantidad": "Number",
   "cod_depto": "Text",
-  "municipio": "Text",
-  "cod_muni": "Text",
   "fecha_hecho": "Calendar date",
-  "departamento": "Text",
-  "descripcion_conducta": "Text"
+  "cod_muni": "Text",
+  "descripcion_conducta": "Text",
+  "municipio": "Text",
+  "cantidad": "Number",
+  "departamento": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
@@ -98,5 +98,5 @@
   ],
   "filas_total": 5354
  },
- "extraido": "2026-12-27T07:54:26.715588+00:00"
+ "extraido": "2026-12-27T17:00:04.698484+00:00"
 }

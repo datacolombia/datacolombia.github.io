@@ -2,13 +2,13 @@
  "id": "ccvq-rp9s",
  "nombre": "Temperatura Máxima del Aire",
  "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM, Bogotá D.C.",
- "puntaje": 4.03765,
+ "puntaje": 4.035349999999999,
  "en_catalogo": false,
  "busqueda": "calidad del aire",
  "url": "https://www.datos.gov.co/d/ccvq-rp9s",
  "descripcion": "Contiene datos de la temperatura máxima del aire registrada cada hora en diferentes estaciones meteorológicas ubicadas en el territorio colombiano. Los cuales han sido verificados mediante un control de calidad básico, de acuerdo con las recomendaciones de la Organización Meteorológica Mundial (OMM)",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 463,
+ "vistas_mes": 459,
  "categoria": "Ambiente y Desarrollo Sostenible",
  "fechas": [
   "fechaobservacion"
@@ -16,18 +16,18 @@
  "_anios": [],
  "familia": "calidad del aire",
  "columnas": {
-  "latitud": "Number",
-  "departamento": "Text",
   "nombreestacion": "Text",
-  "unidadmedida": "Text",
-  "valorobservado": "Number",
-  "codigosensor": "Text",
-  "descripcionsensor": "Text",
-  "longitud": "Number",
-  "fechaobservacion": "Calendar date",
   "codigoestacion": "Text",
+  "departamento": "Text",
+  "latitud": "Number",
   "municipio": "Text",
-  "zonahidrografica": "Text"
+  "zonahidrografica": "Text",
+  "valorobservado": "Number",
+  "unidadmedida": "Text",
+  "descripcionsensor": "Text",
+  "codigosensor": "Text",
+  "fechaobservacion": "Calendar date",
+  "longitud": "Number"
  },
  "perfil": {
   "columna_fecha": "fechaobservacion",
@@ -57,7 +57,7 @@
    "2026-09": 194973,
    "2026-10": 216032,
    "2026-11": 195592,
-   "2026-12": 195424
+   "2026-12": 203343
   },
   "variacion_interanual_3m": -9.7,
   "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
@@ -65,7 +65,7 @@
    "mes": "2025-01",
    "z": 2.36
   },
-  "ultimo_mes_vs_anio_anterior_pct": -21.7,
+  "ultimo_mes_vs_anio_anterior_pct": -18.5,
   "ultimo_mes_posible_preliminar": false,
   "categoria": "departamento",
   "top_12_meses": [
@@ -87,7 +87,7 @@
    ],
    [
     "Antioquia",
-    105992
+    106832
    ],
    [
     "TOLIMA",
@@ -99,10 +99,10 @@
    ],
    [
     "Boyacá",
-    92131
+    92938
    ]
   ],
-  "filas_total": 28305513
+  "filas_total": 28313432
  },
- "extraido": "2026-12-27T07:54:26.715588+00:00"
+ "extraido": "2026-12-27T17:00:04.698484+00:00"
 }

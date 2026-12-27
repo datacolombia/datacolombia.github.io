@@ -2,13 +2,13 @@
  "id": "g4ch-dnpp",
  "nombre": "Capacitaciones Iniciativa Datos Abiertos de Colombia",
  "entidad": "Ministerio de Tecnologías de la Información y las Comunicaciones - MinTIC, Bogotá D.C.",
- "puntaje": 3.542,
+ "puntaje": 3.54,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/g4ch-dnpp",
  "descripcion": "Listado de Capacitaciones Nacionales y Territoriales realizadas por la iniciativa de Datos Abiertos para diferentes Entidades, Sociedad Civil, Desarrolladores y otros Actores.",
  "dias_desde_actualizacion": 3,
- "vistas_mes": 202,
+ "vistas_mes": 201,
  "categoria": "Ciencia, Tecnología e Innovación",
  "fechas": [
   "fecha_evento"
@@ -16,24 +16,24 @@
  "_anios": [],
  "familia": "Ciencia, Tecnología e Innovación",
  "columnas": {
-  "municipio": "Text",
-  "cod_municipio": "Text",
-  "fecha_evento": "Calendar date",
-  "numero_de_asistentes": "Number",
-  "datos_adjuntos": "Text",
-  "tipo_de_publico": "Text",
+  "entidad_solicitante": "Text",
+  "responsable_gobierno_digital": "Text",
+  "linea_accion": "Text",
   "observaciones": "Text",
   "tipo_de_evento": "Text",
-  "cod_depto": "Text",
-  "responsable_gobierno_digital": "Text",
-  "entidad_solicitante": "Text",
-  "linea_accion": "Text",
-  "tematica": "Text",
-  "satisfacci_n": "Text",
-  "orden_entidad": "Text",
-  "mes": "Text",
+  "a_o": "Text",
   "departamento": "Text",
-  "a_o": "Text"
+  "tipo_de_publico": "Text",
+  "municipio": "Text",
+  "cod_municipio": "Text",
+  "satisfacci_n": "Text",
+  "datos_adjuntos": "Text",
+  "fecha_evento": "Calendar date",
+  "orden_entidad": "Text",
+  "numero_de_asistentes": "Number",
+  "mes": "Text",
+  "cod_depto": "Text",
+  "tematica": "Text"
  },
  "perfil": {
   "columna_fecha": "fecha_evento",
@@ -81,5 +81,5 @@
   ],
   "filas_total": 1514
  },
- "extraido": "2026-12-27T07:54:26.715588+00:00"
+ "extraido": "2026-12-27T17:00:04.698484+00:00"
 }

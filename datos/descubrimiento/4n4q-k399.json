@@ -8,30 +8,30 @@
  "url": "https://www.datos.gov.co/d/4n4q-k399",
  "descripcion": "Registro de las Multas y Sanciones generadas en la plataforma SECOP I",
  "dias_desde_actualizacion": 14,
- "vistas_mes": 1716,
+ "vistas_mes": 1718,
  "categoria": "Estadísticas Nacionales",
  "fechas": [
-  "fecha_de_firmeza",
   "fecha_de_publicacion",
+  "fecha_de_firmeza",
   "fecha_de_cargue"
  ],
  "_anios": [],
  "familia": "contratación",
  "columnas": {
-  "orden": "Text",
-  "nit_entidad": "Text",
-  "documento_contratista": "Text",
-  "municipio": "Text",
-  "ruta_de_proceso": "Text",
-  "nivel": "Text",
-  "fecha_de_firmeza": "Calendar date",
-  "fecha_de_publicacion": "Calendar date",
-  "fecha_de_cargue": "Calendar date",
   "numero_de_resolucion": "Text",
+  "ruta_de_proceso": "Text",
+  "documento_contratista": "Text",
+  "fecha_de_publicacion": "Calendar date",
+  "numero_de_contrato": "Text",
+  "fecha_de_firmeza": "Calendar date",
+  "fecha_de_cargue": "Calendar date",
+  "orden": "Text",
   "nombre_entidad": "Text",
+  "municipio": "Text",
+  "nivel": "Text",
   "nombre_contratista": "Text",
-  "valor_sancion": "Number",
-  "numero_de_contrato": "Text"
+  "nit_entidad": "Text",
+  "valor_sancion": "Number"
  },
  "perfil": {
   "columna_fecha": "fecha_de_publicacion",
@@ -84,5 +84,5 @@
   ],
   "filas_total": 1720
  },
- "extraido": "2026-12-27T07:54:26.715588+00:00"
+ "extraido": "2026-12-27T17:00:04.698484+00:00"
 }

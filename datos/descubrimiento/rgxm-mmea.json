@@ -2,125 +2,125 @@
  "id": "rgxm-mmea",
  "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
- "puntaje": 3.8260499999999995,
+ "puntaje": 3.8249,
  "en_catalogo": false,
  "busqueda": "SIVIGILA eventos de interés en salud pública",
  "url": "https://www.datos.gov.co/d/rgxm-mmea",
  "descripcion": "Procesos de compra pública hechos a través de procesos de agregacion de la demanda en acuerdos marco, en la plataforma de Tienda Virtual del Estado Colombiano",
  "dias_desde_actualizacion": 0,
- "vistas_mes": 2209,
+ "vistas_mes": 2205,
  "categoria": "Estadísticas Nacionales",
  "fechas": [
-  "fecha_vence",
   "fecha_creacion_solicitud_inicial",
+  "fecha_vence",
   "fecha"
  ],
  "_anios": [],
  "familia": "SIVIGILA eventos de interés en salud pública",
  "columnas": {
-  "espostconflicto": "Text",
-  "fecha_vence": "Calendar date",
-  "nit_entidad": "Text",
-  "entidad_obigada": "Text",
-  "origen_recursos": "Text",
   "ciudad": "Text",
-  "orden_de_la_entidad": "Text",
-  "nit_proveedor": "Text",
-  "identificador_de_la_orden": "Text",
-  "sector_de_la_entidad": "Text",
-  "solicitante": "Text",
-  "a_o": "Number",
-  "proveedor": "Text",
-  "entidad": "Text",
-  "id_entidad": "Text",
-  "agregacion": "Text",
+  "nit_entidad": "Text",
   "fecha_creacion_solicitud_inicial": "Calendar date",
   "items_solicitud_inicial": "Text",
   "solicitud": "Number",
-  "departamento": "Text",
-  "total": "Number",
   "rama_de_la_entidad": "Text",
+  "fecha_vence": "Calendar date",
+  "origen_recursos": "Text",
+  "identificador_de_la_orden": "Text",
+  "sector_de_la_entidad": "Text",
+  "id_entidad": "Text",
   "estado": "Text",
   "total_solicitud_inicial": "Number",
-  "fecha": "Calendar date",
-  "destinacion_gasto": "Text",
   "actividad_economica_proveedor": "Text",
-  "items": "Text"
+  "entidad": "Text",
+  "destinacion_gasto": "Text",
+  "nit_proveedor": "Text",
+  "agregacion": "Text",
+  "items": "Text",
+  "a_o": "Number",
+  "orden_de_la_entidad": "Text",
+  "espostconflicto": "Text",
+  "departamento": "Text",
+  "total": "Number",
+  "solicitante": "Text",
+  "proveedor": "Text",
+  "fecha": "Calendar date",
+  "entidad_obigada": "Text"
  },
  "perfil": {
-  "columna_fecha": "fecha_vence",
+  "columna_fecha": "fecha_creacion_solicitud_inicial",
   "serie_mensual": {
-   "2024-11": 42,
-   "2024-12": 62,
-   "2025-01": 10,
-   "2025-02": 15,
-   "2025-03": 12,
-   "2025-04": 19,
-   "2025-05": 14,
-   "2025-06": 33,
-   "2025-07": 29,
-   "2025-08": 41,
-   "2025-09": 71,
-   "2025-10": 67,
-   "2025-11": 103,
-   "2025-12": 279,
-   "2026-01": 18,
-   "2026-02": 163,
-   "2026-03": 431,
-   "2026-04": 599,
-   "2026-05": 682,
-   "2026-06": 774,
-   "2026-07": 813,
-   "2026-08": 798,
-   "2026-09": 1079,
-   "2026-10": 999,
-   "2026-11": 1610,
-   "2026-12": 2260
+   "2024-11": 2072,
+   "2024-12": 2408,
+   "2025-01": 683,
+   "2025-02": 1383,
+   "2025-03": 1518,
+   "2025-04": 1098,
+   "2025-05": 523,
+   "2025-06": 845,
+   "2025-07": 1384,
+   "2025-08": 1310,
+   "2025-09": 1552,
+   "2025-10": 1609,
+   "2025-11": 1951,
+   "2025-12": 2356,
+   "2026-01": 667,
+   "2026-02": 1386,
+   "2026-03": 1442,
+   "2026-04": 1036,
+   "2026-05": 1008,
+   "2026-06": 820,
+   "2026-07": 995,
+   "2026-08": 719,
+   "2026-09": 965,
+   "2026-10": 995,
+   "2026-11": 1285,
+   "2026-12": 1094
   },
-  "variacion_interanual_3m": 1430.3,
+  "variacion_interanual_3m": -36.5,
   "periodo_variacion": "2026-09…2026-11 vs 2025-09…2025-11",
   "mes_atipico": {
-   "mes": "2026-11",
-   "z": 2.9
+   "mes": "2024-12",
+   "z": 2.25
   },
-  "ultimo_mes_vs_anio_anterior_pct": 710.0,
-  "ultimo_mes_posible_preliminar": false,
+  "ultimo_mes_vs_anio_anterior_pct": -53.6,
+  "ultimo_mes_posible_preliminar": true,
   "categoria": "departamento",
   "top_12_meses": [
    [
     "No definido",
-    4983
+    4425
    ],
    [
     "Bogotá, D.C.",
-    4299
+    3271
    ],
    [
     "Cundinamarca",
-    913
+    692
    ],
    [
     "Antioquia",
-    672
+    519
    ],
    [
     "Valle del Cauca",
-    652
-   ],
-   [
-    "Boyacá",
-    379
+    501
    ],
    [
     "Tolima",
-    375
+    309
+   ],
+   [
+    "Boyacá",
+    304
    ],
    [
     "Meta",
-    325
+    271
    ]
   ],
   "filas_total": 174017
  },
- "extraido": "2026-12-27T07:54:26.715588+00:00"
+ "extraido": "2026-12-27T17:00:04.698484+00:00"
 }

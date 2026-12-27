@@ -17,14 +17,14 @@
  ],
  "familia": "Norte de Santander",
  "columnas": {
-  "a_o": "Number",
-  "sede_educativa": "Text",
-  "municipio": "Text",
-  "total_asignados_preparado": "Number",
-  "zona": "Text",
-  "total_asignados": "Number",
   "institucion_educativa": "Text",
-  "total_asignados_cct_almuerzo": "Number"
+  "total_asignados_cct_almuerzo": "Number",
+  "a_o": "Number",
+  "total_asignados": "Number",
+  "total_asignados_preparado": "Number",
+  "municipio": "Text",
+  "sede_educativa": "Text",
+  "zona": "Text"
  },
  "perfil": {
   "columna_anio": "a_o",
@@ -70,5 +70,5 @@
   ],
   "filas_total": 3724
  },
- "extraido": "2026-12-27T07:54:26.715588+00:00"
+ "extraido": "2026-12-27T17:00:04.698484+00:00"
 }

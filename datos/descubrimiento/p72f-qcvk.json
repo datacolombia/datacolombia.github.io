@@ -2,13 +2,13 @@
  "id": "p72f-qcvk",
  "nombre": "ERRADICACIÓN",
  "entidad": "Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C.",
- "puntaje": 3.713,
+ "puntaje": 3.711,
  "en_catalogo": false,
  "busqueda": null,
  "url": "https://www.datos.gov.co/d/p72f-qcvk",
  "descripcion": "Es la eliminación física o afectación directa de los cultivos ilícitos. Se ejecuta a través del empleo de diferentes modalidades que buscan la disminución de este tipo de plantaciones. La unidad de medida corresponde a hectáreas (ha).",
- "dias_desde_actualizacion": 10,
- "vistas_mes": 256,
+ "dias_desde_actualizacion": 11,
+ "vistas_mes": 254,
  "categoria": "Seguridad y Defensa",
  "fechas": [
   "fecha_hecho"
@@ -16,14 +16,14 @@
  "_anios": [],
  "familia": "Seguridad y Defensa",
  "columnas": {
-  "cod_depto": "Text",
   "departamento": "Text",
-  "tipo_de_cultivo": "Text",
+  "cod_muni": "Text",
   "cantidad": "Number",
   "municipio": "Text",
-  "fecha_hecho": "Calendar date",
-  "cod_muni": "Text",
-  "unidad": "Text"
+  "cod_depto": "Text",
+  "tipo_de_cultivo": "Text",
+  "unidad": "Text",
+  "fecha_hecho": "Calendar date"
  },
  "perfil": {
   "columna_fecha": "fecha_hecho",
@@ -90,5 +90,5 @@
   ],
   "filas_total": 146342
  },
- "extraido": "2026-12-27T07:54:26.715588+00:00"
+ "extraido": "2026-12-27T17:00:04.698484+00:00"
 }

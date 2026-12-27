@@ -2,13 +2,13 @@
  "id": "cse2-r5ue",
  "nombre": "GRUPOS DE INVESTIGACIÓN IUB",
  "entidad": "Institución Universitaria ITSA de Barranquilla, Atlántico",
- "puntaje": 5.1152,
+ "puntaje": 5.1106,
  "en_catalogo": false,
  "busqueda": "grupos de investigación",
  "url": "https://www.datos.gov.co/d/cse2-r5ue",
  "descripcion": "Los grupos de investigación son colectivos interdisciplinares de docentes e investigadores de la Institución Universitaria de Barranquilla IUB, quienes trabajan en la formulación de soluciones a problemas de interés social y productivo del entorno.",
- "dias_desde_actualizacion": 61,
- "vistas_mes": 219,
+ "dias_desde_actualizacion": 62,
+ "vistas_mes": 217,
  "categoria": "Educación",
  "fechas": [],
  "anual": true,
@@ -19,13 +19,13 @@
  "columnas": {
   "nombre_del_producto": "Text",
   "grupo_de_investigaci_n": "Text",
-  "categor_a_1": "Text",
-  "registro_de_colciencias": "Text",
-  "linea_de_investigaci_n": "Text",
   "categor_a": "Text",
-  "a_o": "Number",
+  "registro_de_colciencias": "Text",
+  "tipolog_a": "Text",
   "lider": "Text",
-  "tipolog_a": "Text"
+  "a_o": "Number",
+  "categor_a_1": "Text",
+  "linea_de_investigaci_n": "Text"
  },
  "perfil": {
   "columna_anio": "a_o",
@@ -54,5 +54,5 @@
   ],
   "filas_total": 83
  },
- "extraido": "2026-12-27T07:54:26.715588+00:00"
+ "extraido": "2026-12-27T17:00:04.698484+00:00"
 }

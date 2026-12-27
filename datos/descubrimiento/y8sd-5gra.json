@@ -2,13 +2,13 @@
  "id": "y8sd-5gra",
  "nombre": "Estadísticas de conexiones a las Zonas WiFi Gratuitas por municipio y ubicación departamento de Risaralda",
  "entidad": "Gobernación de Risaralda",
- "puntaje": 4.659799999999999,
+ "puntaje": 4.6713,
  "en_catalogo": false,
  "busqueda": "conectividad internet",
  "url": "https://www.datos.gov.co/d/y8sd-5gra",
  "descripcion": "Información estadística mensual sobre la cantidad de conexiones registradas en el portal cautivo en las zonas WiFi gratuitas del departamento de Risaralda, desagregada por municipio, ubicación y mes.",
- "dias_desde_actualizacion": 12,
- "vistas_mes": 38,
+ "dias_desde_actualizacion": 13,
+ "vistas_mes": 39,
  "categoria": "Ciencia, Tecnología e Innovación",
  "fechas": [],
  "anual": true,
@@ -17,11 +17,11 @@
  ],
  "familia": "conectividad internet",
  "columnas": {
-  "conexiones": "Number",
+  "ano": "Number",
+  "mes": "Text",
   "municipio": "Text",
   "zona_wifi": "Text",
-  "ano": "Number",
-  "mes": "Text"
+  "conexiones": "Number"
  },
  "perfil": {
   "columna_anio": "ano",
@@ -66,5 +66,5 @@
   ],
   "filas_total": 791
  },
- "extraido": "2026-12-27T07:54:26.715588+00:00"
+ "extraido": "2026-12-27T17:00:04.698484+00:00"
 }
