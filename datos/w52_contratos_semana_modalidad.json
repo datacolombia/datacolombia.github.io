@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=modalidad_de_contratacion%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272026-12-14T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-21T00%3A00%3A00%27&%24group=modalidad_de_contratacion&%24order=contratos+desc&%24limit=50",
- "extraido": "2026-12-27T13:22:43.117318+00:00",
+ "extraido": "2026-12-28T07:54:55.766204+00:00",
  "meta": {
   "id": "jbjy-vk9h",
   "nombre": "SECOP II - Contratos Electrónicos",
@@ -22,8 +22,8 @@
  "filas": [
   {
    "modalidad_de_contratacion": "Contratación directa",
-   "contratos": "4292",
-   "valor": "1044471204835.60"
+   "contratos": "4293",
+   "valor": "1044472854835.60"
   },
   {
    "modalidad_de_contratacion": "Mínima cuantía",
@@ -33,7 +33,7 @@
   {
    "modalidad_de_contratacion": "Contratación régimen especial",
    "contratos": "1560",
-   "valor": "529808307744.95"
+   "valor": "529809884035.95"
   },
   {
    "modalidad_de_contratacion": "Selección abreviada subasta inversa",
@@ -67,8 +67,8 @@
   },
   {
    "modalidad_de_contratacion": "No Definido",
-   "contratos": "52",
-   "valor": "23241382497.57"
+   "contratos": "51",
+   "valor": "23239732497.57"
   },
   {
    "modalidad_de_contratacion": "Licitación pública Obra Publica",

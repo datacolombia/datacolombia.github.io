@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=departamento%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=fecha_de_firma+%3E%3D+%272026-12-14T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-21T00%3A00%3A00%27&%24group=departamento&%24order=contratos+desc&%24limit=100",
- "extraido": "2026-12-27T13:21:49.948237+00:00",
+ "extraido": "2026-12-28T07:54:53.659103+00:00",
  "meta": {
   "id": "jbjy-vk9h",
   "nombre": "SECOP II - Contratos Electrónicos",
@@ -23,7 +23,7 @@
   {
    "departamento": "Distrito Capital de Bogotá",
    "contratos": "1972",
-   "valor": "1227894994073.33"
+   "valor": "1227895070364.33"
   },
   {
    "departamento": "Antioquia",
@@ -48,7 +48,7 @@
   {
    "departamento": "Cundinamarca",
    "contratos": "582",
-   "valor": "118893528076.78"
+   "valor": "118895028076.78"
   },
   {
    "departamento": "Boyacá",
