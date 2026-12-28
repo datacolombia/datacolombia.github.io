@@ -1,0 +1,134 @@
+{
+ "codigo": "DC-026",
+ "estado": "listo",
+ "publicar_en": "2026-12-28T12:40:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Días de 35 °C o más en la semana de Navidad de 2026 frente a la misma semana de 2025 (temperatura máxima del aire)",
+ "enfoque": "ultima_semana",
+ "territorio": "Colombia (estaciones del IDEAM)",
+ "seccion": "ambiente",
+ "codigo_seccion": "AMB",
+ "serie": "dato-de-hoy",
+ "bolsillo": false,
+ "formato": "H",
+ "apertura": "portada",
+ "sonido": "piano",
+ "duracion": "corta",
+ "fondo": "navy",
+ "transicion": "fundido",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-12-26",
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "Del 21 al 26 de diciembre, 259 estaciones del IDEAM marcaron 35 °C o más 276 veces; en los mismos días de 2025, 93."
+ },
+ "giro": {
+  "tipo": 3,
+  "texto": "El punto más caliente no estuvo en La Guajira: El Guamo, en Bolívar, llegó a 40,2 °C el 21 de diciembre."
+ },
+ "limite": {
+  "tipo": 1,
+  "texto": "La base llega con rezago: el domingo 27 todavía no está publicado y puede sumar casos."
+ },
+ "pregunta_publico": "¿Qué temperatura marcó su ciudad en Navidad?",
+ "ab": null,
+ "cambio": "Cifras recalculadas el 28 dic. con la base refrescada (actualizada el 27 dic. 11:47 UTC; llega hasta el sábado 26, así que la semana va del lunes 21 al sábado 26). Misma muestra en ambos años: solo las 259 estaciones con datos válidos los dos años, así que la cuenta pasa de 343 frente a 118 (todas las estaciones de cada año) a 276 frente a 93; Nochebuena, 58 frente a 17. Giro: Puerto Libertador (Córdoba), que el plan daba como máxima de la semana (40,5 °C), se descarta por valores atípicos: sus mínimas diarias de 28,5 a 30,3 °C en la base de temperatura media (sbwg-7ju4) son las más altas del país, el mismo patrón que llevó a excluir El Carmen de Bolívar en DC-023; además no tiene datos en 2025. La máxima pasa a El Guamo (Bolívar), 40,2 °C el 21 de diciembre, con mínimas de 22 a 24 °C. Histograma de 6 días (21 a 26), no de 7. Sin foto: no llegó y el banco no tiene una del tema.",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "histograma3d",
+   "contenido": "Histograma 3D: estaciones comparables con máxima de 35 °C o más por día, filas 2025 y 2026, columnas 21 a 26 de diciembre; foco en el 24 de diciembre de 2026 (58 frente a 17)"
+  },
+  {
+   "escena": 2,
+   "tipo": "cifra",
+   "contenido": "276 frente a 93: veces que una de las 259 estaciones comparables marcó 35 °C o más (21–26 dic.)"
+  },
+  {
+   "escena": 3,
+   "tipo": "cifra",
+   "contenido": "Giro: 40,2 °C en El Guamo (Bolívar) el 21 de diciembre"
+  },
+  {
+   "escena": 4,
+   "tipo": "frase",
+   "contenido": "Límite: falta el domingo 27"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+   "dataset": "ccvq-rp9s",
+   "nombre": "Temperatura Máxima del Aire (14 al 26 de diciembre de 2026, máxima diaria por estación)",
+   "consulta": "datos/w53_tmax_estacion_dia_2026.json"
+  },
+  {
+   "entidad": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+   "dataset": "ccvq-rp9s",
+   "nombre": "Temperatura Máxima del Aire (21 al 28 de diciembre de 2025, máxima diaria por estación)",
+   "consulta": "datos/w53_tmax_estacion_dia_2025.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "Casi el triple",
+   "de días de 35 °C"
+  ],
+  "tema": "El dato de hoy · Temperatura",
+  "hallazgo_num": "276",
+  "hallazgo_txt": "veces con 35 °C o más; 93 en 2025",
+  "periodo": "21 al 26 dic. 2026",
+  "fecha": "28 dic. 2026",
+  "lectura": "259 estaciones comparables; falta el domingo 27.",
+  "entidades": "Instituto de Hidrología, Meteorología y Estudios Ambientales",
+  "grafica": 0
+ },
+ "escenas": [
+  {
+   "narracion": "En Navidad, las estaciones marcaron 35 grados o más casi el triple de veces que hace un año.",
+   "min": 4.4
+  },
+  {
+   "narracion": "Fueron doscientas setenta y seis, frente a noventa y tres.",
+   "min": 3.8
+  },
+  {
+   "narracion": "El punto más caliente: El Guamo, en Bolívar, con más de 40 grados.",
+   "min": 3.8
+  },
+  {
+   "narracion": "Falta el domingo, y la cuenta puede subir.",
+   "min": 3.2
+  }
+ ],
+ "cierre": 2.0,
+ "expediente": {
+  "pregunta": "¿Cuántas veces marcaron las estaciones del IDEAM 35 °C o más en la semana de Navidad y cómo se compara con la misma semana de 2025?",
+  "metodo": "Temperatura máxima diaria por estación del conjunto Temperatura Máxima del Aire del IDEAM (ccvq-rp9s), calculada en la consulta como el valor más alto de las lecturas de cada día (se excluyen en la consulta las lecturas fuera de −10 a 50 °C). Control de calidad: solo días con al menos 12 lecturas; se descartan los días con máxima de 0 °C o menos o de más de 45 °C; cada estación necesita al menos 5 de los 6 días. Periodo: 21 al 26 de diciembre de 2026 (lunes a sábado; la base aún no publica el domingo 27) frente al 21 al 26 de diciembre de 2025. Misma muestra: 259 estaciones con datos válidos en los dos años. Se cuenta un caso por estación y día cuando la máxima es de 35 °C o más (estación-día). Control de la máxima: se revisaron las mínimas diarias de las estaciones más calientes en la base Temperatura Ambiente del Aire del IDEAM (sbwg-7ju4, 7 al 20 de diciembre; consulta ya publicada en el expediente de DC-023, datos/w52_temp_dic2026_estacion_dia.json).",
+  "hallazgos": [
+   "Del 21 al 26 de diciembre de 2026, las 259 estaciones comparables marcaron 35 °C o más 276 veces (67 estaciones distintas); en los mismos días de 2025, 93 veces (35 estaciones).",
+   "El día con más estaciones sobre 35 °C fue el 24 de diciembre: 58 en 2026 frente a 17 en 2025.",
+   "Con todas las estaciones de cada año (319 en 2026 y 329 en 2025), la cuenta es de 342 frente a 117.",
+   "La mediana de la diferencia de la máxima media por estación frente a 2025 es de +2,5 °C; 235 de 259 estaciones fueron más cálidas.",
+   "Máxima de la semana (sin la estación atípica): 40,2 °C en El Guamo (Bolívar) el 21 de diciembre; 40,0 °C en Manatí (Atlántico) el 24 y en Fonseca (La Guajira) el 23.",
+   "Por departamento, entre las estaciones comparables: Cesar 33 veces (22 en 2025), Tolima 26, Bolívar 24 (12 en 2025), Córdoba 23 y Magdalena 23."
+  ],
+  "limitaciones": [
+   "La base llega con rezago: falta el domingo 27 de diciembre, que puede sumar casos cuando se publique.",
+   "Es una cuenta de estación-días: depende de cuántas estaciones reportan y dónde están; no mide la temperatura de todo el territorio.",
+   "Se excluye la estación de Puerto Libertador (Córdoba, 0025010010), que marcó entre 35,8 y 40,5 °C toda la semana: sus mínimas diarias (28,5 a 30,3 °C) son las más altas del país y no tiene datos en 2025.",
+   "La base no explica por qué hizo más calor; este análisis no atribuye la diferencia a un fenómeno climático."
+  ]
+ },
+ "hashtags": [
+  "#DataColombia",
+  "#Temperatura",
+  "#DatosAbiertos"
+ ],
+ "texto_publicacion": "Del 21 al 26 de diciembre de 2026, las estaciones meteorológicas del país marcaron 35 °C o más 276 veces, frente a 93 en los mismos días de 2025. El día con más estaciones sobre ese umbral fue el 24 de diciembre (58 frente a 17). La máxima de la semana fue 40,2 °C en El Guamo (Bolívar), el 21 de diciembre. Se cuentan 259 estaciones con datos válidos en los dos años, una vez por día; la base aún no publica el domingo 27.\nFuente: Instituto de Hidrología, Meteorología y Estudios Ambientales, datos abiertos en www.datos.gov.co. Consulta: 28 dic. 2026.\n#DataColombia #Temperatura #DatosAbiertos",
+ "texto_tiktok": "¿Hizo más calor esta Navidad que en 2025? Temperatura en Colombia, calor en diciembre, clima del Caribe. ¿Qué temperatura marcó su ciudad en Navidad?",
+ "texto_instagram": "La semana de Navidad tuvo casi el triple de días de 35 °C o más que la de 2025.\nDel 21 al 26 de diciembre, 259 estaciones del IDEAM con datos en los dos años marcaron ese umbral 276 veces; hace un año, 93. Fueron 67 estaciones distintas, frente a 35.\nEl histograma muestra cuántas estaciones pasaron de 35 °C cada día: el pico fue Nochebuena, con 58 (17 en 2025). La máxima, 40,2 °C en El Guamo (Bolívar).\nPara quien vive en zonas cálidas, fueron más días de calor fuerte. Falta el domingo 27, que puede sumar casos.",
+ "texto_threads": "Veces que una estación del IDEAM marcó 35 °C o más, del 21 al 26 de diciembre:\n2025: 93\n2026: 276\nNochebuena: 58 estaciones (17 en 2025)\nMáxima: 40,2 °C en El Guamo, Bolívar\n¿Qué temperatura marcó su ciudad en Navidad?",
+ "texto_facebook": "Bolívar: ¿hizo más calor en Navidad que hace un año? Sí: sus estaciones marcaron 35 °C o más 24 veces del 21 al 26 de diciembre, el doble que en 2025 (12), y El Guamo llegó a 40,2 °C.\nEn todo el país fueron 276 veces, frente a 93, en 259 estaciones comparables. Cesar sumó 33 y Córdoba 23. Falta el domingo 27, que la base aún no publica."
+}
