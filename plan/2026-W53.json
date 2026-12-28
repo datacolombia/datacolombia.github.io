@@ -93,7 +93,9 @@
      "Portada: termómetro callejero o aviso de temperatura al mediodía, o una calle con sombra marcada, vertical, sin rostros"
     ],
     "plazo": "2026-12-27 22:00"
-   }
+   },
+   "codigo": "DC-026",
+   "cambio": "Producido como DC-026 con la misma muestra en ambos años (259 estaciones comparables): 276 frente a 93 estación-días con 35 °C o más del 21 al 26 dic. (la base aún no trae el 27). Giro: Puerto Libertador se descarta por mínimas atípicas (28,5–30,3 °C); la máxima pasa a El Guamo (Bolívar), 40,2 °C el 21 dic. Duración real de unos 23 s (media, no corta): para cumplir el video corto de la semana, el reel del viernes 1 de enero debería quedar en 15–18 s."
   },
   {
    "fecha": "2026-12-29",
