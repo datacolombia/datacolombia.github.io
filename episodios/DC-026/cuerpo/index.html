@@ -287,7 +287,7 @@
         const P = { v: 0 }, foco = c.histograma3d_foco, maxB = foco ? B.find((b) => b.r === foco[0] && b.q === foco[1]) : B.reduce((a, b) => (b.v > a.v ? b : a));
         const EF = Hd.filas.map((f, r) => ({ r, e: E.etiqueta(f, "x3", E.sub) })), EC = Hd.columnas.map((f, q) => ({ q, e: E.etiqueta(f, "x3", E.sub) }));
         const EM = E.etiqueta(fmt(maxB.v, c.dec || 0), "l3", E.oscuro ? "#8fb8ff" : "#1f6fe0");
-        const draw = (k) => { if (foco) { const fx = maxB.m.position.x * k * 0.6, fz = maxB.m.position.z * k * 0.6; orbita(E.cam, k, -40, -15, 42, 28, 21, 13.5, [fx, 0.9, fz]); } else orbita(E.cam, k, -40, -24, 40, 32, 21, 18.5, [0, 0.9, 0]);
+        const draw = (k) => { if (foco) { const fx = maxB.m.position.x * k * 0.6, fz = maxB.m.position.z * k * 0.6; orbita(E.cam, k, -40, -15, 42, 28, 23, 17, [fx, 0.9, fz]); } else orbita(E.cam, k, -40, -24, 40, 32, 21, 18.5, [0, 0.9, 0]);
           B.forEach((b) => { const ret = Math.max(0, Math.min(1, P.v * 1.6 - (b.r + b.q) / (F + C) * 0.6)); b.m.scale.y = Math.max(1e-4, b.h * ret); }); E.R.render(E.S, E.cam);
           EF.forEach((t) => { const [x, y] = E.proy(-(C / 2) * s - 0.3, 0, (t.r - (F - 1) / 2) * s); Object.assign(t.e.style, { left: (x - 20) + "px", top: (y - 14) + "px", opacity: 1 }); });
           const paso = Math.ceil(C / 8); EC.forEach((t) => { const [x, y] = E.proy((t.q - (C - 1) / 2) * s, 0, (F / 2) * s + 0.3); Object.assign(t.e.style, { left: x + "px", top: (y + 4) + "px", opacity: t.q % paso === 0 ? 1 : 0 }); });
