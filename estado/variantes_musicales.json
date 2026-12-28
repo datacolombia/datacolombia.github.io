@@ -232,5 +232,14 @@
   "textura": "arpegio_lento",
   "timbre": "cristal",
   "nombre": "Do# menor · i-VI-III-VII · 63 BPM · arpegio lento · cristal"
+ },
+ "DC-026": {
+  "tonica": 1,
+  "modo": "menor",
+  "prog": "i-iv-i-V+",
+  "bpm": 68,
+  "textura": "arpegio_lento",
+  "timbre": "vidrio",
+  "nombre": "Do# menor · i-iv-i-V+ · 68 BPM · arpegio lento · vidrio"
  }
 }

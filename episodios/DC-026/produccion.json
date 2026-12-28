@@ -1,0 +1,93 @@
+{
+ "codigo": "DC-026",
+ "duracion": 23.12,
+ "T": [
+  0.0,
+  6.8,
+  11.33,
+  16.91,
+  20.57
+ ],
+ "caps": [
+  [
+   0.25,
+   2.11,
+   "En Navidad, las estaciones"
+  ],
+  [
+   2.11,
+   4.56,
+   "marcaron 35 grados o más casi el"
+  ],
+  [
+   4.56,
+   6.63,
+   "triple de veces que hace un año."
+  ],
+  [
+   7.09,
+   8.88,
+   "Fueron doscientas setenta y"
+  ],
+  [
+   8.88,
+   11.17,
+   "seis, frente a noventa y tres."
+  ],
+  [
+   11.61,
+   13.25,
+   "El punto más caliente:"
+  ],
+  [
+   13.25,
+   14.94,
+   "El Guamo, en Bolívar,"
+  ],
+  [
+   14.94,
+   16.75,
+   "con más de 40 grados."
+  ],
+  [
+   17.2,
+   18.56,
+   "Falta el domingo, y"
+  ],
+  [
+   18.56,
+   20.4,
+   "la cuenta puede subir."
+  ]
+ ],
+ "variante_musical": "Do# menor · i-iv-i-V+ · 68 BPM · arpegio lento · vidrio",
+ "texto_hablado": [
+  "En Navidad, las estaciones marcaron treinta y cinco grados o más casi el triple de veces que hace un año.",
+  "Fueron doscientas setenta y seis, frente a noventa y tres.",
+  "El punto más caliente: El Guamo, en Bolívar, con más de cuarenta grados.",
+  "Falta el domingo, y la cuenta puede subir."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-AMB-026",
+ "huella": {
+  "formato": "H",
+  "grafica": "histograma3d",
+  "apertura": "portada",
+  "duracion": "media",
+  "escenas": "cortes",
+  "fondo": "navy",
+  "camara": "cortes",
+  "sonido": "piano"
+ },
+ "miniatura_ms": 275,
+ "caracteres_voz": 280,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 23.12,
+  "lufs": -16.0,
+  "pico_dbfs": -3.6
+ },
+ "firma_video": 21.42
+}

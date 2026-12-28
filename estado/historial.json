@@ -836,6 +836,55 @@
     "camara": "cortes",
     "sonido": "pulso"
    }
+  },
+  {
+   "codigo": "DC-026",
+   "fecha": "2026-12-28",
+   "tema": "Días de 35 °C o más en la semana de Navidad de 2026 frente a la misma semana de 2025 (temperatura máxima del aire)",
+   "datasets": [
+    "ccvq-rp9s"
+   ],
+   "enfoque": "ultima_semana",
+   "territorio": "Colombia (estaciones del IDEAM)",
+   "periodo": "21 al 26 dic. 2026",
+   "hallazgo": "276 veces con 35 °C o más; 93 en 2025",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "histograma3d",
+     "contenido": "Histograma 3D: estaciones comparables con máxima de 35 °C o más por día, filas 2025 y 2026, columnas 21 a 26 de diciembre; foco en el 24 de diciembre de 2026 (58 frente a 17)"
+    },
+    {
+     "escena": 2,
+     "tipo": "cifra",
+     "contenido": "276 frente a 93: veces que una de las 259 estaciones comparables marcó 35 °C o más (21–26 dic.)"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "Giro: 40,2 °C en El Guamo (Bolívar) el 21 de diciembre"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Límite: falta el domingo 27"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "ambiente",
+   "huella": {
+    "formato": "H",
+    "grafica": "histograma3d",
+    "apertura": "portada",
+    "duracion": "media",
+    "escenas": "cortes",
+    "fondo": "navy",
+    "camara": "cortes",
+    "sonido": "piano"
+   }
   }
  ]
 }
