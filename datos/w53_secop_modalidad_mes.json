@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/p6dx-8zbt.json?%24select=date_trunc_ym%28fecha_de_publicacion_del%29+as+mes%2C+modalidad_de_contratacion%2C+count%28%2A%29+as+procesos%2C+sum%28precio_base%29+as+valor&%24where=fecha_de_publicacion_del+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+fecha_de_publicacion_del+%3C+%272027-01-01T00%3A00%3A00%27&%24group=mes%2C+modalidad_de_contratacion&%24order=mes&%24limit=5000",
- "extraido": "2026-12-28T07:56:37.110183+00:00",
+ "extraido": "2026-12-28T17:16:02.166325+00:00",
  "meta": {
   "id": "p6dx-8zbt",
   "nombre": "SECOP II - Procesos de Contratación",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-12-27T09:27:05+00:00",
+  "actualizado": "2026-12-28T13:19:29+00:00",
   "url": "https://www.datos.gov.co/d/p6dx-8zbt"
  },
  "filas": [

@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/g4ch-dnpp.json?%24select=entidad_solicitante%2C+departamento%2C+municipio%2C+tipo_de_evento%2C+tematica%2C+date_trunc_ymd%28fecha_evento%29+as+dia%2C+count%28%2A%29+as+eventos%2C+sum%28numero_de_asistentes%29+as+asistentes&%24where=fecha_evento+%3E%3D+%272026-10-01T00%3A00%3A00%27+AND+fecha_evento+%3C+%272026-11-01T00%3A00%3A00%27&%24group=entidad_solicitante%2C+departamento%2C+municipio%2C+tipo_de_evento%2C+tematica%2C+dia&%24order=eventos+desc&%24limit=500",
- "extraido": "2026-12-28T07:56:55.207171+00:00",
+ "extraido": "2026-12-28T17:18:15.812209+00:00",
  "meta": {
   "id": "g4ch-dnpp",
   "nombre": "Capacitaciones Iniciativa Datos Abiertos de Colombia",
