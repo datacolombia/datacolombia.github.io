@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=date_trunc_ymd%28fecha%29+as+dia%2C+count%28%2A%29+as+ordenes%2C+sum%28total%29+as+valor&%24where=fecha+%3E%3D+%272024-11-01T00%3A00%3A00%27&%24group=dia&%24order=dia&%24limit=2000",
- "extraido": "2026-12-28T17:20:37.209154+00:00",
+ "extraido": "2026-12-29T08:05:56.713190+00:00",
  "meta": {
   "id": "rgxm-mmea",
   "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-12-28T07:53:45+00:00",
+  "actualizado": "2026-12-29T07:42:49+00:00",
   "url": "https://www.datos.gov.co/d/rgxm-mmea"
  },
  "filas": [
@@ -1918,7 +1918,7 @@
   {
    "dia": "2025-12-22T00:00:00.000",
    "ordenes": "71",
-   "valor": "12927083251"
+   "valor": "13633083251"
   },
   {
    "dia": "2025-12-23T00:00:00.000",
@@ -2183,12 +2183,12 @@
   {
    "dia": "2026-02-19T00:00:00.000",
    "ordenes": "63",
-   "valor": "10862969573"
+   "valor": "10860335323"
   },
   {
    "dia": "2026-02-20T00:00:00.000",
    "ordenes": "115",
-   "valor": "12664975387"
+   "valor": "12949484541"
   },
   {
    "dia": "2026-02-21T00:00:00.000",
@@ -2523,7 +2523,7 @@
   {
    "dia": "2026-04-30T00:00:00.000",
    "ordenes": "96",
-   "valor": "23864057725"
+   "valor": "23874057725"
   },
   {
    "dia": "2026-05-01T00:00:00.000",
@@ -2878,7 +2878,7 @@
   {
    "dia": "2026-07-17T00:00:00.000",
    "ordenes": "61",
-   "valor": "35602322687"
+   "valor": "39953026240"
   },
   {
    "dia": "2026-07-18T00:00:00.000",
@@ -3473,7 +3473,7 @@
   {
    "dia": "2026-12-03T00:00:00.000",
    "ordenes": "112",
-   "valor": "23202254018"
+   "valor": "23211500318"
   },
   {
    "dia": "2026-12-04T00:00:00.000",
@@ -3548,7 +3548,7 @@
   {
    "dia": "2026-12-18T00:00:00.000",
    "ordenes": "92",
-   "valor": "32720214466"
+   "valor": "32793114466"
   },
   {
    "dia": "2026-12-19T00:00:00.000",
@@ -3579,6 +3579,11 @@
    "dia": "2026-12-24T00:00:00.000",
    "ordenes": "119",
    "valor": "78857698562"
+  },
+  {
+   "dia": "2026-12-26T00:00:00.000",
+   "ordenes": "4",
+   "valor": "803516279"
   }
  ]
 }

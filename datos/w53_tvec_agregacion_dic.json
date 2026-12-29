@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=date_trunc_y%28fecha%29+as+anio%2C+agregacion%2C+count%28%2A%29+as+ordenes%2C+sum%28total%29+as+valor&%24where=%28fecha+%3E%3D+%272025-12-01T00%3A00%3A00%27+and+fecha+%3C+%272025-12-29T00%3A00%3A00%27%29+or+%28fecha+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha+%3C+%272026-12-29T00%3A00%3A00%27%29&%24group=anio%2C+agregacion&%24order=ordenes+desc&%24limit=2000",
- "extraido": "2026-12-28T17:20:38.571197+00:00",
+ "extraido": "2026-12-29T08:05:57.485115+00:00",
  "meta": {
   "id": "rgxm-mmea",
   "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-12-28T07:53:45+00:00",
+  "actualizado": "2026-12-29T07:42:49+00:00",
   "url": "https://www.datos.gov.co/d/rgxm-mmea"
  },
  "filas": [
@@ -29,14 +29,14 @@
   {
    "anio": "2026-01-01T00:00:00.000",
    "agregacion": "Grandes Superficies",
-   "ordenes": "982",
-   "valor": "28200595326"
+   "ordenes": "984",
+   "valor": "28313431696"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
    "agregacion": "Aseo y Cafetería V",
-   "ordenes": "290",
-   "valor": "306142577930"
+   "ordenes": "291",
+   "valor": "306880989379"
   },
   {
    "anio": "2025-01-01T00:00:00.000",
@@ -48,7 +48,7 @@
    "anio": "2025-01-01T00:00:00.000",
    "agregacion": "IAD Software por Catalogo II",
    "ordenes": "153",
-   "valor": "164267589797"
+   "valor": "164973589797"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
@@ -177,6 +177,12 @@
    "valor": "116669140"
   },
   {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Material de Intendencia III",
+   "ordenes": "8",
+   "valor": "2804525130"
+  },
+  {
    "anio": "2025-01-01T00:00:00.000",
    "agregacion": "IAD Medicamentos de Control Especial III",
    "ordenes": "8",
@@ -195,22 +201,16 @@
    "valor": "404783800"
   },
   {
-   "anio": "2026-01-01T00:00:00.000",
-   "agregacion": "Material de Intendencia III",
-   "ordenes": "7",
-   "valor": "2770110370"
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Combustible (Nacional) III",
+   "ordenes": "6",
+   "valor": "1527219855"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
    "agregacion": "Medicamentos de Control Especial de Monopolio del Estado III",
    "ordenes": "6",
    "valor": "994776448"
-  },
-  {
-   "anio": "2025-01-01T00:00:00.000",
-   "agregacion": "Combustible (Nacional) III",
-   "ordenes": "6",
-   "valor": "1527219855"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
@@ -231,6 +231,12 @@
    "valor": "8143678"
   },
   {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Nube Privada IV",
+   "ordenes": "3",
+   "valor": "781341774"
+  },
+  {
    "anio": "2025-01-01T00:00:00.000",
    "agregacion": "Material de Intendencia III",
    "ordenes": "3",
@@ -238,33 +244,9 @@
   },
   {
    "anio": "2026-01-01T00:00:00.000",
-   "agregacion": "Nube Privada IV",
-   "ordenes": "3",
-   "valor": "781341774"
-  },
-  {
-   "anio": "2026-01-01T00:00:00.000",
    "agregacion": "Transporte Terrestres Especial de Pasajeros II",
    "ordenes": "3",
    "valor": "528000527"
-  },
-  {
-   "anio": "2025-01-01T00:00:00.000",
-   "agregacion": "IAD Servicios Postales Nacionales I",
-   "ordenes": "2",
-   "valor": "54431436"
-  },
-  {
-   "anio": "2025-01-01T00:00:00.000",
-   "agregacion": "Atención a Emergencias",
-   "ordenes": "2",
-   "valor": "275076168"
-  },
-  {
-   "anio": "2025-01-01T00:00:00.000",
-   "agregacion": "Nube Privada IV",
-   "ordenes": "2",
-   "valor": "196918395"
   },
   {
    "anio": "2025-01-01T00:00:00.000",
@@ -277,6 +259,24 @@
    "agregacion": "IAD Servicios Postales Nacionales I",
    "ordenes": "2",
    "valor": "91878800"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Atención a Emergencias",
+   "ordenes": "2",
+   "valor": "275076168"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "IAD Servicios Postales Nacionales I",
+   "ordenes": "2",
+   "valor": "54431436"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Nube Privada IV",
+   "ordenes": "2",
+   "valor": "196918395"
   },
   {
    "anio": "2025-01-01T00:00:00.000",
