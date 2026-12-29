@@ -1,0 +1,358 @@
+{
+ "codigo": "CR-019",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-29T07:40:00-05:00",
+ "seccion": "sociedad",
+ "codigo_seccion": "SEG",
+ "tema": "Homicidios en noviembre de 2026 por departamento",
+ "enfoque": "territorio_ranking",
+ "territorio": "Colombia (departamentos)",
+ "sensible": false,
+ "periodo": "Noviembre de 2026, último mes publicado, frente a noviembre de 2025",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-11-30",
+ "serie": "dato-de-hoy",
+ "bolsillo": true,
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "Noviembre cerró con 1.204 homicidios, casi los mismos que hace un año (1.194), pero no en los mismos lugares: Atlántico pasó de 65 a 106."
+ },
+ "giro": {
+  "tipo": 3,
+  "texto": "Atlántico registró más homicidios que Bogotá en noviembre (106 frente a 99) y es tercero en el año: 1.165 frente a 1.001."
+ },
+ "limite": {
+  "tipo": 1,
+  "texto": "Noviembre todavía puede cambiar: los casos se cuentan por fecha del hecho y algunos se registran después."
+ },
+ "pregunta_publico": "¿Cómo ha cambiado la seguridad en su departamento este año?",
+ "ab": null,
+ "cambio": "Barras del cambio frente a noviembre de 2025 solo con los mayores aumentos (la gráfica no dibuja valores negativos); las bajas (Valle del Cauca −41, Cundinamarca −22, Meta −15) van en el texto. El giro lleva su propia gráfica (ranking de enero a noviembre) y la línea de diciembre de 2025 va aparte, como contexto. Sin fotos (no llegaron).",
+ "excepcion_fotos": "No llegaron fotos para el 29 de diciembre (plazo: 28 dic., 22:00; la última entrega es del 6 dic.) y el banco solo tiene una foto de un datáfono, que no corresponde al tema. Carrusel sin fotos.",
+ "fuentes": [
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "m8fd-ahd9",
+   "nombre": "Homicidio",
+   "consulta": "datos/w53_homicidio_depto_mes.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "m8fd-ahd9",
+   "nombre": "Homicidio",
+   "consulta": "datos/w53_homicidio_mes.json"
+  },
+  {
+   "entidad": "Ministerio de Defensa Nacional",
+   "dataset": "m8fd-ahd9",
+   "nombre": "Homicidio",
+   "consulta": "datos/w53_homicidio_dia.json"
+  }
+ ],
+ "texto_publicacion": "En noviembre de 2026 se registraron 1.204 homicidios en Colombia, frente a 1.194 en noviembre de 2025 (+0,8 %), según la base del Ministerio de Defensa Nacional. El total casi no cambió, pero sí su reparto: Antioquia pasó de 111 a 179 y Atlántico de 65 a 106, mientras Valle del Cauca bajó de 240 a 199. De enero a noviembre, Atlántico suma 1.165, por encima de Bogotá (1.001). La base cuenta casos por fecha del hecho; noviembre es el último mes publicado y puede crecer con registros tardíos.\nFuente: Ministerio de Defensa Nacional, datos abiertos en www.datos.gov.co. Consulta: 29 dic. 2026.\n#DataColombia #Homicidios #DatosAbiertos",
+ "texto_tiktok": "¿Dónde hubo homicidios en noviembre en Colombia? Casi los mismos que hace un año, en otros lugares: Atlántico pasó de 65 a 106. Homicidios Colombia, seguridad, Barranquilla. ¿Cómo ha cambiado la seguridad en su departamento este año?",
+ "texto_instagram": "Noviembre de 2026 cerró con 1.204 homicidios en Colombia, casi los mismos que en noviembre de 2025 (1.194), pero repartidos de otra forma.\nSon unos 40 homicidios por día. Antioquia sumó 68 más que hace un año y Atlántico 41 más; Valle del Cauca, 41 menos.\nEl mapa muestra los homicidios de noviembre por departamento; las barras, los mayores aumentos frente a 2025, y la línea, cómo fue diciembre de 2025 día por día.\nDe enero a noviembre, Atlántico (1.165) supera a Bogotá (1.001). Noviembre puede crecer con registros tardíos. Datos del Ministerio de Defensa Nacional.",
+ "texto_threads": "Homicidios en noviembre de 2026, por departamento:\n1. Valle del Cauca: 199 (240 en nov. 2025)\n2. Antioquia: 179 (111)\n3. Atlántico: 106 (65)\n4. Bogotá: 99 (97)\n5. Bolívar: 73 (62)\nTotal: 1.204, casi igual que hace un año (1.194).\n¿Cómo ha cambiado la seguridad en su departamento este año?",
+ "texto_facebook": "Atlántico: ¿cuántos homicidios hubo en noviembre? 106, frente a 65 en noviembre de 2025, y más que Bogotá (99).\nSegún el Ministerio de Defensa Nacional, Colombia registró 1.204 homicidios en noviembre de 2026, casi los mismos que hace un año (1.194). De enero a noviembre, Atlántico suma 1.165, tercero del país después de Valle del Cauca y Antioquia.",
+ "hashtags": [
+  "#DataColombia",
+  "#Homicidios",
+  "#DatosAbiertos"
+ ],
+ "expediente": {
+  "pregunta": "¿Dónde se registraron los homicidios de noviembre de 2026 y qué cambió frente a noviembre de 2025?",
+  "metodo": "Conjunto «Homicidio» (m8fd-ahd9) del Ministerio de Defensa Nacional, con los casos registrados por la Policía Nacional. Cada fila agrupa casos con la misma fecha del hecho, municipio y características; sumamos la columna cantidad (no contamos filas). Agregamos por departamento y mes desde enero de 2025, por mes desde 2023 y por día desde noviembre de 2024. Base actualizada el 16 de diciembre de 2026; noviembre es el último mes publicado. Cifras recalculadas con código el 29 de diciembre de 2026.",
+  "hallazgos": [
+   "Noviembre de 2026: 1.204 homicidios, frente a 1.194 en noviembre de 2025 (+0,8 %) y 1.068 en octubre de 2026.",
+   "Por departamento: Valle del Cauca 199 (240 en noviembre de 2025), Antioquia 179 (111), Atlántico 106 (65), Bogotá 99 (97), Bolívar 73 (62).",
+   "Mayores aumentos: Antioquia +68, Atlántico +41, Putumayo +13, Bolívar y Córdoba +11. Mayores bajas: Valle del Cauca −41, Cundinamarca −22, Meta −15, Cauca −12.",
+   "Enero a noviembre de 2026: Valle del Cauca 2.205, Antioquia 1.642, Atlántico 1.165 (775 en el mismo periodo de 2025), Bogotá 1.001 (1.079). Total del país: 12.783 frente a 12.775.",
+   "Con arma de fuego, 946 de los 1.204 homicidios de noviembre (78,6 %).",
+   "Diciembre de 2025: 1.263 homicidios, 40,7 por día en promedio; 71 el 8 de diciembre, 68 el 25 de diciembre y 71 el 1 de enero de 2026."
+  ],
+  "limitaciones": [
+   "Los casos se cuentan por fecha del hecho; noviembre es el último mes publicado y puede crecer con registros tardíos.",
+   "Son homicidios registrados por la Policía Nacional; otras fuentes, como Medicina Legal, pueden dar cifras distintas.",
+   "La base no explica por qué suben o bajan los homicidios en un departamento; no atribuimos los cambios a ninguna causa.",
+   "Las cifras por departamento no se ajustan por población."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "Homicidios: casi los mismos, en [otros lugares]",
+   "subtitulo": "El dato de hoy · Noviembre de 2026, último mes publicado",
+   "cifra": "1.204"
+  },
+  {
+   "tipo": "texto",
+   "ov": "Qué se mide",
+   "texto": "Los [homicidios registrados] por la Policía en noviembre de 2026, por fecha del hecho y departamento, frente a noviembre de 2025 (1.194)."
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Homicidios por departamento · noviembre de 2026",
+   "texto": "Valle del Cauca [199], Antioquia 179 y Atlántico 106",
+   "mapa3d": {
+    "VALLE DEL CAUCA": 199,
+    "ANTIOQUIA": 179,
+    "ATLANTICO": 106,
+    "BOGOTA D.C.": 99,
+    "BOLIVAR": 73,
+    "NORTE DE SANTANDER": 67,
+    "CAUCA": 57,
+    "MAGDALENA": 41,
+    "SANTANDER": 40,
+    "TOLIMA": 35,
+    "HUILA": 31,
+    "CESAR": 29,
+    "RISARALDA": 27,
+    "CUNDINAMARCA": 26,
+    "NARIÑO": 25,
+    "CHOCO": 25,
+    "CORDOBA": 24,
+    "LA GUAJIRA": 19,
+    "PUTUMAYO": 17,
+    "META": 15,
+    "SUCRE": 13,
+    "CAQUETA": 13,
+    "CALDAS": 11,
+    "QUINDIO": 9,
+    "CASANARE": 8,
+    "BOYACA": 7,
+    "GUAVIARE": 4,
+    "SAN ANDRES ISLAS": 2,
+    "ARAUCA": 2,
+    "VAUPES": 1
+   }
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Mayores aumentos frente a nov. 2025",
+   "big": 68,
+   "desc": "homicidios más en [Antioquia]; Valle del Cauca bajó 41 y Cundinamarca, 22",
+   "barras": [
+    [
+     "Antioquia",
+     68
+    ],
+    [
+     "Atlántico",
+     41
+    ],
+    [
+     "Putumayo",
+     13
+    ],
+    [
+     "Bolívar",
+     11
+    ]
+   ],
+   "resaltar": 1
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Enero a noviembre de 2026",
+   "big": 1165,
+   "desc": "homicidios en [Atlántico], más que en Bogotá (1.001); en noviembre, 106 frente a 99",
+   "barras": [
+    [
+     "Valle",
+     2205
+    ],
+    [
+     "Antioquia",
+     1642
+    ],
+    [
+     "Atlántico",
+     1165
+    ],
+    [
+     "Bogotá",
+     1001
+    ],
+    [
+     "Cauca",
+     679
+    ]
+   ],
+   "resaltar": 2
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Diciembre de 2025, día por día",
+   "texto": "Promedio de [41] por día; 71 el 8 de diciembre, 68 el 25 y 71 el 1 de enero",
+   "linea3d": [
+    [
+     "1 dic.",
+     36
+    ],
+    [
+     "2 dic.",
+     27
+    ],
+    [
+     "3 dic.",
+     30
+    ],
+    [
+     "4 dic.",
+     35
+    ],
+    [
+     "5 dic.",
+     29
+    ],
+    [
+     "6 dic.",
+     38
+    ],
+    [
+     "7 dic.",
+     53
+    ],
+    [
+     "8 dic.",
+     71
+    ],
+    [
+     "9 dic.",
+     32
+    ],
+    [
+     "10 dic.",
+     37
+    ],
+    [
+     "11 dic.",
+     35
+    ],
+    [
+     "12 dic.",
+     30
+    ],
+    [
+     "13 dic.",
+     37
+    ],
+    [
+     "14 dic.",
+     64
+    ],
+    [
+     "15 dic.",
+     38
+    ],
+    [
+     "16 dic.",
+     43
+    ],
+    [
+     "17 dic.",
+     29
+    ],
+    [
+     "18 dic.",
+     43
+    ],
+    [
+     "19 dic.",
+     30
+    ],
+    [
+     "20 dic.",
+     42
+    ],
+    [
+     "21 dic.",
+     43
+    ],
+    [
+     "22 dic.",
+     37
+    ],
+    [
+     "23 dic.",
+     42
+    ],
+    [
+     "24 dic.",
+     38
+    ],
+    [
+     "25 dic.",
+     68
+    ],
+    [
+     "26 dic.",
+     27
+    ],
+    [
+     "27 dic.",
+     46
+    ],
+    [
+     "28 dic.",
+     46
+    ],
+    [
+     "29 dic.",
+     49
+    ],
+    [
+     "30 dic.",
+     40
+    ],
+    [
+     "31 dic.",
+     48
+    ],
+    [
+     "1 ene.",
+     71
+    ],
+    [
+     "2 ene.",
+     28
+    ],
+    [
+     "3 ene.",
+     44
+    ],
+    [
+     "4 ene.",
+     38
+    ],
+    [
+     "5 ene.",
+     33
+    ],
+    [
+     "6 ene.",
+     44
+    ]
+   ],
+   "linea3d_marcas": [
+    7,
+    24,
+    31
+   ]
+  },
+  {
+   "tipo": "metodo",
+   "texto": "Son [casos registrados] por la Policía, por fecha del hecho: noviembre puede crecer con registros tardíos. Se suma la cantidad de cada registro. Las cifras no se ajustan por población."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Ministerio de Defensa Nacional",
+   "conjunto": "Homicidio (m8fd-ahd9)",
+   "consulta": "29 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
