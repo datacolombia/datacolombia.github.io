@@ -33,7 +33,7 @@
  },
  "pregunta_publico": "¿Usted usa más la tarjeta de crédito en diciembre?",
  "ab": null,
- "cambio": "La base de los últimos dos meses (qzsc-9esp, actualizada el 28 dic.) aún no trae el corte del 25 de diciembre: se usa el del 18. La línea 3D tiene 7 semanas (6 nov. a 18 dic.), no 12: la base ya no conserva octubre. Giro reformulado con las fechas de corte exactas («semana al 9 de enero» en lugar de «segunda semana de enero»). Cifras iguales a las del plan tras releer los datos.",
+ "cambio": "La base de los últimos dos meses (qzsc-9esp, actualizada el 28 dic.) aún no trae el corte del 25 de diciembre: se usa el del 18. La línea 3D tiene 7 semanas (6 nov. a 18 dic.), no 12: la base ya no conserva octubre. Giro reformulado con las fechas de corte exactas («semana al 9 de enero» en lugar de «segunda semana de enero»). Cifras iguales a las del plan tras releer los datos. Segundo render: tema del encabezado más corto (se montaba con la línea de la fuente) y descripción de la cifra más corta (tocaba el pictograma); publicación cancelada antes y reprogramada.",
  "graficas": [
   {
    "escena": 1,

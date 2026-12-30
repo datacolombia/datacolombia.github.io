@@ -1,5 +1,5 @@
 {
- "tema": "Participación de la tarjeta de crédito en el crédito de consumo desembolsado, semana al 18 de diciembre de 2026",
+ "tema": "Tarjeta de crédito en el crédito de consumo",
  "transicion": "corte",
  "tarjetas": [
   {
@@ -7,7 +7,7 @@
    "big": 62.2,
    "dec": 1,
    "suf": " %",
-   "desc": "de lo desembolsado, con tarjeta de crédito",
+   "desc": "salió con tarjeta de crédito",
    "fondo": "marfil",
    "pictograma": {
     "total": 10,
