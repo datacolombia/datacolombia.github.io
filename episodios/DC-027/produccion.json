@@ -1,57 +1,57 @@
 {
  "codigo": "DC-027",
- "duracion": 29.05,
+ "duracion": 29.67,
  "T": [
   0.0,
-  7.0,
-  14.5,
-  21.5,
-  26.5
+  7.62,
+  15.12,
+  22.12,
+  27.12
  ],
  "caps": [
   [
    0.25,
-   2.5,
+   2.88,
    "En la semana al 18 de diciembre,"
   ],
   [
-   2.5,
-   4.96,
+   2.88,
+   5.29,
    "62 de cada 100 pesos de crédito"
   ],
   [
-   4.96,
-   6.74,
+   5.29,
+   7.46,
    "de consumo salieron con tarjeta."
   ],
   [
-   7.27,
-   8.43,
+   7.89,
+   9.4,
    "Desde noviembre, va de"
   ],
   [
-   8.43,
-   11.08,
+   9.4,
+   12.38,
    "58 a 66 de cada 100."
   ],
   [
-   14.76,
-   16.12,
+   15.43,
+   17.06,
    "Hace un año fue similar,"
   ],
   [
-   16.12,
-   18.07,
+   17.06,
+   19.26,
    "y en enero llegó a 66."
   ],
   [
-   21.8,
-   23.2,
+   22.43,
+   24.31,
    "Es lo desembolsado, no"
   ],
   [
-   23.2,
-   24.7,
+   24.31,
+   26.13,
    "la deuda de los hogares."
   ]
  ],
@@ -80,9 +80,9 @@
   "ok": true,
   "errores": [],
   "avisos": [],
-  "duracion": 29.05,
+  "duracion": 29.67,
   "lufs": -16.0,
   "pico_dbfs": -3.0
  },
- "firma_video": 27.35
+ "firma_video": 27.970000000000002
 }
