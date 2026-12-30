@@ -1,0 +1,133 @@
+{
+ "codigo": "DC-027",
+ "estado": "listo",
+ "publicar_en": "2026-12-30T12:40:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Tarjeta de crédito: qué parte del crédito de consumo nuevo se desembolsa con tarjeta en diciembre",
+ "enfoque": "modalidad",
+ "territorio": "Colombia",
+ "seccion": "cifras",
+ "codigo_seccion": "ECO",
+ "serie": "dato-de-hoy",
+ "bolsillo": true,
+ "formato": "F",
+ "apertura": "portada",
+ "sonido": "pad",
+ "duracion": "larga",
+ "fondo": "marfil",
+ "transicion": "corte",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-12-18",
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "De cada 100 pesos de crédito de consumo que los bancos desembolsaron en la semana al 18 de diciembre, 62 salieron con tarjeta de crédito."
+ },
+ "giro": {
+  "tipo": 5,
+  "texto": "Hace un año pasó algo similar: 59 de cada 100 en la semana al 19 de diciembre de 2025 y 66 en la semana al 9 de enero de 2026."
+ },
+ "limite": {
+  "tipo": 2,
+  "texto": "Es el monto desembolsado en la semana, no la deuda de los hogares ni el número de personas."
+ },
+ "pregunta_publico": "¿Usted usa más la tarjeta de crédito en diciembre?",
+ "ab": null,
+ "cambio": "La base de los últimos dos meses (qzsc-9esp, actualizada el 28 dic.) aún no trae el corte del 25 de diciembre: se usa el del 18. La línea 3D tiene 7 semanas (6 nov. a 18 dic.), no 12: la base ya no conserva octubre. Giro reformulado con las fechas de corte exactas («semana al 9 de enero» en lugar de «segunda semana de enero»). Cifras iguales a las del plan tras releer los datos.",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "pictograma",
+   "contenido": "Pictograma: 10 tarjetas, 6 resaltadas (62,2 % del crédito de consumo desembolsado, con tarjeta)"
+  },
+  {
+   "escena": 2,
+   "tipo": "linea3d",
+   "contenido": "Línea 3D: participación semanal de la tarjeta, 6 nov. a 18 dic. 2026 (7 semanas), marca en el 11 dic. (66,0 %)"
+  },
+  {
+   "escena": 3,
+   "tipo": "cifra",
+   "contenido": "Giro: 65,8 % en la semana al 9 ene. 2026; 58,9 % al 19 dic. 2025"
+  },
+  {
+   "escena": 4,
+   "tipo": "frase",
+   "contenido": "Límite: monto desembolsado, no deuda"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "qzsc-9esp",
+   "nombre": "Tasas de interés activas por tipo de crédito – Últimos dos meses (6 nov. a 18 dic. 2026, monto desembolsado por producto)",
+   "consulta": "datos/w53_tasas_semana_producto.json"
+  },
+  {
+   "entidad": "Superintendencia Financiera de Colombia",
+   "dataset": "w9zh-vetq",
+   "nombre": "Tasas de interés activas por tipo de crédito – Histórico (oct. 2025 a ene. 2026, consumo por producto)",
+   "consulta": "datos/w53_tasas_hist_producto_dic2025.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "De cada 100 pesos,",
+   "62 con tarjeta"
+  ],
+  "tema": "El dato de hoy · Tarjeta de crédito",
+  "hallazgo_num": "62,2 %",
+  "hallazgo_txt": "del crédito de consumo, con tarjeta",
+  "periodo": "Semana al 18 dic. 2026",
+  "fecha": "30 dic. 2026",
+  "lectura": "Monto desembolsado, no deuda.",
+  "entidades": "Superintendencia Financiera de Colombia",
+  "foto": "fotos/banco/cifras/datafono_01.jpg",
+  "foto_lugar": ""
+ },
+ "escenas": [
+  {
+   "narracion": "En la semana al 18 de diciembre, 62 de cada 100 pesos de crédito de consumo salieron con tarjeta de crédito.",
+   "min": 7.0
+  },
+  {
+   "narracion": "Desde noviembre, esa proporción va de 58 a 66 de cada 100.",
+   "min": 7.5
+  },
+  {
+   "narracion": "Hace un año pasó algo similar, y en enero llegó a 66.",
+   "min": 7.0
+  },
+  {
+   "narracion": "Es lo desembolsado en la semana, no la deuda de los hogares.",
+   "min": 5.0
+  }
+ ],
+ "cierre": 2.0,
+ "expediente": {
+  "pregunta": "¿Cuánto del crédito de consumo nuevo de diciembre se usa con tarjeta de crédito?",
+  "metodo": "Suma de los montos desembolsados en crédito de consumo por producto y por fecha de corte semanal en la base Tasas de interés activas por tipo de crédito – Últimos dos meses (qzsc-9esp), que reúne lo que reportan las entidades vigiladas por la Superintendencia Financiera. La participación de la tarjeta es la suma de los dos productos de tarjeta de crédito (ingresos hasta 2 salarios mínimos y superiores a 2 salarios mínimos) sobre el total del crédito de consumo de esa semana. La comparación con 2025 usa la base histórica (w9zh-vetq) con el mismo cálculo; entre las dos bases solo se comparan participaciones, no montos ni tasas.",
+  "hallazgos": [
+   "Semana al 18 de diciembre de 2026: 5,99 billones de pesos desembolsados en crédito de consumo; 3,72 billones (62,2 %) con tarjeta de crédito.",
+   "Tarjeta para ingresos superiores a 2 salarios mínimos: 2,93 billones (48,9 %); hasta 2 salarios mínimos: 0,80 billones (13,3 %). Libre inversión 15,6 %, libranza 9,7 %, vehículo 6,8 %.",
+   "Del 6 de noviembre al 18 de diciembre de 2026, la participación semanal de la tarjeta osciló entre 58,5 % (27 nov.) y 66,0 % (11 dic.).",
+   "Un año antes: 58,9 % en la semana al 19 de diciembre de 2025, 62,1 % al 26 de diciembre y 65,8 % en la semana al 9 de enero de 2026."
+  ],
+  "limitaciones": [
+   "Es el monto desembolsado en cada semana, no el saldo de la deuda de los hogares ni el número de personas.",
+   "En tarjeta de crédito, el número de «créditos» cuenta operaciones, no personas: no se usa.",
+   "La base de los últimos dos meses aún no trae el corte del 25 de diciembre.",
+   "Montos y tasas no se comparan entre la base reciente y la histórica por un posible cambio de registro; solo participaciones dentro de cada base."
+  ]
+ },
+ "hashtags": [
+  "#DataColombia",
+  "#Finanzas",
+  "#DatosAbiertos"
+ ],
+ "texto_publicacion": "En la semana con corte al 18 de diciembre de 2026, las entidades financieras desembolsaron 5,99 billones de pesos en crédito de consumo; 3,72 billones, el 62,2 %, fueron con tarjeta de crédito. Un año antes, en la semana al 19 de diciembre de 2025, la proporción fue 58,9 %, y llegó a 65,8 % en la semana al 9 de enero de 2026. La base suma montos desembolsados por semana: no mide la deuda ni el número de personas.\nFuente: Superintendencia Financiera de Colombia, datos abiertos en www.datos.gov.co. Consulta: 30 dic. 2026.\n#DataColombia #Finanzas #DatosAbiertos",
+ "texto_tiktok": "¿Cuánto del crédito de consumo de diciembre se usa con tarjeta? Tarjeta de crédito, crédito de consumo, compras de diciembre. ¿Usted usa más la tarjeta de crédito en diciembre?",
+ "texto_instagram": "De cada 100 pesos de crédito de consumo desembolsados en la semana al 18 de diciembre, 62 salieron con tarjeta de crédito.\nFueron 3,72 billones de pesos de 5,99 billones. La mayor parte, 2,93 billones, en tarjetas de personas con ingresos superiores a 2 salarios mínimos.\nLa línea muestra la participación semanal desde noviembre: entre 58 y 66 de cada 100, con el punto más alto el 11 de diciembre. Hace un año pasó algo similar y el máximo llegó en enero (65,8 %).\nEs lo desembolsado en la semana, no la deuda de los hogares ni el número de personas.",
+ "texto_threads": "Crédito de consumo desembolsado con tarjeta de crédito, de cada 100 pesos:\nSemana al 19 dic. 2025: 59\nSemana al 9 ene. 2026: 66\nSemana al 11 dic. 2026: 66\nSemana al 18 dic. 2026: 62\n¿Usted usa más la tarjeta de crédito en diciembre?",
+ "texto_facebook": "Colombia: ¿cuánto del crédito de consumo de diciembre sale con tarjeta? 62 de cada 100 pesos en la semana al 18 de diciembre.\nFueron 3,72 billones de pesos de 5,99 billones desembolsados. Hace un año, en la misma semana, eran 59 de cada 100, y en la semana al 9 de enero llegaron a 66. Es lo desembolsado, no la deuda de los hogares."
+}

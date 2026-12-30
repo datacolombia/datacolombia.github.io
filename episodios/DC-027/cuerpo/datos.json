@@ -1,0 +1,71 @@
+{
+ "tema": "Participación de la tarjeta de crédito en el crédito de consumo desembolsado, semana al 18 de diciembre de 2026",
+ "transicion": "corte",
+ "tarjetas": [
+  {
+   "ov": "Crédito de consumo · semana al 18 dic.",
+   "big": 62.2,
+   "dec": 1,
+   "suf": " %",
+   "desc": "de lo desembolsado, con tarjeta de crédito",
+   "fondo": "marfil",
+   "pictograma": {
+    "total": 10,
+    "resaltados": 6
+   }
+  },
+  {
+   "ov": "Participación semanal de la tarjeta · %",
+   "frase": "Entre [58 y 66] de cada 100",
+   "fondo": "marfil",
+   "linea3d": [
+    [
+     "6 nov.",
+     65.2
+    ],
+    [
+     "13 nov.",
+     61.6
+    ],
+    [
+     "20 nov.",
+     64.0
+    ],
+    [
+     "27 nov.",
+     58.5
+    ],
+    [
+     "4 dic.",
+     62.3
+    ],
+    [
+     "11 dic.",
+     66.0
+    ],
+    [
+     "18 dic.",
+     62.2
+    ]
+   ],
+   "linea3d_marcas": [
+    5
+   ],
+   "dec_linea": 1
+  },
+  {
+   "ov": "Hace un año",
+   "big": 65.8,
+   "dec": 1,
+   "suf": " %",
+   "desc": "semana al 9 ene. 2026; al 19 dic. 2025, 58,9 %",
+   "fondo": "marfil"
+  },
+  {
+   "ov": "Cómo leer este dato",
+   "big": null,
+   "frase": "Es lo [desembolsado], no la deuda de los hogares.",
+   "fondo": "marfil"
+  }
+ ]
+}
