@@ -87,19 +87,19 @@
  },
  "escenas": [
   {
-   "narracion": "En la semana al 18 de diciembre, 62 de cada 100 pesos de crédito de consumo salieron con tarjeta de crédito.",
+   "narracion": "En la semana al 18 de diciembre, 62 de cada 100 pesos de crédito de consumo salieron con tarjeta.",
    "min": 7.0
   },
   {
-   "narracion": "Desde noviembre, esa proporción va de 58 a 66 de cada 100.",
+   "narracion": "Desde noviembre, va de 58 a 66 de cada 100.",
    "min": 7.5
   },
   {
-   "narracion": "Hace un año pasó algo similar, y en enero llegó a 66.",
+   "narracion": "Hace un año fue similar, y en enero llegó a 66.",
    "min": 7.0
   },
   {
-   "narracion": "Es lo desembolsado en la semana, no la deuda de los hogares.",
+   "narracion": "Es lo desembolsado, no la deuda de los hogares.",
    "min": 5.0
   }
  ],
