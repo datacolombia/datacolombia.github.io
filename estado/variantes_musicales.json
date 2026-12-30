@@ -241,5 +241,14 @@
   "textura": "arpegio_lento",
   "timbre": "vidrio",
   "nombre": "Do# menor · i-iv-i-V+ · 68 BPM · arpegio lento · vidrio"
+ },
+ "DC-027": {
+  "tonica": 1,
+  "modo": "menor",
+  "prog": "i-iv-VII-III",
+  "bpm": 73,
+  "textura": "arpegio_lento",
+  "timbre": "seno",
+  "nombre": "Do# menor · i-iv-VII-III · 73 BPM · arpegio lento · seno"
  }
 }

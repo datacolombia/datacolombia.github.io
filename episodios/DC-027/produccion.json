@@ -1,0 +1,88 @@
+{
+ "codigo": "DC-027",
+ "duracion": 29.05,
+ "T": [
+  0.0,
+  7.0,
+  14.5,
+  21.5,
+  26.5
+ ],
+ "caps": [
+  [
+   0.25,
+   2.5,
+   "En la semana al 18 de diciembre,"
+  ],
+  [
+   2.5,
+   4.96,
+   "62 de cada 100 pesos de crédito"
+  ],
+  [
+   4.96,
+   6.74,
+   "de consumo salieron con tarjeta."
+  ],
+  [
+   7.27,
+   8.43,
+   "Desde noviembre, va de"
+  ],
+  [
+   8.43,
+   11.08,
+   "58 a 66 de cada 100."
+  ],
+  [
+   14.76,
+   16.12,
+   "Hace un año fue similar,"
+  ],
+  [
+   16.12,
+   18.07,
+   "y en enero llegó a 66."
+  ],
+  [
+   21.8,
+   23.2,
+   "Es lo desembolsado, no"
+  ],
+  [
+   23.2,
+   24.7,
+   "la deuda de los hogares."
+  ]
+ ],
+ "variante_musical": "Do# menor · i-iv-VII-III · 73 BPM · arpegio lento · seno",
+ "texto_hablado": [
+  "En la semana al dieciocho de diciembre, sesenta y dos de cada cien pesos de crédito de consumo salieron con tarjeta.",
+  "Desde noviembre, va de cincuenta y ocho a sesenta y seis de cada cien.",
+  "Hace un año fue similar, y en enero llegó a sesenta y seis.",
+  "Es lo desembolsado, no la deuda de los hogares."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-ECO-027",
+ "huella": {
+  "formato": "F",
+  "grafica": "pictograma",
+  "apertura": "portada",
+  "duracion": "larga",
+  "escenas": "cortes",
+  "fondo": "marfil",
+  "camara": "cortes",
+  "sonido": "pad"
+ },
+ "miniatura_ms": 275,
+ "caracteres_voz": 295,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 29.05,
+  "lufs": -16.0,
+  "pico_dbfs": -3.0
+ },
+ "firma_video": 27.35
+}

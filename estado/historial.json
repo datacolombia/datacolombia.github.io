@@ -885,6 +885,56 @@
     "camara": "cortes",
     "sonido": "piano"
    }
+  },
+  {
+   "codigo": "DC-027",
+   "fecha": "2026-12-30",
+   "tema": "Tarjeta de crédito: qué parte del crédito de consumo nuevo se desembolsa con tarjeta en diciembre",
+   "datasets": [
+    "qzsc-9esp",
+    "w9zh-vetq"
+   ],
+   "enfoque": "modalidad",
+   "territorio": "Colombia",
+   "periodo": "Semana al 18 dic. 2026",
+   "hallazgo": "62,2 % del crédito de consumo, con tarjeta",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "pictograma",
+     "contenido": "Pictograma: 10 tarjetas, 6 resaltadas (62,2 % del crédito de consumo desembolsado, con tarjeta)"
+    },
+    {
+     "escena": 2,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: participación semanal de la tarjeta, 6 nov. a 18 dic. 2026 (7 semanas), marca en el 11 dic. (66,0 %)"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "Giro: 65,8 % en la semana al 9 ene. 2026; 58,9 % al 19 dic. 2025"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Límite: monto desembolsado, no deuda"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "cifras",
+   "huella": {
+    "formato": "F",
+    "grafica": "pictograma",
+    "apertura": "portada",
+    "duracion": "larga",
+    "escenas": "cortes",
+    "fondo": "marfil",
+    "camara": "cortes",
+    "sonido": "pad"
+   }
   }
  ]
 }
