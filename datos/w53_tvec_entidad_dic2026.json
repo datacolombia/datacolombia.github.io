@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=entidad%2C+departamento%2C+orden_de_la_entidad%2C+count%28%2A%29+as+ordenes%2C+sum%28total%29+as+valor&%24where=fecha+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha+%3C+%272026-12-29T00%3A00%3A00%27&%24group=entidad%2C+departamento%2C+orden_de_la_entidad&%24order=valor+desc&%24limit=60",
- "extraido": "2026-12-29T15:17:17.478019+00:00",
+ "extraido": "2026-12-30T14:31:08.378860+00:00",
  "meta": {
   "id": "rgxm-mmea",
   "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-12-29T07:42:49+00:00",
+  "actualizado": "2026-12-30T07:14:27+00:00",
   "url": "https://www.datos.gov.co/d/rgxm-mmea"
  },
  "filas": [
@@ -105,6 +105,13 @@
    "valor": "14499725313"
   },
   {
+   "entidad": "DIRECCION SECCIONAL DE IMPUESTOS DE BOGOTA",
+   "departamento": "No definido",
+   "orden_de_la_entidad": "No Definido",
+   "ordenes": "2",
+   "valor": "13547628218"
+  },
+  {
    "entidad": "MINISTERIO DE EDUCACION NACIONAL",
    "departamento": "No definido",
    "orden_de_la_entidad": "No Definido",
@@ -152,13 +159,6 @@
    "orden_de_la_entidad": "No Definido",
    "ordenes": "1",
    "valor": "7319352000"
-  },
-  {
-   "entidad": "DIRECCION SECCIONAL DE IMPUESTOS DE BOGOTA",
-   "departamento": "No definido",
-   "orden_de_la_entidad": "No Definido",
-   "ordenes": "1",
-   "valor": "6773814109"
   },
   {
    "entidad": "COMANDO ARMADA NACIONAL",
