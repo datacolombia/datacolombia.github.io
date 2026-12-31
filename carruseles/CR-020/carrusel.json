@@ -1,0 +1,299 @@
+{
+ "codigo": "CR-020",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2026-12-31T07:40:00-05:00",
+ "seccion": "cifras",
+ "codigo_seccion": "ECO",
+ "tema": "Compras de diciembre en la Tienda Virtual del Estado y el SECOP II",
+ "enfoque": "modalidad",
+ "territorio": "Colombia",
+ "sensible": false,
+ "periodo": "1 al 24 de diciembre de 2026 frente al mismo periodo de 2025 (la base trae pocas órdenes después del 24)",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-12-28",
+ "serie": "perspectiva",
+ "bolsillo": false,
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "Del 1 al 24 de diciembre, el Estado hizo 14 % menos órdenes en la Tienda Virtual que en 2025, pero por un valor 55 % mayor: 804.392 millones de pesos."
+ },
+ "giro": {
+  "tipo": 2,
+  "texto": "La diferencia está en las órdenes grandes: 136 órdenes de 1.000 millones o más sumaron 627.846 millones, el 78 % del valor (93 y 339.074 millones en 2025); las menores de 1.000 millones sumaron casi lo mismo que hace un año."
+ },
+ "limite": {
+  "tipo": 1,
+  "texto": "La base llega casi completa hasta el 24 de diciembre: las órdenes de la última semana del año se suman después."
+ },
+ "pregunta_publico": "¿Sabe usted qué compra la alcaldía de su municipio en diciembre?",
+ "ab": null,
+ "cambio": "Giro cambiado frente al plan: en vez de la participación de aseo y cafetería (que pasa a la evidencia 2), la concentración por tamaño de orden, que sí es comparable entre años (en 2025, 1.471 órdenes del periodo no tienen acuerdo marco definido). Cifras recalculadas el 31 dic. con la base actualizada el 30 dic.: iguales a las del plan. La línea mensual termina en diciembre de 2026 hasta el 28. Sin fotos (no llegaron).",
+ "excepcion_fotos": "No llegaron fotos para el 31 de diciembre (plazo: 30 dic., 22:00; la última entrega es del 6 dic.) y el banco solo tiene una foto de un datáfono, que no corresponde al tema. Carrusel sin fotos.",
+ "fuentes": [
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "rgxm-mmea",
+   "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
+   "consulta": "datos/w53_tvec_dia.json"
+  },
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "rgxm-mmea",
+   "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
+   "consulta": "datos/cr020_tvec_agregacion_124.json"
+  },
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "rgxm-mmea",
+   "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
+   "consulta": "datos/cr020_tvec_tramos_124.json"
+  },
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "rgxm-mmea",
+   "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
+   "consulta": "datos/cr020_tvec_top_ordenes.json"
+  },
+  {
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "dataset": "jbjy-vk9h",
+   "nombre": "SECOP II - Contratos Electrónicos",
+   "consulta": "datos/w53_contratos_dia_dic.json"
+  }
+ ],
+ "texto_publicacion": "Del 1 al 24 de diciembre de 2026, las entidades públicas emitieron 1.762 órdenes de compra en la Tienda Virtual del Estado por 804.392 millones de pesos, frente a 2.050 órdenes y 519.966 millones en 2025. Fueron 14 % menos órdenes por un valor 55 % mayor. Las 136 órdenes de 1.000 millones o más sumaron el 78 % del valor, y aseo y cafetería reunió 306.143 millones. La base cuenta órdenes de acuerdos marco en pesos corrientes; los últimos días del año aún se registran.\nFuente: Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, datos abiertos en www.datos.gov.co. Consulta: 31 dic. 2026.\n#DataColombia #ContrataciónPública #SECOP",
+ "texto_tiktok": "¿Qué compra el Estado en diciembre por la Tienda Virtual? Menos órdenes que en 2025, por 55 % más valor: 804.392 millones de pesos. Compras públicas, contratación pública, Colombia Compra Eficiente. ¿Sabe usted qué compra la alcaldía de su municipio en diciembre?",
+ "texto_instagram": "Del 1 al 24 de diciembre, las entidades públicas hicieron 14 % menos órdenes en la Tienda Virtual del Estado que en 2025, pero por 55 % más valor: 804.392 millones de pesos.\nSon unas 73 órdenes por día. Más de la mitad (982) fueron compras en grandes superficies, que sumaron 28.283 millones; aseo y cafetería, con 290 órdenes, reunió 306.143 millones, 38 de cada 100 pesos.\nLa línea muestra las órdenes por mes desde noviembre de 2024: diciembre es el mes con más órdenes cada año. Las barras, el valor por acuerdo marco y por tamaño de orden.\nLa diferencia con 2025 está en 136 órdenes de 1.000 millones o más. Son órdenes emitidas, no pagos, y los últimos días del año aún se registran.",
+ "texto_threads": "Tienda Virtual del Estado, 1 al 24 de diciembre:\n2025: 2.050 órdenes por 519.966 millones de pesos.\n2026: 1.762 órdenes por 804.392 millones.\n14 % menos órdenes, 55 % más valor. 136 órdenes de 1.000 millones o más suman el 78 % del valor.\n¿Sabe usted qué compra la alcaldía de su municipio en diciembre?",
+ "texto_facebook": "¿Cuánto compró el Estado en diciembre por la Tienda Virtual? 804.392 millones de pesos del 1 al 24 de diciembre, 55 % más que en 2025, con 14 % menos órdenes.\nSegún la Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, 136 órdenes de 1.000 millones o más sumaron el 78 % del valor. Aseo y cafetería reunió 306.143 millones; en Cartagena, una sola orden de aseo y cafetería sumó 14.691 millones.",
+ "hashtags": [
+  "#DataColombia",
+  "#ContrataciónPública",
+  "#SECOP"
+ ],
+ "expediente": {
+  "pregunta": "¿Qué compraron las entidades públicas en diciembre de 2026 por la Tienda Virtual del Estado y cómo se compara con diciembre de 2025?",
+  "metodo": "Conjunto «Tienda Virtual del Estado Colombiano - Consolidado» (rgxm-mmea) de la Agencia Nacional de Contratación Pública - Colombia Compra Eficiente: cada fila es una orden de compra emitida por una entidad pública en un acuerdo marco o instrumento de agregación de demanda (comprobamos que cada identificador de orden aparece una sola vez). Contamos filas por la columna fecha y sumamos la columna total (pesos corrientes). Comparamos del 1 al 24 de diciembre en 2025 y 2026, porque la base, actualizada el 30 de diciembre, trae solo 5 órdenes del 25 al 28 de diciembre de 2026. Para el cruce sumamos los contratos firmados en el SECOP II (jbjy-vk9h) por fecha de firma en los mismos días. Cifras recalculadas con código el 31 de diciembre de 2026.",
+  "hallazgos": [
+   "Del 1 al 24 de diciembre de 2026: 1.762 órdenes por 804.392 millones de pesos, frente a 2.050 órdenes y 519.966 millones en 2025 (−14,0 % en órdenes, +54,7 % en valor, pesos corrientes).",
+   "Órdenes de 1.000 millones o más: 136 por 627.846 millones en 2026 (78,1 % del valor), frente a 93 por 339.074 millones en 2025 (65,2 %). Las órdenes menores de 1.000 millones sumaron 176.546 millones en 2026 y 180.892 millones en 2025.",
+   "Órdenes de 10.000 millones o más: 15 en 2026 (287.446 millones) y 6 en 2025 (100.478 millones). La mayor de 2026 es del Ejército Nacional, por 48.541 millones (materia prima para intendencia).",
+   "Por acuerdo marco en 2026: aseo y cafetería 290 órdenes y 306.143 millones (38,1 % del valor); software 151 y 102.597 millones; nube pública 30 y 99.563 millones; servicios BPO 8 y 83.788 millones; grandes superficies 982 órdenes y 28.283 millones (3,5 %).",
+   "Diciembre es el mes con más órdenes de cada año en la serie: 2.784 en 2024, 2.681 en 2025 y 1.767 en 2026 hasta el 28 (más que cualquier otro mes de 2026). De enero a noviembre: 12.931 órdenes en 2026 frente a 16.048 en 2025 (−19,4 %).",
+   "Cruce con el SECOP II: 35.398 contratos firmados del 1 al 24 de diciembre de 2026, frente a 40.377 en 2025 (−12,3 %). La baja en número coincide con la de las órdenes de la Tienda Virtual."
+  ],
+  "limitaciones": [
+   "La base llega casi completa hasta el 24 de diciembre; las órdenes de los últimos días del año se registran después.",
+   "Son órdenes emitidas, no pagos ni entregas; los valores están en pesos corrientes, sin ajustar por inflación.",
+   "La clasificación por acuerdo marco cambió: en 2025, 1.471 órdenes del periodo figuran como «No Definido», por eso no comparamos categorías entre años.",
+   "En 2026 la columna «orden de la entidad» figura como «No Definido» en todas las órdenes, así que no separamos entidades nacionales y territoriales.",
+   "Unas pocas órdenes grandes mueven el total: la variación del valor no describe a la mayoría de las compras.",
+   "La base no explica por qué cambian las compras; no atribuimos la diferencia a ninguna causa."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "Menos órdenes, [más valor]",
+   "subtitulo": "Perspectiva · Tienda Virtual del Estado, 1 al 24 de diciembre",
+   "cifra": "+55 %"
+  },
+  {
+   "tipo": "texto",
+   "ov": "Qué se mide",
+   "texto": "Las [órdenes de compra] que emiten las entidades públicas en la Tienda Virtual del Estado, del 1 al 24 de diciembre de 2026, frente a los mismos días de 2025."
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Órdenes por mes · nov. 2024 a dic. 2026",
+   "texto": "Diciembre es el mes con más órdenes: [2.784] en 2024, 2.681 en 2025 y 1.767 en 2026 (hasta el 28)",
+   "linea3d": [
+    [
+     "nov. 24",
+     2155
+    ],
+    [
+     "dic. 24",
+     2784
+    ],
+    [
+     "ene. 25",
+     626
+    ],
+    [
+     "feb. 25",
+     1431
+    ],
+    [
+     "mar. 25",
+     1586
+    ],
+    [
+     "abr. 25",
+     1267
+    ],
+    [
+     "may. 25",
+     1442
+    ],
+    [
+     "jun. 25",
+     1324
+    ],
+    [
+     "jul. 25",
+     1397
+    ],
+    [
+     "ago. 25",
+     1300
+    ],
+    [
+     "sep. 25",
+     1661
+    ],
+    [
+     "oct. 25",
+     1895
+    ],
+    [
+     "nov. 25",
+     2119
+    ],
+    [
+     "dic. 25",
+     2681
+    ],
+    [
+     "ene. 26",
+     676
+    ],
+    [
+     "feb. 26",
+     1336
+    ],
+    [
+     "mar. 26",
+     1587
+    ],
+    [
+     "abr. 26",
+     1180
+    ],
+    [
+     "may. 26",
+     1108
+    ],
+    [
+     "jun. 26",
+     1094
+    ],
+    [
+     "jul. 26",
+     1231
+    ],
+    [
+     "ago. 26",
+     862
+    ],
+    [
+     "sep. 26",
+     1104
+    ],
+    [
+     "oct. 26",
+     1149
+    ],
+    [
+     "nov. 26",
+     1604
+    ],
+    [
+     "dic. 26",
+     1767
+    ]
+   ],
+   "linea3d_marcas": [
+    1,
+    13,
+    25
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Del 1 al 24 de diciembre",
+   "big": 1762,
+   "desc": "órdenes en 2026, [14 % menos] que en 2025 (2.050), por 804.392 millones de pesos (519.966)"
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Valor por acuerdo marco · miles de millones",
+   "big": 306143,
+   "desc": "millones en [aseo y cafetería], 38 de cada 100 pesos; las 982 órdenes en grandes superficies sumaron 28.283",
+   "barras": [
+    [
+     "Aseo",
+     306
+    ],
+    [
+     "Software",
+     103
+    ],
+    [
+     "Nube",
+     100
+    ],
+    [
+     "BPO",
+     84
+    ]
+   ],
+   "resaltar": 0
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Menores y mayores de 1.000 millones · miles de millones",
+   "big": 136,
+   "desc": "órdenes de 1.000 millones o más sumaron [el 78 %] del valor; las menores, casi lo mismo que en 2025",
+   "barras": [
+    [
+     "Menor 25",
+     181
+    ],
+    [
+     "Menor 26",
+     177
+    ],
+    [
+     "Mayor 25",
+     339
+    ],
+    [
+     "Mayor 26",
+     628
+    ]
+   ],
+   "resaltar": 3
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Cruce con el SECOP II · 1 al 24 de diciembre",
+   "big": 35398,
+   "desc": "contratos firmados en 2026, [12 % menos] que en 2025 (40.377); la baja coincide con la de la Tienda Virtual"
+  },
+  {
+   "tipo": "metodo",
+   "texto": "Son [órdenes emitidas], no pagos, en pesos corrientes. La base llega casi completa al 24 de diciembre. La clasificación por acuerdo marco cambió en 2025: no se comparan categorías entre años."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+   "conjunto": "Tienda Virtual del Estado (rgxm-mmea) · SECOP II (jbjy-vk9h)",
+   "consulta": "31 dic. 2026"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}
