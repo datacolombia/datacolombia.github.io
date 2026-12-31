@@ -1,0 +1,504 @@
+{
+ "consulta": {
+  "nombre": "cr020_tvec_top_ordenes",
+  "dataset": "rgxm-mmea",
+  "params": {
+   "$select": "date_trunc_y(fecha) as anio, identificador_de_la_orden, entidad, agregacion, count(*) as filas, sum(total) as valor",
+   "$where": "(fecha >= '2025-12-01T00:00:00' and fecha < '2025-12-25T00:00:00') or (fecha >= '2026-12-01T00:00:00' and fecha < '2026-12-25T00:00:00')",
+   "$group": "anio, identificador_de_la_orden, entidad, agregacion",
+   "$order": "valor desc",
+   "$limit": 60
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=date_trunc_y%28fecha%29+as+anio%2C+identificador_de_la_orden%2C+entidad%2C+agregacion%2C+count%28%2A%29+as+filas%2C+sum%28total%29+as+valor&%24where=%28fecha+%3E%3D+%272025-12-01T00%3A00%3A00%27+and+fecha+%3C+%272025-12-25T00%3A00%3A00%27%29+or+%28fecha+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha+%3C+%272026-12-25T00%3A00%3A00%27%29&%24group=anio%2C+identificador_de_la_orden%2C+entidad%2C+agregacion&%24order=valor+desc&%24limit=60",
+ "extraido": "2026-12-31T08:05:47.324302+00:00",
+ "meta": {
+  "id": "rgxm-mmea",
+  "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-30T07:14:27+00:00",
+  "url": "https://www.datos.gov.co/d/rgxm-mmea"
+ },
+ "filas": [
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173650",
+   "entidad": "EJERCITO NACIONAL-DIRECCION DE ADQUISICIONES",
+   "agregacion": "Materia Prima Para Intendencia",
+   "filas": "1",
+   "valor": "48541306573"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "174035",
+   "entidad": "SUPERINTENDENCIA NACIONAL DE SALUD",
+   "agregacion": "Servicios BPO III",
+   "filas": "1",
+   "valor": "32171262823"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "172918",
+   "entidad": "RAMA JUDICIAL - CONSEJO SUPERIOR DE LA JUDICATURA",
+   "agregacion": "Nube pública V",
+   "filas": "1",
+   "valor": "30618478683"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "158439",
+   "entidad": "INSTITUTO COLOMBIANO DE BIENESTAR FAMILIAR",
+   "agregacion": "Servicios BPO III",
+   "filas": "1",
+   "valor": "30488024990"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "158659",
+   "entidad": "UAE - REHABILITACION Y MANTENIMIENTO VIAL",
+   "agregacion": "Materiales de construcción y ferretería",
+   "filas": "1",
+   "valor": "22614739827"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "172424",
+   "entidad": "RAMA JUDICIAL - CONSEJO SUPERIOR DE LA JUDICATURA",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "19074396618"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "172976",
+   "entidad": "DIRECCION DE IMPUESTOS Y ADUANAS NACIONALES",
+   "agregacion": "Servicios BPO III",
+   "filas": "1",
+   "valor": "18127807202"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "172697",
+   "entidad": "DEPARTAMENTO ADMINISTRATIVO PARA LA PROSPERIDAD SOCIAL",
+   "agregacion": "Servicios BPO III",
+   "filas": "1",
+   "valor": "17841111111"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173266",
+   "entidad": "DIRECCION DE IMPUESTOS Y ADUANAS NACIONALES",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "15861017622"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "172806",
+   "entidad": "SUPERINTENDENCIA NACIONAL DE SALUD",
+   "agregacion": "Nube pública V",
+   "filas": "1",
+   "valor": "15562892636"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173705",
+   "entidad": "ALCALDIA DE CARTAGENA DE INDIAS",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "14691051860"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173929",
+   "entidad": "DIRECCION EJECUTIVA SECCIONAL DE ADMINISTRACION JUDICIAL DE MEDELLIN",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "14139728713"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173477",
+   "entidad": "Dirección Seccional de Administración Judicial de Bogotá",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "13697470772"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "157408",
+   "entidad": "CENTRAL ADMINISTRATIVA Y CONTABLE ESPECIALIZADA DE AVIACION",
+   "agregacion": "No Definido",
+   "filas": "1",
+   "valor": "13074540318"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "158715",
+   "entidad": "RISARALDA - MUNICIPIO DE PEREIRA",
+   "agregacion": "Materiales de construcción y ferretería",
+   "filas": "1",
+   "valor": "12903973754"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173791",
+   "entidad": "DIRECCION DE SANIDAD POLICIA NACIONAL",
+   "agregacion": "Enfermedad Renal Crónica III",
+   "filas": "1",
+   "valor": "12550491413"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173787",
+   "entidad": "DIRECCION DE SANIDAD POLICIA NACIONAL",
+   "agregacion": "Enfermedad Renal Crónica III",
+   "filas": "1",
+   "valor": "12333591700"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173227",
+   "entidad": "AGENCIA NACIONAL DE CONTRATACION PUBLICA - CCE",
+   "agregacion": "Nube pública V",
+   "filas": "1",
+   "valor": "11870786535"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "158691",
+   "entidad": "DEFENSORIA DEL PUEBLO",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "11078433540"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173781",
+   "entidad": "DIRECCION DE SANIDAD POLICIA NACIONAL",
+   "agregacion": "Enfermedad Renal Crónica III",
+   "filas": "1",
+   "valor": "10364183932"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "158571",
+   "entidad": "PATRIMONIO AUTONOMO FNGRD FIDUPREVISORA",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "10318671692"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173759",
+   "entidad": "DIRECCION SECCIONAL DE ADMINISTRACION JUDICIAL DE CUNDINAMARCA - AMAZONAS",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "9313559505"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "156740",
+   "entidad": "DIRECCION DE IMPUESTOS Y ADUANAS NACIONALES",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "8860251950"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "157191",
+   "entidad": "MINISTERIO DE DEFENSA NACIONAL",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "8799006756"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "157404",
+   "entidad": "CENTRAL ADMINISTRATIVA Y CONTABLE ESPECIALIZADA DE AVIACION",
+   "agregacion": "No Definido",
+   "filas": "1",
+   "valor": "8343539144"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "157169",
+   "entidad": "ALCALDIA DE CARTAGENA DE INDIAS",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "8156815053"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173541",
+   "entidad": "AGENCIA NACIONAL DE CONTRATACION PUBLICA - CCE",
+   "agregacion": "Servicios BPO III",
+   "filas": "1",
+   "valor": "7692606610"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173164",
+   "entidad": "ADMINISTRADORA DE LOS RECURSOS DEL SISTEMA GENERAL DE SEGURIDAD SOCIAL EN SALUD",
+   "agregacion": "Nube pública V",
+   "filas": "1",
+   "valor": "7576417133"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173068",
+   "entidad": "DIRECCION DE IMPUESTOS Y ADUANAS NACIONALES",
+   "agregacion": "Conectividad IV",
+   "filas": "1",
+   "valor": "7392903377"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "172559",
+   "entidad": "MINISTERIO DE DEFENSA NACIONAL",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "7385195865"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173298",
+   "entidad": "VALLE DEL CAUCA - SECRETARIA DE VIVIENDA Y HABITAT - CALI",
+   "agregacion": "Materiales de construcción y ferretería",
+   "filas": "1",
+   "valor": "7319352000"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "157889",
+   "entidad": "AGENCIA NACIONAL DE TIERRAS",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "7237822156"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "158175",
+   "entidad": "VALLE DEL CAUCA - SECRETARIA DE VIVIENDA Y HABITAT - CALI",
+   "agregacion": "No Definido",
+   "filas": "1",
+   "valor": "7110000000"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173916",
+   "entidad": "MINISTERIO DE DEFENSA NACIONAL",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "6921112142"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "158213",
+   "entidad": "FONDO DE TECNOLOGIAS DE LA INFORMACION Y LAS COMUNICACIONES",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "6822108399"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173919",
+   "entidad": "DIRECCION SECCIONAL DE IMPUESTOS DE BOGOTA",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "6773814109"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "157676",
+   "entidad": "RADIO TELEVISIÃN NACIONAL DE COLOMBIA RTVC",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "6771987074"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "158262",
+   "entidad": "INSTITUTO GEOGRAFICO AGUSTIN CODAZZI",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "6522642000"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "172354",
+   "entidad": "FONDO ROTATORIO DEL MINISTERIO DE RELACIONES EXTERIORES",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "6499999990"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "158349",
+   "entidad": "ALCALDIA DE VILLAVICENCIO",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "6239077145"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173688",
+   "entidad": "SECRETARÍA DISTRITAL DE SEGURIDAD CONVIVENCIA Y JUSTICIA",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "6147625811"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "172972",
+   "entidad": "UNIDAD CENTRAL DEL VALLE DEL CAUCA",
+   "agregacion": "Materiales de construcción y ferretería",
+   "filas": "1",
+   "valor": "6100000000"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173012",
+   "entidad": "MINISTERIO DE EDUCACION NACIONAL",
+   "agregacion": "Servicios BPO III",
+   "filas": "1",
+   "valor": "5894589207"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "174010",
+   "entidad": "UNIDAD NACIONAL DE PROTECCION",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "5712250884"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "172675",
+   "entidad": "DIRECCION SECCIONAL DE ADMINISTRACION JUDICIAL DE CARTAGENA - BOLIVAR",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "5628464146"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173918",
+   "entidad": "MINISTERIO SALUD Y PROTECCION SOCIAL - GENERAL",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "5593787838"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "174003",
+   "entidad": "RAMA JUDICIAL- CONSEJO SUPERIOR DE LA JUDICATURA - DIRECCION EJECUTIVA SECCIONAL DE ADMINISTRACION JUDICIAL BARRANQUILLA",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "5472285876"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173582",
+   "entidad": "ALCALDIA MUNICIPAL DE FUNZA",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "5470035751"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "157386",
+   "entidad": "MINISTERIO DE TRANSPORTE",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "5086661582"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173788",
+   "entidad": "DIRECCION DE SANIDAD POLICIA NACIONAL",
+   "agregacion": "Enfermedad Renal Crónica III",
+   "filas": "1",
+   "valor": "5076431752"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "172695",
+   "entidad": "COMANDO ARMADA NACIONAL",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "5045592000"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173785",
+   "entidad": "DIRECCION DE SANIDAD POLICIA NACIONAL",
+   "agregacion": "Enfermedad Renal Crónica III",
+   "filas": "1",
+   "valor": "4985166047"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173295",
+   "entidad": "FUERZA AEROESPACIAL COLOMBIANA - CENTRO GOBIERNO DE TIC - CEGOT",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "4943209212"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173434",
+   "entidad": "INSTITUTO COLOMBIANO DE BIENESTAR FAMILIAR",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "4913266553"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173188",
+   "entidad": "BOYACÁ - RAMA JUDICIAL DESAJ TUNJA",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "4875616455"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173001",
+   "entidad": "BOGOTA - SECRETARIA DISTRITAL DE MOVILIDAD",
+   "agregacion": "Nube pública V",
+   "filas": "1",
+   "valor": "4729998854"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "173796",
+   "entidad": "MEDELLIN - UAE DIRECCION DE IMPUESTOS Y ADUANAS NACIONALES",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "4727118890"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "157176",
+   "entidad": "MINISTERIO DE EDUCACION NACIONAL",
+   "agregacion": "Servicios de BPO III",
+   "filas": "1",
+   "valor": "4688794491"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "identificador_de_la_orden": "174011",
+   "entidad": "UAE DIRECCION DE IMPUESTOS Y ADUANAS NACIONALES - SECCIONAL DE ADUANAS DE CALI",
+   "agregacion": "Aseo y Cafetería V",
+   "filas": "1",
+   "valor": "4632657872"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "identificador_de_la_orden": "158456",
+   "entidad": "INSTITUTO GEOGRAFICO AGUSTIN CODAZZI",
+   "agregacion": "IAD Software por Catalogo II",
+   "filas": "1",
+   "valor": "4500000000"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "consulta": {
+  "nombre": "cr020_tvec_orden_entidad_124",
+  "dataset": "rgxm-mmea",
+  "params": {
+   "$select": "date_trunc_y(fecha) as anio, orden_de_la_entidad, count(*) as ordenes, sum(total) as valor",
+   "$where": "(fecha >= '2025-12-01T00:00:00' and fecha < '2025-12-25T00:00:00') or (fecha >= '2026-12-01T00:00:00' and fecha < '2026-12-25T00:00:00')",
+   "$group": "anio, orden_de_la_entidad",
+   "$limit": 50
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=date_trunc_y%28fecha%29+as+anio%2C+orden_de_la_entidad%2C+count%28%2A%29+as+ordenes%2C+sum%28total%29+as+valor&%24where=%28fecha+%3E%3D+%272025-12-01T00%3A00%3A00%27+and+fecha+%3C+%272025-12-25T00%3A00%3A00%27%29+or+%28fecha+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha+%3C+%272026-12-25T00%3A00%3A00%27%29&%24group=anio%2C+orden_de_la_entidad&%24limit=50",
+ "extraido": "2026-12-31T08:05:48.642205+00:00",
+ "meta": {
+  "id": "rgxm-mmea",
+  "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-30T07:14:27+00:00",
+  "url": "https://www.datos.gov.co/d/rgxm-mmea"
+ },
+ "filas": [
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "orden_de_la_entidad": "No Definido",
+   "ordenes": "1762",
+   "valor": "804392050524"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "orden_de_la_entidad": "Territorial",
+   "ordenes": "791",
+   "valor": "165103898251"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "orden_de_la_entidad": "No Definido",
+   "ordenes": "276",
+   "valor": "39982952669"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "orden_de_la_entidad": "Nacional",
+   "ordenes": "983",
+   "valor": "314879384272"
+  }
+ ]
+}

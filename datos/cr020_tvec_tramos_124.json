@@ -1,0 +1,59 @@
+{
+ "consulta": {
+  "nombre": "cr020_tvec_tramos_124",
+  "dataset": "rgxm-mmea",
+  "params": {
+   "$select": "date_trunc_y(fecha) as anio, case(total >= 10000000000, 'a_10mm', total >= 1000000000, 'b_1mm', true, 'c_resto') as tramo, count(*) as ordenes, sum(total) as valor",
+   "$where": "(fecha >= '2025-12-01T00:00:00' and fecha < '2025-12-25T00:00:00') or (fecha >= '2026-12-01T00:00:00' and fecha < '2026-12-25T00:00:00')",
+   "$group": "anio, tramo",
+   "$limit": 50
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=date_trunc_y%28fecha%29+as+anio%2C+case%28total+%3E%3D+10000000000%2C+%27a_10mm%27%2C+total+%3E%3D+1000000000%2C+%27b_1mm%27%2C+true%2C+%27c_resto%27%29+as+tramo%2C+count%28%2A%29+as+ordenes%2C+sum%28total%29+as+valor&%24where=%28fecha+%3E%3D+%272025-12-01T00%3A00%3A00%27+and+fecha+%3C+%272025-12-25T00%3A00%3A00%27%29+or+%28fecha+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha+%3C+%272026-12-25T00%3A00%3A00%27%29&%24group=anio%2C+tramo&%24limit=50",
+ "extraido": "2026-12-31T08:05:48.086754+00:00",
+ "meta": {
+  "id": "rgxm-mmea",
+  "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-30T07:14:27+00:00",
+  "url": "https://www.datos.gov.co/d/rgxm-mmea"
+ },
+ "filas": [
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "tramo": "c_resto",
+   "ordenes": "1626",
+   "valor": "176546353181"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "tramo": "a_10mm",
+   "ordenes": "6",
+   "valor": "100478384121"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "tramo": "a_10mm",
+   "ordenes": "15",
+   "valor": "287445578193"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "tramo": "b_1mm",
+   "ordenes": "87",
+   "valor": "238595798982"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "tramo": "b_1mm",
+   "ordenes": "121",
+   "valor": "340400119150"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
+   "tramo": "c_resto",
+   "ordenes": "1957",
+   "valor": "180892052089"
+  }
+ ]
+}
