@@ -11,38 +11,44 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=date_trunc_y%28fecha%29+as+anio%2C+agregacion%2C+count%28%2A%29+as+ordenes%2C+sum%28total%29+as+valor&%24where=%28fecha+%3E%3D+%272025-12-01T00%3A00%3A00%27+and+fecha+%3C+%272025-12-29T00%3A00%3A00%27%29+or+%28fecha+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha+%3C+%272026-12-29T00%3A00%3A00%27%29&%24group=anio%2C+agregacion&%24order=ordenes+desc&%24limit=2000",
- "extraido": "2026-12-31T08:13:30.471700+00:00",
+ "extraido": "2026-12-31T14:39:22.654230+00:00",
  "meta": {
   "id": "rgxm-mmea",
   "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-12-30T07:14:27+00:00",
+  "actualizado": "2026-12-31T13:36:38+00:00",
   "url": "https://www.datos.gov.co/d/rgxm-mmea"
  },
  "filas": [
   {
    "anio": "2025-01-01T00:00:00.000",
    "agregacion": "No Definido",
-   "ordenes": "1597",
-   "valor": "180909840230"
+   "ordenes": "1596",
+   "valor": "180889240230"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
    "agregacion": "Grandes Superficies",
-   "ordenes": "984",
-   "valor": "28313431696"
+   "ordenes": "1013",
+   "valor": "29175352834"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
    "agregacion": "Aseo y Cafetería V",
-   "ordenes": "292",
-   "valor": "313654803488"
+   "ordenes": "302",
+   "valor": "324252400237"
   },
   {
    "anio": "2025-01-01T00:00:00.000",
    "agregacion": "Aseo y Cafetería V",
    "ordenes": "258",
    "valor": "110328902049"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "IAD Software por Catalogo II",
+   "ordenes": "160",
+   "valor": "103838391401"
   },
   {
    "anio": "2025-01-01T00:00:00.000",
@@ -52,15 +58,9 @@
   },
   {
    "anio": "2026-01-01T00:00:00.000",
-   "agregacion": "IAD Software por Catalogo II",
-   "ordenes": "151",
-   "valor": "102596987337"
-  },
-  {
-   "anio": "2026-01-01T00:00:00.000",
    "agregacion": "Materiales de construcción y ferretería",
-   "ordenes": "55",
-   "valor": "27269373704"
+   "ordenes": "57",
+   "valor": "28039511573"
   },
   {
    "anio": "2025-01-01T00:00:00.000",
@@ -83,8 +83,14 @@
   {
    "anio": "2025-01-01T00:00:00.000",
    "agregacion": "Grandes Superficies",
-   "ordenes": "36",
-   "valor": "1350573131"
+   "ordenes": "37",
+   "valor": "1371173131"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Nube pública V",
+   "ordenes": "32",
+   "valor": "105463295013"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
@@ -94,27 +100,21 @@
   },
   {
    "anio": "2026-01-01T00:00:00.000",
-   "agregacion": "Nube pública V",
-   "ordenes": "30",
-   "valor": "99562722180"
-  },
-  {
-   "anio": "2026-01-01T00:00:00.000",
    "agregacion": "Conectividad IV",
-   "ordenes": "26",
-   "valor": "13822830017"
+   "ordenes": "28",
+   "valor": "14751201734"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
    "agregacion": "Combustible (Bogotá) II",
-   "ordenes": "22",
-   "valor": "7308456063"
+   "ordenes": "24",
+   "valor": "7448862776"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
    "agregacion": "Atención a Emergencias",
-   "ordenes": "18",
-   "valor": "1127437347"
+   "ordenes": "19",
+   "valor": "1167373651"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
@@ -154,9 +154,9 @@
   },
   {
    "anio": "2026-01-01T00:00:00.000",
-   "agregacion": "Identidad Digital II",
-   "ordenes": "11",
-   "valor": "118983976"
+   "agregacion": "Material de Intendencia III",
+   "ordenes": "12",
+   "valor": "3461760641"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
@@ -165,10 +165,22 @@
    "valor": "49671464844"
   },
   {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Identidad Digital II",
+   "ordenes": "11",
+   "valor": "118983976"
+  },
+  {
    "anio": "2025-01-01T00:00:00.000",
    "agregacion": "Materiales de construcción y ferretería",
    "ordenes": "9",
    "valor": "41549760180"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Servicios BPO III",
+   "ordenes": "9",
+   "valor": "84221128904"
   },
   {
    "anio": "2025-01-01T00:00:00.000",
@@ -177,22 +189,10 @@
    "valor": "116669140"
   },
   {
-   "anio": "2026-01-01T00:00:00.000",
-   "agregacion": "Material de Intendencia III",
-   "ordenes": "8",
-   "valor": "2804525130"
-  },
-  {
    "anio": "2025-01-01T00:00:00.000",
    "agregacion": "IAD Medicamentos de Control Especial III",
    "ordenes": "8",
    "valor": "613377224"
-  },
-  {
-   "anio": "2026-01-01T00:00:00.000",
-   "agregacion": "Servicios BPO III",
-   "ordenes": "8",
-   "valor": "83787835571"
   },
   {
    "anio": "2025-01-01T00:00:00.000",
@@ -201,16 +201,22 @@
    "valor": "404783800"
   },
   {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Medicamentos de Control Especial de Monopolio del Estado III",
+   "ordenes": "6",
+   "valor": "994776448"
+  },
+  {
    "anio": "2025-01-01T00:00:00.000",
    "agregacion": "Combustible (Nacional) III",
    "ordenes": "6",
    "valor": "1527219855"
   },
   {
-   "anio": "2026-01-01T00:00:00.000",
-   "agregacion": "Medicamentos de Control Especial de Monopolio del Estado III",
-   "ordenes": "6",
-   "valor": "994776448"
+   "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Transporte Terrestres Especial de Pasajeros II",
+   "ordenes": "5",
+   "valor": "3663672465"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
@@ -220,15 +226,21 @@
   },
   {
    "anio": "2025-01-01T00:00:00.000",
-   "agregacion": "Transporte Terrestres Especial de Pasajeros II",
-   "ordenes": "5",
-   "valor": "3663672465"
-  },
-  {
-   "anio": "2025-01-01T00:00:00.000",
    "agregacion": "Identidad Digital-PSEDC",
    "ordenes": "4",
    "valor": "8143678"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Materia Prima Para Intendencia",
+   "ordenes": "4",
+   "valor": "70151351779"
+  },
+  {
+   "anio": "2026-01-01T00:00:00.000",
+   "agregacion": "Transporte Terrestres Especial de Pasajeros II",
+   "ordenes": "3",
+   "valor": "528000527"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
@@ -241,18 +253,6 @@
    "agregacion": "Material de Intendencia III",
    "ordenes": "3",
    "valor": "47888554"
-  },
-  {
-   "anio": "2026-01-01T00:00:00.000",
-   "agregacion": "Transporte Terrestres Especial de Pasajeros II",
-   "ordenes": "3",
-   "valor": "528000527"
-  },
-  {
-   "anio": "2025-01-01T00:00:00.000",
-   "agregacion": "Maquinaria Amarilla",
-   "ordenes": "2",
-   "valor": "1797593284"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
@@ -280,6 +280,12 @@
   },
   {
    "anio": "2025-01-01T00:00:00.000",
+   "agregacion": "Maquinaria Amarilla",
+   "ordenes": "2",
+   "valor": "1797593284"
+  },
+  {
+   "anio": "2025-01-01T00:00:00.000",
    "agregacion": "Servicios de BPO III",
    "ordenes": "1",
    "valor": "4688794491"
@@ -304,15 +310,15 @@
   },
   {
    "anio": "2026-01-01T00:00:00.000",
-   "agregacion": "0",
+   "agregacion": "Hemofilia III",
    "ordenes": "1",
-   "valor": "11936637"
+   "valor": "8594951773"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
-   "agregacion": "Materia Prima Para Intendencia",
+   "agregacion": "0",
    "ordenes": "1",
-   "valor": "48541306573"
+   "valor": "11936637"
   },
   {
    "anio": "2025-01-01T00:00:00.000",

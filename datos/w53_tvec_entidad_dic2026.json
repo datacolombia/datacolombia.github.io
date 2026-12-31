@@ -11,15 +11,29 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=entidad%2C+departamento%2C+orden_de_la_entidad%2C+count%28%2A%29+as+ordenes%2C+sum%28total%29+as+valor&%24where=fecha+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha+%3C+%272026-12-29T00%3A00%3A00%27&%24group=entidad%2C+departamento%2C+orden_de_la_entidad&%24order=valor+desc&%24limit=60",
- "extraido": "2026-12-31T08:13:30.885388+00:00",
+ "extraido": "2026-12-31T14:39:23.648992+00:00",
  "meta": {
   "id": "rgxm-mmea",
   "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-12-30T07:14:27+00:00",
+  "actualizado": "2026-12-31T13:36:38+00:00",
   "url": "https://www.datos.gov.co/d/rgxm-mmea"
  },
  "filas": [
+  {
+   "entidad": "EJERCITO NACIONAL-DIRECCION DE ADQUISICIONES",
+   "departamento": "No definido",
+   "orden_de_la_entidad": "No Definido",
+   "ordenes": "4",
+   "valor": "70151351779"
+  },
+  {
+   "entidad": "DIRECCION DE SANIDAD POLICIA NACIONAL",
+   "departamento": "No definido",
+   "orden_de_la_entidad": "No Definido",
+   "ordenes": "12",
+   "valor": "58118243937"
+  },
   {
    "entidad": "RAMA JUDICIAL - CONSEJO SUPERIOR DE LA JUDICATURA",
    "departamento": "No definido",
@@ -28,25 +42,11 @@
    "valor": "51424031402"
   },
   {
-   "entidad": "DIRECCION DE SANIDAD POLICIA NACIONAL",
-   "departamento": "No definido",
-   "orden_de_la_entidad": "No Definido",
-   "ordenes": "11",
-   "valor": "49523292164"
-  },
-  {
    "entidad": "SUPERINTENDENCIA NACIONAL DE SALUD",
    "departamento": "No definido",
    "orden_de_la_entidad": "No Definido",
-   "ordenes": "5",
-   "valor": "48574550664"
-  },
-  {
-   "entidad": "EJERCITO NACIONAL-DIRECCION DE ADQUISICIONES",
-   "departamento": "No definido",
-   "orden_de_la_entidad": "No Definido",
-   "ordenes": "1",
-   "valor": "48541306573"
+   "ordenes": "6",
+   "valor": "48663564546"
   },
   {
    "entidad": "DIRECCION DE IMPUESTOS Y ADUANAS NACIONALES",
@@ -133,18 +133,25 @@
    "valor": "9313559505"
   },
   {
+   "entidad": "INSTITUTO NACIONAL DE VIAS",
+   "departamento": "No definido",
+   "orden_de_la_entidad": "No Definido",
+   "ordenes": "4",
+   "valor": "9276708181"
+  },
+  {
    "entidad": "FUERZA AEROESPACIAL COLOMBIANA - CENTRO GOBIERNO DE TIC - CEGOT",
    "departamento": "No definido",
    "orden_de_la_entidad": "No Definido",
-   "ordenes": "8",
-   "valor": "8461847777"
+   "ordenes": "9",
+   "valor": "8612947777"
   },
   {
    "entidad": "SECRETARÍA DISTRITAL DE SEGURIDAD CONVIVENCIA Y JUSTICIA",
    "departamento": "No definido",
    "orden_de_la_entidad": "No Definido",
-   "ordenes": "13",
-   "valor": "7723154022"
+   "ordenes": "14",
+   "valor": "7763090326"
   },
   {
    "entidad": "ADMINISTRADORA DE LOS RECURSOS DEL SISTEMA GENERAL DE SEGURIDAD SOCIAL EN SALUD",
@@ -175,11 +182,18 @@
    "valor": "6398814005"
   },
   {
+   "entidad": "Cundinamarca - Gobernación de Cundinamarca - Secretaria de Educación",
+   "departamento": "No definido",
+   "orden_de_la_entidad": "No Definido",
+   "ordenes": "5",
+   "valor": "6387838275"
+  },
+  {
    "entidad": "MINISTERIO SALUD Y PROTECCION SOCIAL - GENERAL",
    "departamento": "No definido",
    "orden_de_la_entidad": "No Definido",
-   "ordenes": "2",
-   "valor": "6268789968"
+   "ordenes": "3",
+   "valor": "6307789968"
   },
   {
    "entidad": "RAMA JUDICIAL- CONSEJO SUPERIOR DE LA JUDICATURA - DIRECCION EJECUTIVA SECCIONAL DE ADMINISTRACION JUDICIAL BARRANQUILLA",
@@ -322,11 +336,11 @@
    "valor": "3654293043"
   },
   {
-   "entidad": "INSTITUTO NACIONAL DE VIAS",
+   "entidad": "SANTA MARTA-DIRECCION SECCIONAL DE IMPUESTOS Y ADUANAS",
    "departamento": "No definido",
    "orden_de_la_entidad": "No Definido",
-   "ordenes": "3",
-   "valor": "3555941783"
+   "ordenes": "2",
+   "valor": "3562603488"
   },
   {
    "entidad": "DIRECCION DE IMPUESTOS Y ADUANAS SECCIONAL CARTAGENA",
@@ -348,6 +362,13 @@
    "orden_de_la_entidad": "No Definido",
    "ordenes": "2",
    "valor": "3315654139"
+  },
+  {
+   "entidad": "CENTRAL ADMIN Y CONTABLE CENAC PUENTE ARANDA",
+   "departamento": "No definido",
+   "orden_de_la_entidad": "No Definido",
+   "ordenes": "7",
+   "valor": "3238186085"
   },
   {
    "entidad": "DIRECCION EJECUTIVA SECCIONAL DE ADMINISTRACION JUDICIAL DE NEIVA",
@@ -399,11 +420,11 @@
    "valor": "2652771513"
   },
   {
-   "entidad": "CENTRAL ADMIN Y CONTABLE CENAC PUENTE ARANDA",
+   "entidad": "PROCURADURIA GENERAL DE LA NACION",
    "departamento": "No definido",
    "orden_de_la_entidad": "No Definido",
-   "ordenes": "3",
-   "valor": "2580950574"
+   "ordenes": "20",
+   "valor": "2608050238"
   },
   {
    "entidad": "CLUB MILITAR DE OFICIALES",
@@ -418,27 +439,6 @@
    "orden_de_la_entidad": "No Definido",
    "ordenes": "1",
    "valor": "2525653398"
-  },
-  {
-   "entidad": "FEDERACION COLOMBIANA DE MUNICIPIOS",
-   "departamento": "No definido",
-   "orden_de_la_entidad": "No Definido",
-   "ordenes": "3",
-   "valor": "2507717608"
-  },
-  {
-   "entidad": "DIMAR - GRUPO INTENDENCIA REGIONAL PACIFICO",
-   "departamento": "No definido",
-   "orden_de_la_entidad": "No Definido",
-   "ordenes": "4",
-   "valor": "2417039730"
-  },
-  {
-   "entidad": "SUPERINTENDENCIA DE SOCIEDADES",
-   "departamento": "No definido",
-   "orden_de_la_entidad": "No Definido",
-   "ordenes": "4",
-   "valor": "2411625025"
   }
  ]
 }

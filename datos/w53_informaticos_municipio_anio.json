@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/4v6r-wu98.json?%24select=municipio%2C+departamento%2C+date_trunc_y%28fecha_hecho%29+as+anio%2C+sum%28cantidad%29+as+casos&%24where=fecha_hecho+%3E%3D+%272025-01-01T00%3A00%3A00%27&%24group=municipio%2C+departamento%2C+anio&%24order=casos+desc&%24limit=400",
- "extraido": "2026-12-31T08:13:17.120259+00:00",
+ "extraido": "2026-12-31T14:38:01.519437+00:00",
  "meta": {
   "id": "4v6r-wu98",
   "nombre": "DELITOS INFORMÁTICOS",
