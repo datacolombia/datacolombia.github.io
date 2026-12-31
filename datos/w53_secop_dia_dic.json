@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/p6dx-8zbt.json?%24select=date_trunc_ymd%28fecha_de_publicacion_del%29+as+dia%2C+count%28%2A%29+as+procesos%2C+sum%28precio_base%29+as+valor&%24where=fecha_de_publicacion_del+%3E%3D+%272025-11-15T00%3A00%3A00%27+AND+fecha_de_publicacion_del+%3C+%272027-01-01T00%3A00%3A00%27&%24group=dia&%24order=dia&%24limit=1000",
- "extraido": "2026-12-31T08:00:52.725420+00:00",
+ "extraido": "2026-12-31T08:13:07.536671+00:00",
  "meta": {
   "id": "p6dx-8zbt",
   "nombre": "SECOP II - Procesos de Contratación",
