@@ -1,0 +1,98 @@
+{
+ "codigo": "DC-028",
+ "duracion": 27.92,
+ "T": [
+  0.0,
+  8.37,
+  15.37,
+  21.37,
+  25.37
+ ],
+ "caps": [
+  [
+   0.25,
+   1.91,
+   "Hasta noviembre hubo casi"
+  ],
+  [
+   1.91,
+   3.6,
+   "tantos procesos de contratación"
+  ],
+  [
+   3.6,
+   6.51,
+   "pública como en 2025, pero uno"
+  ],
+  [
+   6.51,
+   8.22,
+   "de cada tres salió en enero."
+  ],
+  [
+   8.64,
+   9.99,
+   "De febrero a junio, la"
+  ],
+  [
+   9.99,
+   11.6,
+   "mitad que un año antes."
+  ],
+  [
+   15.68,
+   17.34,
+   "La Ley de Garantías prohíbe"
+  ],
+  [
+   17.34,
+   18.68,
+   "la contratación directa"
+  ],
+  [
+   18.68,
+   20.52,
+   "antes de elegir presidente."
+  ],
+  [
+   21.66,
+   23.39,
+   "Son procesos publicados,"
+  ],
+  [
+   23.39,
+   24.67,
+   "no contratos."
+  ]
+ ],
+ "variante_musical": "Do# menor · i-VII-VI-V+ · 78 BPM · arpegio lento · cristal",
+ "texto_hablado": [
+  "Hasta noviembre hubo casi tantos procesos de contratación pública como en dos mil veinticinco, pero uno de cada tres salió en enero.",
+  "De febrero a junio, la mitad que un año antes.",
+  "La Ley de Garantías prohíbe la contratación directa antes de elegir presidente.",
+  "Son procesos publicados, no contratos."
+ ],
+ "voz": "LDiVNBR2CSRy9OaE1TXD",
+ "codigo_editorial": "DC-TER-028",
+ "huella": {
+  "formato": "A",
+  "grafica": "cifra",
+  "apertura": "portada",
+  "duracion": "larga",
+  "escenas": "cortes",
+  "fondo": "navy",
+  "camara": "cortes",
+  "sonido": "pulso"
+ },
+ "miniatura_ms": 275,
+ "caracteres_voz": 298,
+ "qa": {
+  "ok": true,
+  "errores": [],
+  "avisos": [],
+  "duracion": 27.92,
+  "lufs": -16.0,
+  "pico_dbfs": -2.9
+ },
+ "firma_video": 26.220000000000002
+}

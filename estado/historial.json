@@ -935,6 +935,55 @@
     "camara": "cortes",
     "sonido": "pad"
    }
+  },
+  {
+   "codigo": "DC-028",
+   "fecha": "2027-01-01",
+   "tema": "Contratómetro: el año 2026 en procesos de contratación del SECOP II, con el enero de más procesos y la Ley de Garantías",
+   "datasets": [
+    "p6dx-8zbt"
+   ],
+   "enfoque": "serie_historica",
+   "territorio": "Colombia",
+   "periodo": "Enero a noviembre de 2026",
+   "hallazgo": "553.808 procesos publicados en enero de 2026",
+   "tecnica": "tarjetas",
+   "graficas": [
+    {
+     "escena": 1,
+     "tipo": "cifra",
+     "contenido": "553.808 procesos en enero de 2026 (218.739 en enero de 2025)"
+    },
+    {
+     "escena": 2,
+     "tipo": "linea3d",
+     "contenido": "Línea 3D: procesos publicados por mes, ene. 2025 a nov. 2026 (23 puntos), marcas en enero y mayo de 2026"
+    },
+    {
+     "escena": 3,
+     "tipo": "cifra",
+     "contenido": "Giro: 17.654 procesos de contratación directa de febrero a junio de 2026; 323.116 en 2025"
+    },
+    {
+     "escena": 4,
+     "tipo": "frase",
+     "contenido": "Límite: procesos publicados, no contratos firmados"
+    }
+   ],
+   "publicado": true,
+   "estado": "programado",
+   "sensible": false,
+   "seccion": "por_dentro",
+   "huella": {
+    "formato": "A",
+    "grafica": "cifra",
+    "apertura": "portada",
+    "duracion": "larga",
+    "escenas": "cortes",
+    "fondo": "navy",
+    "camara": "cortes",
+    "sonido": "pulso"
+   }
   }
  ]
 }

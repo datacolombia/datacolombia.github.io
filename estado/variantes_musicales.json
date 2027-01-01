@@ -250,5 +250,14 @@
   "textura": "arpegio_lento",
   "timbre": "seno",
   "nombre": "Do# menor · i-iv-VII-III · 73 BPM · arpegio lento · seno"
+ },
+ "DC-028": {
+  "tonica": 1,
+  "modo": "menor",
+  "prog": "i-VII-VI-V+",
+  "bpm": 78,
+  "textura": "arpegio_lento",
+  "timbre": "cristal",
+  "nombre": "Do# menor · i-VII-VI-V+ · 78 BPM · arpegio lento · cristal"
  }
 }
