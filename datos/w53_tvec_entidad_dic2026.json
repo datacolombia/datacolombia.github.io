@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=entidad%2C+departamento%2C+orden_de_la_entidad%2C+count%28%2A%29+as+ordenes%2C+sum%28total%29+as+valor&%24where=fecha+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha+%3C+%272026-12-29T00%3A00%3A00%27&%24group=entidad%2C+departamento%2C+orden_de_la_entidad&%24order=valor+desc&%24limit=60",
- "extraido": "2026-12-31T14:39:23.648992+00:00",
+ "extraido": "2027-01-01T07:57:06.737838+00:00",
  "meta": {
   "id": "rgxm-mmea",
   "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2026-12-31T13:36:38+00:00",
+  "actualizado": "2027-01-01T07:49:53+00:00",
   "url": "https://www.datos.gov.co/d/rgxm-mmea"
  },
  "filas": [
@@ -126,6 +126,13 @@
    "valor": "11442389996"
   },
   {
+   "entidad": "FUERZA AEROESPACIAL COLOMBIANA - CENTRO GOBIERNO DE TIC - CEGOT",
+   "departamento": "No definido",
+   "orden_de_la_entidad": "No Definido",
+   "ordenes": "9",
+   "valor": "11084307325"
+  },
+  {
    "entidad": "DIRECCION SECCIONAL DE ADMINISTRACION JUDICIAL DE CUNDINAMARCA - AMAZONAS",
    "departamento": "No definido",
    "orden_de_la_entidad": "No Definido",
@@ -138,13 +145,6 @@
    "orden_de_la_entidad": "No Definido",
    "ordenes": "4",
    "valor": "9276708181"
-  },
-  {
-   "entidad": "FUERZA AEROESPACIAL COLOMBIANA - CENTRO GOBIERNO DE TIC - CEGOT",
-   "departamento": "No definido",
-   "orden_de_la_entidad": "No Definido",
-   "ordenes": "9",
-   "valor": "8612947777"
   },
   {
    "entidad": "SECRETARÍA DISTRITAL DE SEGURIDAD CONVIVENCIA Y JUSTICIA",
@@ -168,18 +168,18 @@
    "valor": "7319352000"
   },
   {
+   "entidad": "UNIDAD CENTRAL DEL VALLE DEL CAUCA",
+   "departamento": "No definido",
+   "orden_de_la_entidad": "No Definido",
+   "ordenes": "4",
+   "valor": "7178814005"
+  },
+  {
    "entidad": "COMANDO ARMADA NACIONAL",
    "departamento": "No definido",
    "orden_de_la_entidad": "No Definido",
    "ordenes": "22",
    "valor": "6484582697"
-  },
-  {
-   "entidad": "UNIDAD CENTRAL DEL VALLE DEL CAUCA",
-   "departamento": "No definido",
-   "orden_de_la_entidad": "No Definido",
-   "ordenes": "4",
-   "valor": "6398814005"
   },
   {
    "entidad": "Cundinamarca - Gobernación de Cundinamarca - Secretaria de Educación",
@@ -291,7 +291,7 @@
    "departamento": "No definido",
    "orden_de_la_entidad": "No Definido",
    "ordenes": "4",
-   "valor": "4162674597"
+   "valor": "4103537475"
   },
   {
    "entidad": "POLICIA NACIONAL - GESTION GENERAL",
@@ -403,7 +403,7 @@
    "departamento": "No definido",
    "orden_de_la_entidad": "No Definido",
    "ordenes": "24",
-   "valor": "2827370485"
+   "valor": "2826629744"
   },
   {
    "entidad": "BOGOTA - EMPRESA DE ACUEDUCTO; ALCANTARILLADO Y ASEO DE BOGOTÁ ESP",
