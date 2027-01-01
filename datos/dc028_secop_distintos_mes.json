@@ -1,0 +1,144 @@
+{
+ "consulta": {
+  "nombre": "dc028_secop_distintos_mes",
+  "dataset": "p6dx-8zbt",
+  "params": {
+   "$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, count(distinct id_del_proceso) as procesos_distintos, count(*) as filas",
+   "$where": "fecha_de_publicacion_del >= '2025-01-01T00:00:00' AND fecha_de_publicacion_del < '2027-01-01T00:00:00'",
+   "$group": "mes",
+   "$order": "mes",
+   "$limit": 100
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/p6dx-8zbt.json?%24select=date_trunc_ym%28fecha_de_publicacion_del%29+as+mes%2C+count%28distinct+id_del_proceso%29+as+procesos_distintos%2C+count%28%2A%29+as+filas&%24where=fecha_de_publicacion_del+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+fecha_de_publicacion_del+%3C+%272027-01-01T00%3A00%3A00%27&%24group=mes&%24order=mes&%24limit=100",
+ "extraido": "2027-01-01T08:01:32.283180+00:00",
+ "meta": {
+  "id": "p6dx-8zbt",
+  "nombre": "SECOP II - Procesos de Contratación",
+  "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "actualizado": "2026-12-31T14:44:15+00:00",
+  "url": "https://www.datos.gov.co/d/p6dx-8zbt"
+ },
+ "filas": [
+  {
+   "mes": "2025-01-01T00:00:00.000",
+   "procesos_distintos": "218739",
+   "filas": "218739"
+  },
+  {
+   "mes": "2025-02-01T00:00:00.000",
+   "procesos_distintos": "217963",
+   "filas": "217963"
+  },
+  {
+   "mes": "2025-03-01T00:00:00.000",
+   "procesos_distintos": "157424",
+   "filas": "157424"
+  },
+  {
+   "mes": "2025-04-01T00:00:00.000",
+   "procesos_distintos": "124866",
+   "filas": "124866"
+  },
+  {
+   "mes": "2025-05-01T00:00:00.000",
+   "procesos_distintos": "136442",
+   "filas": "136442"
+  },
+  {
+   "mes": "2025-06-01T00:00:00.000",
+   "procesos_distintos": "115418",
+   "filas": "115418"
+  },
+  {
+   "mes": "2025-07-01T00:00:00.000",
+   "procesos_distintos": "157346",
+   "filas": "157346"
+  },
+  {
+   "mes": "2025-08-01T00:00:00.000",
+   "procesos_distintos": "138143",
+   "filas": "138143"
+  },
+  {
+   "mes": "2025-09-01T00:00:00.000",
+   "procesos_distintos": "156034",
+   "filas": "156034"
+  },
+  {
+   "mes": "2025-10-01T00:00:00.000",
+   "procesos_distintos": "162098",
+   "filas": "162098"
+  },
+  {
+   "mes": "2025-11-01T00:00:00.000",
+   "procesos_distintos": "149923",
+   "filas": "149923"
+  },
+  {
+   "mes": "2025-12-01T00:00:00.000",
+   "procesos_distintos": "120562",
+   "filas": "120562"
+  },
+  {
+   "mes": "2026-01-01T00:00:00.000",
+   "procesos_distintos": "553808",
+   "filas": "553808"
+  },
+  {
+   "mes": "2026-02-01T00:00:00.000",
+   "procesos_distintos": "114738",
+   "filas": "114738"
+  },
+  {
+   "mes": "2026-03-01T00:00:00.000",
+   "procesos_distintos": "72278",
+   "filas": "72278"
+  },
+  {
+   "mes": "2026-04-01T00:00:00.000",
+   "procesos_distintos": "67054",
+   "filas": "67054"
+  },
+  {
+   "mes": "2026-05-01T00:00:00.000",
+   "procesos_distintos": "63852",
+   "filas": "63855"
+  },
+  {
+   "mes": "2026-06-01T00:00:00.000",
+   "procesos_distintos": "73756",
+   "filas": "73772"
+  },
+  {
+   "mes": "2026-07-01T00:00:00.000",
+   "procesos_distintos": "174738",
+   "filas": "174750"
+  },
+  {
+   "mes": "2026-08-01T00:00:00.000",
+   "procesos_distintos": "163526",
+   "filas": "163536"
+  },
+  {
+   "mes": "2026-09-01T00:00:00.000",
+   "procesos_distintos": "159547",
+   "filas": "159567"
+  },
+  {
+   "mes": "2026-10-01T00:00:00.000",
+   "procesos_distintos": "149276",
+   "filas": "149295"
+  },
+  {
+   "mes": "2026-11-01T00:00:00.000",
+   "procesos_distintos": "130863",
+   "filas": "130873"
+  },
+  {
+   "mes": "2026-12-01T00:00:00.000",
+   "procesos_distintos": "76136",
+   "filas": "76142"
+  }
+ ]
+}
