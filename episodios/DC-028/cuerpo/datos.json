@@ -1,0 +1,132 @@
+{
+ "tema": "Contratómetro · el año 2026",
+ "transicion": "barrido",
+ "tarjetas": [
+  {
+   "ov": "Procesos publicados en el SECOP II · enero de 2026",
+   "big": 553808,
+   "dec": 0,
+   "suf": "",
+   "desc": "uno de cada tres del año; 218.739 en enero de 2025",
+   "fondo": "navy"
+  },
+  {
+   "ov": "Procesos publicados por mes · 2025 y 2026",
+   "frase": "Febrero a junio: [−48 %] frente a 2025",
+   "fondo": "navy",
+   "dec": 0,
+   "linea3d": [
+    [
+     "ene. 25",
+     218739
+    ],
+    [
+     "feb.",
+     217963
+    ],
+    [
+     "mar.",
+     157424
+    ],
+    [
+     "abr.",
+     124866
+    ],
+    [
+     "may.",
+     136442
+    ],
+    [
+     "jun.",
+     115418
+    ],
+    [
+     "jul.",
+     157346
+    ],
+    [
+     "ago.",
+     138143
+    ],
+    [
+     "sep.",
+     156034
+    ],
+    [
+     "oct.",
+     162098
+    ],
+    [
+     "nov.",
+     149923
+    ],
+    [
+     "dic.",
+     120562
+    ],
+    [
+     "ene. 26",
+     553808
+    ],
+    [
+     "feb.",
+     114738
+    ],
+    [
+     "mar.",
+     72278
+    ],
+    [
+     "abr.",
+     67054
+    ],
+    [
+     "may.",
+     63855
+    ],
+    [
+     "jun.",
+     73772
+    ],
+    [
+     "jul.",
+     174750
+    ],
+    [
+     "ago.",
+     163536
+    ],
+    [
+     "sep.",
+     159567
+    ],
+    [
+     "oct.",
+     149295
+    ],
+    [
+     "nov.",
+     130873
+    ]
+   ],
+   "linea3d_marcas": [
+    12,
+    16
+   ]
+  },
+  {
+   "ov": "Contratación directa · febrero a junio",
+   "big": 17654,
+   "dec": 0,
+   "suf": "",
+   "desc": "procesos en 2026; 323.116 en 2025",
+   "fondo": "navy"
+  },
+  {
+   "ov": "Cómo leer este dato",
+   "big": null,
+   "frase": "Son procesos [publicados], no contratos firmados.",
+   "fondo": "navy"
+  }
+ ]
+}

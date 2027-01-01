@@ -1,0 +1,149 @@
+{
+ "codigo": "DC-028",
+ "estado": "listo",
+ "publicar_en": "2027-01-01T12:40:00-05:00",
+ "sensible": false,
+ "tecnica": "tarjetas",
+ "tema": "Contratómetro: el año 2026 en procesos de contratación del SECOP II, con el enero de más procesos y la Ley de Garantías",
+ "enfoque": "serie_historica",
+ "territorio": "Colombia",
+ "seccion": "por_dentro",
+ "codigo_seccion": "TER",
+ "serie": "contratometro",
+ "bolsillo": false,
+ "formato": "A",
+ "apertura": "portada",
+ "sonido": "pulso",
+ "duracion": "media",
+ "fondo": "navy",
+ "transicion": "barrido",
+ "datos_recientes": true,
+ "ultimo_dato": "2026-12-23",
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "De enero a noviembre de 2026 se publicaron casi tantos procesos de contratación como en 2025, pero uno de cada tres salió en enero: 553.808."
+ },
+ "giro": {
+  "tipo": 6,
+  "texto": "La Ley de Garantías prohíbe la contratación directa en las entidades del Estado durante los cuatro meses anteriores a la elección presidencial y hasta la segunda vuelta; de febrero a junio de 2026 se publicaron 17.654 procesos de contratación directa, frente a 323.116 en 2025."
+ },
+ "causa_documentada": {
+  "fuente": "Ley 996 de 2005, artículo 33; Circular Externa 006 de 2025 de la Agencia Nacional de Contratación Pública"
+ },
+ "limite": {
+  "tipo": 2,
+  "texto": "Son procesos publicados, no contratos firmados ni pagados."
+ },
+ "pregunta_publico": "¿Usted revisa en el SECOP los contratos de su municipio?",
+ "ab": null,
+ "cambio": "Orden de las tarjetas ajustado a los siete pasos (cifra del gancho primero, línea 3D como evidencia en la escena 2). Giro con la modalidad que la norma restringe: contratación directa de febrero a junio (17.654 frente a 323.116, −94,5 %), en lugar del total de marzo a junio; la ventana de febrero a junio coincide con los cuatro meses previos a la primera vuelta (31 de mayo) y la segunda vuelta (21 de junio), fechas confirmadas en la Registraduría. El total de febrero a junio también cae 48 % (391.697 frente a 752.113). Diciembre de 2026 queda fuera (la base llega al 23 dic.).",
+ "graficas": [
+  {
+   "escena": 1,
+   "tipo": "cifra",
+   "contenido": "553.808 procesos en enero de 2026 (218.739 en enero de 2025)"
+  },
+  {
+   "escena": 2,
+   "tipo": "linea3d",
+   "contenido": "Línea 3D: procesos publicados por mes, ene. 2025 a nov. 2026 (23 puntos), marcas en enero y mayo de 2026"
+  },
+  {
+   "escena": 3,
+   "tipo": "cifra",
+   "contenido": "Giro: 17.654 procesos de contratación directa de febrero a junio de 2026; 323.116 en 2025"
+  },
+  {
+   "escena": 4,
+   "tipo": "frase",
+   "contenido": "Límite: procesos publicados, no contratos firmados"
+  }
+ ],
+ "fuentes": [
+  {
+   "entidad": "Agencia Nacional de Contratación Pública – Colombia Compra Eficiente",
+   "dataset": "p6dx-8zbt",
+   "nombre": "SECOP II – Procesos de Contratación (procesos por mes de publicación, ene. 2023 a dic. 2026)",
+   "consulta": "datos/w53_secop_mes.json"
+  },
+  {
+   "entidad": "Agencia Nacional de Contratación Pública – Colombia Compra Eficiente",
+   "dataset": "p6dx-8zbt",
+   "nombre": "SECOP II – Procesos de Contratación (por modalidad y mes, 2025 y 2026)",
+   "consulta": "datos/w53_secop_modalidad_mes.json"
+  },
+  {
+   "entidad": "Agencia Nacional de Contratación Pública – Colombia Compra Eficiente",
+   "dataset": "p6dx-8zbt",
+   "nombre": "SECOP II – Procesos de Contratación (por departamento de la entidad y mes, 2025 y 2026)",
+   "consulta": "datos/w53_secop_depto_mes.json"
+  },
+  {
+   "entidad": "Agencia Nacional de Contratación Pública – Colombia Compra Eficiente",
+   "dataset": "p6dx-8zbt",
+   "nombre": "SECOP II – Procesos de Contratación (identificadores distintos por mes)",
+   "consulta": "datos/dc028_secop_distintos_mes.json"
+  }
+ ],
+ "portada": {
+  "titulo": [
+   "Uno de cada tres",
+   "procesos, en enero"
+  ],
+  "tema": "Contratómetro · Colombia",
+  "hallazgo_num": "553.808",
+  "hallazgo_txt": "procesos publicados en enero de 2026",
+  "periodo": "Enero a noviembre de 2026",
+  "fecha": "1 ene. 2027",
+  "lectura": "Procesos publicados, no contratos.",
+  "entidades": "Colombia Compra Eficiente",
+  "grafica": 1
+ },
+ "escenas": [
+  {
+   "narracion": "Hasta noviembre hubo casi tantos procesos de contratación pública como en 2025, pero uno de cada tres salió en enero.",
+   "min": 6.0
+  },
+  {
+   "narracion": "De febrero a junio, la mitad que un año antes.",
+   "min": 7.0
+  },
+  {
+   "narracion": "La Ley de Garantías prohíbe la contratación directa antes de elegir presidente.",
+   "min": 6.0
+  },
+  {
+   "narracion": "Son procesos publicados, no contratos.",
+   "min": 4.0
+  }
+ ],
+ "cierre": 2.0,
+ "expediente": {
+  "pregunta": "¿Cómo se repartió en el año la contratación pública publicada en 2026 frente a 2025?",
+  "metodo": "Conteo de procesos de contratación en la base SECOP II – Procesos de Contratación (p6dx-8zbt), por mes de la fecha de publicación del proceso. La comparación anual usa enero a noviembre de cada año (meses completos); diciembre de 2026 queda fuera porque la base llega al 23 de diciembre. Se comprobó con una consulta aparte que cada fila es un proceso: los identificadores distintos coinciden con las filas en todos los meses de 2025 y en enero a abril de 2026, y de mayo de 2026 en adelante difieren en menos de 0,02 % (por ejemplo, 63.852 frente a 63.855 en mayo). La modalidad es la que registra la entidad en el SECOP II. La norma del giro es el artículo 33 de la Ley 996 de 2005 (Ley de Garantías), explicada por la Agencia Nacional de Contratación Pública en su Circular Externa 006 de 2025; las fechas de la primera vuelta (31 de mayo de 2026) y la segunda vuelta (21 de junio de 2026) son las de la Registraduría Nacional del Estado Civil.",
+  "hallazgos": [
+   "Enero a noviembre de 2026: 1.723.526 procesos publicados, frente a 1.734.396 en 2025 (−0,6 %).",
+   "Enero de 2026: 553.808 procesos (32,1 % de enero a noviembre), frente a 218.739 en enero de 2025; 418.807 fueron de contratación directa (126.374 un año antes).",
+   "Febrero a junio de 2026: 391.697 procesos, frente a 752.113 en 2025 (−47,9 %). La contratación directa pasó de 323.116 a 17.654 procesos (−94,5 %); en febrero fueron 2.657 (127.189 en 2025).",
+   "Julio a noviembre de 2026: 778.021 procesos, 1,9 % más que en 2025 (763.544).",
+   "Enero a noviembre, por modalidad: régimen especial 46,4 % y contratación directa 44,5 % (49,1 % y 41,7 % en 2025).",
+   "Por departamento de la entidad (enero a noviembre, más de 2.000 procesos): Amazonas +26,2 %, Chocó +23,2 %, Risaralda +22,6 %; Bogotá −12,0 % (327.172)."
+  ],
+  "limitaciones": [
+   "Son procesos publicados, no contratos firmados ni pagados.",
+   "La base no permite atribuir cada variación mensual a la Ley de Garantías; la norma restringe la contratación directa, y la coincidencia con la caída de esa modalidad es lo que muestran los datos.",
+   "Diciembre de 2026 es preliminar (hasta el 23 de diciembre) y no entra en la comparación.",
+   "Los valores en pesos (precio base) tienen atípicos y no se usan."
+  ]
+ },
+ "hashtags": [
+  "#DataColombia",
+  "#ContrataciónPública",
+  "#SECOP"
+ ],
+ "texto_publicacion": "De enero a noviembre de 2026, las entidades del Estado publicaron 1.723.526 procesos de contratación en el SECOP II, 0,6 % menos que en 2025; 553.808, uno de cada tres, salieron en enero. De febrero a junio se publicó 47,9 % menos que un año antes. La Ley 996 de 2005 prohíbe la contratación directa en los cuatro meses previos a la elección presidencial: pasó de 323.116 a 17.654 procesos. La base cuenta procesos publicados, no contratos firmados.\nFuente: Agencia Nacional de Contratación Pública – Colombia Compra Eficiente, datos abiertos en www.datos.gov.co. Consulta: 1 ene. 2027.\n#DataColombia #ContrataciónPública #SECOP",
+ "texto_tiktok": "¿Cuándo contrata el Estado? Uno de cada tres procesos de 2026 se publicó en enero. Contratación pública, SECOP, Ley de Garantías. ¿Usted revisa en el SECOP los contratos de su municipio?",
+ "texto_instagram": "Uno de cada tres procesos de contratación pública de 2026 se publicó en enero.\nFueron 553.808 en un solo mes, de 1.723.526 entre enero y noviembre, casi los mismos que en 2025. De febrero a junio se publicó la mitad que un año antes.\nLa línea muestra los procesos por mes en el SECOP II desde enero de 2025: el pico de enero y el valle hasta junio. La Ley de Garantías prohíbe la contratación directa en los cuatro meses previos a la elección presidencial; esa modalidad pasó de 323.116 a 17.654 procesos entre febrero y junio.\nSon procesos publicados, no contratos firmados.",
+ "texto_threads": "Procesos de contratación publicados en el SECOP II, enero a noviembre:\n2025: 1.734.396\n2026: 1.723.526\nSolo en enero de 2026: 553.808, uno de cada tres.\nContratación directa de febrero a junio: 323.116 en 2025, 17.654 en 2026, con la Ley de Garantías.\n¿Usted revisa en el SECOP los contratos de su municipio?",
+ "texto_facebook": "Colombia: ¿cuándo publicó el Estado sus procesos de contratación en 2026? Uno de cada tres, en enero.\nEnero sumó 553.808 procesos en el SECOP II; de febrero a junio se publicó 47,9 % menos que en 2025, mientras la Ley de Garantías prohibía la contratación directa. En Bogotá, las entidades publicaron 327.172 procesos de enero a noviembre, 12 % menos que en 2025; en Risaralda, 22,6 % más. Son procesos publicados, no contratos firmados."
+}
