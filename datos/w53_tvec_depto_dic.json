@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=date_trunc_y%28fecha%29+as+anio%2C+departamento%2C+count%28%2A%29+as+ordenes%2C+sum%28total%29+as+valor&%24where=%28fecha+%3E%3D+%272025-12-01T00%3A00%3A00%27+and+fecha+%3C+%272025-12-29T00%3A00%3A00%27%29+or+%28fecha+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha+%3C+%272026-12-29T00%3A00%3A00%27%29&%24group=anio%2C+departamento&%24order=ordenes+desc&%24limit=2000",
- "extraido": "2027-01-01T08:04:57.789766+00:00",
+ "extraido": "2027-01-01T15:01:44.899163+00:00",
  "meta": {
   "id": "rgxm-mmea",
   "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
