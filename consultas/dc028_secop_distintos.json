@@ -1,0 +1,4 @@
+[
+ {"nombre": "dc028_secop_distintos_mes", "dataset": "p6dx-8zbt",
+  "params": {"$select": "date_trunc_ym(fecha_de_publicacion_del) as mes, count(distinct id_del_proceso) as procesos_distintos, count(*) as filas", "$where": "fecha_de_publicacion_del >= '2025-01-01T00:00:00' AND fecha_de_publicacion_del < '2027-01-01T00:00:00'", "$group": "mes", "$order": "mes", "$limit": 100}}
+]
