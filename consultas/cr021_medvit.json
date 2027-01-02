@@ -1,0 +1,5 @@
+[
+ {"nombre": "cr021_medvit_dic_dia", "dataset": "sdmr-tfmf", "params": {"$select": "date_trunc_ymd(fecha_de_autorizaci_n) as dia, count(*) as autorizaciones", "$where": "fecha_de_autorizaci_n >= '2025-12-01T00:00:00' and (fecha_de_autorizaci_n < '2026-01-01T00:00:00' or fecha_de_autorizaci_n >= '2026-12-01T00:00:00')", "$group": "dia", "$order": "dia", "$limit": 200}},
+ {"nombre": "cr021_medvit_fechas", "dataset": "sdmr-tfmf", "params": {"$select": "min(fecha_de_autorizaci_n) as primera, max(fecha_de_autorizaci_n) as ultima, count(*) as filas", "$limit": 5}},
+ {"nombre": "cr021_medvit_ium_2026", "dataset": "sdmr-tfmf", "params": {"$select": "count(*) as filas, count(distinct ium) as ium_distintos", "$where": "fecha_de_autorizaci_n >= '2026-01-01T00:00:00'", "$limit": 5}}
+]
