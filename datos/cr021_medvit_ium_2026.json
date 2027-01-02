@@ -1,0 +1,26 @@
+{
+ "consulta": {
+  "nombre": "cr021_medvit_ium_2026",
+  "dataset": "sdmr-tfmf",
+  "params": {
+   "$select": "count(*) as filas, count(distinct ium) as ium_distintos",
+   "$where": "fecha_de_autorizaci_n >= '2026-01-01T00:00:00'",
+   "$limit": 5
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/sdmr-tfmf.json?%24select=count%28%2A%29+as+filas%2C+count%28distinct+ium%29+as+ium_distintos&%24where=fecha_de_autorizaci_n+%3E%3D+%272026-01-01T00%3A00%3A00%27&%24limit=5",
+ "extraido": "2027-01-02T07:56:22.405391+00:00",
+ "meta": {
+  "id": "sdmr-tfmf",
+  "nombre": "MEDICAMENTOS VITALES NO DISPONIBLES",
+  "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+  "actualizado": "2026-12-16T16:02:30+00:00",
+  "url": "https://www.datos.gov.co/d/sdmr-tfmf"
+ },
+ "filas": [
+  {
+   "filas": "1887",
+   "ium_distintos": "359"
+  }
+ ]
+}

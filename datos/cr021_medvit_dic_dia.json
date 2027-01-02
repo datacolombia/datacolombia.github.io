@@ -1,0 +1,116 @@
+{
+ "consulta": {
+  "nombre": "cr021_medvit_dic_dia",
+  "dataset": "sdmr-tfmf",
+  "params": {
+   "$select": "date_trunc_ymd(fecha_de_autorizaci_n) as dia, count(*) as autorizaciones",
+   "$where": "fecha_de_autorizaci_n >= '2025-12-01T00:00:00' and (fecha_de_autorizaci_n < '2026-01-01T00:00:00' or fecha_de_autorizaci_n >= '2026-12-01T00:00:00')",
+   "$group": "dia",
+   "$order": "dia",
+   "$limit": 200
+  }
+ },
+ "url": "https://www.datos.gov.co/resource/sdmr-tfmf.json?%24select=date_trunc_ymd%28fecha_de_autorizaci_n%29+as+dia%2C+count%28%2A%29+as+autorizaciones&%24where=fecha_de_autorizaci_n+%3E%3D+%272025-12-01T00%3A00%3A00%27+and+%28fecha_de_autorizaci_n+%3C+%272026-01-01T00%3A00%3A00%27+or+fecha_de_autorizaci_n+%3E%3D+%272026-12-01T00%3A00%3A00%27%29&%24group=dia&%24order=dia&%24limit=200",
+ "extraido": "2027-01-02T07:56:20.954830+00:00",
+ "meta": {
+  "id": "sdmr-tfmf",
+  "nombre": "MEDICAMENTOS VITALES NO DISPONIBLES",
+  "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Bogotá D.C.",
+  "actualizado": "2026-12-16T16:02:30+00:00",
+  "url": "https://www.datos.gov.co/d/sdmr-tfmf"
+ },
+ "filas": [
+  {
+   "dia": "2025-12-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "dia": "2025-12-02T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "dia": "2025-12-03T00:00:00.000",
+   "autorizaciones": "5"
+  },
+  {
+   "dia": "2025-12-05T00:00:00.000",
+   "autorizaciones": "1"
+  },
+  {
+   "dia": "2025-12-10T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "dia": "2025-12-11T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "dia": "2025-12-12T00:00:00.000",
+   "autorizaciones": "3"
+  },
+  {
+   "dia": "2025-12-15T00:00:00.000",
+   "autorizaciones": "14"
+  },
+  {
+   "dia": "2025-12-16T00:00:00.000",
+   "autorizaciones": "23"
+  },
+  {
+   "dia": "2025-12-17T00:00:00.000",
+   "autorizaciones": "23"
+  },
+  {
+   "dia": "2025-12-18T00:00:00.000",
+   "autorizaciones": "8"
+  },
+  {
+   "dia": "2025-12-26T00:00:00.000",
+   "autorizaciones": "15"
+  },
+  {
+   "dia": "2025-12-29T00:00:00.000",
+   "autorizaciones": "14"
+  },
+  {
+   "dia": "2025-12-30T00:00:00.000",
+   "autorizaciones": "6"
+  },
+  {
+   "dia": "2025-12-31T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "dia": "2026-12-01T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "dia": "2026-12-02T00:00:00.000",
+   "autorizaciones": "7"
+  },
+  {
+   "dia": "2026-12-03T00:00:00.000",
+   "autorizaciones": "15"
+  },
+  {
+   "dia": "2026-12-07T00:00:00.000",
+   "autorizaciones": "10"
+  },
+  {
+   "dia": "2026-12-09T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "dia": "2026-12-10T00:00:00.000",
+   "autorizaciones": "2"
+  },
+  {
+   "dia": "2026-12-11T00:00:00.000",
+   "autorizaciones": "9"
+  },
+  {
+   "dia": "2026-12-15T00:00:00.000",
+   "autorizaciones": "8"
+  }
+ ]
+}
