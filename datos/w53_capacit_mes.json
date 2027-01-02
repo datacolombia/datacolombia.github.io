@@ -10,7 +10,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/g4ch-dnpp.json?%24select=date_trunc_ym%28fecha_evento%29+as+mes%2C+count%28%2A%29+as+eventos%2C+sum%28numero_de_asistentes%29+as+asistentes&%24group=mes&%24order=mes&%24limit=500",
- "extraido": "2027-01-01T15:01:27.456135+00:00",
+ "extraido": "2027-01-02T07:55:52.608392+00:00",
  "meta": {
   "id": "g4ch-dnpp",
   "nombre": "Capacitaciones Iniciativa Datos Abiertos de Colombia",

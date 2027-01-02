@@ -11,12 +11,12 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=entidad%2C+departamento%2C+orden_de_la_entidad%2C+count%28%2A%29+as+ordenes%2C+sum%28total%29+as+valor&%24where=fecha+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha+%3C+%272026-12-29T00%3A00%3A00%27&%24group=entidad%2C+departamento%2C+orden_de_la_entidad&%24order=valor+desc&%24limit=60",
- "extraido": "2027-01-01T15:01:45.773198+00:00",
+ "extraido": "2027-01-02T07:56:06.251989+00:00",
  "meta": {
   "id": "rgxm-mmea",
   "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
   "entidad": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
-  "actualizado": "2027-01-01T07:49:53+00:00",
+  "actualizado": "2027-01-02T07:56:04+00:00",
   "url": "https://www.datos.gov.co/d/rgxm-mmea"
  },
  "filas": [
