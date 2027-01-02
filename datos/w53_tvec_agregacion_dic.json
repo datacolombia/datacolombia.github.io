@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/rgxm-mmea.json?%24select=date_trunc_y%28fecha%29+as+anio%2C+agregacion%2C+count%28%2A%29+as+ordenes%2C+sum%28total%29+as+valor&%24where=%28fecha+%3E%3D+%272025-12-01T00%3A00%3A00%27+and+fecha+%3C+%272025-12-29T00%3A00%3A00%27%29+or+%28fecha+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha+%3C+%272026-12-29T00%3A00%3A00%27%29&%24group=anio%2C+agregacion&%24order=ordenes+desc&%24limit=2000",
- "extraido": "2027-01-02T07:56:05.709714+00:00",
+ "extraido": "2027-01-02T08:04:24.443475+00:00",
  "meta": {
   "id": "rgxm-mmea",
   "nombre": "Tienda Virtual del Estado Colombiano - Consolidado",
@@ -23,26 +23,26 @@
   {
    "anio": "2025-01-01T00:00:00.000",
    "agregacion": "No Definido",
-   "ordenes": "1595",
-   "valor": "180886230830"
+   "ordenes": "1594",
+   "valor": "179246264782"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
    "agregacion": "Grandes Superficies",
    "ordenes": "1013",
-   "valor": "29177469157"
+   "valor": "29192753027"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
    "agregacion": "Aseo y Cafetería V",
    "ordenes": "302",
-   "valor": "323993366155"
+   "valor": "324083547966"
   },
   {
    "anio": "2025-01-01T00:00:00.000",
    "agregacion": "Aseo y Cafetería V",
-   "ordenes": "258",
-   "valor": "110328902049"
+   "ordenes": "259",
+   "valor": "111968868097"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
@@ -60,7 +60,7 @@
    "anio": "2026-01-01T00:00:00.000",
    "agregacion": "Materiales de construcción y ferretería",
    "ordenes": "57",
-   "valor": "28999511573"
+   "valor": "29595055230"
   },
   {
    "anio": "2025-01-01T00:00:00.000",
@@ -174,7 +174,7 @@
    "anio": "2025-01-01T00:00:00.000",
    "agregacion": "Materiales de construcción y ferretería",
    "ordenes": "9",
-   "valor": "41549760180"
+   "valor": "42434633911"
   },
   {
    "anio": "2026-01-01T00:00:00.000",
@@ -276,7 +276,7 @@
    "anio": "2025-01-01T00:00:00.000",
    "agregacion": "Nube Privada IV",
    "ordenes": "2",
-   "valor": "196918395"
+   "valor": "200923086"
   },
   {
    "anio": "2025-01-01T00:00:00.000",
