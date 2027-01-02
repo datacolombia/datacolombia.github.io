@@ -1,0 +1,350 @@
+{
+ "codigo": "CR-021",
+ "estado": "listo",
+ "publicar": true,
+ "publicar_en": "2027-01-02T10:40:00-05:00",
+ "seccion": "sociedad",
+ "codigo_seccion": "SOC",
+ "tema": "Medicamentos vitales importados en 2026",
+ "enfoque": "interanual",
+ "territorio": "Colombia",
+ "sensible": false,
+ "periodo": "1 de enero al 15 de diciembre de 2026 (la base llega al 15 de diciembre) frente al mismo periodo de 2025 y a los años completos desde 2022",
+ "datos_recientes": false,
+ "ultimo_dato": "2026-12-15",
+ "serie": "dato-de-hoy",
+ "bolsillo": true,
+ "gancho": {
+  "tipo": "contraste",
+  "texto": "Hasta el 15 de diciembre, el Invima autorizó 1.887 veces traer medicamentos vitales que no se consiguen en el país: más que en todo 2025 (1.689) y 585 más que en 2022 (1.302)."
+ },
+ "giro": {
+  "tipo": 2,
+  "texto": "Lo inesperado está dentro de la cifra: de 1.887 autorizaciones, 350 (casi 1 de cada 5) son para una misma combinación contra la fibrosis quística."
+ },
+ "limite": {
+  "tipo": 1,
+  "texto": "La base llega al 15 de diciembre: las autorizaciones de la segunda mitad del mes se suman en la próxima actualización."
+ },
+ "pregunta_publico": "¿Usted o alguien cercano ha esperado un medicamento que no se consigue en el país?",
+ "ab": null,
+ "cambio": "Periodo y límite ajustados frente al plan: la base (actualizada el 16 dic.) llega al 15 de diciembre de 2026, no al 27; el total de 2026 (1.887) es del 1 de enero al 15 de diciembre y se compara con el mismo periodo de 2025 (1.591, +18,6 %). Por eso datos_recientes=false y el límite pasa al tipo 1 (rezago), el primero que aplica; «autorizaciones, no pacientes» queda en la lámina de método. La línea mensual termina en noviembre. Se suma la vosoritida (140 frente a 70) como cifra nueva. Sin fotos (no llegaron).",
+ "excepcion_fotos": "No llegaron fotos para el 2 de enero (plazo: 1 ene., 22:00; la última entrega es del 6 dic.) y el banco solo tiene una foto de un datáfono, que no corresponde al tema. Carrusel sin fotos.",
+ "fuentes": [
+  {
+   "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+   "dataset": "sdmr-tfmf",
+   "nombre": "Medicamentos vitales no disponibles",
+   "consulta": "datos/w53_medvit_mes.json"
+  },
+  {
+   "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+   "dataset": "sdmr-tfmf",
+   "nombre": "Medicamentos vitales no disponibles",
+   "consulta": "datos/w53_medvit_principio_anio.json"
+  },
+  {
+   "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+   "dataset": "sdmr-tfmf",
+   "nombre": "Medicamentos vitales no disponibles",
+   "consulta": "datos/w53_medvit_diagnostico_anio.json"
+  },
+  {
+   "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+   "dataset": "sdmr-tfmf",
+   "nombre": "Medicamentos vitales no disponibles",
+   "consulta": "datos/cr021_medvit_dic_dia.json"
+  },
+  {
+   "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+   "dataset": "sdmr-tfmf",
+   "nombre": "Medicamentos vitales no disponibles",
+   "consulta": "datos/cr021_medvit_fechas.json"
+  }
+ ],
+ "texto_publicacion": "Del 1 de enero al 15 de diciembre de 2026, el Instituto Nacional de Vigilancia de Medicamentos y Alimentos registró 1.887 autorizaciones para importar medicamentos vitales no disponibles en Colombia. En el mismo periodo de 2025 fueron 1.591 (+18,6 %), y en todo 2025, 1.689; en 2022, 1.302. Una combinación contra la fibrosis quística reunió 350 autorizaciones. La base cuenta autorizaciones de importación, no pacientes ni entregas, y llega al 15 de diciembre.\nFuente: Instituto Nacional de Vigilancia de Medicamentos y Alimentos, datos abiertos en www.datos.gov.co. Consulta: 2 ene. 2027.\n#DataColombia #Salud #DatosAbiertos",
+ "texto_tiktok": "¿Cuántas veces autorizó el Invima en 2026 traer medicamentos que no se consiguen en Colombia? 1.887 hasta el 15 de diciembre, más que en todo 2025. Medicamentos vitales, fibrosis quística, Invima. ¿Usted o alguien cercano ha esperado un medicamento que no se consigue en el país?",
+ "texto_instagram": "En 2026 hubo más autorizaciones para traer medicamentos vitales que no se consiguen en Colombia que en cualquiera de los cuatro años anteriores: 1.887 hasta el 15 de diciembre.\nSon unas 38 por semana. 1.110 fueron para un paciente específico y 193 por urgencia clínica, frente a 72 urgencias en 2022.\nLa línea muestra las autorizaciones por mes desde enero de 2024, con picos en abril (204), mayo (235) y julio (210) de 2026; el histograma, los tres tipos de solicitud por año. Fuente: Invima, datos abiertos.\nCasi 1 de cada 5 autorizaciones (350) es para una misma combinación contra la fibrosis quística. Son autorizaciones de importación, no pacientes atendidos, y diciembre aún está incompleto.",
+ "texto_threads": "Autorizaciones del Invima para importar medicamentos vitales no disponibles:\n2022: 1.302\n2023: 1.378\n2024: 1.689\n2025: 1.689\n2026: 1.887 (hasta el 15 de diciembre)\n350 fueron para una combinación contra la fibrosis quística.\n¿Usted o alguien cercano ha esperado un medicamento que no se consigue en el país?",
+ "texto_facebook": "¿Cuántas veces hubo que traer de afuera un medicamento vital en Colombia en 2026? 1.887 autorizaciones hasta el 15 de diciembre, más que en todo 2025.\nSegún el Instituto Nacional de Vigilancia de Medicamentos y Alimentos, del 1 de enero al 15 de diciembre se registraron 1.887 autorizaciones para importar medicamentos vitales no disponibles, 18,6 % más que en el mismo periodo de 2025. Una combinación contra la fibrosis quística reunió 350, y la vosoritida, usada en la acondroplasia, pasó de 70 a 140.",
+ "hashtags": [
+  "#DataColombia",
+  "#Salud",
+  "#DatosAbiertos"
+ ],
+ "expediente": {
+  "pregunta": "¿Cuántas autorizaciones dio el Invima en 2026 para importar medicamentos vitales no disponibles en el país y para qué medicamentos y diagnósticos?",
+  "metodo": "Conjunto «Medicamentos vitales no disponibles» (sdmr-tfmf) del Instituto Nacional de Vigilancia de Medicamentos y Alimentos, actualizado el 16 de diciembre de 2026. Según su descripción, son medicamentos indispensables e irremplazables para salvaguardar la vida o aliviar el sufrimiento de un paciente o un grupo de pacientes, que no se encuentran disponibles en el país o cuyas cantidades no son suficientes. Cada fila es una autorización registrada, con su fecha, tipo de solicitud, principio activo, diagnóstico e importador. Contamos filas por la columna fecha de autorización. La última fecha de la base es el 15 de diciembre de 2026, así que comparamos el 1 de enero al 15 de diciembre de 2026 con los mismos días de 2025, y mostramos los años completos de 2022 a 2025. En 2026 hay 1.887 filas y 359 identificadores de medicamento distintos: un mismo medicamento puede tener muchas autorizaciones. Cifras recalculadas con código el 2 de enero de 2027.",
+  "hallazgos": [
+   "Del 1 de enero al 15 de diciembre de 2026: 1.887 autorizaciones, frente a 1.591 en el mismo periodo de 2025 (+18,6 %). Enero a noviembre: 1.825 frente a 1.536 (+18,8 %).",
+   "Años completos: 1.302 en 2022, 1.378 en 2023, 1.689 en 2024 y 1.689 en 2025. 2026, aun sin la segunda mitad de diciembre, supera a todos.",
+   "Meses con más autorizaciones en 2026: mayo (235), julio (210) y abril (204).",
+   "Por tipo de solicitud en 2026: paciente específico 1.110, más de un paciente 584 y urgencia clínica 193 (164 en 2025 y 72 en 2022).",
+   "Principio activo: elexacaftor / tezacaftor / ivacaftor (fibrosis quística) 350 autorizaciones, 18,5 % del total (310 en 2025); vosoritida 140 (70 en 2025); tolvaptán 105 (139 en 2025); lidocaína clorhidrato 99.",
+   "Diagnóstico: fibrosis quística (dos códigos) 341, acondroplasia 139, distrofia muscular 125; 246 autorizaciones (13 %) sin diagnóstico reportado. 101 importadores distintos."
+  ],
+  "limitaciones": [
+   "La base llega al 15 de diciembre de 2026; las autorizaciones de la segunda mitad del mes se suman en la próxima actualización.",
+   "Son autorizaciones de importación, no pacientes atendidos ni medicamentos entregados; un mismo paciente o medicamento puede tener varias autorizaciones.",
+   "246 autorizaciones de 2026 no reportan diagnóstico, por eso las cifras por diagnóstico son mínimas.",
+   "La base no explica por qué aumentan las autorizaciones; no atribuimos el aumento a ninguna causa ni hablamos de desabastecimiento."
+  ]
+ },
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "Más que en [todo 2025]",
+   "subtitulo": "El dato de hoy · Medicamentos vitales no disponibles, 2026",
+   "cifra": "1.887"
+  },
+  {
+   "tipo": "texto",
+   "ov": "Qué se mide",
+   "texto": "Las [autorizaciones del Invima] para importar medicamentos vitales que no se consiguen en el país, del 1 de enero al 15 de diciembre de 2026, frente a los años anteriores."
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Autorizaciones por mes · ene. 2024 a nov. 2026",
+   "texto": "Los meses más altos son de 2026: mayo [235], julio 210 y abril 204",
+   "linea3d": [
+    [
+     "ene. 24",
+     104
+    ],
+    [
+     "feb. 24",
+     147
+    ],
+    [
+     "mar. 24",
+     112
+    ],
+    [
+     "abr. 24",
+     153
+    ],
+    [
+     "may. 24",
+     122
+    ],
+    [
+     "jun. 24",
+     155
+    ],
+    [
+     "jul. 24",
+     162
+    ],
+    [
+     "ago. 24",
+     133
+    ],
+    [
+     "sep. 24",
+     117
+    ],
+    [
+     "oct. 24",
+     149
+    ],
+    [
+     "nov. 24",
+     164
+    ],
+    [
+     "dic. 24",
+     171
+    ],
+    [
+     "ene. 25",
+     136
+    ],
+    [
+     "feb. 25",
+     126
+    ],
+    [
+     "mar. 25",
+     90
+    ],
+    [
+     "abr. 25",
+     146
+    ],
+    [
+     "may. 25",
+     152
+    ],
+    [
+     "jun. 25",
+     156
+    ],
+    [
+     "jul. 25",
+     159
+    ],
+    [
+     "ago. 25",
+     113
+    ],
+    [
+     "sep. 25",
+     144
+    ],
+    [
+     "oct. 25",
+     141
+    ],
+    [
+     "nov. 25",
+     173
+    ],
+    [
+     "dic. 25",
+     153
+    ],
+    [
+     "ene. 26",
+     153
+    ],
+    [
+     "feb. 26",
+     121
+    ],
+    [
+     "mar. 26",
+     157
+    ],
+    [
+     "abr. 26",
+     204
+    ],
+    [
+     "may. 26",
+     235
+    ],
+    [
+     "jun. 26",
+     138
+    ],
+    [
+     "jul. 26",
+     210
+    ],
+    [
+     "ago. 26",
+     123
+    ],
+    [
+     "sep. 26",
+     175
+    ],
+    [
+     "oct. 26",
+     146
+    ],
+    [
+     "nov. 26",
+     163
+    ]
+   ],
+   "linea3d_marcas": [
+    28
+   ]
+  },
+  {
+   "tipo": "grafica",
+   "ov": "Autorizaciones por tipo de solicitud · 2022 a 2026",
+   "texto": "Las de [urgencia clínica] pasan de 72 en 2022 a 193 en 2026 (al 15 de diciembre)",
+   "histograma3d": {
+    "filas": [
+     "2022",
+     "2023",
+     "2024",
+     "2025",
+     "2026"
+    ],
+    "columnas": [
+     "Un paciente",
+     "Varios",
+     "Urgencia"
+    ],
+    "valores": [
+     [
+      658,
+      572,
+      72
+     ],
+     [
+      849,
+      415,
+      114
+     ],
+     [
+      1016,
+      525,
+      148
+     ],
+     [
+      937,
+      588,
+      164
+     ],
+     [
+      1110,
+      584,
+      193
+     ]
+    ]
+   },
+   "histograma3d_foco": [
+    4,
+    2
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Principio activo con más autorizaciones · 2026",
+   "big": 350,
+   "desc": "para una combinación contra la [fibrosis quística], casi 1 de cada 5 autorizaciones (310 en 2025)",
+   "barras": [
+    [
+     "Fibrosis q.",
+     350
+    ],
+    [
+     "Vosoritida",
+     140
+    ],
+    [
+     "Tolvaptán",
+     105
+    ],
+    [
+     "Lidocaína",
+     99
+    ]
+   ],
+   "resaltar": 0
+  },
+  {
+   "tipo": "cifra",
+   "ov": "Vosoritida, usada en la acondroplasia",
+   "big": 140,
+   "desc": "autorizaciones en 2026, [el doble] que en 2025 (70)"
+  },
+  {
+   "tipo": "metodo",
+   "texto": "Son [autorizaciones de importación], no pacientes ni medicamentos entregados. La base llega al 15 de diciembre: el resto del mes se suma después. 246 no reportan diagnóstico."
+  },
+  {
+   "tipo": "fuente",
+   "entidad": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+   "conjunto": "Medicamentos vitales no disponibles (sdmr-tfmf)",
+   "consulta": "2 ene. 2027"
+  },
+  {
+   "tipo": "cierre"
+  }
+ ]
+}

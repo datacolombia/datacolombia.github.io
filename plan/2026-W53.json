@@ -650,7 +650,8 @@
      "Fachada de un hospital o centro de salud, sin pacientes identificables"
     ],
     "plazo": "2027-01-01 22:00"
-   }
+   },
+   "cambio": "Periodo y límite ajustados frente al plan: la base (actualizada el 16 dic.) llega al 15 de diciembre de 2026, no al 27; el total de 2026 (1.887) es del 1 de enero al 15 de diciembre y se compara con el mismo periodo de 2025 (1.591, +18,6 %). Por eso datos_recientes=false y el límite pasa al tipo 1 (rezago), el primero que aplica; «autorizaciones, no pacientes» queda en la lámina de método. La línea mensual termina en noviembre. Se suma la vosoritida (140 frente a 70) como cifra nueva. Sin fotos (no llegaron)."
   },
   {
    "fecha": "2027-01-03",
