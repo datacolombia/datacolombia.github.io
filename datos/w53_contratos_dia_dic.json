@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json?%24select=date_trunc_ymd%28fecha_de_firma%29+as+dia%2C+count%28%2A%29+as+contratos%2C+sum%28valor_del_contrato%29+as+valor&%24where=%28fecha_de_firma+%3E%3D+%272025-12-01T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-01-08T00%3A00%3A00%27%29+or+%28fecha_de_firma+%3E%3D+%272026-12-01T00%3A00%3A00%27+and+fecha_de_firma+%3C+%272026-12-29T00%3A00%3A00%27%29&%24group=dia&%24order=dia&%24limit=200",
- "extraido": "2027-01-02T08:04:26.706535+00:00",
+ "extraido": "2027-01-02T13:48:14.491660+00:00",
  "meta": {
   "id": "jbjy-vk9h",
   "nombre": "SECOP II - Contratos Electrónicos",

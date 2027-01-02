@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/sdmr-tfmf.json?%24select=solicitante_importador%2C+date_trunc_y%28fecha_de_autorizaci_n%29+as+anio%2C+count%28%2A%29+as+autorizaciones&%24where=fecha_de_autorizaci_n+%3E%3D+%272025-01-01T00%3A00%3A00%27&%24group=solicitante_importador%2C+anio&%24order=autorizaciones+desc&%24limit=2000",
- "extraido": "2027-01-02T08:03:43.554408+00:00",
+ "extraido": "2027-01-02T13:47:35.161830+00:00",
  "meta": {
   "id": "sdmr-tfmf",
   "nombre": "MEDICAMENTOS VITALES NO DISPONIBLES",

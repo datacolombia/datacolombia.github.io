@@ -11,7 +11,7 @@
   }
  },
  "url": "https://www.datos.gov.co/resource/w9zh-vetq.json?%24select=fecha_corte%2C+tipo_de_cr_dito%2C+producto_de_cr_dito%2C+sum%28montos_desembolsados%29+as+monto%2C+sum%28numero_de_creditos%29+as+creditos%2C+sum%28tasa_efectiva_promedio+%2A+montos_desembolsados%29+as+tasa_x_monto&%24where=tipo_de_cr_dito+%3D+%27Consumo%27+AND+fecha_corte+%3E%3D+%272025-10-01T00%3A00%3A00%27+AND+fecha_corte+%3C%3D+%272026-01-31T00%3A00%3A00%27&%24group=fecha_corte%2C+tipo_de_cr_dito%2C+producto_de_cr_dito&%24order=fecha_corte&%24limit=5000",
- "extraido": "2027-01-02T08:03:40.902681+00:00",
+ "extraido": "2027-01-02T13:47:33.049900+00:00",
  "meta": {
   "id": "w9zh-vetq",
   "nombre": "Tasas de interés activas por tipo de crédito – Histórico",
